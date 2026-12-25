@@ -522,8 +522,8 @@ next_link:
   permalink: /lesson-3-atomic-number-and-moseley/
   short_title: 'Lesson 3: Atomic number and Moseley'
   heading_title: 'Lesson 3: Atomic number, isotopes and Moseley''s reordering'
-date: '2026-12-25 08:28:17'
-last_modified_at: '2026-12-25 08:28:17'
+date: '2026-12-25 09:04:59'
+last_modified_at: '2026-12-25 09:04:59'
 header:
   og_image: /assets/images/The_periodic_table_from_triads_to_b6199b_lesson_2_mendeleev_periodic_law_ce2dad-overview-social-1aba86fc8d.jpg
   preview_image: /assets/images/The_periodic_table_from_triads_to_b6199b_lesson_2_mendeleev_periodic_law_ce2dad-overview.webp

@@ -525,8 +525,8 @@ next_link:
   permalink: /lesson-7-mendeleev-vs-the-quantum-table/
   short_title: 'Lesson 7: Mendeleev vs the quantum table'
   heading_title: 'Lesson 7: Mendeleev''s table versus the modern quantum table'
-date: '2026-12-25 08:28:16'
-last_modified_at: '2026-12-25 08:28:16'
+date: '2026-12-25 09:04:57'
+last_modified_at: '2026-12-25 09:04:57'
 header:
   og_image: /assets/images/The_periodic_table_from_triads_to_b6199b_lesson_6_timeline_of_discovery_2fb10e-overview-social-a4ddbf2bc0.jpg
   preview_image: /assets/images/The_periodic_table_from_triads_to_b6199b_lesson_6_timeline_of_discovery_2fb10e-overview.webp

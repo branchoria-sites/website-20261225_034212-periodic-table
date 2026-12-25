@@ -522,8 +522,8 @@ next_link:
   permalink: /lesson-5-periodic-trends-with-worked/
   short_title: 'Lesson 5: Periodic trends'
   heading_title: 'Lesson 5: Periodic trends with worked examples'
-date: '2026-12-25 08:28:29'
-last_modified_at: '2026-12-25 08:28:29'
+date: '2026-12-25 09:05:11'
+last_modified_at: '2026-12-25 09:05:11'
 header:
   og_image: /assets/images/The_periodic_table_from_triads_to_b6199b_lesson_4_quantum_mechanics_electro_db907f-overview-social-011b902e5a.jpg
   preview_image: /assets/images/The_periodic_table_from_triads_to_b6199b_lesson_4_quantum_mechanics_electro_db907f-overview.webp

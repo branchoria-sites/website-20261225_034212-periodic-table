@@ -217,7 +217,7 @@
    "url": "/lesson-1-triads-and-octaves/",
    "title": "Lesson 1: Triads, octaves and the first periodic patterns",
    "description": "Lesson page: a teachable lesson on the early periodic patterns (Döbereiner's triads, Newlands's octaves, Meyer's atomic volume curves) with learning...",
-   "word_count": 2744,
+   "word_count": 2746,
    "section_count": 10,
    "sections": [
     {
@@ -264,7 +264,7 @@
    "citation_count": 50,
    "unique_sources": 11,
    "modality_counts": {
-    "statement": 86,
+    "statement": 88,
     "speculation": 2,
     "reported_fact": 11,
     "inference": 10
@@ -481,7 +481,7 @@
    "citation_count": 28,
    "unique_sources": 9,
    "modality_counts": {
-    "statement": 118,
+    "statement": 122,
     "reported_fact": 6,
     "inference": 9
    }
@@ -608,7 +608,7 @@
    "url": "/check-your-understanding/",
    "title": "Check your understanding: periodic table self test with explained answers",
    "description": "Check your understanding page: a retrieval-practice self-test with at least 12 questions, each with a clear answer and explanation, covering history,...",
-   "word_count": 3171,
+   "word_count": 3169,
    "section_count": 7,
    "sections": [
     {
@@ -643,7 +643,7 @@
    "citation_count": 56,
    "unique_sources": 29,
    "modality_counts": {
-    "statement": 110,
+    "statement": 112,
     "reported_fact": 11,
     "inference": 18,
     "speculation": 1
@@ -3846,7 +3846,7 @@
   },
   {
    "page": "/lesson-1-triads-and-octaves/",
-   "text": "Antoine-Laurent Lavoisier supplied the first in his 1789 Traité élémentaire de chimie, whose table of \"simple substances\" listed 33 entries—including oxygen, nitrogen, hydrogen and the metals, but also light, heat (\"caloric\") and several substances now known to be compounds such as lime and magnesia .",
+   "text": "These included oxygen, nitrogen, hydrogen and the metals, but also light, heat (\"caloric\") and several substances now known to be compounds such as lime and magnesia .",
    "modality": "statement",
    "markers": [
     7
@@ -6223,7 +6223,7 @@
   },
   {
    "page": "/lesson-5-periodic-trends-with-worked/",
-   "text": "It is not a property of an isolated atom and there is no unique way to define it, which is why several scales exist — Pauling's from bond energies, Mulliken's from average of ionisation energy and electron affinity, Allred and Rochow's from electrostatic force on a valence electron .",
+   "text": "Pauling's comes from bond energies, Mulliken's from average of ionisation energy and electron affinity, and Allred and Rochow's from electrostatic force on a valence electron .",
    "modality": "statement",
    "markers": [
     7
@@ -6310,7 +6310,7 @@
   },
   {
    "page": "/lesson-5-periodic-trends-with-worked/",
-   "text": "Electron affinity is the energy change on adding an electron to an isolated gas-phase atom, and fluorine's 2p shell is small enough that the added electron suffers strong repulsion; chlorine's 3p shell is more spacious, so chlorine's EA is about 349 versus fluorine's 328 kJ mol⁻¹ .",
+   "text": "Fluorine's 2p shell is small enough that the added electron suffers strong repulsion; chlorine's 3p shell is more spacious, so chlorine's EA is about 349 versus fluorine's 328 kJ mol⁻¹ .",
    "modality": "inference",
    "markers": [
     8
@@ -6342,7 +6342,7 @@
   },
   {
    "page": "/lesson-5-periodic-trends-with-worked/",
-   "text": "Sodium's first two jumps are also revealing: the removal of the single 3s electron is relatively cheap (496), the second removes the first electron from an already positive ion in the inner n = 2 shell (4562), and its charge +2 makes every later step more expensive still .",
+   "text": "Its charge +2 makes every later step more expensive still .",
    "modality": "statement",
    "markers": [
     6
@@ -8760,8 +8760,8 @@
   },
   {
    "page": "/check-your-understanding/",
-   "text": "The extra protons are cancelled by the extra screening from the additional inner electrons — Slater's rules give an effective nuclear charge of about 2.20 for both the sodium 3s and the potassium 4s electron — and the electron sits further from the nucleus, so it is held less tightly .",
-   "modality": "inference",
+   "text": "The electron also sits further from the nucleus, so it is held less tightly .",
+   "modality": "statement",
    "markers": [
     18,
     19

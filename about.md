@@ -3,7 +3,7 @@ layout: default
 title: "About Periodic Table: Triads to Quantum"
 permalink: /about/
 description: "What Periodic Table: Triads to Quantum covers and how its content is produced."
-last_modified_at: "2026-12-25 08:28:44"
+last_modified_at: "2026-12-25 09:05:25"
 structured_data_article: false
 toc_items:
   - level: 2

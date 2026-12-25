@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-25T08:29:52.650683Z",
+  "generated_at_utc": "2026-12-25T09:06:32.210041Z",
   "report_schema_version": 1,
   "commerce_render_census": {
     "schema_version": 1,
@@ -21,7 +21,6 @@
     "total_rendered_commerce_units": 0,
     "total_pages": 12,
     "status": "configured_but_zero_rendered",
-    "expected_commerce_units": 0,
     "cta_gate": null,
     "cta_gate_enabled": true,
     "cta_suppression_reason_counts": {}
@@ -1405,11 +1404,11 @@
       "basename": "The_periodic_table_from_triads_to_b6199b_lesson_5_periodic_trends_worked_ex_73c087",
       "title": "Lesson 5: Periodic trends with worked examples",
       "permalink": "/lesson-5-periodic-trends-with-worked/",
-      "word_count": 3844,
+      "word_count": 3845,
       "word_count_source": "joined_page_body_lines_visible_text",
-      "word_count_input_sha256": "54153313f26bd6ba587091a3cb8096ddf892ee7ff59c9f6a4937e34b7a41f67a",
-      "char_count": 48033,
-      "readability_grade": 31.017568992048172,
+      "word_count_input_sha256": "a6a6a879e8e7ae51ff7b7b99b2e49352d3de6a898990532196e96517099c7f38",
+      "char_count": 48038,
+      "readability_grade": 30.146559661900913,
       "line_count": 145,
       "heading_count": 9,
       "h2_count": 9,
@@ -1428,7 +1427,7 @@
       "untracked_book_cards_suppressed": 0,
       "ebay_listing_card_count": 0,
       "affiliate_search_block_count": 0,
-      "conclusion_sentence_count": 100,
+      "conclusion_sentence_count": 104,
       "conclusion_repeats_introduction": false,
       "conclusion_repeats_earlier_prose": true,
       "conclusion_intro_jaccard": 0.152,
@@ -1466,13 +1465,13 @@
       "commercial_landing_marker": false,
       "commercial_unit_count": 0,
       "commercial_unit_density_per_1k": 0.0,
-      "commercial_word_count": 3844,
+      "commercial_word_count": 3845,
       "measurement": "measured_clear",
       "measurement_reason": "",
       "density_word_count_basis": {
         "field": "commercial_word_count",
         "source": "count_visible_words",
-        "raw_word_count": 3844
+        "raw_word_count": 3845
       },
       "density_unit_count_basis": {
         "field": "commercial_unit_count",
@@ -1645,16 +1644,16 @@
           "endnote-17",
           "endnote-18"
         ],
-        "body_word_count": 3248,
+        "body_word_count": 3249,
         "citations_per_100_body_words": 0.862,
         "max_consecutive_cited_sentences": 2,
         "reference_block_boundary": "## Endnotes\n"
       },
       "citation_balance_flags": [],
       "citation_balance_claim_citation_coverage": {
-        "sentences_total": 159,
+        "sentences_total": 163,
         "sentences_cited": 24,
-        "uncited_sentence_count": 135,
+        "uncited_sentence_count": 139,
         "uncited_examples": [
           "<!-- phoenix-provider: api model=deepseek-v4.1-flash-free mode=thinking+web_search requested_mode=thinking+web_search re",
           "Related pages in this guide: [Lesson 7: Mendeleev vs the quantum table]({{ 'lesson-7-mendeleev-vs-the-quantum-table/' | ",
@@ -1663,13 +1662,13 @@
       },
       "citation_balance_grants_authority": false,
       "content_distinctiveness": {
-        "tokens": 4210,
-        "type_token_ratio": 0.2102,
-        "prose_sentences": 149,
-        "distinct_prose_sentences": 146,
-        "worst_repeated_sentence": "electron affinity is the energy change on adding an electron to an isolated gas phase atom  and fluorine s 2p shell is small enough that the added electron suff",
+        "tokens": 4211,
+        "type_token_ratio": 0.2104,
+        "prose_sentences": 153,
+        "distinct_prose_sentences": 150,
+        "worst_repeated_sentence": "describe and explain the variation of atomic  and ionic  radius across periods and down groups  including the change from cations to anions in an isoelectronic ",
         "worst_repeat_count": 1,
-        "repeated_span_token_share": 0.0145,
+        "repeated_span_token_share": 0.0142,
         "judged": true,
         "filler_suspect": false
       },
@@ -1680,11 +1679,11 @@
       "basename": "The_periodic_table_from_triads_to_b6199b_self_test_e87b9e",
       "title": "Check your understanding: periodic table self test with explained answers",
       "permalink": "/check-your-understanding/",
-      "word_count": 5067,
+      "word_count": 5066,
       "word_count_source": "joined_page_body_lines_visible_text",
-      "word_count_input_sha256": "75a652e620c70ee3f278ff425affbacb88c4b580903124055a1fc5db26ae6996",
-      "char_count": 68366,
-      "readability_grade": 27.036728347085603,
+      "word_count_input_sha256": "d9c06bbcd3b39c3109246cd47ffcea41ae91a56aa76cd5da67241ec2f3feacc0",
+      "char_count": 68362,
+      "readability_grade": 26.80984504387654,
       "line_count": 178,
       "heading_count": 7,
       "h2_count": 7,
@@ -1703,7 +1702,7 @@
       "untracked_book_cards_suppressed": 0,
       "ebay_listing_card_count": 0,
       "affiliate_search_block_count": 0,
-      "conclusion_sentence_count": 118,
+      "conclusion_sentence_count": 120,
       "conclusion_repeats_introduction": false,
       "conclusion_repeats_earlier_prose": false,
       "conclusion_intro_jaccard": 0.091,
@@ -1741,13 +1740,13 @@
       "commercial_landing_marker": false,
       "commercial_unit_count": 0,
       "commercial_unit_density_per_1k": 0.0,
-      "commercial_word_count": 5067,
+      "commercial_word_count": 5066,
       "measurement": "measured_clear",
       "measurement_reason": "",
       "density_word_count_basis": {
         "field": "commercial_word_count",
         "source": "count_visible_words",
-        "raw_word_count": 5067
+        "raw_word_count": 5066
       },
       "density_unit_count_basis": {
         "field": "commercial_unit_count",
@@ -1920,16 +1919,16 @@
           "endnote-29",
           "endnote-30"
         ],
-        "body_word_count": 3320,
+        "body_word_count": 3319,
         "citations_per_100_body_words": 1.687,
         "max_consecutive_cited_sentences": 1,
         "reference_block_boundary": "## Endnotes\n"
       },
       "citation_balance_flags": [],
       "citation_balance_claim_citation_coverage": {
-        "sentences_total": 171,
+        "sentences_total": 173,
         "sentences_cited": 35,
-        "uncited_sentence_count": 136,
+        "uncited_sentence_count": 138,
         "uncited_examples": [
           "<!-- phoenix-provider: api model=deepseek-v4.1-flash-free mode=thinking+web_search requested_mode=thinking+web_search re",
           "Related pages in this guide: [Lesson 7: Mendeleev vs the quantum table]({{ 'lesson-7-mendeleev-vs-the-quantum-table/' | ",
@@ -1938,10 +1937,10 @@
       },
       "citation_balance_grants_authority": false,
       "content_distinctiveness": {
-        "tokens": 5708,
-        "type_token_ratio": 0.2032,
-        "prose_sentences": 186,
-        "distinct_prose_sentences": 179,
+        "tokens": 5707,
+        "type_token_ratio": 0.2033,
+        "prose_sentences": 188,
+        "distinct_prose_sentences": 181,
         "worst_repeated_sentence": "placing one electron in 3d rather than 4s produces a half filled d subshell  which gains exchange stabilisation from five parallel spin electrons in degenerate ",
         "worst_repeat_count": 1,
         "repeated_span_token_share": 0.013,
@@ -2490,11 +2489,11 @@
       "basename": "The_periodic_table_from_triads_to_b6199b_lesson_1_triads_octaves_early_patt_29a07a",
       "title": "Lesson 1: Triads, octaves and the first periodic patterns",
       "permalink": "/lesson-1-triads-and-octaves/",
-      "word_count": 3857,
+      "word_count": 3858,
       "word_count_source": "joined_page_body_lines_visible_text",
-      "word_count_input_sha256": "597b594a007c15a24dfa5b77e9014693075526135faa8c5c75d73950bece36da",
-      "char_count": 54342,
-      "readability_grade": 36.93261300101997,
+      "word_count_input_sha256": "f2855d4a7a8ed101aa71d7145369bbc3912f090d820108df0bd0c7d647c8e110",
+      "char_count": 54348,
+      "readability_grade": 36.34346504559271,
       "line_count": 132,
       "heading_count": 10,
       "h2_count": 10,
@@ -2513,7 +2512,7 @@
       "untracked_book_cards_suppressed": 0,
       "ebay_listing_card_count": 0,
       "affiliate_search_block_count": 0,
-      "conclusion_sentence_count": 91,
+      "conclusion_sentence_count": 93,
       "conclusion_repeats_introduction": false,
       "conclusion_repeats_earlier_prose": false,
       "conclusion_intro_jaccard": 0.109,
@@ -2549,13 +2548,13 @@
       "commercial_landing_marker": false,
       "commercial_unit_count": 0,
       "commercial_unit_density_per_1k": 0.0,
-      "commercial_word_count": 3857,
+      "commercial_word_count": 3858,
       "measurement": "measured_clear",
       "measurement_reason": "",
       "density_word_count_basis": {
         "field": "commercial_word_count",
         "source": "count_visible_words",
-        "raw_word_count": 3857
+        "raw_word_count": 3858
       },
       "density_unit_count_basis": {
         "field": "commercial_unit_count",
@@ -2727,16 +2726,16 @@
           "endnote-14",
           "endnote-15"
         ],
-        "body_word_count": 2906,
-        "citations_per_100_body_words": 1.721,
+        "body_word_count": 2907,
+        "citations_per_100_body_words": 1.72,
         "max_consecutive_cited_sentences": 2,
         "reference_block_boundary": "## Endnotes\n"
       },
       "citation_balance_flags": [],
       "citation_balance_claim_citation_coverage": {
-        "sentences_total": 139,
+        "sentences_total": 141,
         "sentences_cited": 37,
-        "uncited_sentence_count": 102,
+        "uncited_sentence_count": 104,
         "uncited_examples": [
           "<!-- phoenix-provider: api model=deepseek-v4.1-flash-free mode=thinking+web_search requested_mode=thinking+web_search re",
           "Related pages in this guide: [Lesson 7: Mendeleev vs the quantum table]({{ 'lesson-7-mendeleev-vs-the-quantum-table/' | ",
@@ -2745,10 +2744,10 @@
       },
       "citation_balance_grants_authority": false,
       "content_distinctiveness": {
-        "tokens": 4289,
-        "type_token_ratio": 0.2422,
-        "prose_sentences": 145,
-        "distinct_prose_sentences": 141,
+        "tokens": 4290,
+        "type_token_ratio": 0.242,
+        "prose_sentences": 147,
+        "distinct_prose_sentences": 143,
         "worst_repeated_sentence": "5    periodic table of elements top  a brief history of the periodic table  from triads to oganesson       6    periodicelementtable com  the history of the per",
         "worst_repeat_count": 3,
         "repeated_span_token_share": 0.0231,
@@ -3608,7 +3607,7 @@
   },
   "brand_coherence": {
     "schema_version": 2,
-    "generated_at": "2026-12-25T08:29:52",
+    "generated_at": "2026-12-25T09:06:32",
     "brand_name": "Periodic Table: Triads to Quantum",
     "brand_tokens_searched": [
       "periodic",
@@ -3749,35 +3748,11 @@
         "schema_version": 1,
         "kind": "stage3_branding_fallback",
         "reason": "placeholder_replaced_by_site_title",
-        "site_url_host": "branchoria-sites.github.io",
+        "site_url_host": "",
         "placeholder_brand": "Branchoria",
         "resolved_brand": "Periodic Table: Triads to Quantum",
         "grants_authority": false
       }
     ]
-  },
-  "commerce_render_census_built_site": {
-    "schema_version": 1,
-    "kind": "built_site_dom_commerce_census",
-    "render_basis": "rendered_dom",
-    "measured": true,
-    "site_roots": [
-      "D:\\Pholi2\\worktrees\\pm-periodic-site\\output\\_WORKFLOW_2026-12-25_001453\\_stage4_publish_repo_20261225_051556\\_site_local_smoke"
-    ],
-    "html_pages": 21,
-    "totals": {
-      "amazon_book_cards": 0,
-      "ebay_listing_cards": 0,
-      "affiliate_search_blocks": 0,
-      "total_rendered_commerce_units": 0
-    },
-    "pre_build_totals": {
-      "amazon_book_cards": 0,
-      "ebay_listing_cards": 0,
-      "affiliate_search_blocks": 0,
-      "total_rendered_commerce_units": 0
-    },
-    "pre_build_status": "configured_but_zero_rendered",
-    "refreshed_at_utc": "2026-12-25T08:35:40.906700Z"
   }
 }

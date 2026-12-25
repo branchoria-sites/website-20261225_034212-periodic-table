@@ -505,8 +505,8 @@ toc_items:
   id: endnotes
 has_inline_related_reports_panel: true
 branch_nav_suppressed: false
-date: '2026-12-25 08:27:53'
-last_modified_at: '2026-12-25 08:27:53'
+date: '2026-12-25 09:04:32'
+last_modified_at: '2026-12-25 09:04:32'
 header:
   og_image: /assets/images/The_periodic_table_from_triads_to_b6199b-overview-social-29b5c3f57d.jpg
   preview_image: /assets/images/The_periodic_table_from_triads_to_b6199b-overview.webp

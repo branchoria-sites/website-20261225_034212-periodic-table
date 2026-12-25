@@ -527,8 +527,8 @@ next_link:
   permalink: /lesson-1-triads-and-octaves/
   short_title: 'Lesson 1: Triads and octaves'
   heading_title: 'Lesson 1: Triads, octaves and the first periodic patterns'
-date: '2026-12-25 08:28:05'
-last_modified_at: '2026-12-25 08:28:05'
+date: '2026-12-25 09:04:46'
+last_modified_at: '2026-12-25 09:04:46'
 header:
   og_image: /assets/images/The_periodic_table_from_triads_to_b6199b_learning_path_6bbdd8-overview-social-0d7a9335c0.jpg
   preview_image: /assets/images/The_periodic_table_from_triads_to_b6199b_learning_path_6bbdd8-overview.webp

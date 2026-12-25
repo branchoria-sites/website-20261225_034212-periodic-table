@@ -515,8 +515,8 @@ next_link:
   permalink: /glossary-periodic-table-terms-from-triad/
   short_title: 'Glossary: periodic table terms from triad to orbital'
   heading_title: 'Glossary: periodic table terms from triad to orbital'
-date: '2026-12-25 08:28:11'
-last_modified_at: '2026-12-25 08:28:11'
+date: '2026-12-25 09:04:51'
+last_modified_at: '2026-12-25 09:04:51'
 header:
   og_image: /assets/images/The_periodic_table_from_triads_to_b6199b_further_reading_e99a0a-overview-social-87ce5b2a67.jpg
   preview_image: /assets/images/The_periodic_table_from_triads_to_b6199b_further_reading_e99a0a-overview.webp

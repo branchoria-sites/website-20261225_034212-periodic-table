@@ -522,8 +522,8 @@ prev_link:
   permalink: /lesson-6-timeline-of-discovery/
   short_title: 'Lesson 6: Timeline of discovery'
   heading_title: 'Lesson 6: Timeline of discovery — from triads to quantum mechanics'
-date: '2026-12-25 08:28:40'
-last_modified_at: '2026-12-25 08:28:40'
+date: '2026-12-25 09:05:21'
+last_modified_at: '2026-12-25 09:05:21'
 header:
   og_image: /assets/images/The_periodic_table_from_triads_to_b6199b_lesson_7_mendeleev_versus_modern_q_af56c8-overview-social-646524e4dc.jpg
   preview_image: /assets/images/The_periodic_table_from_triads_to_b6199b_lesson_7_mendeleev_versus_modern_q_af56c8-overview.webp
