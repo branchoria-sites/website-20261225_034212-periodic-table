@@ -4,73 +4,73 @@
    "id": "/the-periodic-table-from-triads/",
    "label": "The periodic table: from triads to quantum mechanics",
    "kind": "page",
-   "words": 2343
+   "words": 2206
   },
   {
    "id": "/further-reading-periodic-table-books/",
    "label": "Further reading: periodic table books, papers and primary sources",
    "kind": "page",
-   "words": 2017
+   "words": 2127
   },
   {
    "id": "/glossary-periodic-table-terms-from-triad/",
    "label": "Glossary: periodic table terms from triad to orbital",
    "kind": "page",
-   "words": 2540
+   "words": 2392
   },
   {
    "id": "/learning-path-the-periodic-table/",
    "label": "Learning path: the periodic table from triads to quantum mechanics",
    "kind": "page",
-   "words": 2043
+   "words": 1908
   },
   {
    "id": "/lesson-1-triads-and-octaves/",
    "label": "Lesson 1: Triads, octaves and the first periodic patterns",
    "kind": "page",
-   "words": 2880
+   "words": 2745
   },
   {
    "id": "/lesson-2-mendeleevs-periodic-law/",
    "label": "Lesson 2: Mendeleev's 1869 periodic law and its predictions",
    "kind": "page",
-   "words": 2726
+   "words": 2600
   },
   {
    "id": "/lesson-3-atomic-number-and-moseley/",
    "label": "Lesson 3: Atomic number, isotopes and Moseley's reordering",
    "kind": "page",
-   "words": 2973
+   "words": 2809
   },
   {
    "id": "/lesson-4-quantum-mechanics/",
    "label": "Lesson 4: Quantum mechanics and electron configuration",
    "kind": "page",
-   "words": 3396
+   "words": 3253
   },
   {
    "id": "/lesson-5-periodic-trends-with-worked/",
    "label": "Lesson 5: Periodic trends with worked examples",
    "kind": "page",
-   "words": 3182
+   "words": 3043
   },
   {
    "id": "/lesson-6-timeline-of-discovery/",
    "label": "Lesson 6: Timeline of discovery — from triads to quantum mechanics",
    "kind": "page",
-   "words": 3040
+   "words": 2897
   },
   {
    "id": "/lesson-7-mendeleev-vs-the-quantum-table/",
    "label": "Lesson 7: Mendeleev's table versus the modern quantum table",
    "kind": "page",
-   "words": 3320
+   "words": 3178
   },
   {
    "id": "/check-your-understanding/",
    "label": "Check your understanding: periodic table self test with explained answers",
    "kind": "page",
-   "words": 3310
+   "words": 3171
   }
  ],
  "edges": [
@@ -130,6 +130,281 @@
    "kind": "links_to"
   },
   {
+   "source": "/the-periodic-table-from-triads/",
+   "target": "https://chem.libretexts.org/Bookshelves/General_Chemistry/Map%3A_Chemistry_-_The_Molecular_Nature_of_Matter_and_Change_%28Silberberg%29/08%3A_Electron_Configuration_and_Chemical_Periodicity/8.02%3A_The_Quantum-Mechanical_Model_and_the_Periodic_Table",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-periodic-table-from-triads/",
+   "target": "https://www.scirp.org/journal/paperinformation?paperid=43128",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-periodic-table-from-triads/",
+   "target": "https://www.bbc.com/news/science-environment-47008289",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-periodic-table-from-triads/",
+   "target": "https://www.bbc.com/news/science-environment-47008289",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-periodic-table-from-triads/",
+   "target": "https://periodic-table-of-elements.top/it/learn/periodic-table-history/",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-periodic-table-from-triads/",
+   "target": "https://chem.libretexts.org/Bookshelves/Introductory_Chemistry/Introductory_Chemistry_(LibreTexts)/09%3A_Electrons_in_Atoms_and_the_Periodic_Table/9.08%3A_The_Explanatory_Power_of_the_Quantum-Mechanical_Model",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-periodic-table-from-triads/",
+   "target": "https://chem.libretexts.org/Courses/University_of_Florida/CHM2047%3A_One-Semester_General_Chemistry_(Kleiman)/04%3A_Periodic_Trends_in_Elements_and_Compounds/4.01%3A_Development_of_the_Periodic_Table",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-periodic-table-from-triads/",
+   "target": "https://www.bbc.com/news/science-environment-47008289",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-periodic-table-from-triads/",
+   "target": "https://periodic-table-of-elements.top/it/learn/periodic-table-history/",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-periodic-table-from-triads/",
+   "target": "https://periodicelementtable.com/blog/history-of-the-periodic-table/",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-periodic-table-from-triads/",
+   "target": "https://doi.org/10.1002/andp.18290910217",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-periodic-table-from-triads/",
+   "target": "https://periodic-table-of-elements.top/it/learn/periodic-table-history/",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-periodic-table-from-triads/",
+   "target": "https://periodicelementtable.com/blog/history-of-the-periodic-table/",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-periodic-table-from-triads/",
+   "target": "https://periodicelementtable.com/blog/history-of-the-periodic-table/",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-periodic-table-from-triads/",
+   "target": "https://www.bbc.com/news/science-environment-47008289",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-periodic-table-from-triads/",
+   "target": "https://chem.libretexts.org/Bookshelves/Introductory_Chemistry/Chemistry_for_Changing_Times_(Hill_and_McCreary)/02%3A_Atoms/2.05%3A_Mendeleev_and_Periodic_Table",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-periodic-table-from-triads/",
+   "target": "https://www.chimia.ch/chimia/article/view/2019_144",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-periodic-table-from-triads/",
+   "target": "https://chem.libretexts.org/Bookshelves/Introductory_Chemistry/Chemistry_for_Changing_Times_(Hill_and_McCreary)/02%3A_Atoms/2.05%3A_Mendeleev_and_Periodic_Table",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-periodic-table-from-triads/",
+   "target": "https://periodic-table-of-elements.top/it/learn/periodic-table-history/",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-periodic-table-from-triads/",
+   "target": "https://periodic-table-of-elements.top/it/learn/periodic-table-history/",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-periodic-table-from-triads/",
+   "target": "https://www.chimia.ch/chimia/article/view/2019_144",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-periodic-table-from-triads/",
+   "target": "https://chem.libretexts.org/Bookshelves/Introductory_Chemistry/Chemistry_for_Changing_Times_(Hill_and_McCreary)/02%3A_Atoms/2.05%3A_Mendeleev_and_Periodic_Table",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-periodic-table-from-triads/",
+   "target": "https://doi.org/10.1515/pac-2019-0603",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-periodic-table-from-triads/",
+   "target": "https://periodic-table.rsc.org/",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-periodic-table-from-triads/",
+   "target": "https://www.scirp.org/journal/paperinformation?paperid=43128",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-periodic-table-from-triads/",
+   "target": "https://periodic-table.rsc.org/",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-periodic-table-from-triads/",
+   "target": "https://ptable.com/?lang=en",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-periodic-table-from-triads/",
+   "target": "https://ptable.com/?lang=en",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-periodic-table-from-triads/",
+   "target": "https://chem.libretexts.org/Bookshelves/General_Chemistry/Map%3A_Chemistry_-_The_Molecular_Nature_of_Matter_and_Change_%28Silberberg%29/08%3A_Electron_Configuration_and_Chemical_Periodicity/8.02%3A_The_Quantum-Mechanical_Model_and_the_Periodic_Table",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-periodic-table-from-triads/",
+   "target": "https://www.cambridge.org/core/books/abs/fundamentals-of-quantum-mechanics/multielectron-ions-and-the-periodic-table/FF1CA32859F709BD864E1A6D31A4BD62",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-periodic-table-from-triads/",
+   "target": "https://www.cambridge.org/core/books/abs/fundamentals-of-quantum-mechanics/multielectron-ions-and-the-periodic-table/FF1CA32859F709BD864E1A6D31A4BD62",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-periodic-table-from-triads/",
+   "target": "https://chem.libretexts.org/Bookshelves/General_Chemistry/Map%3A_Chemistry_-_The_Molecular_Nature_of_Matter_and_Change_%28Silberberg%29/08%3A_Electron_Configuration_and_Chemical_Periodicity/8.02%3A_The_Quantum-Mechanical_Model_and_the_Periodic_Table",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-periodic-table-from-triads/",
+   "target": "https://phys.libretexts.org/Bookshelves/Quantum_Mechanics/Advanced_Quantum_Mechanics_(Kok)/15%3A_The_Periodic_Table_of_the_Elements",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-periodic-table-from-triads/",
+   "target": "https://www.cambridge.org/core/books/abs/quantum-concepts-in-physics/bohrs-model-of-the-periodic-table-and-the-origin-of-spin/6CC26F33825536A185CC736E70E62D1B",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-periodic-table-from-triads/",
+   "target": "https://periodic-table.rsc.org/",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-periodic-table-from-triads/",
+   "target": "https://www.scirp.org/journal/paperinformation?paperid=43128",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-periodic-table-from-triads/",
+   "target": "https://chem.libretexts.org/Bookshelves/Introductory_Chemistry/Introductory_Chemistry_(LibreTexts)/09%3A_Electrons_in_Atoms_and_the_Periodic_Table/9.08%3A_The_Explanatory_Power_of_the_Quantum-Mechanical_Model",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-periodic-table-from-triads/",
+   "target": "https://chem.libretexts.org/Courses/University_of_Florida/CHM2047%3A_One-Semester_General_Chemistry_(Kleiman)/04%3A_Periodic_Trends_in_Elements_and_Compounds/4.01%3A_Development_of_the_Periodic_Table",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-periodic-table-from-triads/",
+   "target": "https://www.cambridge.org/core/books/abs/fundamentals-of-quantum-mechanics/multielectron-ions-and-the-periodic-table/FF1CA32859F709BD864E1A6D31A4BD62",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-periodic-table-from-triads/",
+   "target": "https://chem.libretexts.org/Bookshelves/Introductory_Chemistry/Introductory_Chemistry_(LibreTexts)/09%3A_Electrons_in_Atoms_and_the_Periodic_Table/9.08%3A_The_Explanatory_Power_of_the_Quantum-Mechanical_Model",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-periodic-table-from-triads/",
+   "target": "https://chem.libretexts.org/Courses/University_of_Florida/CHM2047%3A_One-Semester_General_Chemistry_(Kleiman)/04%3A_Periodic_Trends_in_Elements_and_Compounds/4.01%3A_Development_of_the_Periodic_Table",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-periodic-table-from-triads/",
+   "target": "https://www.scirp.org/journal/paperinformation?paperid=43128",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-periodic-table-from-triads/",
+   "target": "https://www.bbc.co.uk/bitesize/topics/zv9nhcw",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-periodic-table-from-triads/",
+   "target": "https://periodic-table.rsc.org/",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-periodic-table-from-triads/",
+   "target": "https://www.scirp.org/journal/paperinformation?paperid=43128",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-periodic-table-from-triads/",
+   "target": "https://www.bbc.com/news/science-environment-47008289",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-periodic-table-from-triads/",
+   "target": "https://periodic-table.rsc.org/",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-periodic-table-from-triads/",
+   "target": "https://periodic-table.rsc.org/",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-periodic-table-from-triads/",
+   "target": "https://ptable.com/?lang=en",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-periodic-table-from-triads/",
+   "target": "https://arxiv.org/abs/quant-ph/0611287",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-periodic-table-from-triads/",
+   "target": "https://www.scirp.org/journal/paperinformation?paperid=43128",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-periodic-table-from-triads/",
+   "target": "https://doi.org/10.1515/pac-2015-0802",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-periodic-table-from-triads/",
+   "target": "https://periodic-table-of-elements.top/it/learn/periodic-table-history/",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-periodic-table-from-triads/",
+   "target": "https://chem.libretexts.org/Bookshelves/General_Chemistry/Map%3A_Chemistry_-_The_Molecular_Nature_of_Matter_and_Change_%28Silberberg%29/08%3A_Electron_Configuration_and_Chemical_Periodicity/8.02%3A_The_Quantum-Mechanical_Model_and_the_Periodic_Table",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-periodic-table-from-triads/",
+   "target": "https://chem.libretexts.org/Bookshelves/Introductory_Chemistry/Introductory_Chemistry_(LibreTexts)/09%3A_Electrons_in_Atoms_and_the_Periodic_Table/9.08%3A_The_Explanatory_Power_of_the_Quantum-Mechanical_Model",
+   "kind": "cites"
+  },
+  {
    "source": "/further-reading-periodic-table-books/",
    "target": "/check-your-understanding/",
    "kind": "links_to"
@@ -165,6 +440,221 @@
    "kind": "links_to"
   },
   {
+   "source": "/further-reading-periodic-table-books/",
+   "target": "https://web.lemoyne.edu/~giunta/mendeleev.html",
+   "kind": "cites"
+  },
+  {
+   "source": "/further-reading-periodic-table-books/",
+   "target": "https://www.ciaaw.org/atomic-weights.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/further-reading-periodic-table-books/",
+   "target": "https://www.nist.gov/pml/atomic-weights-and-isotopic-compositions-relative-atomic-masses",
+   "kind": "cites"
+  },
+  {
+   "source": "/further-reading-periodic-table-books/",
+   "target": "https://iupac.org/what-we-do/periodic-table-of-elements/",
+   "kind": "cites"
+  },
+  {
+   "source": "/further-reading-periodic-table-books/",
+   "target": "https://www.bookey.app/book/the-periodic-table-by-primo-levi/qa",
+   "kind": "cites"
+  },
+  {
+   "source": "/further-reading-periodic-table-books/",
+   "target": "https://web.lemoyne.edu/~giunta/mendeleev.html",
+   "kind": "cites"
+  },
+  {
+   "source": "/further-reading-periodic-table-books/",
+   "target": "https://web.lemoyne.edu/~giunta/mendeleev.html",
+   "kind": "cites"
+  },
+  {
+   "source": "/further-reading-periodic-table-books/",
+   "target": "https://doi.org/10.1080/14786441308635052",
+   "kind": "cites"
+  },
+  {
+   "source": "/further-reading-periodic-table-books/",
+   "target": "https://doi.org/10.1007/BF02980631",
+   "kind": "cites"
+  },
+  {
+   "source": "/further-reading-periodic-table-books/",
+   "target": "https://doi.org/10.1103/PhysRev.36.57",
+   "kind": "cites"
+  },
+  {
+   "source": "/further-reading-periodic-table-books/",
+   "target": "https://www.nobelprize.org/prizes/chemistry/1951/summary/",
+   "kind": "cites"
+  },
+  {
+   "source": "/further-reading-periodic-table-books/",
+   "target": "https://pubs.acs.org/doi/10.1021/ed8001286",
+   "kind": "cites"
+  },
+  {
+   "source": "/further-reading-periodic-table-books/",
+   "target": "https://www.chimia.ch/chimia/article/view/2019_144",
+   "kind": "cites"
+  },
+  {
+   "source": "/further-reading-periodic-table-books/",
+   "target": "https://www.cambridge.org/core/journals/philosophy-of-science/article/abs/value-of-completeness-how-mendeleev-used-his-periodic-system-to-make-predictions/E8E158C304390864141035EF9FB0AA3D",
+   "kind": "cites"
+  },
+  {
+   "source": "/further-reading-periodic-table-books/",
+   "target": "https://doi.org/10.1039/C0CP01575J",
+   "kind": "cites"
+  },
+  {
+   "source": "/further-reading-periodic-table-books/",
+   "target": "https://doi.org/10.1515/pac-2019-0603",
+   "kind": "cites"
+  },
+  {
+   "source": "/further-reading-periodic-table-books/",
+   "target": "https://doi.org/10.1515/pac-2015-0802",
+   "kind": "cites"
+  },
+  {
+   "source": "/further-reading-periodic-table-books/",
+   "target": "https://doi.org/10.1002/andp.18290910217",
+   "kind": "cites"
+  },
+  {
+   "source": "/further-reading-periodic-table-books/",
+   "target": "https://doi.org/10.1080/14786441308634955",
+   "kind": "cites"
+  },
+  {
+   "source": "/further-reading-periodic-table-books/",
+   "target": "https://doi.org/10.1002/andp.19263840404",
+   "kind": "cites"
+  },
+  {
+   "source": "/further-reading-periodic-table-books/",
+   "target": "https://doi.org/10.1080/14786440408635141",
+   "kind": "cites"
+  },
+  {
+   "source": "/further-reading-periodic-table-books/",
+   "target": "https://doi.org/10.1103/RevModPhys.93.025010",
+   "kind": "cites"
+  },
+  {
+   "source": "/further-reading-periodic-table-books/",
+   "target": "https://openstax.org/books/chemistry-2e/pages/1-introduction",
+   "kind": "cites"
+  },
+  {
+   "source": "/further-reading-periodic-table-books/",
+   "target": "https://ocw.mit.edu/courses/5-111-principles-of-chemical-science-fall-2008/",
+   "kind": "cites"
+  },
+  {
+   "source": "/further-reading-periodic-table-books/",
+   "target": "https://periodic-table.rsc.org/",
+   "kind": "cites"
+  },
+  {
+   "source": "/further-reading-periodic-table-books/",
+   "target": "https://www.nist.gov/pml/atomic-weights-and-isotopic-compositions-relative-atomic-masses",
+   "kind": "cites"
+  },
+  {
+   "source": "/further-reading-periodic-table-books/",
+   "target": "https://www.ciaaw.org/atomic-weights.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/further-reading-periodic-table-books/",
+   "target": "https://iupac.org/what-we-do/periodic-table-of-elements/",
+   "kind": "cites"
+  },
+  {
+   "source": "/further-reading-periodic-table-books/",
+   "target": "https://chem.libretexts.org/Bookshelves/General_Chemistry/Book:_General_Chemistry:_Principles_Patterns_and_Applications_(Averill)/01:_Introduction_to_Chemistry/1.08:_Introduction_to_the_Periodic_Table",
+   "kind": "cites"
+  },
+  {
+   "source": "/further-reading-periodic-table-books/",
+   "target": "https://chem.libretexts.org/Bookshelves/General_Chemistry/Chemistry_1e_(OpenSTAX)/02%3A_Atoms_Molecules_and_Ions/2.06%3A_The_Periodic_Table",
+   "kind": "cites"
+  },
+  {
+   "source": "/further-reading-periodic-table-books/",
+   "target": "https://www.periodicvideos.com/",
+   "kind": "cites"
+  },
+  {
+   "source": "/further-reading-periodic-table-books/",
+   "target": "https://en.unesco.org/themes/international-year-periodic-table-2019",
+   "kind": "cites"
+  },
+  {
+   "source": "/further-reading-periodic-table-books/",
+   "target": "https://www.loc.gov/everyday-mysteries/chemistry/item/who-invented-the-periodic-table/",
+   "kind": "cites"
+  },
+  {
+   "source": "/further-reading-periodic-table-books/",
+   "target": "https://en.wikipedia.org/wiki/History_of_the_periodic_table",
+   "kind": "cites"
+  },
+  {
+   "source": "/further-reading-periodic-table-books/",
+   "target": "https://www.ciaaw.org/atomic-weights.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/further-reading-periodic-table-books/",
+   "target": "https://www.nist.gov/pml/atomic-weights-and-isotopic-compositions-relative-atomic-masses",
+   "kind": "cites"
+  },
+  {
+   "source": "/further-reading-periodic-table-books/",
+   "target": "https://iupac.org/what-we-do/periodic-table-of-elements/",
+   "kind": "cites"
+  },
+  {
+   "source": "/further-reading-periodic-table-books/",
+   "target": "https://doi.org/10.1039/C0CP01575J",
+   "kind": "cites"
+  },
+  {
+   "source": "/further-reading-periodic-table-books/",
+   "target": "https://en.wikipedia.org/wiki/History_of_the_periodic_table",
+   "kind": "cites"
+  },
+  {
+   "source": "/further-reading-periodic-table-books/",
+   "target": "https://www.chimia.ch/chimia/article/view/2019_144",
+   "kind": "cites"
+  },
+  {
+   "source": "/further-reading-periodic-table-books/",
+   "target": "https://pubs.acs.org/doi/10.1021/ed8001286",
+   "kind": "cites"
+  },
+  {
+   "source": "/further-reading-periodic-table-books/",
+   "target": "https://web.lemoyne.edu/~giunta/mendeleev.html",
+   "kind": "cites"
+  },
+  {
+   "source": "/further-reading-periodic-table-books/",
+   "target": "https://doi.org/10.1080/14786441308635052",
+   "kind": "cites"
+  },
+  {
    "source": "/glossary-periodic-table-terms-from-triad/",
    "target": "/check-your-understanding/",
    "kind": "links_to"
@@ -198,6 +688,386 @@
    "source": "/glossary-periodic-table-terms-from-triad/",
    "target": "/the-periodic-table-from-triads/",
    "kind": "links_to"
+  },
+  {
+   "source": "/glossary-periodic-table-terms-from-triad/",
+   "target": "https://iupac.org/what-we-do/periodic-table-of-elements/",
+   "kind": "cites"
+  },
+  {
+   "source": "/glossary-periodic-table-terms-from-triad/",
+   "target": "https://periodic-table.rsc.org/",
+   "kind": "cites"
+  },
+  {
+   "source": "/glossary-periodic-table-terms-from-triad/",
+   "target": "https://chem.libretexts.org/Bookshelves/General_Chemistry/Map%3A_Chemistry_-_The_Molecular_Nature_of_Matter_and_Change_%28Silberberg%29/08%3A_Electron_Configuration_and_Chemical_Periodicity/8.02%3A_The_Quantum-Mechanical_Model_and_the_Periodic_Table",
+   "kind": "cites"
+  },
+  {
+   "source": "/glossary-periodic-table-terms-from-triad/",
+   "target": "https://en.wikipedia.org/wiki/History_of_the_periodic_table",
+   "kind": "cites"
+  },
+  {
+   "source": "/glossary-periodic-table-terms-from-triad/",
+   "target": "https://en.wikipedia.org/wiki/History_of_the_periodic_table",
+   "kind": "cites"
+  },
+  {
+   "source": "/glossary-periodic-table-terms-from-triad/",
+   "target": "https://doi.org/10.1002/andp.18290910217",
+   "kind": "cites"
+  },
+  {
+   "source": "/glossary-periodic-table-terms-from-triad/",
+   "target": "https://en.wikipedia.org/wiki/History_of_the_periodic_table",
+   "kind": "cites"
+  },
+  {
+   "source": "/glossary-periodic-table-terms-from-triad/",
+   "target": "https://www.chimia.ch/chimia/article/view/2019_144",
+   "kind": "cites"
+  },
+  {
+   "source": "/glossary-periodic-table-terms-from-triad/",
+   "target": "https://www.chimia.ch/chimia/article/view/2019_144",
+   "kind": "cites"
+  },
+  {
+   "source": "/glossary-periodic-table-terms-from-triad/",
+   "target": "https://chem.libretexts.org/Bookshelves/Introductory_Chemistry/Chemistry_for_Changing_Times_(Hill_and_McCreary)/02%3A_Atoms/2.05%3A_Mendeleev_and_Periodic_Table",
+   "kind": "cites"
+  },
+  {
+   "source": "/glossary-periodic-table-terms-from-triad/",
+   "target": "https://chem.libretexts.org/Bookshelves/Introductory_Chemistry/Chemistry_for_Changing_Times_(Hill_and_McCreary)/02%3A_Atoms/2.05%3A_Mendeleev_and_Periodic_Table",
+   "kind": "cites"
+  },
+  {
+   "source": "/glossary-periodic-table-terms-from-triad/",
+   "target": "https://iupac.org/what-we-do/periodic-table-of-elements/",
+   "kind": "cites"
+  },
+  {
+   "source": "/glossary-periodic-table-terms-from-triad/",
+   "target": "https://chem.libretexts.org/Bookshelves/General_Chemistry/Map%3A_Chemistry_-_The_Molecular_Nature_of_Matter_and_Change_%28Silberberg%29/08%3A_Electron_Configuration_and_Chemical_Periodicity/8.02%3A_The_Quantum-Mechanical_Model_and_the_Periodic_Table",
+   "kind": "cites"
+  },
+  {
+   "source": "/glossary-periodic-table-terms-from-triad/",
+   "target": "https://chem.libretexts.org/Bookshelves/General_Chemistry/Map%3A_Chemistry_-_The_Molecular_Nature_of_Matter_and_Change_%28Silberberg%29/08%3A_Electron_Configuration_and_Chemical_Periodicity/8.02%3A_The_Quantum-Mechanical_Model_and_the_Periodic_Table",
+   "kind": "cites"
+  },
+  {
+   "source": "/glossary-periodic-table-terms-from-triad/",
+   "target": "https://chem.libretexts.org/Bookshelves/General_Chemistry/Map%3A_Chemistry_-_The_Molecular_Nature_of_Matter_and_Change_%28Silberberg%29/08%3A_Electron_Configuration_and_Chemical_Periodicity/8.02%3A_The_Quantum-Mechanical_Model_and_the_Periodic_Table",
+   "kind": "cites"
+  },
+  {
+   "source": "/glossary-periodic-table-terms-from-triad/",
+   "target": "https://en.wikipedia.org/wiki/History_of_the_periodic_table",
+   "kind": "cites"
+  },
+  {
+   "source": "/glossary-periodic-table-terms-from-triad/",
+   "target": "https://iupac.org/what-we-do/periodic-table-of-elements/",
+   "kind": "cites"
+  },
+  {
+   "source": "/glossary-periodic-table-terms-from-triad/",
+   "target": "https://www.britannica.com/biography/Dmitri-Mendeleev",
+   "kind": "cites"
+  },
+  {
+   "source": "/glossary-periodic-table-terms-from-triad/",
+   "target": "https://iupac.org/what-we-do/periodic-table-of-elements/",
+   "kind": "cites"
+  },
+  {
+   "source": "/glossary-periodic-table-terms-from-triad/",
+   "target": "https://iupac.org/iupac-announces-the-names-of-the-four-new-elements-nihonium-moscovium-tennessine-and-oganesson/",
+   "kind": "cites"
+  },
+  {
+   "source": "/glossary-periodic-table-terms-from-triad/",
+   "target": "https://doi.org/10.1515/pac-2019-0603",
+   "kind": "cites"
+  },
+  {
+   "source": "/glossary-periodic-table-terms-from-triad/",
+   "target": "https://www.iaea.org/newscenter/news/what-are-isotopes",
+   "kind": "cites"
+  },
+  {
+   "source": "/glossary-periodic-table-terms-from-triad/",
+   "target": "https://www.ciaaw.org/atomic-weights.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/glossary-periodic-table-terms-from-triad/",
+   "target": "https://iupac.org/what-we-do/periodic-table-of-elements/",
+   "kind": "cites"
+  },
+  {
+   "source": "/glossary-periodic-table-terms-from-triad/",
+   "target": "https://chem.libretexts.org/Bookshelves/Introductory_Chemistry/Chemistry_for_Changing_Times_(Hill_and_McCreary)/02%3A_Atoms/2.05%3A_Mendeleev_and_Periodic_Table",
+   "kind": "cites"
+  },
+  {
+   "source": "/glossary-periodic-table-terms-from-triad/",
+   "target": "https://doi.org/10.1080/14786440408635141",
+   "kind": "cites"
+  },
+  {
+   "source": "/glossary-periodic-table-terms-from-triad/",
+   "target": "https://www.iaea.org/newscenter/news/what-are-isotopes",
+   "kind": "cites"
+  },
+  {
+   "source": "/glossary-periodic-table-terms-from-triad/",
+   "target": "https://www.iaea.org/newscenter/news/what-are-isotopes",
+   "kind": "cites"
+  },
+  {
+   "source": "/glossary-periodic-table-terms-from-triad/",
+   "target": "https://www.nist.gov/pml/atomic-weights-and-isotopic-compositions-relative-atomic-masses",
+   "kind": "cites"
+  },
+  {
+   "source": "/glossary-periodic-table-terms-from-triad/",
+   "target": "https://iupac.org/iupac-announces-the-names-of-the-four-new-elements-nihonium-moscovium-tennessine-and-oganesson/",
+   "kind": "cites"
+  },
+  {
+   "source": "/glossary-periodic-table-terms-from-triad/",
+   "target": "https://www.ciaaw.org/atomic-weights.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/glossary-periodic-table-terms-from-triad/",
+   "target": "https://www.nobelprize.org/prizes/chemistry/1922/summary/",
+   "kind": "cites"
+  },
+  {
+   "source": "/glossary-periodic-table-terms-from-triad/",
+   "target": "https://www.nobelprize.org/prizes/chemistry/1922/summary/",
+   "kind": "cites"
+  },
+  {
+   "source": "/glossary-periodic-table-terms-from-triad/",
+   "target": "https://www.nobelprize.org/prizes/chemistry/1922/summary/",
+   "kind": "cites"
+  },
+  {
+   "source": "/glossary-periodic-table-terms-from-triad/",
+   "target": "https://chem.libretexts.org/Bookshelves/General_Chemistry/Map%3A_Chemistry_-_The_Molecular_Nature_of_Matter_and_Change_%28Silberberg%29/08%3A_Electron_Configuration_and_Chemical_Periodicity/8.02%3A_The_Quantum-Mechanical_Model_and_the_Periodic_Table",
+   "kind": "cites"
+  },
+  {
+   "source": "/glossary-periodic-table-terms-from-triad/",
+   "target": "https://openstax.org/books/chemistry-2e/pages/6-3-development-of-quantum-theory",
+   "kind": "cites"
+  },
+  {
+   "source": "/glossary-periodic-table-terms-from-triad/",
+   "target": "https://openstax.org/books/chemistry-2e/pages/6-4-electronic-structure-of-atoms-electron-configurations",
+   "kind": "cites"
+  },
+  {
+   "source": "/glossary-periodic-table-terms-from-triad/",
+   "target": "https://chem.libretexts.org/Bookshelves/General_Chemistry/Map%3A_Chemistry_-_The_Molecular_Nature_of_Matter_and_Change_%28Silberberg%29/08%3A_Electron_Configuration_and_Chemical_Periodicity/8.02%3A_The_Quantum-Mechanical_Model_and_the_Periodic_Table",
+   "kind": "cites"
+  },
+  {
+   "source": "/glossary-periodic-table-terms-from-triad/",
+   "target": "https://www.nobelprize.org/prizes/physics/1945/summary/",
+   "kind": "cites"
+  },
+  {
+   "source": "/glossary-periodic-table-terms-from-triad/",
+   "target": "https://chem.libretexts.org/Bookshelves/General_Chemistry/Map%3A_Chemistry_-_The_Molecular_Nature_of_Matter_and_Change_%28Silberberg%29/08%3A_Electron_Configuration_and_Chemical_Periodicity/8.02%3A_The_Quantum-Mechanical_Model_and_the_Periodic_Table",
+   "kind": "cites"
+  },
+  {
+   "source": "/glossary-periodic-table-terms-from-triad/",
+   "target": "https://openstax.org/books/chemistry-2e/pages/6-4-electronic-structure-of-atoms-electron-configurations",
+   "kind": "cites"
+  },
+  {
+   "source": "/glossary-periodic-table-terms-from-triad/",
+   "target": "https://physics.nist.gov/PhysRefData/ASD/levels_form.html",
+   "kind": "cites"
+  },
+  {
+   "source": "/glossary-periodic-table-terms-from-triad/",
+   "target": "https://physics.nist.gov/PhysRefData/ASD/levels_form.html",
+   "kind": "cites"
+  },
+  {
+   "source": "/glossary-periodic-table-terms-from-triad/",
+   "target": "https://physics.nist.gov/PhysRefData/ASD/levels_form.html",
+   "kind": "cites"
+  },
+  {
+   "source": "/glossary-periodic-table-terms-from-triad/",
+   "target": "https://doi.org/10.1103/PhysRev.36.57",
+   "kind": "cites"
+  },
+  {
+   "source": "/glossary-periodic-table-terms-from-triad/",
+   "target": "https://openstax.org/books/chemistry-2e/pages/6-3-development-of-quantum-theory",
+   "kind": "cites"
+  },
+  {
+   "source": "/glossary-periodic-table-terms-from-triad/",
+   "target": "https://physics.nist.gov/PhysRefData/ASD/levels_form.html",
+   "kind": "cites"
+  },
+  {
+   "source": "/glossary-periodic-table-terms-from-triad/",
+   "target": "https://chem.libretexts.org/Bookshelves/General_Chemistry/Map%3A_Chemistry_-_The_Molecular_Nature_of_Matter_and_Change_%28Silberberg%29/08%3A_Electron_Configuration_and_Chemical_Periodicity/8.03%3A_Trends_in_Three_Atomic_Properties",
+   "kind": "cites"
+  },
+  {
+   "source": "/glossary-periodic-table-terms-from-triad/",
+   "target": "https://chem.libretexts.org/Bookshelves/General_Chemistry/Map%3A_Chemistry_-_The_Molecular_Nature_of_Matter_and_Change_%28Silberberg%29/08%3A_Electron_Configuration_and_Chemical_Periodicity/8.03%3A_Trends_in_Three_Atomic_Properties",
+   "kind": "cites"
+  },
+  {
+   "source": "/glossary-periodic-table-terms-from-triad/",
+   "target": "https://physics.nist.gov/PhysRefData/ASD/ionEnergy.html",
+   "kind": "cites"
+  },
+  {
+   "source": "/glossary-periodic-table-terms-from-triad/",
+   "target": "https://chem.libretexts.org/Bookshelves/Introductory_Chemistry/Introductory_Chemistry_(LibreTexts)/09%3A_Electrons_in_Atoms_and_the_Periodic_Table/9.09%3A_Periodic_Trends_-_Atomic_Size_Ionization_Energy_and_Metallic_Character",
+   "kind": "cites"
+  },
+  {
+   "source": "/glossary-periodic-table-terms-from-triad/",
+   "target": "https://chem.libretexts.org/Courses/University_of_Florida/CHM2047%3A_One-Semester_General_Chemistry_(Kleiman)/04%3A_Periodic_Trends_in_Elements_and_Compounds/4.05%3A_Electron_Affinity",
+   "kind": "cites"
+  },
+  {
+   "source": "/glossary-periodic-table-terms-from-triad/",
+   "target": "https://chem.libretexts.org/Bookshelves/Introductory_Chemistry/Introductory_Chemistry_(LibreTexts)/09%3A_Electrons_in_Atoms_and_the_Periodic_Table/9.09%3A_Periodic_Trends_-_Atomic_Size_Ionization_Energy_and_Metallic_Character",
+   "kind": "cites"
+  },
+  {
+   "source": "/glossary-periodic-table-terms-from-triad/",
+   "target": "https://chem.libretexts.org/Bookshelves/Introductory_Chemistry/Introductory_Chemistry_(LibreTexts)/09%3A_Electrons_in_Atoms_and_the_Periodic_Table/9.09%3A_Periodic_Trends_-_Atomic_Size_Ionization_Energy_and_Metallic_Character",
+   "kind": "cites"
+  },
+  {
+   "source": "/glossary-periodic-table-terms-from-triad/",
+   "target": "https://chem.libretexts.org/Bookshelves/General_Chemistry/Map%3A_Chemistry_-_The_Molecular_Nature_of_Matter_and_Change_%28Silberberg%29/08%3A_Electron_Configuration_and_Chemical_Periodicity/8.02%3A_The_Quantum-Mechanical_Model_and_the_Periodic_Table",
+   "kind": "cites"
+  },
+  {
+   "source": "/glossary-periodic-table-terms-from-triad/",
+   "target": "https://chem.libretexts.org/Courses/University_of_Florida/CHM2047%3A_One-Semester_General_Chemistry_(Kleiman)/04%3A_Periodic_Trends_in_Elements_and_Compounds/4.06%3A_Electronegativity",
+   "kind": "cites"
+  },
+  {
+   "source": "/glossary-periodic-table-terms-from-triad/",
+   "target": "https://chem.libretexts.org/Courses/University_of_Florida/CHM2047%3A_One-Semester_General_Chemistry_(Kleiman)/04%3A_Periodic_Trends_in_Elements_and_Compounds/4.06%3A_Electronegativity",
+   "kind": "cites"
+  },
+  {
+   "source": "/glossary-periodic-table-terms-from-triad/",
+   "target": "https://www.nobelprize.org/prizes/chemistry/1954/summary/",
+   "kind": "cites"
+  },
+  {
+   "source": "/glossary-periodic-table-terms-from-triad/",
+   "target": "https://www.scirp.org/journal/paperinformation?paperid=43128",
+   "kind": "cites"
+  },
+  {
+   "source": "/glossary-periodic-table-terms-from-triad/",
+   "target": "https://pubs.acs.org/doi/10.1021/ed8001286",
+   "kind": "cites"
+  },
+  {
+   "source": "/glossary-periodic-table-terms-from-triad/",
+   "target": "https://www.nobelprize.org/prizes/physics/1922/summary/",
+   "kind": "cites"
+  },
+  {
+   "source": "/glossary-periodic-table-terms-from-triad/",
+   "target": "https://www.nobelprize.org/prizes/physics/1943/summary/",
+   "kind": "cites"
+  },
+  {
+   "source": "/glossary-periodic-table-terms-from-triad/",
+   "target": "https://www.nobelprize.org/prizes/physics/1922/summary/",
+   "kind": "cites"
+  },
+  {
+   "source": "/glossary-periodic-table-terms-from-triad/",
+   "target": "https://chem.libretexts.org/Courses/University_of_Florida/CHM2047%3A_One-Semester_General_Chemistry_(Kleiman)/04%3A_Periodic_Trends_in_Elements_and_Compounds/4.04%3A_Ionization_Energy",
+   "kind": "cites"
+  },
+  {
+   "source": "/glossary-periodic-table-terms-from-triad/",
+   "target": "https://www.iaea.org/newscenter/news/what-are-isotopes",
+   "kind": "cites"
+  },
+  {
+   "source": "/glossary-periodic-table-terms-from-triad/",
+   "target": "https://iupac.org/iupac-announces-the-names-of-the-four-new-elements-nihonium-moscovium-tennessine-and-oganesson/",
+   "kind": "cites"
+  },
+  {
+   "source": "/glossary-periodic-table-terms-from-triad/",
+   "target": "https://chem.libretexts.org/Bookshelves/General_Chemistry/Map%3A_Chemistry_-_The_Molecular_Nature_of_Matter_and_Change_%28Silberberg%29/08%3A_Electron_Configuration_and_Chemical_Periodicity/8.02%3A_The_Quantum-Mechanical_Model_and_the_Periodic_Table",
+   "kind": "cites"
+  },
+  {
+   "source": "/glossary-periodic-table-terms-from-triad/",
+   "target": "https://chem.libretexts.org/Bookshelves/General_Chemistry/Map%3A_Chemistry_-_The_Molecular_Nature_of_Matter_and_Change_%28Silberberg%29/08%3A_Electron_Configuration_and_Chemical_Periodicity/8.02%3A_The_Quantum-Mechanical_Model_and_the_Periodic_Table",
+   "kind": "cites"
+  },
+  {
+   "source": "/glossary-periodic-table-terms-from-triad/",
+   "target": "https://physics.nist.gov/PhysRefData/ASD/levels_form.html",
+   "kind": "cites"
+  },
+  {
+   "source": "/glossary-periodic-table-terms-from-triad/",
+   "target": "https://pubs.acs.org/doi/10.1021/ed8001286",
+   "kind": "cites"
+  },
+  {
+   "source": "/glossary-periodic-table-terms-from-triad/",
+   "target": "https://www.nobelprize.org/prizes/physics/1922/summary/",
+   "kind": "cites"
+  },
+  {
+   "source": "/glossary-periodic-table-terms-from-triad/",
+   "target": "https://www.britannica.com/biography/Dmitri-Mendeleev",
+   "kind": "cites"
+  },
+  {
+   "source": "/glossary-periodic-table-terms-from-triad/",
+   "target": "https://chem.libretexts.org/Bookshelves/Introductory_Chemistry/Chemistry_for_Changing_Times_(Hill_and_McCreary)/02%3A_Atoms/2.05%3A_Mendeleev_and_Periodic_Table",
+   "kind": "cites"
+  },
+  {
+   "source": "/glossary-periodic-table-terms-from-triad/",
+   "target": "https://www.ciaaw.org/atomic-weights.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/glossary-periodic-table-terms-from-triad/",
+   "target": "https://www.nobelprize.org/prizes/physics/1922/summary/",
+   "kind": "cites"
+  },
+  {
+   "source": "/glossary-periodic-table-terms-from-triad/",
+   "target": "https://www.nobelprize.org/prizes/physics/1943/summary/",
+   "kind": "cites"
   },
   {
    "source": "/learning-path-the-periodic-table/",
@@ -255,6 +1125,111 @@
    "kind": "links_to"
   },
   {
+   "source": "/learning-path-the-periodic-table/",
+   "target": "https://www.chimia.ch/chimia/article/view/2019_144",
+   "kind": "cites"
+  },
+  {
+   "source": "/learning-path-the-periodic-table/",
+   "target": "https://doi.org/10.1002/andp.18290910217",
+   "kind": "cites"
+  },
+  {
+   "source": "/learning-path-the-periodic-table/",
+   "target": "https://chem.libretexts.org/Bookshelves/General_Chemistry/Map%3A_Chemistry_(Zumdahl_and_Decoste)/10%3A_Atomic_Theory_and_Quantum_Mechanics/10.12%3A_The_History_of_the_Periodic_Table",
+   "kind": "cites"
+  },
+  {
+   "source": "/learning-path-the-periodic-table/",
+   "target": "https://www.bbc.com/news/science-environment-47008289",
+   "kind": "cites"
+  },
+  {
+   "source": "/learning-path-the-periodic-table/",
+   "target": "https://chem.libretexts.org/Bookshelves/Introductory_Chemistry/Chemistry_for_Changing_Times_(Hill_and_McCreary)/02%3A_Atoms/2.05%3A_Mendeleev_and_Periodic_Table",
+   "kind": "cites"
+  },
+  {
+   "source": "/learning-path-the-periodic-table/",
+   "target": "https://chem.libretexts.org/Bookshelves/Introductory_Chemistry/Chemistry_for_Changing_Times_(Hill_and_McCreary)/02%3A_Atoms/2.05%3A_Mendeleev_and_Periodic_Table",
+   "kind": "cites"
+  },
+  {
+   "source": "/learning-path-the-periodic-table/",
+   "target": "https://periodic-table.rsc.org/",
+   "kind": "cites"
+  },
+  {
+   "source": "/learning-path-the-periodic-table/",
+   "target": "https://doi.org/10.1515/pac-2019-0603",
+   "kind": "cites"
+  },
+  {
+   "source": "/learning-path-the-periodic-table/",
+   "target": "https://ptable.com/?lang=en",
+   "kind": "cites"
+  },
+  {
+   "source": "/learning-path-the-periodic-table/",
+   "target": "https://www.scirp.org/journal/paperinformation?paperid=43128",
+   "kind": "cites"
+  },
+  {
+   "source": "/learning-path-the-periodic-table/",
+   "target": "https://www.bbc.co.uk/bitesize/articles/zgj9tcw",
+   "kind": "cites"
+  },
+  {
+   "source": "/learning-path-the-periodic-table/",
+   "target": "https://chem.libretexts.org/Bookshelves/General_Chemistry/Map%3A_Chemistry_-_The_Molecular_Nature_of_Matter_and_Change_%28Silberberg%29/08%3A_Electron_Configuration_and_Chemical_Periodicity/8.02%3A_The_Quantum-Mechanical_Model_and_the_Periodic_Table",
+   "kind": "cites"
+  },
+  {
+   "source": "/learning-path-the-periodic-table/",
+   "target": "https://doi.org/10.1002/andp.19263840404",
+   "kind": "cites"
+  },
+  {
+   "source": "/learning-path-the-periodic-table/",
+   "target": "https://www.cambridge.org/core/books/abs/quantum-concepts-in-physics/bohrs-model-of-the-periodic-table-and-the-origin-of-spin/6CC26F33825536A185CC736E70E62D1B",
+   "kind": "cites"
+  },
+  {
+   "source": "/learning-path-the-periodic-table/",
+   "target": "https://www.cambridge.org/core/books/abs/fundamentals-of-quantum-mechanics/multielectron-ions-and-the-periodic-table/FF1CA32859F709BD864E1A6D31A4BD62",
+   "kind": "cites"
+  },
+  {
+   "source": "/learning-path-the-periodic-table/",
+   "target": "https://chem.libretexts.org/Bookshelves/Introductory_Chemistry/Introductory_Chemistry_(LibreTexts)/09%3A_Electrons_in_Atoms_and_the_Periodic_Table/9.08%3A_The_Explanatory_Power_of_the_Quantum-Mechanical_Model",
+   "kind": "cites"
+  },
+  {
+   "source": "/learning-path-the-periodic-table/",
+   "target": "https://www.bbc.co.uk/bitesize/guides/zqwtcj6/revision/5",
+   "kind": "cites"
+  },
+  {
+   "source": "/learning-path-the-periodic-table/",
+   "target": "https://www.scirp.org/journal/paperinformation?paperid=43128",
+   "kind": "cites"
+  },
+  {
+   "source": "/learning-path-the-periodic-table/",
+   "target": "https://www.bbc.com/news/science-environment-47008289",
+   "kind": "cites"
+  },
+  {
+   "source": "/learning-path-the-periodic-table/",
+   "target": "https://www.scirp.org/journal/paperinformation?paperid=43128",
+   "kind": "cites"
+  },
+  {
+   "source": "/learning-path-the-periodic-table/",
+   "target": "https://www.scirp.org/journal/paperinformation?paperid=43128",
+   "kind": "cites"
+  },
+  {
    "source": "/lesson-1-triads-and-octaves/",
    "target": "/check-your-understanding/",
    "kind": "links_to"
@@ -303,6 +1278,256 @@
    "source": "/lesson-1-triads-and-octaves/",
    "target": "/the-periodic-table-from-triads/",
    "kind": "links_to"
+  },
+  {
+   "source": "/lesson-1-triads-and-octaves/",
+   "target": "https://doi.org/10.1002/andp.18290910217",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-1-triads-and-octaves/",
+   "target": "https://chem.libretexts.org/Bookshelves/General_Chemistry/Map%3A_Chemistry_(Zumdahl_and_Decoste)/10%3A_Atomic_Theory_and_Quantum_Mechanics/10.12%3A_The_History_of_the_Periodic_Table",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-1-triads-and-octaves/",
+   "target": "https://periodic-table-of-elements.top/it/learn/periodic-table-history/",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-1-triads-and-octaves/",
+   "target": "https://periodicelementtable.com/blog/history-of-the-periodic-table/",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-1-triads-and-octaves/",
+   "target": "https://en.wikipedia.org/wiki/History_of_the_periodic_table",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-1-triads-and-octaves/",
+   "target": "https://en.wikipedia.org/wiki/History_of_the_periodic_table",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-1-triads-and-octaves/",
+   "target": "https://en.wikipedia.org/wiki/History_of_the_periodic_table",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-1-triads-and-octaves/",
+   "target": "https://en.wikipedia.org/wiki/History_of_the_periodic_table",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-1-triads-and-octaves/",
+   "target": "https://en.wikipedia.org/wiki/History_of_the_periodic_table",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-1-triads-and-octaves/",
+   "target": "https://iupac.org/what-we-do/periodic-table-of-elements/",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-1-triads-and-octaves/",
+   "target": "https://www.nist.gov/pml/atomic-weights-and-isotopic-compositions-relative-atomic-masses",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-1-triads-and-octaves/",
+   "target": "https://doi.org/10.1515/pac-2019-0603",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-1-triads-and-octaves/",
+   "target": "https://periodic-table-of-elements.top/it/learn/periodic-table-history/",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-1-triads-and-octaves/",
+   "target": "https://periodicelementtable.com/blog/history-of-the-periodic-table/",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-1-triads-and-octaves/",
+   "target": "https://periodicelementtable.com/blog/history-of-the-periodic-table/",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-1-triads-and-octaves/",
+   "target": "https://periodic-table-of-elements.top/it/learn/periodic-table-history/",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-1-triads-and-octaves/",
+   "target": "https://en.wikipedia.org/wiki/History_of_the_periodic_table",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-1-triads-and-octaves/",
+   "target": "https://periodic-table-of-elements.top/it/learn/periodic-table-history/",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-1-triads-and-octaves/",
+   "target": "https://periodicelementtable.com/blog/history-of-the-periodic-table/",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-1-triads-and-octaves/",
+   "target": "https://periodic-table-of-elements.top/it/learn/periodic-table-history/",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-1-triads-and-octaves/",
+   "target": "https://periodicelementtable.com/blog/history-of-the-periodic-table/",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-1-triads-and-octaves/",
+   "target": "https://periodic-table-of-elements.top/it/learn/periodic-table-history/",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-1-triads-and-octaves/",
+   "target": "https://periodicelementtable.com/blog/history-of-the-periodic-table/",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-1-triads-and-octaves/",
+   "target": "https://periodicelementtable.com/blog/history-of-the-periodic-table/",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-1-triads-and-octaves/",
+   "target": "https://periodicelementtable.com/blog/history-of-the-periodic-table/",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-1-triads-and-octaves/",
+   "target": "https://www.bbc.co.uk/bitesize/articles/zgj9tcw",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-1-triads-and-octaves/",
+   "target": "https://periodicelementtable.com/blog/history-of-the-periodic-table/",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-1-triads-and-octaves/",
+   "target": "https://en.wikipedia.org/wiki/History_of_the_periodic_table",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-1-triads-and-octaves/",
+   "target": "https://en.wikipedia.org/wiki/History_of_the_periodic_table",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-1-triads-and-octaves/",
+   "target": "https://en.wikipedia.org/wiki/History_of_the_periodic_table",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-1-triads-and-octaves/",
+   "target": "https://en.wikipedia.org/wiki/History_of_the_periodic_table",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-1-triads-and-octaves/",
+   "target": "https://www.bbc.com/news/science-environment-47008289",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-1-triads-and-octaves/",
+   "target": "https://periodic-table-of-elements.top/it/learn/periodic-table-history/",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-1-triads-and-octaves/",
+   "target": "https://periodicelementtable.com/blog/history-of-the-periodic-table/",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-1-triads-and-octaves/",
+   "target": "https://periodic-table-of-elements.top/it/learn/periodic-table-history/",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-1-triads-and-octaves/",
+   "target": "https://periodicelementtable.com/blog/history-of-the-periodic-table/",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-1-triads-and-octaves/",
+   "target": "https://periodic-table-of-elements.top/it/learn/periodic-table-history/",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-1-triads-and-octaves/",
+   "target": "https://periodicelementtable.com/blog/history-of-the-periodic-table/",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-1-triads-and-octaves/",
+   "target": "https://en.wikipedia.org/wiki/History_of_the_periodic_table",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-1-triads-and-octaves/",
+   "target": "https://chem.libretexts.org/Courses/University_of_Florida/CHM2047%3A_One-Semester_General_Chemistry_(Kleiman)/04%3A_Periodic_Trends_in_Elements_and_Compounds/4.01%3A_Development_of_the_Periodic_Table",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-1-triads-and-octaves/",
+   "target": "https://www.nist.gov/pml/atomic-weights-and-isotopic-compositions-relative-atomic-masses",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-1-triads-and-octaves/",
+   "target": "https://www.bbc.co.uk/bitesize/articles/zgj9tcw",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-1-triads-and-octaves/",
+   "target": "https://periodicelementtable.com/blog/history-of-the-periodic-table/",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-1-triads-and-octaves/",
+   "target": "https://en.wikipedia.org/wiki/History_of_the_periodic_table",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-1-triads-and-octaves/",
+   "target": "https://chem.libretexts.org/Courses/University_of_Florida/CHM2047%3A_One-Semester_General_Chemistry_(Kleiman)/04%3A_Periodic_Trends_in_Elements_and_Compounds/4.01%3A_Development_of_the_Periodic_Table",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-1-triads-and-octaves/",
+   "target": "https://www.bbc.co.uk/bitesize/articles/zgj9tcw",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-1-triads-and-octaves/",
+   "target": "https://periodicelementtable.com/blog/history-of-the-periodic-table/",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-1-triads-and-octaves/",
+   "target": "https://www.nist.gov/pml/atomic-weights-and-isotopic-compositions-relative-atomic-masses",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-1-triads-and-octaves/",
+   "target": "https://periodic-table-of-elements.top/it/learn/periodic-table-history/",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-1-triads-and-octaves/",
+   "target": "https://periodicelementtable.com/blog/history-of-the-periodic-table/",
+   "kind": "cites"
   },
   {
    "source": "/lesson-2-mendeleevs-periodic-law/",
@@ -350,6 +1575,216 @@
    "kind": "links_to"
   },
   {
+   "source": "/lesson-2-mendeleevs-periodic-law/",
+   "target": "https://www.cambridge.org/core/journals/philosophy-of-science/article/abs/value-of-completeness-how-mendeleev-used-his-periodic-system-to-make-predictions/E8E158C304390864141035EF9FB0AA3D",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-2-mendeleevs-periodic-law/",
+   "target": "https://ufn.ru/en/articles/1970/1/a/",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-2-mendeleevs-periodic-law/",
+   "target": "https://chem.libretexts.org/Bookshelves/Introductory_Chemistry/Chemistry_for_Changing_Times_(Hill_and_McCreary)/02%3A_Atoms/2.05%3A_Mendeleev_and_Periodic_Table",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-2-mendeleevs-periodic-law/",
+   "target": "https://chem.libretexts.org/Bookshelves/General_Chemistry/Map%3A_Chemistry_(Zumdahl_and_Decoste)/10%3A_Atomic_Theory_and_Quantum_Mechanics/10.12%3A_The_History_of_the_Periodic_Table",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-2-mendeleevs-periodic-law/",
+   "target": "https://chem.libretexts.org/Bookshelves/Introductory_Chemistry/Chemistry_for_Changing_Times_(Hill_and_McCreary)/02%3A_Atoms/2.05%3A_Mendeleev_and_Periodic_Table",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-2-mendeleevs-periodic-law/",
+   "target": "https://www.cambridge.org/core/journals/philosophy-of-science/article/abs/value-of-completeness-how-mendeleev-used-his-periodic-system-to-make-predictions/E8E158C304390864141035EF9FB0AA3D",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-2-mendeleevs-periodic-law/",
+   "target": "https://www.cambridge.org/core/journals/philosophy-of-science/article/abs/value-of-completeness-how-mendeleev-used-his-periodic-system-to-make-predictions/E8E158C304390864141035EF9FB0AA3D",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-2-mendeleevs-periodic-law/",
+   "target": "https://www.cambridge.org/core/journals/philosophy-of-science/article/abs/value-of-completeness-how-mendeleev-used-his-periodic-system-to-make-predictions/E8E158C304390864141035EF9FB0AA3D",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-2-mendeleevs-periodic-law/",
+   "target": "https://chem.libretexts.org/Bookshelves/General_Chemistry/Map%3A_Chemistry_(Zumdahl_and_Decoste)/10%3A_Atomic_Theory_and_Quantum_Mechanics/10.12%3A_The_History_of_the_Periodic_Table",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-2-mendeleevs-periodic-law/",
+   "target": "https://chem.libretexts.org/Bookshelves/Introductory_Chemistry/Chemistry_for_Changing_Times_(Hill_and_McCreary)/02%3A_Atoms/2.05%3A_Mendeleev_and_Periodic_Table",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-2-mendeleevs-periodic-law/",
+   "target": "https://chem.libretexts.org/Bookshelves/Introductory_Chemistry/Chemistry_for_Changing_Times_(Hill_and_McCreary)/02%3A_Atoms/2.05%3A_Mendeleev_and_Periodic_Table",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-2-mendeleevs-periodic-law/",
+   "target": "https://www.cambridge.org/core/journals/philosophy-of-science/article/abs/value-of-completeness-how-mendeleev-used-his-periodic-system-to-make-predictions/E8E158C304390864141035EF9FB0AA3D",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-2-mendeleevs-periodic-law/",
+   "target": "https://chem.libretexts.org/Bookshelves/General_Chemistry/Map%3A_Chemistry_(Zumdahl_and_Decoste)/10%3A_Atomic_Theory_and_Quantum_Mechanics/10.12%3A_The_History_of_the_Periodic_Table",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-2-mendeleevs-periodic-law/",
+   "target": "https://chem.libretexts.org/Bookshelves/Introductory_Chemistry/Chemistry_for_Changing_Times_(Hill_and_McCreary)/02%3A_Atoms/2.05%3A_Mendeleev_and_Periodic_Table",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-2-mendeleevs-periodic-law/",
+   "target": "https://periodic-table.rsc.org/",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-2-mendeleevs-periodic-law/",
+   "target": "https://chem.libretexts.org/Bookshelves/Introductory_Chemistry/Chemistry_for_Changing_Times_(Hill_and_McCreary)/02%3A_Atoms/2.05%3A_Mendeleev_and_Periodic_Table",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-2-mendeleevs-periodic-law/",
+   "target": "https://chem.libretexts.org/Bookshelves/Introductory_Chemistry/Chemistry_for_Changing_Times_(Hill_and_McCreary)/02%3A_Atoms/2.05%3A_Mendeleev_and_Periodic_Table",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-2-mendeleevs-periodic-law/",
+   "target": "https://periodic-table.rsc.org/",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-2-mendeleevs-periodic-law/",
+   "target": "https://www.cambridge.org/core/journals/philosophy-of-science/article/abs/value-of-completeness-how-mendeleev-used-his-periodic-system-to-make-predictions/E8E158C304390864141035EF9FB0AA3D",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-2-mendeleevs-periodic-law/",
+   "target": "https://chem.libretexts.org/Bookshelves/Introductory_Chemistry/Chemistry_for_Changing_Times_(Hill_and_McCreary)/02%3A_Atoms/2.05%3A_Mendeleev_and_Periodic_Table",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-2-mendeleevs-periodic-law/",
+   "target": "https://periodic-table.rsc.org/",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-2-mendeleevs-periodic-law/",
+   "target": "https://chem.libretexts.org/Bookshelves/Introductory_Chemistry/Chemistry_for_Changing_Times_(Hill_and_McCreary)/02%3A_Atoms/2.05%3A_Mendeleev_and_Periodic_Table",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-2-mendeleevs-periodic-law/",
+   "target": "https://periodic-table.rsc.org/",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-2-mendeleevs-periodic-law/",
+   "target": "https://chem.libretexts.org/Bookshelves/Introductory_Chemistry/Chemistry_for_Changing_Times_(Hill_and_McCreary)/02%3A_Atoms/2.05%3A_Mendeleev_and_Periodic_Table",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-2-mendeleevs-periodic-law/",
+   "target": "https://periodic-table.rsc.org/",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-2-mendeleevs-periodic-law/",
+   "target": "https://ufn.ru/en/articles/1970/1/a/",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-2-mendeleevs-periodic-law/",
+   "target": "https://ufn.ru/en/articles/1970/1/a/",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-2-mendeleevs-periodic-law/",
+   "target": "https://chem.libretexts.org/Bookshelves/General_Chemistry/Map%3A_Chemistry_(Zumdahl_and_Decoste)/10%3A_Atomic_Theory_and_Quantum_Mechanics/10.12%3A_The_History_of_the_Periodic_Table",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-2-mendeleevs-periodic-law/",
+   "target": "https://doi.org/10.1080/14786440408635141",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-2-mendeleevs-periodic-law/",
+   "target": "https://chem.libretexts.org/Bookshelves/General_Chemistry/Map%3A_Chemistry_(Zumdahl_and_Decoste)/10%3A_Atomic_Theory_and_Quantum_Mechanics/10.12%3A_The_History_of_the_Periodic_Table",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-2-mendeleevs-periodic-law/",
+   "target": "https://chem.libretexts.org/Bookshelves/General_Chemistry/Map%3A_Chemistry_(Zumdahl_and_Decoste)/10%3A_Atomic_Theory_and_Quantum_Mechanics/10.12%3A_The_History_of_the_Periodic_Table",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-2-mendeleevs-periodic-law/",
+   "target": "https://ufn.ru/en/articles/1970/1/a/",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-2-mendeleevs-periodic-law/",
+   "target": "https://chem.libretexts.org/Bookshelves/General_Chemistry/Map%3A_Chemistry_(Zumdahl_and_Decoste)/10%3A_Atomic_Theory_and_Quantum_Mechanics/10.12%3A_The_History_of_the_Periodic_Table",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-2-mendeleevs-periodic-law/",
+   "target": "https://www.nobelprize.org/prizes/physics/1903/summary/",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-2-mendeleevs-periodic-law/",
+   "target": "https://ufn.ru/en/articles/1970/1/a/",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-2-mendeleevs-periodic-law/",
+   "target": "https://chem.libretexts.org/Bookshelves/Introductory_Chemistry/Chemistry_for_Changing_Times_(Hill_and_McCreary)/02%3A_Atoms/2.05%3A_Mendeleev_and_Periodic_Table",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-2-mendeleevs-periodic-law/",
+   "target": "https://www.cambridge.org/core/journals/philosophy-of-science/article/abs/value-of-completeness-how-mendeleev-used-his-periodic-system-to-make-predictions/E8E158C304390864141035EF9FB0AA3D",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-2-mendeleevs-periodic-law/",
+   "target": "https://chem.libretexts.org/Bookshelves/Introductory_Chemistry/Chemistry_for_Changing_Times_(Hill_and_McCreary)/02%3A_Atoms/2.05%3A_Mendeleev_and_Periodic_Table",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-2-mendeleevs-periodic-law/",
+   "target": "https://periodic-table.rsc.org/",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-2-mendeleevs-periodic-law/",
+   "target": "https://chem.libretexts.org/Bookshelves/General_Chemistry/Map%3A_Chemistry_(Zumdahl_and_Decoste)/10%3A_Atomic_Theory_and_Quantum_Mechanics/10.12%3A_The_History_of_the_Periodic_Table",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-2-mendeleevs-periodic-law/",
+   "target": "https://doi.org/10.1515/pac-2019-0603",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-2-mendeleevs-periodic-law/",
+   "target": "https://ufn.ru/en/articles/1970/1/a/",
+   "kind": "cites"
+  },
+  {
    "source": "/lesson-3-atomic-number-and-moseley/",
    "target": "/check-your-understanding/",
    "kind": "links_to"
@@ -388,6 +1823,201 @@
    "source": "/lesson-3-atomic-number-and-moseley/",
    "target": "/the-periodic-table-from-triads/",
    "kind": "links_to"
+  },
+  {
+   "source": "/lesson-3-atomic-number-and-moseley/",
+   "target": "https://doi.org/10.1080/14786440408635141",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-3-atomic-number-and-moseley/",
+   "target": "https://physics.nist.gov/PhysRefData/XrayTrans/Html/search.html",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-3-atomic-number-and-moseley/",
+   "target": "https://www.britannica.com/biography/Henry-Gwyn-Jeffreys-Moseley",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-3-atomic-number-and-moseley/",
+   "target": "https://doi.org/10.1080/14786441308635052",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-3-atomic-number-and-moseley/",
+   "target": "https://www.nobelprize.org/prizes/chemistry/1922/summary/",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-3-atomic-number-and-moseley/",
+   "target": "https://knowledge.bsigroup.com/products/microbeam-analysis-quantitative-analysis-using-energy-dispersive-spectrometry-eds-for-elements-with-an-atomic-number-of-11-na-or-above",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-3-atomic-number-and-moseley/",
+   "target": "https://www.britannica.com/biography/Henry-Gwyn-Jeffreys-Moseley",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-3-atomic-number-and-moseley/",
+   "target": "https://knowledge.bsigroup.com/products/microbeam-analysis-quantitative-analysis-using-energy-dispersive-spectrometry-eds-for-elements-with-an-atomic-number-of-11-na-or-above",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-3-atomic-number-and-moseley/",
+   "target": "https://www.nobelprize.org/prizes/physics/1915/summary/",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-3-atomic-number-and-moseley/",
+   "target": "https://www.nobelprize.org/prizes/physics/1914/summary/",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-3-atomic-number-and-moseley/",
+   "target": "https://www.nobelprize.org/prizes/physics/1915/summary/",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-3-atomic-number-and-moseley/",
+   "target": "https://doi.org/10.1080/14786441308635052",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-3-atomic-number-and-moseley/",
+   "target": "https://doi.org/10.1080/14786441308635052",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-3-atomic-number-and-moseley/",
+   "target": "https://physics.nist.gov/PhysRefData/XrayTrans/Html/search.html",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-3-atomic-number-and-moseley/",
+   "target": "https://doi.org/10.1103/RevModPhys.93.025010",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-3-atomic-number-and-moseley/",
+   "target": "https://www.britannica.com/biography/Henry-Gwyn-Jeffreys-Moseley",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-3-atomic-number-and-moseley/",
+   "target": "https://www.britannica.com/biography/Henry-Gwyn-Jeffreys-Moseley",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-3-atomic-number-and-moseley/",
+   "target": "https://physics.nist.gov/PhysRefData/XrayTrans/Html/search.html",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-3-atomic-number-and-moseley/",
+   "target": "https://knowledge.bsigroup.com/products/microbeam-analysis-quantitative-analysis-using-energy-dispersive-spectrometry-eds-for-elements-with-an-atomic-number-of-11-na-or-above",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-3-atomic-number-and-moseley/",
+   "target": "https://www.nobelprize.org/prizes/chemistry/1921/summary/",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-3-atomic-number-and-moseley/",
+   "target": "https://www.nobelprize.org/prizes/chemistry/1921/summary/",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-3-atomic-number-and-moseley/",
+   "target": "https://www.nobelprize.org/prizes/chemistry/1922/summary/",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-3-atomic-number-and-moseley/",
+   "target": "https://www.nobelprize.org/prizes/chemistry/1922/summary/",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-3-atomic-number-and-moseley/",
+   "target": "https://pubs.usgs.gov/publication/wri844136",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-3-atomic-number-and-moseley/",
+   "target": "https://www.ciaaw.org/atomic-weights.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-3-atomic-number-and-moseley/",
+   "target": "https://doi.org/10.1515/pac-2019-0603",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-3-atomic-number-and-moseley/",
+   "target": "https://www.osti.gov/biblio/932505",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-3-atomic-number-and-moseley/",
+   "target": "https://www.nist.gov/pml/atomic-weights-and-isotopic-compositions-relative-atomic-masses",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-3-atomic-number-and-moseley/",
+   "target": "https://www.ciaaw.org/atomic-weights.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-3-atomic-number-and-moseley/",
+   "target": "https://www.nobelprize.org/prizes/physics/1915/summary/",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-3-atomic-number-and-moseley/",
+   "target": "https://www.nobelprize.org/prizes/physics/1903/summary/",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-3-atomic-number-and-moseley/",
+   "target": "https://www.nobelprize.org/prizes/chemistry/1908/summary/",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-3-atomic-number-and-moseley/",
+   "target": "https://www.nobelprize.org/prizes/chemistry/1921/summary/",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-3-atomic-number-and-moseley/",
+   "target": "https://physics.nist.gov/PhysRefData/XrayTrans/Html/search.html",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-3-atomic-number-and-moseley/",
+   "target": "https://www.ciaaw.org/atomic-weights.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-3-atomic-number-and-moseley/",
+   "target": "https://www.nist.gov/pml/atomic-weights-and-isotopic-compositions-relative-atomic-masses",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-3-atomic-number-and-moseley/",
+   "target": "https://www.britannica.com/biography/Henry-Gwyn-Jeffreys-Moseley",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-3-atomic-number-and-moseley/",
+   "target": "https://doi.org/10.1080/14786441308635052",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-3-atomic-number-and-moseley/",
+   "target": "https://www.britannica.com/biography/Henry-Gwyn-Jeffreys-Moseley",
+   "kind": "cites"
   },
   {
    "source": "/lesson-4-quantum-mechanics/",
@@ -430,6 +2060,136 @@
    "kind": "links_to"
   },
   {
+   "source": "/lesson-4-quantum-mechanics/",
+   "target": "https://openstax.org/books/chemistry-2e/pages/6-3-development-of-quantum-theory",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-4-quantum-mechanics/",
+   "target": "https://www.nobelprize.org/prizes/physics/1945/summary/",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-4-quantum-mechanics/",
+   "target": "https://openstax.org/books/chemistry-2e/pages/6-4-electronic-structure-of-atoms-electron-configurations",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-4-quantum-mechanics/",
+   "target": "https://phys.libretexts.org/Bookshelves/Quantum_Mechanics/Advanced_Quantum_Mechanics_(Kok)/15%3A_The_Periodic_Table_of_the_Elements",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-4-quantum-mechanics/",
+   "target": "https://www.nobelprize.org/prizes/physics/1922/summary/",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-4-quantum-mechanics/",
+   "target": "https://doi.org/10.1080/14786441308634955",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-4-quantum-mechanics/",
+   "target": "https://www.nobelprize.org/prizes/physics/1929/summary/",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-4-quantum-mechanics/",
+   "target": "https://doi.org/10.1103/RevModPhys.93.025010",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-4-quantum-mechanics/",
+   "target": "https://www.nobelprize.org/prizes/physics/1932/summary/",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-4-quantum-mechanics/",
+   "target": "https://www.nobelprize.org/prizes/physics/1933/summary/",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-4-quantum-mechanics/",
+   "target": "https://doi.org/10.1002/andp.19263840404",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-4-quantum-mechanics/",
+   "target": "https://openstax.org/books/chemistry-2e/pages/6-3-development-of-quantum-theory",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-4-quantum-mechanics/",
+   "target": "https://chem.libretexts.org/Bookshelves/General_Chemistry/Map%3A_Chemistry_-_The_Molecular_Nature_of_Matter_and_Change_%28Silberberg%29/08%3A_Electron_Configuration_and_Chemical_Periodicity/8.02%3A_The_Quantum-Mechanical_Model_and_the_Periodic_Table",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-4-quantum-mechanics/",
+   "target": "https://www.nobelprize.org/prizes/physics/1943/summary/",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-4-quantum-mechanics/",
+   "target": "https://www.nobelprize.org/prizes/physics/1933/summary/",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-4-quantum-mechanics/",
+   "target": "https://www.nobelprize.org/prizes/physics/1945/summary/",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-4-quantum-mechanics/",
+   "target": "https://phys.libretexts.org/Bookshelves/Quantum_Mechanics/Advanced_Quantum_Mechanics_(Kok)/15%3A_The_Periodic_Table_of_the_Elements",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-4-quantum-mechanics/",
+   "target": "https://chem.libretexts.org/Bookshelves/General_Chemistry/Map%3A_Chemistry_-_The_Molecular_Nature_of_Matter_and_Change_%28Silberberg%29/08%3A_Electron_Configuration_and_Chemical_Periodicity/8.02%3A_The_Quantum-Mechanical_Model_and_the_Periodic_Table",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-4-quantum-mechanics/",
+   "target": "https://physics.nist.gov/PhysRefData/ASD/levels_form.html",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-4-quantum-mechanics/",
+   "target": "https://physics.nist.gov/PhysRefData/ASD/levels_form.html",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-4-quantum-mechanics/",
+   "target": "https://phys.libretexts.org/Bookshelves/Quantum_Mechanics/Advanced_Quantum_Mechanics_(Kok)/15%3A_The_Periodic_Table_of_the_Elements",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-4-quantum-mechanics/",
+   "target": "https://phys.libretexts.org/Bookshelves/Quantum_Mechanics/Advanced_Quantum_Mechanics_(Kok)/15%3A_The_Periodic_Table_of_the_Elements",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-4-quantum-mechanics/",
+   "target": "https://chem.libretexts.org/Bookshelves/Introductory_Chemistry/Introductory_Chemistry_(LibreTexts)/09%3A_Electrons_in_Atoms_and_the_Periodic_Table/9.08%3A_The_Explanatory_Power_of_the_Quantum-Mechanical_Model",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-4-quantum-mechanics/",
+   "target": "https://physics.nist.gov/PhysRefData/ASD/levels_form.html",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-4-quantum-mechanics/",
+   "target": "https://chem.libretexts.org/Bookshelves/General_Chemistry/Map%3A_Chemistry_-_The_Molecular_Nature_of_Matter_and_Change_%28Silberberg%29/08%3A_Electron_Configuration_and_Chemical_Periodicity/8.02%3A_The_Quantum-Mechanical_Model_and_the_Periodic_Table",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-4-quantum-mechanics/",
+   "target": "https://phys.libretexts.org/Bookshelves/Quantum_Mechanics/Advanced_Quantum_Mechanics_(Kok)/15%3A_The_Periodic_Table_of_the_Elements",
+   "kind": "cites"
+  },
+  {
    "source": "/lesson-5-periodic-trends-with-worked/",
    "target": "/check-your-understanding/",
    "kind": "links_to"
@@ -470,6 +2230,146 @@
    "kind": "links_to"
   },
   {
+   "source": "/lesson-5-periodic-trends-with-worked/",
+   "target": "https://doi.org/10.1103/PhysRev.36.57",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-5-periodic-trends-with-worked/",
+   "target": "https://chem.libretexts.org/Bookshelves/Introductory_Chemistry/Introductory_Chemistry_(LibreTexts)/09%3A_Electrons_in_Atoms_and_the_Periodic_Table/9.09%3A_Periodic_Trends_-_Atomic_Size_Ionization_Energy_and_Metallic_Character",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-5-periodic-trends-with-worked/",
+   "target": "https://chem.libretexts.org/Courses/University_of_Florida/CHM2047%3A_One-Semester_General_Chemistry_(Kleiman)/04%3A_Periodic_Trends_in_Elements_and_Compounds/4.03%3A_Sizes_of_Atoms_and_Ions",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-5-periodic-trends-with-worked/",
+   "target": "https://chem.libretexts.org/Courses/University_of_Florida/CHM2047%3A_One-Semester_General_Chemistry_(Kleiman)/04%3A_Periodic_Trends_in_Elements_and_Compounds/4.04%3A_Ionization_Energy",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-5-periodic-trends-with-worked/",
+   "target": "https://chem.libretexts.org/Courses/University_of_Florida/CHM2047%3A_One-Semester_General_Chemistry_(Kleiman)/04%3A_Periodic_Trends_in_Elements_and_Compounds/4.06%3A_Electronegativity",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-5-periodic-trends-with-worked/",
+   "target": "https://chem.libretexts.org/Courses/University_of_Florida/CHM2047%3A_One-Semester_General_Chemistry_(Kleiman)/04%3A_Periodic_Trends_in_Elements_and_Compounds/4.05%3A_Electron_Affinity",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-5-periodic-trends-with-worked/",
+   "target": "https://doi.org/10.1103/PhysRev.36.57",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-5-periodic-trends-with-worked/",
+   "target": "https://chem.libretexts.org/Bookshelves/Introductory_Chemistry/Introductory_Chemistry_(LibreTexts)/09%3A_Electrons_in_Atoms_and_the_Periodic_Table/9.09%3A_Periodic_Trends_-_Atomic_Size_Ionization_Energy_and_Metallic_Character",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-5-periodic-trends-with-worked/",
+   "target": "https://chem.libretexts.org/Bookshelves/General_Chemistry/Map%3A_Chemistry_-_The_Molecular_Nature_of_Matter_and_Change_%28Silberberg%29/08%3A_Electron_Configuration_and_Chemical_Periodicity/8.03%3A_Trends_in_Three_Atomic_Properties",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-5-periodic-trends-with-worked/",
+   "target": "https://chem.libretexts.org/Courses/University_of_Florida/CHM2047%3A_One-Semester_General_Chemistry_(Kleiman)/04%3A_Periodic_Trends_in_Elements_and_Compounds/4.03%3A_Sizes_of_Atoms_and_Ions",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-5-periodic-trends-with-worked/",
+   "target": "https://chem.libretexts.org/Courses/University_of_Florida/CHM2047%3A_One-Semester_General_Chemistry_(Kleiman)/04%3A_Periodic_Trends_in_Elements_and_Compounds/4.03%3A_Sizes_of_Atoms_and_Ions",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-5-periodic-trends-with-worked/",
+   "target": "https://chem.libretexts.org/Courses/University_of_Florida/CHM2047%3A_One-Semester_General_Chemistry_(Kleiman)/04%3A_Periodic_Trends_in_Elements_and_Compounds/4.03%3A_Sizes_of_Atoms_and_Ions",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-5-periodic-trends-with-worked/",
+   "target": "https://physics.nist.gov/PhysRefData/ASD/ionEnergy.html",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-5-periodic-trends-with-worked/",
+   "target": "https://chem.libretexts.org/Courses/University_of_Florida/CHM2047%3A_One-Semester_General_Chemistry_(Kleiman)/04%3A_Periodic_Trends_in_Elements_and_Compounds/4.04%3A_Ionization_Energy",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-5-periodic-trends-with-worked/",
+   "target": "https://chem.libretexts.org/Courses/University_of_Florida/CHM2047%3A_One-Semester_General_Chemistry_(Kleiman)/04%3A_Periodic_Trends_in_Elements_and_Compounds/4.04%3A_Ionization_Energy",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-5-periodic-trends-with-worked/",
+   "target": "https://chem.libretexts.org/Courses/University_of_Florida/CHM2047%3A_One-Semester_General_Chemistry_(Kleiman)/04%3A_Periodic_Trends_in_Elements_and_Compounds/4.05%3A_Electron_Affinity",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-5-periodic-trends-with-worked/",
+   "target": "https://chem.libretexts.org/Courses/University_of_Florida/CHM2047%3A_One-Semester_General_Chemistry_(Kleiman)/04%3A_Periodic_Trends_in_Elements_and_Compounds/4.05%3A_Electron_Affinity",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-5-periodic-trends-with-worked/",
+   "target": "https://chem.libretexts.org/Courses/University_of_Florida/CHM2047%3A_One-Semester_General_Chemistry_(Kleiman)/04%3A_Periodic_Trends_in_Elements_and_Compounds/4.06%3A_Electronegativity",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-5-periodic-trends-with-worked/",
+   "target": "https://www.nobelprize.org/prizes/chemistry/1954/summary/",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-5-periodic-trends-with-worked/",
+   "target": "https://physics.nist.gov/PhysRefData/ASD/ionEnergy.html",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-5-periodic-trends-with-worked/",
+   "target": "https://chem.libretexts.org/Courses/University_of_Florida/CHM2047%3A_One-Semester_General_Chemistry_(Kleiman)/04%3A_Periodic_Trends_in_Elements_and_Compounds/4.04%3A_Ionization_Energy",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-5-periodic-trends-with-worked/",
+   "target": "https://chem.libretexts.org/Bookshelves/Introductory_Chemistry/Introductory_Chemistry_(LibreTexts)/09%3A_Electrons_in_Atoms_and_the_Periodic_Table/9.09%3A_Periodic_Trends_-_Atomic_Size_Ionization_Energy_and_Metallic_Character",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-5-periodic-trends-with-worked/",
+   "target": "https://doi.org/10.1103/PhysRev.36.57",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-5-periodic-trends-with-worked/",
+   "target": "https://chem.libretexts.org/Courses/University_of_Florida/CHM2047%3A_One-Semester_General_Chemistry_(Kleiman)/04%3A_Periodic_Trends_in_Elements_and_Compounds/4.03%3A_Sizes_of_Atoms_and_Ions",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-5-periodic-trends-with-worked/",
+   "target": "https://chem.libretexts.org/Courses/University_of_Florida/CHM2047%3A_One-Semester_General_Chemistry_(Kleiman)/04%3A_Periodic_Trends_in_Elements_and_Compounds/4.05%3A_Electron_Affinity",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-5-periodic-trends-with-worked/",
+   "target": "https://chem.libretexts.org/Courses/University_of_Florida/CHM2047%3A_One-Semester_General_Chemistry_(Kleiman)/04%3A_Periodic_Trends_in_Elements_and_Compounds/4.06%3A_Electronegativity",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-5-periodic-trends-with-worked/",
+   "target": "https://chem.libretexts.org/Courses/University_of_Florida/CHM2047%3A_One-Semester_General_Chemistry_(Kleiman)/04%3A_Periodic_Trends_in_Elements_and_Compounds/4.04%3A_Ionization_Energy",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-5-periodic-trends-with-worked/",
+   "target": "https://chem.libretexts.org/Courses/University_of_Florida/CHM2047%3A_One-Semester_General_Chemistry_(Kleiman)/04%3A_Periodic_Trends_in_Elements_and_Compounds/4.06%3A_Electronegativity",
+   "kind": "cites"
+  },
+  {
    "source": "/lesson-6-timeline-of-discovery/",
    "target": "/check-your-understanding/",
    "kind": "links_to"
@@ -515,6 +2415,291 @@
    "kind": "links_to"
   },
   {
+   "source": "/lesson-6-timeline-of-discovery/",
+   "target": "https://chem.libretexts.org/Bookshelves/General_Chemistry/Map%3A_Chemistry_(Zumdahl_and_Decoste)/10%3A_Atomic_Theory_and_Quantum_Mechanics/10.12%3A_The_History_of_the_Periodic_Table",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-6-timeline-of-discovery/",
+   "target": "https://www.cambridge.org/core/books/abs/quantum-mechanics/from-classical-mechanics-to-quantum-mechanics/4AFECBCC8C22BCF3F0DB55111DEC5CE1",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-6-timeline-of-discovery/",
+   "target": "https://iupac.org/iupac-announces-the-names-of-the-four-new-elements-nihonium-moscovium-tennessine-and-oganesson/",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-6-timeline-of-discovery/",
+   "target": "https://iupac.org/what-we-do/periodic-table-of-elements/",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-6-timeline-of-discovery/",
+   "target": "https://chem.libretexts.org/Bookshelves/General_Chemistry/Map%3A_Chemistry_(Zumdahl_and_Decoste)/10%3A_Atomic_Theory_and_Quantum_Mechanics/10.12%3A_The_History_of_the_Periodic_Table",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-6-timeline-of-discovery/",
+   "target": "https://chem.libretexts.org/Bookshelves/Introductory_Chemistry/Chemistry_for_Changing_Times_(Hill_and_McCreary)/02%3A_Atoms/2.05%3A_Mendeleev_and_Periodic_Table",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-6-timeline-of-discovery/",
+   "target": "https://doi.org/10.1080/14786440408635141",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-6-timeline-of-discovery/",
+   "target": "https://chem.libretexts.org/Bookshelves/General_Chemistry/Map%3A_Chemistry_(Zumdahl_and_Decoste)/10%3A_Atomic_Theory_and_Quantum_Mechanics/10.12%3A_The_History_of_the_Periodic_Table",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-6-timeline-of-discovery/",
+   "target": "https://chem.libretexts.org/Bookshelves/General_Chemistry/Map%3A_Chemistry_(Zumdahl_and_Decoste)/10%3A_Atomic_Theory_and_Quantum_Mechanics/10.12%3A_The_History_of_the_Periodic_Table",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-6-timeline-of-discovery/",
+   "target": "https://www.chimia.ch/chimia/article/view/2019_144",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-6-timeline-of-discovery/",
+   "target": "https://doi.org/10.1002/andp.18290910217",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-6-timeline-of-discovery/",
+   "target": "https://www.chimia.ch/chimia/article/view/2019_144",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-6-timeline-of-discovery/",
+   "target": "https://chem.libretexts.org/Bookshelves/General_Chemistry/Map%3A_Chemistry_(Zumdahl_and_Decoste)/10%3A_Atomic_Theory_and_Quantum_Mechanics/10.12%3A_The_History_of_the_Periodic_Table",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-6-timeline-of-discovery/",
+   "target": "https://www.chimia.ch/chimia/article/view/2019_144",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-6-timeline-of-discovery/",
+   "target": "https://www.chimia.ch/chimia/article/view/2019_144",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-6-timeline-of-discovery/",
+   "target": "https://chem.libretexts.org/Bookshelves/Introductory_Chemistry/Chemistry_for_Changing_Times_(Hill_and_McCreary)/02%3A_Atoms/2.05%3A_Mendeleev_and_Periodic_Table",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-6-timeline-of-discovery/",
+   "target": "https://chem.libretexts.org/Bookshelves/General_Chemistry/Map%3A_Chemistry_(Zumdahl_and_Decoste)/10%3A_Atomic_Theory_and_Quantum_Mechanics/10.12%3A_The_History_of_the_Periodic_Table",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-6-timeline-of-discovery/",
+   "target": "https://chem.libretexts.org/Bookshelves/Introductory_Chemistry/Chemistry_for_Changing_Times_(Hill_and_McCreary)/02%3A_Atoms/2.05%3A_Mendeleev_and_Periodic_Table",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-6-timeline-of-discovery/",
+   "target": "https://chem.libretexts.org/Bookshelves/General_Chemistry/Map%3A_Chemistry_(Zumdahl_and_Decoste)/10%3A_Atomic_Theory_and_Quantum_Mechanics/10.12%3A_The_History_of_the_Periodic_Table",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-6-timeline-of-discovery/",
+   "target": "https://chem.libretexts.org/Bookshelves/General_Chemistry/Map%3A_Chemistry_(Zumdahl_and_Decoste)/10%3A_Atomic_Theory_and_Quantum_Mechanics/10.12%3A_The_History_of_the_Periodic_Table",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-6-timeline-of-discovery/",
+   "target": "https://www.nobelprize.org/prizes/chemistry/1921/summary/",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-6-timeline-of-discovery/",
+   "target": "https://chem.libretexts.org/Bookshelves/General_Chemistry/Map%3A_Chemistry_(Zumdahl_and_Decoste)/10%3A_Atomic_Theory_and_Quantum_Mechanics/10.12%3A_The_History_of_the_Periodic_Table",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-6-timeline-of-discovery/",
+   "target": "https://chem.libretexts.org/Bookshelves/General_Chemistry/Map%3A_Chemistry_(Zumdahl_and_Decoste)/10%3A_Atomic_Theory_and_Quantum_Mechanics/10.12%3A_The_History_of_the_Periodic_Table",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-6-timeline-of-discovery/",
+   "target": "https://www.chimia.ch/chimia/article/view/2019_144",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-6-timeline-of-discovery/",
+   "target": "https://chem.libretexts.org/Bookshelves/Introductory_Chemistry/Chemistry_for_Changing_Times_(Hill_and_McCreary)/02%3A_Atoms/2.05%3A_Mendeleev_and_Periodic_Table",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-6-timeline-of-discovery/",
+   "target": "https://www.nobelprize.org/prizes/chemistry/1921/summary/",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-6-timeline-of-discovery/",
+   "target": "https://doi.org/10.1080/14786441308634955",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-6-timeline-of-discovery/",
+   "target": "https://www.nobelprize.org/prizes/physics/1922/summary/",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-6-timeline-of-discovery/",
+   "target": "https://www.nobelprize.org/prizes/chemistry/1922/summary/",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-6-timeline-of-discovery/",
+   "target": "https://www.nobelprize.org/prizes/physics/1943/summary/",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-6-timeline-of-discovery/",
+   "target": "https://doi.org/10.1002/andp.19263840404",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-6-timeline-of-discovery/",
+   "target": "https://www.cambridge.org/core/books/abs/quantum-mechanics/from-classical-mechanics-to-quantum-mechanics/4AFECBCC8C22BCF3F0DB55111DEC5CE1",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-6-timeline-of-discovery/",
+   "target": "https://www.cambridge.org/core/books/abs/quantum-mechanics/from-classical-mechanics-to-quantum-mechanics/4AFECBCC8C22BCF3F0DB55111DEC5CE1",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-6-timeline-of-discovery/",
+   "target": "https://chem.libretexts.org/Bookshelves/General_Chemistry/Map%3A_Chemistry_(Zumdahl_and_Decoste)/10%3A_Atomic_Theory_and_Quantum_Mechanics/10.12%3A_The_History_of_the_Periodic_Table",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-6-timeline-of-discovery/",
+   "target": "https://chem.libretexts.org/Bookshelves/Introductory_Chemistry/Chemistry_for_Changing_Times_(Hill_and_McCreary)/02%3A_Atoms/2.05%3A_Mendeleev_and_Periodic_Table",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-6-timeline-of-discovery/",
+   "target": "https://chem.libretexts.org/Bookshelves/General_Chemistry/Map%3A_Chemistry_(Zumdahl_and_Decoste)/10%3A_Atomic_Theory_and_Quantum_Mechanics/10.12%3A_The_History_of_the_Periodic_Table",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-6-timeline-of-discovery/",
+   "target": "https://doi.org/10.1515/pac-2015-0802",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-6-timeline-of-discovery/",
+   "target": "https://chem.libretexts.org/Bookshelves/General_Chemistry/Map%3A_Chemistry_(Zumdahl_and_Decoste)/10%3A_Atomic_Theory_and_Quantum_Mechanics/10.12%3A_The_History_of_the_Periodic_Table",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-6-timeline-of-discovery/",
+   "target": "https://iupac.org/iupac-announces-the-names-of-the-four-new-elements-nihonium-moscovium-tennessine-and-oganesson/",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-6-timeline-of-discovery/",
+   "target": "https://iupac.org/what-we-do/periodic-table-of-elements/",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-6-timeline-of-discovery/",
+   "target": "https://iupac.org/iupac-announces-the-names-of-the-four-new-elements-nihonium-moscovium-tennessine-and-oganesson/",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-6-timeline-of-discovery/",
+   "target": "https://en.unesco.org/themes/international-year-periodic-table-2019",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-6-timeline-of-discovery/",
+   "target": "https://iupac.org/iupac-announces-the-names-of-the-four-new-elements-nihonium-moscovium-tennessine-and-oganesson/",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-6-timeline-of-discovery/",
+   "target": "https://chem.libretexts.org/Bookshelves/Introductory_Chemistry/Chemistry_for_Changing_Times_(Hill_and_McCreary)/02%3A_Atoms/2.05%3A_Mendeleev_and_Periodic_Table",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-6-timeline-of-discovery/",
+   "target": "https://chem.libretexts.org/Bookshelves/Introductory_Chemistry/Chemistry_for_Changing_Times_(Hill_and_McCreary)/02%3A_Atoms/2.05%3A_Mendeleev_and_Periodic_Table",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-6-timeline-of-discovery/",
+   "target": "https://chem.libretexts.org/Bookshelves/Introductory_Chemistry/Chemistry_for_Changing_Times_(Hill_and_McCreary)/02%3A_Atoms/2.05%3A_Mendeleev_and_Periodic_Table",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-6-timeline-of-discovery/",
+   "target": "https://chem.libretexts.org/Bookshelves/General_Chemistry/Map%3A_Chemistry_(Zumdahl_and_Decoste)/10%3A_Atomic_Theory_and_Quantum_Mechanics/10.12%3A_The_History_of_the_Periodic_Table",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-6-timeline-of-discovery/",
+   "target": "https://chem.libretexts.org/Bookshelves/Introductory_Chemistry/Chemistry_for_Changing_Times_(Hill_and_McCreary)/02%3A_Atoms/2.05%3A_Mendeleev_and_Periodic_Table",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-6-timeline-of-discovery/",
+   "target": "https://www.chimia.ch/chimia/article/view/2019_144",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-6-timeline-of-discovery/",
+   "target": "https://chem.libretexts.org/Bookshelves/Introductory_Chemistry/Chemistry_for_Changing_Times_(Hill_and_McCreary)/02%3A_Atoms/2.05%3A_Mendeleev_and_Periodic_Table",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-6-timeline-of-discovery/",
+   "target": "https://www.cambridge.org/core/books/abs/quantum-mechanics/from-classical-mechanics-to-quantum-mechanics/4AFECBCC8C22BCF3F0DB55111DEC5CE1",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-6-timeline-of-discovery/",
+   "target": "https://www.nobelprize.org/prizes/physics/1922/summary/",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-6-timeline-of-discovery/",
+   "target": "https://chem.libretexts.org/Bookshelves/General_Chemistry/Map%3A_Chemistry_(Zumdahl_and_Decoste)/10%3A_Atomic_Theory_and_Quantum_Mechanics/10.12%3A_The_History_of_the_Periodic_Table",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-6-timeline-of-discovery/",
+   "target": "https://chem.libretexts.org/Bookshelves/General_Chemistry/Map%3A_Chemistry_(Zumdahl_and_Decoste)/10%3A_Atomic_Theory_and_Quantum_Mechanics/10.12%3A_The_History_of_the_Periodic_Table",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-6-timeline-of-discovery/",
+   "target": "https://chem.libretexts.org/Bookshelves/General_Chemistry/Map%3A_Chemistry_(Zumdahl_and_Decoste)/10%3A_Atomic_Theory_and_Quantum_Mechanics/10.12%3A_The_History_of_the_Periodic_Table",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-6-timeline-of-discovery/",
+   "target": "https://iupac.org/iupac-announces-the-names-of-the-four-new-elements-nihonium-moscovium-tennessine-and-oganesson/",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-6-timeline-of-discovery/",
+   "target": "https://iupac.org/what-we-do/periodic-table-of-elements/",
+   "kind": "cites"
+  },
+  {
    "source": "/lesson-7-mendeleev-vs-the-quantum-table/",
    "target": "/check-your-understanding/",
    "kind": "links_to"
@@ -531,12 +2716,12 @@
   },
   {
    "source": "/lesson-7-mendeleev-vs-the-quantum-table/",
-   "target": "/lesson-2-mendeleevs-periodic-law/",
+   "target": "/learning-path-the-periodic-table/",
    "kind": "links_to"
   },
   {
    "source": "/lesson-7-mendeleev-vs-the-quantum-table/",
-   "target": "/lesson-3-atomic-number-and-moseley/",
+   "target": "/lesson-2-mendeleevs-periodic-law/",
    "kind": "links_to"
   },
   {
@@ -553,6 +2738,391 @@
    "source": "/lesson-7-mendeleev-vs-the-quantum-table/",
    "target": "/the-periodic-table-from-triads/",
    "kind": "links_to"
+  },
+  {
+   "source": "/lesson-7-mendeleev-vs-the-quantum-table/",
+   "target": "https://chem.libretexts.org/Courses/University_of_Florida/CHM2047%3A_One-Semester_General_Chemistry_(Kleiman)/04%3A_Periodic_Trends_in_Elements_and_Compounds/4.01%3A_Development_of_the_Periodic_Table",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-7-mendeleev-vs-the-quantum-table/",
+   "target": "https://iupac.org/what-we-do/periodic-table-of-elements/",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-7-mendeleev-vs-the-quantum-table/",
+   "target": "https://www.scirp.org/journal/paperinformation?paperid=43128",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-7-mendeleev-vs-the-quantum-table/",
+   "target": "https://chem.libretexts.org/Bookshelves/Introductory_Chemistry/Chemistry_for_Changing_Times_(Hill_and_McCreary)/02%3A_Atoms/2.05%3A_Mendeleev_and_Periodic_Table",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-7-mendeleev-vs-the-quantum-table/",
+   "target": "https://www.bbc.com/news/science-environment-47008289",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-7-mendeleev-vs-the-quantum-table/",
+   "target": "https://iupac.org/what-we-do/periodic-table-of-elements/",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-7-mendeleev-vs-the-quantum-table/",
+   "target": "https://iupac.org/iupac-announces-the-names-of-the-four-new-elements-nihonium-moscovium-tennessine-and-oganesson/",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-7-mendeleev-vs-the-quantum-table/",
+   "target": "https://www.scirp.org/journal/paperinformation?paperid=43128",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-7-mendeleev-vs-the-quantum-table/",
+   "target": "https://chem.libretexts.org/Bookshelves/General_Chemistry/Map%3A_Chemistry_(Zumdahl_and_Decoste)/10%3A_Atomic_Theory_and_Quantum_Mechanics/10.12%3A_The_History_of_the_Periodic_Table",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-7-mendeleev-vs-the-quantum-table/",
+   "target": "https://chem.libretexts.org/Bookshelves/Introductory_Chemistry/Chemistry_for_Changing_Times_(Hill_and_McCreary)/02%3A_Atoms/2.05%3A_Mendeleev_and_Periodic_Table",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-7-mendeleev-vs-the-quantum-table/",
+   "target": "https://chem.libretexts.org/Bookshelves/General_Chemistry/Map%3A_Chemistry_-_The_Molecular_Nature_of_Matter_and_Change_%28Silberberg%29/08%3A_Electron_Configuration_and_Chemical_Periodicity/8.02%3A_The_Quantum-Mechanical_Model_and_the_Periodic_Table",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-7-mendeleev-vs-the-quantum-table/",
+   "target": "https://phys.libretexts.org/Bookshelves/Quantum_Mechanics/Advanced_Quantum_Mechanics_(Kok)/15%3A_The_Periodic_Table_of_the_Elements",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-7-mendeleev-vs-the-quantum-table/",
+   "target": "https://phys.libretexts.org/Bookshelves/Quantum_Mechanics/Advanced_Quantum_Mechanics_(Kok)/15%3A_The_Periodic_Table_of_the_Elements",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-7-mendeleev-vs-the-quantum-table/",
+   "target": "https://www.nist.gov/pml/atomic-weights-and-isotopic-compositions-relative-atomic-masses",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-7-mendeleev-vs-the-quantum-table/",
+   "target": "https://www.ciaaw.org/atomic-weights.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-7-mendeleev-vs-the-quantum-table/",
+   "target": "https://www.nist.gov/pml/atomic-weights-and-isotopic-compositions-relative-atomic-masses",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-7-mendeleev-vs-the-quantum-table/",
+   "target": "https://chem.libretexts.org/Courses/University_of_Florida/CHM2047%3A_One-Semester_General_Chemistry_(Kleiman)/04%3A_Periodic_Trends_in_Elements_and_Compounds/4.01%3A_Development_of_the_Periodic_Table",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-7-mendeleev-vs-the-quantum-table/",
+   "target": "https://chem.libretexts.org/Bookshelves/Introductory_Chemistry/Chemistry_for_Changing_Times_(Hill_and_McCreary)/02%3A_Atoms/2.05%3A_Mendeleev_and_Periodic_Table",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-7-mendeleev-vs-the-quantum-table/",
+   "target": "https://www.bbc.com/news/science-environment-47008289",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-7-mendeleev-vs-the-quantum-table/",
+   "target": "https://chem.libretexts.org/Courses/University_of_Florida/CHM2047%3A_One-Semester_General_Chemistry_(Kleiman)/04%3A_Periodic_Trends_in_Elements_and_Compounds/4.01%3A_Development_of_the_Periodic_Table",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-7-mendeleev-vs-the-quantum-table/",
+   "target": "https://doi.org/10.1080/14786440408635141",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-7-mendeleev-vs-the-quantum-table/",
+   "target": "https://iupac.org/what-we-do/periodic-table-of-elements/",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-7-mendeleev-vs-the-quantum-table/",
+   "target": "https://chem.libretexts.org/Bookshelves/General_Chemistry/Map%3A_Chemistry_(Zumdahl_and_Decoste)/10%3A_Atomic_Theory_and_Quantum_Mechanics/10.12%3A_The_History_of_the_Periodic_Table",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-7-mendeleev-vs-the-quantum-table/",
+   "target": "https://chem.libretexts.org/Bookshelves/Introductory_Chemistry/Chemistry_for_Changing_Times_(Hill_and_McCreary)/02%3A_Atoms/2.05%3A_Mendeleev_and_Periodic_Table",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-7-mendeleev-vs-the-quantum-table/",
+   "target": "https://chem.libretexts.org/Bookshelves/General_Chemistry/Map%3A_Chemistry_(Zumdahl_and_Decoste)/10%3A_Atomic_Theory_and_Quantum_Mechanics/10.12%3A_The_History_of_the_Periodic_Table",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-7-mendeleev-vs-the-quantum-table/",
+   "target": "https://www.scirp.org/journal/paperinformation?paperid=43128",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-7-mendeleev-vs-the-quantum-table/",
+   "target": "https://www.scirp.org/journal/paperinformation?paperid=43128",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-7-mendeleev-vs-the-quantum-table/",
+   "target": "https://phys.libretexts.org/Bookshelves/Quantum_Mechanics/Advanced_Quantum_Mechanics_(Kok)/15%3A_The_Periodic_Table_of_the_Elements",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-7-mendeleev-vs-the-quantum-table/",
+   "target": "https://www.nobelprize.org/prizes/chemistry/1951/summary/",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-7-mendeleev-vs-the-quantum-table/",
+   "target": "https://iupac.org/what-we-do/periodic-table-of-elements/",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-7-mendeleev-vs-the-quantum-table/",
+   "target": "https://chem.libretexts.org/Bookshelves/General_Chemistry/Map%3A_Chemistry_(Zumdahl_and_Decoste)/10%3A_Atomic_Theory_and_Quantum_Mechanics/10.12%3A_The_History_of_the_Periodic_Table",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-7-mendeleev-vs-the-quantum-table/",
+   "target": "https://chem.libretexts.org/Bookshelves/Introductory_Chemistry/Chemistry_for_Changing_Times_(Hill_and_McCreary)/02%3A_Atoms/2.05%3A_Mendeleev_and_Periodic_Table",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-7-mendeleev-vs-the-quantum-table/",
+   "target": "https://www.bbc.com/news/science-environment-47008289",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-7-mendeleev-vs-the-quantum-table/",
+   "target": "https://chem.libretexts.org/Bookshelves/Introductory_Chemistry/Chemistry_for_Changing_Times_(Hill_and_McCreary)/02%3A_Atoms/2.05%3A_Mendeleev_and_Periodic_Table",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-7-mendeleev-vs-the-quantum-table/",
+   "target": "https://chem.libretexts.org/Bookshelves/General_Chemistry/Map%3A_Chemistry_-_The_Molecular_Nature_of_Matter_and_Change_%28Silberberg%29/08%3A_Electron_Configuration_and_Chemical_Periodicity/8.03%3A_Trends_in_Three_Atomic_Properties",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-7-mendeleev-vs-the-quantum-table/",
+   "target": "https://chem.libretexts.org/Courses/University_of_Florida/CHM2047%3A_One-Semester_General_Chemistry_(Kleiman)/04%3A_Periodic_Trends_in_Elements_and_Compounds/4.04%3A_Ionization_Energy",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-7-mendeleev-vs-the-quantum-table/",
+   "target": "https://chem.libretexts.org/Courses/University_of_Florida/CHM2047%3A_One-Semester_General_Chemistry_(Kleiman)/04%3A_Periodic_Trends_in_Elements_and_Compounds/4.01%3A_Development_of_the_Periodic_Table",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-7-mendeleev-vs-the-quantum-table/",
+   "target": "https://chem.libretexts.org/Courses/University_of_Florida/CHM2047%3A_One-Semester_General_Chemistry_(Kleiman)/04%3A_Periodic_Trends_in_Elements_and_Compounds/4.04%3A_Ionization_Energy",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-7-mendeleev-vs-the-quantum-table/",
+   "target": "https://chem.libretexts.org/Bookshelves/General_Chemistry/Map%3A_Chemistry_(Zumdahl_and_Decoste)/10%3A_Atomic_Theory_and_Quantum_Mechanics/10.12%3A_The_History_of_the_Periodic_Table",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-7-mendeleev-vs-the-quantum-table/",
+   "target": "https://www.nobelprize.org/prizes/chemistry/1951/summary/",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-7-mendeleev-vs-the-quantum-table/",
+   "target": "https://www.researchsquare.com/article/rs-4028521/v1",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-7-mendeleev-vs-the-quantum-table/",
+   "target": "https://en.unesco.org/themes/international-year-periodic-table-2019",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-7-mendeleev-vs-the-quantum-table/",
+   "target": "https://iupac.org/what-we-do/periodic-table-of-elements/",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-7-mendeleev-vs-the-quantum-table/",
+   "target": "https://www.ciaaw.org/atomic-weights.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-7-mendeleev-vs-the-quantum-table/",
+   "target": "https://doi.org/10.1515/pac-2019-0603",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-7-mendeleev-vs-the-quantum-table/",
+   "target": "https://www.scirp.org/journal/paperinformation?paperid=43128",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-7-mendeleev-vs-the-quantum-table/",
+   "target": "https://chem.libretexts.org/Bookshelves/General_Chemistry/Map%3A_Chemistry_-_The_Molecular_Nature_of_Matter_and_Change_%28Silberberg%29/08%3A_Electron_Configuration_and_Chemical_Periodicity/8.02%3A_The_Quantum-Mechanical_Model_and_the_Periodic_Table",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-7-mendeleev-vs-the-quantum-table/",
+   "target": "https://phys.libretexts.org/Bookshelves/Quantum_Mechanics/Advanced_Quantum_Mechanics_(Kok)/15%3A_The_Periodic_Table_of_the_Elements",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-7-mendeleev-vs-the-quantum-table/",
+   "target": "https://phys.libretexts.org/Bookshelves/Quantum_Mechanics/Advanced_Quantum_Mechanics_(Kok)/15%3A_The_Periodic_Table_of_the_Elements",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-7-mendeleev-vs-the-quantum-table/",
+   "target": "https://iupac.org/iupac-announces-the-names-of-the-four-new-elements-nihonium-moscovium-tennessine-and-oganesson/",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-7-mendeleev-vs-the-quantum-table/",
+   "target": "https://www.scirp.org/journal/paperinformation?paperid=43128",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-7-mendeleev-vs-the-quantum-table/",
+   "target": "https://www.scirp.org/journal/paperinformation?paperid=43128",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-7-mendeleev-vs-the-quantum-table/",
+   "target": "https://www.scirp.org/journal/paperinformation?paperid=43128",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-7-mendeleev-vs-the-quantum-table/",
+   "target": "https://iupac.org/iupac-announces-the-names-of-the-four-new-elements-nihonium-moscovium-tennessine-and-oganesson/",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-7-mendeleev-vs-the-quantum-table/",
+   "target": "https://doi.org/10.1515/pac-2015-0802",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-7-mendeleev-vs-the-quantum-table/",
+   "target": "https://iupac.org/what-we-do/periodic-table-of-elements/",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-7-mendeleev-vs-the-quantum-table/",
+   "target": "https://chem.libretexts.org/Courses/University_of_Florida/CHM2047%3A_One-Semester_General_Chemistry_(Kleiman)/04%3A_Periodic_Trends_in_Elements_and_Compounds/4.01%3A_Development_of_the_Periodic_Table",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-7-mendeleev-vs-the-quantum-table/",
+   "target": "https://chem.libretexts.org/Bookshelves/Introductory_Chemistry/Chemistry_for_Changing_Times_(Hill_and_McCreary)/02%3A_Atoms/2.05%3A_Mendeleev_and_Periodic_Table",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-7-mendeleev-vs-the-quantum-table/",
+   "target": "https://chem.libretexts.org/Courses/University_of_Florida/CHM2047%3A_One-Semester_General_Chemistry_(Kleiman)/04%3A_Periodic_Trends_in_Elements_and_Compounds/4.01%3A_Development_of_the_Periodic_Table",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-7-mendeleev-vs-the-quantum-table/",
+   "target": "https://www.nobelprize.org/prizes/physics/1922/summary/",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-7-mendeleev-vs-the-quantum-table/",
+   "target": "https://phys.libretexts.org/Bookshelves/Quantum_Mechanics/Advanced_Quantum_Mechanics_(Kok)/15%3A_The_Periodic_Table_of_the_Elements",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-7-mendeleev-vs-the-quantum-table/",
+   "target": "https://chem.libretexts.org/Courses/University_of_Florida/CHM2047%3A_One-Semester_General_Chemistry_(Kleiman)/04%3A_Periodic_Trends_in_Elements_and_Compounds/4.01%3A_Development_of_the_Periodic_Table",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-7-mendeleev-vs-the-quantum-table/",
+   "target": "https://iupac.org/what-we-do/periodic-table-of-elements/",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-7-mendeleev-vs-the-quantum-table/",
+   "target": "https://www.nist.gov/pml/atomic-weights-and-isotopic-compositions-relative-atomic-masses",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-7-mendeleev-vs-the-quantum-table/",
+   "target": "https://chem.libretexts.org/Bookshelves/General_Chemistry/Map%3A_Chemistry_(Zumdahl_and_Decoste)/10%3A_Atomic_Theory_and_Quantum_Mechanics/10.12%3A_The_History_of_the_Periodic_Table",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-7-mendeleev-vs-the-quantum-table/",
+   "target": "https://iupac.org/iupac-announces-the-names-of-the-four-new-elements-nihonium-moscovium-tennessine-and-oganesson/",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-7-mendeleev-vs-the-quantum-table/",
+   "target": "https://chem.libretexts.org/Courses/University_of_Florida/CHM2047%3A_One-Semester_General_Chemistry_(Kleiman)/04%3A_Periodic_Trends_in_Elements_and_Compounds/4.01%3A_Development_of_the_Periodic_Table",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-7-mendeleev-vs-the-quantum-table/",
+   "target": "https://www.ciaaw.org/atomic-weights.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-7-mendeleev-vs-the-quantum-table/",
+   "target": "https://chem.libretexts.org/Courses/University_of_Florida/CHM2047%3A_One-Semester_General_Chemistry_(Kleiman)/04%3A_Periodic_Trends_in_Elements_and_Compounds/4.04%3A_Ionization_Energy",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-7-mendeleev-vs-the-quantum-table/",
+   "target": "https://chem.libretexts.org/Bookshelves/Introductory_Chemistry/Chemistry_for_Changing_Times_(Hill_and_McCreary)/02%3A_Atoms/2.05%3A_Mendeleev_and_Periodic_Table",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-7-mendeleev-vs-the-quantum-table/",
+   "target": "https://www.bbc.com/news/science-environment-47008289",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-7-mendeleev-vs-the-quantum-table/",
+   "target": "https://chem.libretexts.org/Bookshelves/General_Chemistry/Map%3A_Chemistry_(Zumdahl_and_Decoste)/10%3A_Atomic_Theory_and_Quantum_Mechanics/10.12%3A_The_History_of_the_Periodic_Table",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-7-mendeleev-vs-the-quantum-table/",
+   "target": "https://www.nobelprize.org/prizes/chemistry/1951/summary/",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-7-mendeleev-vs-the-quantum-table/",
+   "target": "https://iupac.org/iupac-announces-the-names-of-the-four-new-elements-nihonium-moscovium-tennessine-and-oganesson/",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-7-mendeleev-vs-the-quantum-table/",
+   "target": "https://iupac.org/what-we-do/periodic-table-of-elements/",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-7-mendeleev-vs-the-quantum-table/",
+   "target": "https://www.scirp.org/journal/paperinformation?paperid=43128",
+   "kind": "cites"
+  },
+  {
+   "source": "/lesson-7-mendeleev-vs-the-quantum-table/",
+   "target": "https://www.scirp.org/journal/paperinformation?paperid=43128",
+   "kind": "cites"
   },
   {
    "source": "/check-your-understanding/",
@@ -593,6 +3163,286 @@
    "source": "/check-your-understanding/",
    "target": "/the-periodic-table-from-triads/",
    "kind": "links_to"
+  },
+  {
+   "source": "/check-your-understanding/",
+   "target": "https://iupac.org/what-we-do/periodic-table-of-elements/",
+   "kind": "cites"
+  },
+  {
+   "source": "/check-your-understanding/",
+   "target": "https://periodic-table.rsc.org/",
+   "kind": "cites"
+  },
+  {
+   "source": "/check-your-understanding/",
+   "target": "https://doi.org/10.1080/14786440408635141",
+   "kind": "cites"
+  },
+  {
+   "source": "/check-your-understanding/",
+   "target": "https://periodic-table.rsc.org/",
+   "kind": "cites"
+  },
+  {
+   "source": "/check-your-understanding/",
+   "target": "https://en.wikipedia.org/wiki/History_of_the_periodic_table",
+   "kind": "cites"
+  },
+  {
+   "source": "/check-your-understanding/",
+   "target": "https://doi.org/10.1002/andp.18290910217",
+   "kind": "cites"
+  },
+  {
+   "source": "/check-your-understanding/",
+   "target": "https://doi.org/10.1515/pac-2019-0603",
+   "kind": "cites"
+  },
+  {
+   "source": "/check-your-understanding/",
+   "target": "https://www.bbc.co.uk/bitesize/topics/zv9nhcw/articles/ztmrr2p",
+   "kind": "cites"
+  },
+  {
+   "source": "/check-your-understanding/",
+   "target": "https://theconversation.com/understanding-the-periodic-table-through-the-lens-of-the-volatile-group-i-metals-109406",
+   "kind": "cites"
+  },
+  {
+   "source": "/check-your-understanding/",
+   "target": "https://www.bbc.co.uk/bitesize/topics/zv9nhcw/articles/ztmrr2p",
+   "kind": "cites"
+  },
+  {
+   "source": "/check-your-understanding/",
+   "target": "https://chem.libretexts.org/Bookshelves/General_Chemistry/Map%3A_Chemistry_(Zumdahl_and_Decoste)/10%3A_Atomic_Theory_and_Quantum_Mechanics/10.12%3A_The_History_of_the_Periodic_Table",
+   "kind": "cites"
+  },
+  {
+   "source": "/check-your-understanding/",
+   "target": "https://www.bbc.co.uk/bitesize/topics/zv9nhcw/articles/ztmrr2p",
+   "kind": "cites"
+  },
+  {
+   "source": "/check-your-understanding/",
+   "target": "https://chem.libretexts.org/Bookshelves/Introductory_Chemistry/Chemistry_for_Changing_Times_(Hill_and_McCreary)/02%3A_Atoms/2.05%3A_Mendeleev_and_Periodic_Table",
+   "kind": "cites"
+  },
+  {
+   "source": "/check-your-understanding/",
+   "target": "https://www.bbc.co.uk/bitesize/topics/zv9nhcw/articles/ztmrr2p",
+   "kind": "cites"
+  },
+  {
+   "source": "/check-your-understanding/",
+   "target": "https://chem.libretexts.org/Bookshelves/General_Chemistry/Map%3A_Chemistry_(Zumdahl_and_Decoste)/10%3A_Atomic_Theory_and_Quantum_Mechanics/10.12%3A_The_History_of_the_Periodic_Table",
+   "kind": "cites"
+  },
+  {
+   "source": "/check-your-understanding/",
+   "target": "https://chem.libretexts.org/Bookshelves/Introductory_Chemistry/Chemistry_for_Changing_Times_(Hill_and_McCreary)/02%3A_Atoms/2.05%3A_Mendeleev_and_Periodic_Table",
+   "kind": "cites"
+  },
+  {
+   "source": "/check-your-understanding/",
+   "target": "https://chem.libretexts.org/Bookshelves/General_Chemistry/Map%3A_Chemistry_(Zumdahl_and_Decoste)/10%3A_Atomic_Theory_and_Quantum_Mechanics/10.12%3A_The_History_of_the_Periodic_Table",
+   "kind": "cites"
+  },
+  {
+   "source": "/check-your-understanding/",
+   "target": "https://chem.libretexts.org/Bookshelves/Introductory_Chemistry/Chemistry_for_Changing_Times_(Hill_and_McCreary)/02%3A_Atoms/2.05%3A_Mendeleev_and_Periodic_Table",
+   "kind": "cites"
+  },
+  {
+   "source": "/check-your-understanding/",
+   "target": "https://doi.org/10.1080/14786441308634955",
+   "kind": "cites"
+  },
+  {
+   "source": "/check-your-understanding/",
+   "target": "https://www.ciaaw.org/atomic-weights.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/check-your-understanding/",
+   "target": "https://www.nist.gov/pml/atomic-weights-and-isotopic-compositions-relative-atomic-masses",
+   "kind": "cites"
+  },
+  {
+   "source": "/check-your-understanding/",
+   "target": "https://www.nist.gov/pml/atomic-weights-and-isotopic-compositions-relative-atomic-masses",
+   "kind": "cites"
+  },
+  {
+   "source": "/check-your-understanding/",
+   "target": "https://www.iaea.org/newscenter/news/what-are-isotopes",
+   "kind": "cites"
+  },
+  {
+   "source": "/check-your-understanding/",
+   "target": "https://openstax.org/books/chemistry-2e/pages/6-4-electronic-structure-of-atoms-electron-configurations",
+   "kind": "cites"
+  },
+  {
+   "source": "/check-your-understanding/",
+   "target": "https://openstax.org/books/chemistry-2e/pages/6-4-electronic-structure-of-atoms-electron-configurations",
+   "kind": "cites"
+  },
+  {
+   "source": "/check-your-understanding/",
+   "target": "https://chem.libretexts.org/Bookshelves/General_Chemistry/Map%3A_Chemistry_-_The_Molecular_Nature_of_Matter_and_Change_%28Silberberg%29/08%3A_Electron_Configuration_and_Chemical_Periodicity/8.02%3A_The_Quantum-Mechanical_Model_and_the_Periodic_Table",
+   "kind": "cites"
+  },
+  {
+   "source": "/check-your-understanding/",
+   "target": "https://chem.libretexts.org/Bookshelves/General_Chemistry/Map%3A_Chemistry_-_The_Molecular_Nature_of_Matter_and_Change_%28Silberberg%29/08%3A_Electron_Configuration_and_Chemical_Periodicity/8.02%3A_The_Quantum-Mechanical_Model_and_the_Periodic_Table",
+   "kind": "cites"
+  },
+  {
+   "source": "/check-your-understanding/",
+   "target": "https://openstax.org/books/chemistry-2e/pages/6-4-electronic-structure-of-atoms-electron-configurations",
+   "kind": "cites"
+  },
+  {
+   "source": "/check-your-understanding/",
+   "target": "https://chem.libretexts.org/Bookshelves/General_Chemistry/Map%3A_Chemistry_-_The_Molecular_Nature_of_Matter_and_Change_%28Silberberg%29/08%3A_Electron_Configuration_and_Chemical_Periodicity/8.02%3A_The_Quantum-Mechanical_Model_and_the_Periodic_Table",
+   "kind": "cites"
+  },
+  {
+   "source": "/check-your-understanding/",
+   "target": "https://physics.nist.gov/PhysRefData/ASD/levels_form.html",
+   "kind": "cites"
+  },
+  {
+   "source": "/check-your-understanding/",
+   "target": "https://pubs.acs.org/doi/10.1021/ed8001286",
+   "kind": "cites"
+  },
+  {
+   "source": "/check-your-understanding/",
+   "target": "https://openstax.org/books/chemistry-2e/pages/6-4-electronic-structure-of-atoms-electron-configurations",
+   "kind": "cites"
+  },
+  {
+   "source": "/check-your-understanding/",
+   "target": "https://phys.libretexts.org/Bookshelves/Quantum_Mechanics/Advanced_Quantum_Mechanics_(Kok)/15%3A_The_Periodic_Table_of_the_Elements",
+   "kind": "cites"
+  },
+  {
+   "source": "/check-your-understanding/",
+   "target": "https://phys.libretexts.org/Bookshelves/Quantum_Mechanics/Advanced_Quantum_Mechanics_(Kok)/15%3A_The_Periodic_Table_of_the_Elements",
+   "kind": "cites"
+  },
+  {
+   "source": "/check-your-understanding/",
+   "target": "https://openstax.org/books/chemistry-2e/pages/6-4-electronic-structure-of-atoms-electron-configurations",
+   "kind": "cites"
+  },
+  {
+   "source": "/check-your-understanding/",
+   "target": "https://openstax.org/books/chemistry-2e/pages/6-3-development-of-quantum-theory",
+   "kind": "cites"
+  },
+  {
+   "source": "/check-your-understanding/",
+   "target": "https://openstax.org/books/chemistry-2e/pages/6-3-development-of-quantum-theory",
+   "kind": "cites"
+  },
+  {
+   "source": "/check-your-understanding/",
+   "target": "https://physics.nist.gov/PhysRefData/ASD/ionEnergy.html",
+   "kind": "cites"
+  },
+  {
+   "source": "/check-your-understanding/",
+   "target": "https://physics.nist.gov/PhysRefData/ASD/ionEnergy.html",
+   "kind": "cites"
+  },
+  {
+   "source": "/check-your-understanding/",
+   "target": "https://doi.org/10.1103/PhysRev.36.57",
+   "kind": "cites"
+  },
+  {
+   "source": "/check-your-understanding/",
+   "target": "https://chem.libretexts.org/Courses/University_of_Florida/CHM2047%3A_One-Semester_General_Chemistry_(Kleiman)/04%3A_Periodic_Trends_in_Elements_and_Compounds/4.03%3A_Sizes_of_Atoms_and_Ions",
+   "kind": "cites"
+  },
+  {
+   "source": "/check-your-understanding/",
+   "target": "https://physics.nist.gov/PhysRefData/ASD/ionEnergy.html",
+   "kind": "cites"
+  },
+  {
+   "source": "/check-your-understanding/",
+   "target": "https://chem.libretexts.org/Courses/University_of_Florida/CHM2047%3A_One-Semester_General_Chemistry_(Kleiman)/04%3A_Periodic_Trends_in_Elements_and_Compounds/4.04%3A_Ionization_Energy",
+   "kind": "cites"
+  },
+  {
+   "source": "/check-your-understanding/",
+   "target": "https://chem.libretexts.org/Courses/University_of_Florida/CHM2047%3A_One-Semester_General_Chemistry_(Kleiman)/04%3A_Periodic_Trends_in_Elements_and_Compounds/4.04%3A_Ionization_Energy",
+   "kind": "cites"
+  },
+  {
+   "source": "/check-your-understanding/",
+   "target": "https://doi.org/10.1103/PhysRev.36.57",
+   "kind": "cites"
+  },
+  {
+   "source": "/check-your-understanding/",
+   "target": "https://chem.libretexts.org/Courses/University_of_Florida/CHM2047%3A_One-Semester_General_Chemistry_(Kleiman)/04%3A_Periodic_Trends_in_Elements_and_Compounds/4.03%3A_Sizes_of_Atoms_and_Ions",
+   "kind": "cites"
+  },
+  {
+   "source": "/check-your-understanding/",
+   "target": "https://chem.libretexts.org/Bookshelves/Introductory_Chemistry/Introductory_Chemistry_(LibreTexts)/09%3A_Electrons_in_Atoms_and_the_Periodic_Table/9.09%3A_Periodic_Trends_-_Atomic_Size_Ionization_Energy_and_Metallic_Character",
+   "kind": "cites"
+  },
+  {
+   "source": "/check-your-understanding/",
+   "target": "https://chem.libretexts.org/Bookshelves/General_Chemistry/Map%3A_Chemistry_-_The_Molecular_Nature_of_Matter_and_Change_%28Silberberg%29/08%3A_Electron_Configuration_and_Chemical_Periodicity/8.03%3A_Trends_in_Three_Atomic_Properties",
+   "kind": "cites"
+  },
+  {
+   "source": "/check-your-understanding/",
+   "target": "https://chem.libretexts.org/Bookshelves/General_Chemistry/Map%3A_Chemistry_-_The_Molecular_Nature_of_Matter_and_Change_%28Silberberg%29/08%3A_Electron_Configuration_and_Chemical_Periodicity/8.03%3A_Trends_in_Three_Atomic_Properties",
+   "kind": "cites"
+  },
+  {
+   "source": "/check-your-understanding/",
+   "target": "https://chem.libretexts.org/Courses/University_of_Florida/CHM2047%3A_One-Semester_General_Chemistry_(Kleiman)/04%3A_Periodic_Trends_in_Elements_and_Compounds/4.05%3A_Electron_Affinity",
+   "kind": "cites"
+  },
+  {
+   "source": "/check-your-understanding/",
+   "target": "https://chem.libretexts.org/Courses/University_of_Florida/CHM2047%3A_One-Semester_General_Chemistry_(Kleiman)/04%3A_Periodic_Trends_in_Elements_and_Compounds/4.06%3A_Electronegativity",
+   "kind": "cites"
+  },
+  {
+   "source": "/check-your-understanding/",
+   "target": "https://chem.libretexts.org/Courses/University_of_Florida/CHM2047%3A_One-Semester_General_Chemistry_(Kleiman)/04%3A_Periodic_Trends_in_Elements_and_Compounds/4.05%3A_Electron_Affinity",
+   "kind": "cites"
+  },
+  {
+   "source": "/check-your-understanding/",
+   "target": "https://chem.libretexts.org/Courses/University_of_Florida/CHM2047%3A_One-Semester_General_Chemistry_(Kleiman)/04%3A_Periodic_Trends_in_Elements_and_Compounds/4.06%3A_Electronegativity",
+   "kind": "cites"
+  },
+  {
+   "source": "/check-your-understanding/",
+   "target": "https://physics.nist.gov/PhysRefData/ASD/ionEnergy.html",
+   "kind": "cites"
+  },
+  {
+   "source": "/check-your-understanding/",
+   "target": "https://chem.libretexts.org/Courses/University_of_Florida/CHM2047%3A_One-Semester_General_Chemistry_(Kleiman)/04%3A_Periodic_Trends_in_Elements_and_Compounds/4.01%3A_Development_of_the_Periodic_Table",
+   "kind": "cites"
+  },
+  {
+   "source": "/check-your-understanding/",
+   "target": "https://chem.libretexts.org/Courses/University_of_Florida/CHM2047%3A_One-Semester_General_Chemistry_(Kleiman)/04%3A_Periodic_Trends_in_Elements_and_Compounds/4.01%3A_Development_of_the_Periodic_Table",
+   "kind": "cites"
   }
  ]
 }

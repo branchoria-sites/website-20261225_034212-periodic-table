@@ -522,8 +522,8 @@ next_link:
   permalink: /lesson-6-timeline-of-discovery/
   short_title: 'Lesson 6: Timeline of discovery'
   heading_title: 'Lesson 6: Timeline of discovery — from triads to quantum mechanics'
-date: '2026-12-25 05:58:35'
-last_modified_at: '2026-12-25 05:58:35'
+date: '2026-12-25 06:31:22'
+last_modified_at: '2026-12-25 06:31:22'
 header:
   og_image: /assets/images/The_periodic_table_from_triads_to_b6199b_lesson_5_periodic_trends_worked_ex_73c087-overview-social-4203bb5221.jpg
   preview_image: /assets/images/The_periodic_table_from_triads_to_b6199b_lesson_5_periodic_trends_worked_ex_73c087-overview.webp
@@ -567,7 +567,7 @@ role_data:
     explanation: ''
     options: []
   count: 7
-  heading: The periodic table from triads to lesson 5 periodic trends worked
+  heading: 'Lesson 5: Periodic trends with worked examples'
 source_count: 9
 ---
 <p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated</span></p>
@@ -646,7 +646,6 @@ Down a group the calculation refuses to deliver a similar increase. Potassium's 
 
 
 
-<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame"><iframe src="https://www.youtube-nocookie.com/embed/fPnwBITSmgU" title="The genius of Mendeleev&#x27;s periodic table - Lou Serico" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe><span class="youtube-embed-duration" aria-label="Video length 4:25">4:25</span></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=fPnwBITSmgU" target="_blank" rel="noopener noreferrer">The genius of Mendeleev&#x27;s periodic table - Lou Serico</a></p><p class="youtube-embed-meta">Channel: TED-Ed &middot; Views: 3.8M &middot; Uploaded: November 2012 &middot; Length: 4 minutes 25 seconds</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=fPnwBITSmgU" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=fPnwBITSmgU">Open on YouTube</a></p></div></div></div>
 
 ## Atomic radius across periods and down groups {#atomic-radius-across-periods-and-down-groups}
 
@@ -677,7 +676,9 @@ The trend across period 2 is the one worth memorising because its anomalies are 
 | F | [He]2s²2p⁵ | 1681 |
 | Ne | [He]2s²2p⁶ | 2081 |
 
-Two values break the upward climb, and both have structural explanations<span class="citation-chip-wrap"><a class="citation-chip" href="https://chem.libretexts.org/Courses/University_of_Florida/CHM2047%3A_One-Semester_General_Chemistry_(Kleiman)/04%3A_Periodic_Trends_in_Elements_and_Compounds/4.04%3A_Ionization_Energy" target="_blank" rel="noopener noreferrer nofollow" aria-label="[6] View source: chem.libretexts.org">[6]</a><span class="citation-popover" role="note"><span class="citation-popover-source">chem.libretexts.org</span><span class="citation-popover-title">Chemistry LibreTexts — 4.04: Ionization Energy</span></span></span>. **Boron (801) is below beryllium (900)** because boron's outer electron is in a 2p orbital, which is higher in energy than 2s — the 2p orbital has one angular node and is screened differently — so removing it costs less even though boron has more protons. The same dip recurs from Mg (738) to Al (578). **Oxygen (1314) is below nitrogen (1402)** because nitrogen has a half-filled 2p subshell with three electrons in three separate orbitals, gaining exchange stabilisation; adding a fourth forces two electrons into the same p-orbital with opposite spins, and the extra electron–electron repulsion outweighs the added proton's pull. The same dip recurs from P (1012) to S (1000). A third, smaller break appears at the start of every period's d-block filling and at the f-block, where the newly filled inner subshell contributes more screening than the added proton compensates — from Mg (738) to Ca (590) to Sr (549), the drop happens at the point where the 3d subshell has become part of the inner core.
+Two values break the upward climb, and both have structural explanations<span class="citation-chip-wrap"><a class="citation-chip" href="https://chem.libretexts.org/Courses/University_of_Florida/CHM2047%3A_One-Semester_General_Chemistry_(Kleiman)/04%3A_Periodic_Trends_in_Elements_and_Compounds/4.04%3A_Ionization_Energy" target="_blank" rel="noopener noreferrer nofollow" aria-label="[6] View source: chem.libretexts.org">[6]</a><span class="citation-popover" role="note"><span class="citation-popover-source">chem.libretexts.org</span><span class="citation-popover-title">Chemistry LibreTexts — 4.04: Ionization Energy</span></span></span>. **Boron (801) is below beryllium (900)** because boron's outer electron is in a 2p orbital, which is higher in energy than 2s — the 2p orbital has one angular node and is screened differently — so removing it costs less even though boron has more protons. The same dip recurs from Mg (738) to Al (578). **Oxygen (1314) is below nitrogen (1402)** because nitrogen has a half-filled 2p subshell with three electrons in three separate orbitals, gaining exchange stabilisation; adding a fourth forces two electrons into the same p-orbital with opposite spins, and the extra electron–electron repulsion outweighs the added proton's pull. The same dip recurs from P (1012) to S (1000). 
+
+A third, smaller break appears at the start of every period's d-block filling and at the f-block, where the newly filled inner subshell contributes more screening than the added proton compensates. From Mg (738) to Ca (590) to Sr (549), the drop happens at the point where the 3d subshell has become part of the inner core.
 
 Successive ionisation energies provide a second diagnostic. Each step is larger than the last, because removing an electron from an already positive ion costs more. Removing a whole shell at once costs far more still. Magnesium's successive ionisation energies are 738, 1451, 7733, 10540, 13630, 18020, 21711, 25661, 31646, 35461, 169988 and 189368 kJ mol⁻¹. Notice the jump between the second and third (1451 → 7733, a factor of five) and the enormous jump before the eleventh (35461 → 169988, a factor of nearly five). The first jump marks the removal of the two 3s electrons; the second marks the removal of the last 2s electron — the bare core reveals how many electrons the element can lose relatively cheaply, and therefore its common oxidation state<span class="citation-chip-wrap"><a class="citation-chip" href="https://chem.libretexts.org/Courses/University_of_Florida/CHM2047%3A_One-Semester_General_Chemistry_(Kleiman)/04%3A_Periodic_Trends_in_Elements_and_Compounds/4.04%3A_Ionization_Energy" target="_blank" rel="noopener noreferrer nofollow" aria-label="[6] View source: chem.libretexts.org">[6]</a><span class="citation-popover" role="note"><span class="citation-popover-source">chem.libretexts.org</span><span class="citation-popover-title">Chemistry LibreTexts — 4.04: Ionization Energy</span></span></span>.
 
@@ -697,7 +698,6 @@ Electronegativity increases across a period and decreases down a group, followin
 
 
 
-<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame"><iframe src="https://www.youtube-nocookie.com/embed/bKKJkxqIg94" title="Modern Periodic Table" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe><span class="youtube-embed-duration" aria-label="Video length 18:53">18:53</span></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=bKKJkxqIg94" target="_blank" rel="noopener noreferrer">Modern Periodic Table</a></p><p class="youtube-embed-meta">Channel: Manocha Academy &middot; Views: 5.1M &middot; Uploaded: February 2020 &middot; Length: 18 minutes</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=bKKJkxqIg94" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=bKKJkxqIg94">Open on YouTube</a></p></div></div></div>
 
 ## Worked example: ranking Na, Mg, Al and K by first ionisation energy {#worked-example-ranking-na-mg-al-and-k-by-first-ionisation-energy}
 
@@ -717,7 +717,6 @@ Suppose you are asked to place sodium, magnesium, aluminium and potassium in ord
 
 
 
-<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame"><iframe src="https://www.youtube-nocookie.com/embed/Gy9HR65DpYQ" title="Ionization Energy, Electron Affinity, Atomic Radius, Ionic Radii, Electronegativity, Metal Character" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe><span class="youtube-embed-duration" aria-label="Video length 1:10:27">1:10:27</span></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=Gy9HR65DpYQ" target="_blank" rel="noopener noreferrer">Ionization Energy, Electron Affinity, Atomic Radius, Ionic Radii, Electronegativity, Metal Character</a></p><p class="youtube-embed-meta">Channel: The Organic Chemistry Tutor &middot; Views: 1.1M &middot; Uploaded: October 2016 &middot; Length: 1 hour 10 minutes</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=Gy9HR65DpYQ" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=Gy9HR65DpYQ">Open on YouTube</a></p></div></div></div>
 
 ## Practice questions with explained answers {#practice-questions-with-explained-answers}
 

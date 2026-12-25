@@ -3,7 +3,7 @@ layout: default
 title: "Affiliate & AI Disclosure"
 permalink: /disclosure/
 description: "How this site uses AI assistance and affiliate links."
-last_modified_at: "2026-12-25 05:58:43"
+last_modified_at: "2026-12-25 06:31:33"
 structured_data_article: false
 toc_items:
   - level: 2
@@ -15,6 +15,9 @@ toc_items:
   - level: 2
     text: "Editorial independence"
     id: "editorial-independence"
+  - level: 2
+    text: "Corrections"
+    id: "corrections"
 ---
 Pages are researched and written with AI assistance and may contain errors. Some outbound links may earn Periodic Table: Triads to Quantum a commission.
 
@@ -29,3 +32,7 @@ Some outbound links are affiliate links, meaning the site may earn a commission 
 ## Editorial independence {#editorial-independence}
 
 Commissions never determine what topics are covered or what conclusions are reached. Products are referenced only when they are relevant to the page topic, and pages are useful without any purchase.
+
+## Corrections {#corrections}
+
+Spotting an error? Report it via [the public issue tracker](https://github.com/branchoria-sites/website-20261225_034212-periodic-table/issues) and it will be reviewed.

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "links_scanned": 187,
+  "links_scanned": 225,
   "unreadable_destination_total": 158,
   "links": [
     {
@@ -112,6 +112,27 @@
       "page": "The_periodic_table_from_triads_to_b6199b.md",
       "anchor": "https://periodicelementtable.com/blog/history-of-the-periodic-table/",
       "target": "https://periodicelementtable.com/blog/history-of-the-periodic-table/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "The_periodic_table_from_triads_to_b6199b.md",
+      "anchor": "https://doi.org/10.1002/andp.18290910217",
+      "target": "https://doi.org/10.1002/andp.18290910217",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "The_periodic_table_from_triads_to_b6199b.md",
+      "anchor": "https://doi.org/10.1515/pac-2015-0802",
+      "target": "https://doi.org/10.1515/pac-2015-0802",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "The_periodic_table_from_triads_to_b6199b.md",
+      "anchor": "https://doi.org/10.1515/pac-2019-0603",
+      "target": "https://doi.org/10.1515/pac-2019-0603",
       "generic": false,
       "probable_mismatch": false
     },
@@ -280,6 +301,55 @@
       "page": "The_periodic_table_from_triads_to_b6199b_further_reading_e99a0a.md",
       "anchor": "https://en.wikipedia.org/wiki/History\\_of\\_the\\_periodic\\_table",
       "target": "https://en.wikipedia.org/wiki/History_of_the_periodic_table",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "The_periodic_table_from_triads_to_b6199b_further_reading_e99a0a.md",
+      "anchor": "https://doi.org/10.1515/pac-2019-0603",
+      "target": "https://doi.org/10.1515/pac-2019-0603",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "The_periodic_table_from_triads_to_b6199b_further_reading_e99a0a.md",
+      "anchor": "https://doi.org/10.1515/pac-2015-0802",
+      "target": "https://doi.org/10.1515/pac-2015-0802",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "The_periodic_table_from_triads_to_b6199b_further_reading_e99a0a.md",
+      "anchor": "https://doi.org/10.1002/andp.18290910217",
+      "target": "https://doi.org/10.1002/andp.18290910217",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "The_periodic_table_from_triads_to_b6199b_further_reading_e99a0a.md",
+      "anchor": "https://doi.org/10.1080/14786441308634955",
+      "target": "https://doi.org/10.1080/14786441308634955",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "The_periodic_table_from_triads_to_b6199b_further_reading_e99a0a.md",
+      "anchor": "https://doi.org/10.1002/andp.19263840404",
+      "target": "https://doi.org/10.1002/andp.19263840404",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "The_periodic_table_from_triads_to_b6199b_further_reading_e99a0a.md",
+      "anchor": "https://doi.org/10.1080/14786440408635141",
+      "target": "https://doi.org/10.1080/14786440408635141",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "The_periodic_table_from_triads_to_b6199b_further_reading_e99a0a.md",
+      "anchor": "https://doi.org/10.1103/RevModPhys.93.025010",
+      "target": "https://doi.org/10.1103/RevModPhys.93.025010",
       "generic": false,
       "probable_mismatch": false
     },
@@ -480,6 +550,27 @@
       "probable_mismatch": false
     },
     {
+      "page": "The_periodic_table_from_triads_to_b6199b_glossary_407257.md",
+      "anchor": "https://doi.org/10.1002/andp.18290910217",
+      "target": "https://doi.org/10.1002/andp.18290910217",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "The_periodic_table_from_triads_to_b6199b_glossary_407257.md",
+      "anchor": "https://doi.org/10.1080/14786440408635141",
+      "target": "https://doi.org/10.1080/14786440408635141",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "The_periodic_table_from_triads_to_b6199b_glossary_407257.md",
+      "anchor": "https://doi.org/10.1515/pac-2019-0603",
+      "target": "https://doi.org/10.1515/pac-2019-0603",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
       "page": "The_periodic_table_from_triads_to_b6199b_learning_path_6bbdd8.md",
       "anchor": "https://periodic-table.rsc.org/",
       "target": "https://periodic-table.rsc.org/",
@@ -578,6 +669,27 @@
       "probable_mismatch": false
     },
     {
+      "page": "The_periodic_table_from_triads_to_b6199b_learning_path_6bbdd8.md",
+      "anchor": "https://doi.org/10.1002/andp.18290910217",
+      "target": "https://doi.org/10.1002/andp.18290910217",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "The_periodic_table_from_triads_to_b6199b_learning_path_6bbdd8.md",
+      "anchor": "https://doi.org/10.1515/pac-2019-0603",
+      "target": "https://doi.org/10.1515/pac-2019-0603",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "The_periodic_table_from_triads_to_b6199b_learning_path_6bbdd8.md",
+      "anchor": "https://doi.org/10.1002/andp.19263840404",
+      "target": "https://doi.org/10.1002/andp.19263840404",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
       "page": "The_periodic_table_from_triads_to_b6199b_lesson_1_triads_octaves_early_patt_29a07a.md",
       "anchor": "https://chem.libretexts.org/Bookshelves/General\\_Chemistry/Map%3A\\_Chemistry\\_(Zumdahl\\_and\\_Decoste)/10%3A\\_Atomic\\_Theory\\_and\\_Quantum\\_Mechanics/10.12%3A\\_The\\_History\\_of\\_the\\_Periodic\\_Table",
       "target": "https://chem.libretexts.org/Bookshelves/General_Chemistry/Map%3A_Chemistry_(Zumdahl_and_Decoste)/10%3A_Atomic_Theory_and_Quantum_Mechanics/10.12%3A_The_History_of_the_Periodic_Table",
@@ -641,6 +753,20 @@
       "probable_mismatch": false
     },
     {
+      "page": "The_periodic_table_from_triads_to_b6199b_lesson_1_triads_octaves_early_patt_29a07a.md",
+      "anchor": "https://doi.org/10.1002/andp.18290910217",
+      "target": "https://doi.org/10.1002/andp.18290910217",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "The_periodic_table_from_triads_to_b6199b_lesson_1_triads_octaves_early_patt_29a07a.md",
+      "anchor": "https://doi.org/10.1515/pac-2019-0603",
+      "target": "https://doi.org/10.1515/pac-2019-0603",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
       "page": "The_periodic_table_from_triads_to_b6199b_lesson_2_mendeleev_periodic_law_ce2dad.md",
       "anchor": "https://www.cambridge.org/core/journals/philosophy-of-science/article/abs/value-of-completeness-how-mendeleev-used-his-periodic-system-to-make-predictions/E8E158C304390864141035EF9FB0AA3D",
       "target": "https://www.cambridge.org/core/journals/philosophy-of-science/article/abs/value-of-completeness-how-mendeleev-used-his-periodic-system-to-make-predictions/E8E158C304390864141035EF9FB0AA3D",
@@ -686,6 +812,20 @@
       "page": "The_periodic_table_from_triads_to_b6199b_lesson_2_mendeleev_periodic_law_ce2dad.md",
       "anchor": "https://www.nobelprize.org/prizes/physics/1903/summary/",
       "target": "https://www.nobelprize.org/prizes/physics/1903/summary/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "The_periodic_table_from_triads_to_b6199b_lesson_2_mendeleev_periodic_law_ce2dad.md",
+      "anchor": "https://doi.org/10.1080/14786440408635141",
+      "target": "https://doi.org/10.1080/14786440408635141",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "The_periodic_table_from_triads_to_b6199b_lesson_2_mendeleev_periodic_law_ce2dad.md",
+      "anchor": "https://doi.org/10.1515/pac-2019-0603",
+      "target": "https://doi.org/10.1515/pac-2019-0603",
       "generic": false,
       "probable_mismatch": false
     },
@@ -788,6 +928,27 @@
       "probable_mismatch": false
     },
     {
+      "page": "The_periodic_table_from_triads_to_b6199b_lesson_3_atomic_number_moseley_iso_4dcb53.md",
+      "anchor": "https://doi.org/10.1080/14786440408635141",
+      "target": "https://doi.org/10.1080/14786440408635141",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "The_periodic_table_from_triads_to_b6199b_lesson_3_atomic_number_moseley_iso_4dcb53.md",
+      "anchor": "https://doi.org/10.1515/pac-2019-0603",
+      "target": "https://doi.org/10.1515/pac-2019-0603",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "The_periodic_table_from_triads_to_b6199b_lesson_3_atomic_number_moseley_iso_4dcb53.md",
+      "anchor": "https://doi.org/10.1103/RevModPhys.93.025010",
+      "target": "https://doi.org/10.1103/RevModPhys.93.025010",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
       "page": "The_periodic_table_from_triads_to_b6199b_lesson_4_quantum_mechanics_electro_db907f.md",
       "anchor": "https://openstax.org/books/chemistry-2e/pages/6-3-development-of-quantum-theory",
       "target": "https://openstax.org/books/chemistry-2e/pages/6-3-development-of-quantum-theory",
@@ -868,6 +1029,27 @@
       "page": "The_periodic_table_from_triads_to_b6199b_lesson_4_quantum_mechanics_electro_db907f.md",
       "anchor": "https://chem.libretexts.org/Bookshelves/Introductory\\_Chemistry/Introductory\\_Chemistry\\_(LibreTexts)/09%3A\\_Electrons\\_in\\_Atoms\\_and\\_the\\_Periodic\\_Table/9.08%3A\\_The\\_Explanatory\\_Power\\_of\\_the\\_Quantum-Mechanical\\_Model",
       "target": "https://chem.libretexts.org/Bookshelves/Introductory_Chemistry/Introductory_Chemistry_(LibreTexts)/09%3A_Electrons_in_Atoms_and_the_Periodic_Table/9.08%3A_The_Explanatory_Power_of_the_Quantum-Mechanical_Model",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "The_periodic_table_from_triads_to_b6199b_lesson_4_quantum_mechanics_electro_db907f.md",
+      "anchor": "https://doi.org/10.1080/14786441308634955",
+      "target": "https://doi.org/10.1080/14786441308634955",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "The_periodic_table_from_triads_to_b6199b_lesson_4_quantum_mechanics_electro_db907f.md",
+      "anchor": "https://doi.org/10.1002/andp.19263840404",
+      "target": "https://doi.org/10.1002/andp.19263840404",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "The_periodic_table_from_triads_to_b6199b_lesson_4_quantum_mechanics_electro_db907f.md",
+      "anchor": "https://doi.org/10.1103/RevModPhys.93.025010",
+      "target": "https://doi.org/10.1103/RevModPhys.93.025010",
       "generic": false,
       "probable_mismatch": false
     },
@@ -1012,6 +1194,41 @@
       "probable_mismatch": false
     },
     {
+      "page": "The_periodic_table_from_triads_to_b6199b_lesson_6_timeline_of_discovery_2fb10e.md",
+      "anchor": "https://doi.org/10.1002/andp.18290910217",
+      "target": "https://doi.org/10.1002/andp.18290910217",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "The_periodic_table_from_triads_to_b6199b_lesson_6_timeline_of_discovery_2fb10e.md",
+      "anchor": "https://doi.org/10.1080/14786441308634955",
+      "target": "https://doi.org/10.1080/14786441308634955",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "The_periodic_table_from_triads_to_b6199b_lesson_6_timeline_of_discovery_2fb10e.md",
+      "anchor": "https://doi.org/10.1002/andp.19263840404",
+      "target": "https://doi.org/10.1002/andp.19263840404",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "The_periodic_table_from_triads_to_b6199b_lesson_6_timeline_of_discovery_2fb10e.md",
+      "anchor": "https://doi.org/10.1080/14786440408635141",
+      "target": "https://doi.org/10.1080/14786440408635141",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "The_periodic_table_from_triads_to_b6199b_lesson_6_timeline_of_discovery_2fb10e.md",
+      "anchor": "https://doi.org/10.1515/pac-2015-0802",
+      "target": "https://doi.org/10.1515/pac-2015-0802",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
       "page": "The_periodic_table_from_triads_to_b6199b_lesson_7_mendeleev_versus_modern_q_af56c8.md",
       "anchor": "https://chem.libretexts.org/Bookshelves/General\\_Chemistry/Map%3A\\_Chemistry\\_(Zumdahl\\_and\\_Decoste)/10%3A\\_Atomic\\_Theory\\_and\\_Quantum\\_Mechanics/10.12%3A\\_The\\_History\\_of\\_the\\_Periodic\\_Table",
       "target": "https://chem.libretexts.org/Bookshelves/General_Chemistry/Map%3A_Chemistry_(Zumdahl_and_Decoste)/10%3A_Atomic_Theory_and_Quantum_Mechanics/10.12%3A_The_History_of_the_Periodic_Table",
@@ -1127,6 +1344,27 @@
       "page": "The_periodic_table_from_triads_to_b6199b_lesson_7_mendeleev_versus_modern_q_af56c8.md",
       "anchor": "https://chem.libretexts.org/Courses/University\\_of\\_Florida/CHM2047%3A\\_One-Semester\\_General\\_Chemistry\\_(Kleiman)/04%3A\\_Periodic\\_Trends\\_in\\_Elements\\_and\\_Compounds/4.04%3A\\_Ionization\\_Energy",
       "target": "https://chem.libretexts.org/Courses/University_of_Florida/CHM2047%3A_One-Semester_General_Chemistry_(Kleiman)/04%3A_Periodic_Trends_in_Elements_and_Compounds/4.04%3A_Ionization_Energy",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "The_periodic_table_from_triads_to_b6199b_lesson_7_mendeleev_versus_modern_q_af56c8.md",
+      "anchor": "https://doi.org/10.1080/14786440408635141",
+      "target": "https://doi.org/10.1080/14786440408635141",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "The_periodic_table_from_triads_to_b6199b_lesson_7_mendeleev_versus_modern_q_af56c8.md",
+      "anchor": "https://doi.org/10.1515/pac-2019-0603",
+      "target": "https://doi.org/10.1515/pac-2019-0603",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "The_periodic_table_from_triads_to_b6199b_lesson_7_mendeleev_versus_modern_q_af56c8.md",
+      "anchor": "https://doi.org/10.1515/pac-2015-0802",
+      "target": "https://doi.org/10.1515/pac-2015-0802",
       "generic": false,
       "probable_mismatch": false
     },
@@ -1311,6 +1549,34 @@
       "target": "https://chem.libretexts.org/Courses/University_of_Florida/CHM2047%3A_One-Semester_General_Chemistry_(Kleiman)/04%3A_Periodic_Trends_in_Elements_and_Compounds/4.01%3A_Development_of_the_Periodic_Table",
       "generic": false,
       "probable_mismatch": false
+    },
+    {
+      "page": "The_periodic_table_from_triads_to_b6199b_self_test_e87b9e.md",
+      "anchor": "https://doi.org/10.1002/andp.18290910217",
+      "target": "https://doi.org/10.1002/andp.18290910217",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "The_periodic_table_from_triads_to_b6199b_self_test_e87b9e.md",
+      "anchor": "https://doi.org/10.1080/14786440408635141",
+      "target": "https://doi.org/10.1080/14786440408635141",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "The_periodic_table_from_triads_to_b6199b_self_test_e87b9e.md",
+      "anchor": "https://doi.org/10.1080/14786441308634955",
+      "target": "https://doi.org/10.1080/14786441308634955",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "The_periodic_table_from_triads_to_b6199b_self_test_e87b9e.md",
+      "anchor": "https://doi.org/10.1515/pac-2019-0603",
+      "target": "https://doi.org/10.1515/pac-2019-0603",
+      "generic": false,
+      "probable_mismatch": false
     }
   ],
   "generic_anchor_total": 0,
@@ -1332,7 +1598,7 @@
     "max_distinct_destinations_per_anchor": 1
   },
   "grants_authority": false,
-  "site_id": "captain-20261225-periodic-table",
+  "site_id": "periodic-table-triads-to-quantum",
   "pages_read": 13,
   "status": "measured"
 }

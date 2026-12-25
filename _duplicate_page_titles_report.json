@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
-  "site_id": "captain-20261225-periodic-table",
+  "site_id": "periodic-table-triads-to-quantum",
   "within_scope_groups": {
-    "captain-20261225-periodic-table::the": [
+    "periodic-table-triads-to-quantum::the": [
       {
         "path": "/the-periodic-table-from-triads/",
         "title": "The periodic table: from triads to quantum mechanics",
-        "property_id": "captain-20261225-periodic-table"
+        "property_id": "periodic-table-triads-to-quantum"
       },
       {
         "path": "/the-periodic-table-from-triads-to-quantum-mechanic/contents/",
         "title": "The periodic table from triads to quantum mechanic: All Topics",
-        "property_id": "captain-20261225-periodic-table"
+        "property_id": "periodic-table-triads-to-quantum"
       }
     ]
   },
