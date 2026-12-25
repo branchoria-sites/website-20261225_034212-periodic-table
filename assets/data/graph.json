@@ -4,11 +4,11 @@
    "id": "/the-periodic-table-from-triads/",
    "label": "The periodic table: from triads to quantum mechanics",
    "kind": "page",
-   "words": 2201
+   "words": 2304
   },
   {
    "id": "/further-reading-periodic-table-books/",
-   "label": "Further reading: periodic table books, papers and primary sources",
+   "label": "Further reading: periodic table books and papers",
    "kind": "page",
    "words": 2130
   },
@@ -20,27 +20,27 @@
   },
   {
    "id": "/learning-path-the-periodic-table/",
-   "label": "Learning path: the periodic table from triads to quantum mechanics",
+   "label": "Learning path: the periodic table from triads",
    "kind": "page",
    "words": 1907
   },
   {
    "id": "/lesson-1-triads-and-octaves/",
-   "label": "Lesson 1: Triads, octaves and the first periodic patterns",
+   "label": "Lesson 1: Triads, octaves and periodic patterns",
    "kind": "page",
-   "words": 2746
+   "words": 2847
   },
   {
    "id": "/lesson-2-mendeleevs-periodic-law/",
-   "label": "Lesson 2: Mendeleev's 1869 periodic law and its predictions",
+   "label": "Lesson 2: Mendeleev's 1869 periodic law",
    "kind": "page",
-   "words": 2600
+   "words": 2673
   },
   {
    "id": "/lesson-3-atomic-number-and-moseley/",
-   "label": "Lesson 3: Atomic number, isotopes and Moseley's reordering",
+   "label": "Lesson 3: Atomic number and Moseley's reordering",
    "kind": "page",
-   "words": 2809
+   "words": 2906
   },
   {
    "id": "/lesson-4-quantum-mechanics/",
@@ -52,31 +52,31 @@
    "id": "/lesson-5-periodic-trends-with-worked/",
    "label": "Lesson 5: Periodic trends with worked examples",
    "kind": "page",
-   "words": 3041
+   "words": 3116
   },
   {
    "id": "/lesson-6-timeline-of-discovery/",
-   "label": "Lesson 6: Timeline of discovery \u2014 from triads to quantum mechanics",
+   "label": "Lesson 6: Timeline of discovery",
    "kind": "page",
    "words": 2897
   },
   {
    "id": "/lesson-7-mendeleev-vs-the-quantum-table/",
-   "label": "Lesson 7: Mendeleev's table versus the modern quantum table",
+   "label": "Lesson 7: Mendeleev's table vs the quantum table",
    "kind": "page",
    "words": 3178
   },
   {
-   "id": "/check-your-understanding/",
-   "label": "Check your understanding: periodic table self test with explained answers",
+   "id": "/check-your-understanding-periodic-table/",
+   "label": "Check your understanding: periodic table self test",
    "kind": "page",
-   "words": 3169
+   "words": 3226
   }
  ],
  "edges": [
   {
    "source": "/the-periodic-table-from-triads/",
-   "target": "/check-your-understanding/",
+   "target": "/check-your-understanding-periodic-table/",
    "kind": "links_to"
   },
   {
@@ -406,7 +406,7 @@
   },
   {
    "source": "/further-reading-periodic-table-books/",
-   "target": "/check-your-understanding/",
+   "target": "/check-your-understanding-periodic-table/",
    "kind": "links_to"
   },
   {
@@ -596,7 +596,7 @@
   },
   {
    "source": "/further-reading-periodic-table-books/",
-   "target": "https://en.unesco.org/themes/international-year-periodic-table-2019",
+   "target": "https://www.unesco.org/en/years/international-year-periodic-table-chemical-elements-2019",
    "kind": "cites"
   },
   {
@@ -656,7 +656,7 @@
   },
   {
    "source": "/glossary-periodic-table-terms-from-triad/",
-   "target": "/check-your-understanding/",
+   "target": "/check-your-understanding-periodic-table/",
    "kind": "links_to"
   },
   {
@@ -667,11 +667,6 @@
   {
    "source": "/glossary-periodic-table-terms-from-triad/",
    "target": "/learning-path-the-periodic-table/",
-   "kind": "links_to"
-  },
-  {
-   "source": "/glossary-periodic-table-terms-from-triad/",
-   "target": "/lesson-2-mendeleevs-periodic-law/",
    "kind": "links_to"
   },
   {
@@ -786,7 +781,7 @@
   },
   {
    "source": "/glossary-periodic-table-terms-from-triad/",
-   "target": "https://iupac.org/iupac-announces-the-names-of-the-four-new-elements-nihonium-moscovium-tennessine-and-oganesson/",
+   "target": "https://iupac.org/iupac-announces-the-names-of-the-elements-113-115-117-and-118/",
    "kind": "cites"
   },
   {
@@ -836,7 +831,7 @@
   },
   {
    "source": "/glossary-periodic-table-terms-from-triad/",
-   "target": "https://iupac.org/iupac-announces-the-names-of-the-four-new-elements-nihonium-moscovium-tennessine-and-oganesson/",
+   "target": "https://iupac.org/iupac-announces-the-names-of-the-elements-113-115-117-and-118/",
    "kind": "cites"
   },
   {
@@ -1016,7 +1011,7 @@
   },
   {
    "source": "/glossary-periodic-table-terms-from-triad/",
-   "target": "https://iupac.org/iupac-announces-the-names-of-the-four-new-elements-nihonium-moscovium-tennessine-and-oganesson/",
+   "target": "https://iupac.org/iupac-announces-the-names-of-the-elements-113-115-117-and-118/",
    "kind": "cites"
   },
   {
@@ -1071,7 +1066,7 @@
   },
   {
    "source": "/learning-path-the-periodic-table/",
-   "target": "/check-your-understanding/",
+   "target": "/check-your-understanding-periodic-table/",
    "kind": "links_to"
   },
   {
@@ -1231,7 +1226,7 @@
   },
   {
    "source": "/lesson-1-triads-and-octaves/",
-   "target": "/check-your-understanding/",
+   "target": "/check-your-understanding-periodic-table/",
    "kind": "links_to"
   },
   {
@@ -1531,7 +1526,7 @@
   },
   {
    "source": "/lesson-2-mendeleevs-periodic-law/",
-   "target": "/check-your-understanding/",
+   "target": "/check-your-understanding-periodic-table/",
    "kind": "links_to"
   },
   {
@@ -1542,11 +1537,6 @@
   {
    "source": "/lesson-2-mendeleevs-periodic-law/",
    "target": "/glossary-periodic-table-terms-from-triad/",
-   "kind": "links_to"
-  },
-  {
-   "source": "/lesson-2-mendeleevs-periodic-law/",
-   "target": "/learning-path-the-periodic-table/",
    "kind": "links_to"
   },
   {
@@ -1786,12 +1776,17 @@
   },
   {
    "source": "/lesson-3-atomic-number-and-moseley/",
-   "target": "/check-your-understanding/",
+   "target": "/check-your-understanding-periodic-table/",
    "kind": "links_to"
   },
   {
    "source": "/lesson-3-atomic-number-and-moseley/",
    "target": "/glossary-periodic-table-terms-from-triad/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/lesson-3-atomic-number-and-moseley/",
+   "target": "/learning-path-the-periodic-table/",
    "kind": "links_to"
   },
   {
@@ -2021,7 +2016,7 @@
   },
   {
    "source": "/lesson-4-quantum-mechanics/",
-   "target": "/check-your-understanding/",
+   "target": "/check-your-understanding-periodic-table/",
    "kind": "links_to"
   },
   {
@@ -2032,6 +2027,11 @@
   {
    "source": "/lesson-4-quantum-mechanics/",
    "target": "/learning-path-the-periodic-table/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/lesson-4-quantum-mechanics/",
+   "target": "/lesson-1-triads-and-octaves/",
    "kind": "links_to"
   },
   {
@@ -2047,6 +2047,11 @@
   {
    "source": "/lesson-4-quantum-mechanics/",
    "target": "/lesson-5-periodic-trends-with-worked/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/lesson-4-quantum-mechanics/",
+   "target": "/lesson-6-timeline-of-discovery/",
    "kind": "links_to"
   },
   {
@@ -2191,7 +2196,7 @@
   },
   {
    "source": "/lesson-5-periodic-trends-with-worked/",
-   "target": "/check-your-understanding/",
+   "target": "/check-your-understanding-periodic-table/",
    "kind": "links_to"
   },
   {
@@ -2212,11 +2217,6 @@
   {
    "source": "/lesson-5-periodic-trends-with-worked/",
    "target": "/lesson-1-triads-and-octaves/",
-   "kind": "links_to"
-  },
-  {
-   "source": "/lesson-5-periodic-trends-with-worked/",
-   "target": "/lesson-2-mendeleevs-periodic-law/",
    "kind": "links_to"
   },
   {
@@ -2376,7 +2376,7 @@
   },
   {
    "source": "/lesson-6-timeline-of-discovery/",
-   "target": "/check-your-understanding/",
+   "target": "/check-your-understanding-periodic-table/",
    "kind": "links_to"
   },
   {
@@ -2392,11 +2392,6 @@
   {
    "source": "/lesson-6-timeline-of-discovery/",
    "target": "/lesson-1-triads-and-octaves/",
-   "kind": "links_to"
-  },
-  {
-   "source": "/lesson-6-timeline-of-discovery/",
-   "target": "/lesson-2-mendeleevs-periodic-law/",
    "kind": "links_to"
   },
   {
@@ -2431,7 +2426,7 @@
   },
   {
    "source": "/lesson-6-timeline-of-discovery/",
-   "target": "https://iupac.org/iupac-announces-the-names-of-the-four-new-elements-nihonium-moscovium-tennessine-and-oganesson/",
+   "target": "https://iupac.org/iupac-announces-the-names-of-the-elements-113-115-117-and-118/",
    "kind": "cites"
   },
   {
@@ -2611,7 +2606,7 @@
   },
   {
    "source": "/lesson-6-timeline-of-discovery/",
-   "target": "https://iupac.org/iupac-announces-the-names-of-the-four-new-elements-nihonium-moscovium-tennessine-and-oganesson/",
+   "target": "https://iupac.org/iupac-announces-the-names-of-the-elements-113-115-117-and-118/",
    "kind": "cites"
   },
   {
@@ -2621,17 +2616,17 @@
   },
   {
    "source": "/lesson-6-timeline-of-discovery/",
-   "target": "https://iupac.org/iupac-announces-the-names-of-the-four-new-elements-nihonium-moscovium-tennessine-and-oganesson/",
+   "target": "https://iupac.org/iupac-announces-the-names-of-the-elements-113-115-117-and-118/",
    "kind": "cites"
   },
   {
    "source": "/lesson-6-timeline-of-discovery/",
-   "target": "https://en.unesco.org/themes/international-year-periodic-table-2019",
+   "target": "https://www.unesco.org/en/years/international-year-periodic-table-chemical-elements-2019",
    "kind": "cites"
   },
   {
    "source": "/lesson-6-timeline-of-discovery/",
-   "target": "https://iupac.org/iupac-announces-the-names-of-the-four-new-elements-nihonium-moscovium-tennessine-and-oganesson/",
+   "target": "https://iupac.org/iupac-announces-the-names-of-the-elements-113-115-117-and-118/",
    "kind": "cites"
   },
   {
@@ -2696,7 +2691,7 @@
   },
   {
    "source": "/lesson-6-timeline-of-discovery/",
-   "target": "https://iupac.org/iupac-announces-the-names-of-the-four-new-elements-nihonium-moscovium-tennessine-and-oganesson/",
+   "target": "https://iupac.org/iupac-announces-the-names-of-the-elements-113-115-117-and-118/",
    "kind": "cites"
   },
   {
@@ -2706,7 +2701,7 @@
   },
   {
    "source": "/lesson-7-mendeleev-vs-the-quantum-table/",
-   "target": "/check-your-understanding/",
+   "target": "/check-your-understanding-periodic-table/",
    "kind": "links_to"
   },
   {
@@ -2717,6 +2712,11 @@
   {
    "source": "/lesson-7-mendeleev-vs-the-quantum-table/",
    "target": "/glossary-periodic-table-terms-from-triad/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/lesson-7-mendeleev-vs-the-quantum-table/",
+   "target": "/learning-path-the-periodic-table/",
    "kind": "links_to"
   },
   {
@@ -2776,7 +2776,7 @@
   },
   {
    "source": "/lesson-7-mendeleev-vs-the-quantum-table/",
-   "target": "https://iupac.org/iupac-announces-the-names-of-the-four-new-elements-nihonium-moscovium-tennessine-and-oganesson/",
+   "target": "https://iupac.org/iupac-announces-the-names-of-the-elements-113-115-117-and-118/",
    "kind": "cites"
   },
   {
@@ -2951,7 +2951,7 @@
   },
   {
    "source": "/lesson-7-mendeleev-vs-the-quantum-table/",
-   "target": "https://en.unesco.org/themes/international-year-periodic-table-2019",
+   "target": "https://www.unesco.org/en/years/international-year-periodic-table-chemical-elements-2019",
    "kind": "cites"
   },
   {
@@ -2991,7 +2991,7 @@
   },
   {
    "source": "/lesson-7-mendeleev-vs-the-quantum-table/",
-   "target": "https://iupac.org/iupac-announces-the-names-of-the-four-new-elements-nihonium-moscovium-tennessine-and-oganesson/",
+   "target": "https://iupac.org/iupac-announces-the-names-of-the-elements-113-115-117-and-118/",
    "kind": "cites"
   },
   {
@@ -3011,7 +3011,7 @@
   },
   {
    "source": "/lesson-7-mendeleev-vs-the-quantum-table/",
-   "target": "https://iupac.org/iupac-announces-the-names-of-the-four-new-elements-nihonium-moscovium-tennessine-and-oganesson/",
+   "target": "https://iupac.org/iupac-announces-the-names-of-the-elements-113-115-117-and-118/",
    "kind": "cites"
   },
   {
@@ -3071,7 +3071,7 @@
   },
   {
    "source": "/lesson-7-mendeleev-vs-the-quantum-table/",
-   "target": "https://iupac.org/iupac-announces-the-names-of-the-four-new-elements-nihonium-moscovium-tennessine-and-oganesson/",
+   "target": "https://iupac.org/iupac-announces-the-names-of-the-elements-113-115-117-and-118/",
    "kind": "cites"
   },
   {
@@ -3111,7 +3111,7 @@
   },
   {
    "source": "/lesson-7-mendeleev-vs-the-quantum-table/",
-   "target": "https://iupac.org/iupac-announces-the-names-of-the-four-new-elements-nihonium-moscovium-tennessine-and-oganesson/",
+   "target": "https://iupac.org/iupac-announces-the-names-of-the-elements-113-115-117-and-118/",
    "kind": "cites"
   },
   {
@@ -3130,322 +3130,322 @@
    "kind": "cites"
   },
   {
-   "source": "/check-your-understanding/",
+   "source": "/check-your-understanding-periodic-table/",
    "target": "/further-reading-periodic-table-books/",
    "kind": "links_to"
   },
   {
-   "source": "/check-your-understanding/",
+   "source": "/check-your-understanding-periodic-table/",
    "target": "/glossary-periodic-table-terms-from-triad/",
    "kind": "links_to"
   },
   {
-   "source": "/check-your-understanding/",
+   "source": "/check-your-understanding-periodic-table/",
    "target": "/learning-path-the-periodic-table/",
    "kind": "links_to"
   },
   {
-   "source": "/check-your-understanding/",
+   "source": "/check-your-understanding-periodic-table/",
    "target": "/lesson-3-atomic-number-and-moseley/",
    "kind": "links_to"
   },
   {
-   "source": "/check-your-understanding/",
+   "source": "/check-your-understanding-periodic-table/",
    "target": "/lesson-4-quantum-mechanics/",
    "kind": "links_to"
   },
   {
-   "source": "/check-your-understanding/",
+   "source": "/check-your-understanding-periodic-table/",
    "target": "/lesson-6-timeline-of-discovery/",
    "kind": "links_to"
   },
   {
-   "source": "/check-your-understanding/",
+   "source": "/check-your-understanding-periodic-table/",
    "target": "/lesson-7-mendeleev-vs-the-quantum-table/",
    "kind": "links_to"
   },
   {
-   "source": "/check-your-understanding/",
+   "source": "/check-your-understanding-periodic-table/",
    "target": "/the-periodic-table-from-triads/",
    "kind": "links_to"
   },
   {
-   "source": "/check-your-understanding/",
+   "source": "/check-your-understanding-periodic-table/",
    "target": "https://iupac.org/what-we-do/periodic-table-of-elements/",
    "kind": "cites"
   },
   {
-   "source": "/check-your-understanding/",
+   "source": "/check-your-understanding-periodic-table/",
    "target": "https://periodic-table.rsc.org/",
    "kind": "cites"
   },
   {
-   "source": "/check-your-understanding/",
+   "source": "/check-your-understanding-periodic-table/",
    "target": "https://doi.org/10.1080/14786440408635141",
    "kind": "cites"
   },
   {
-   "source": "/check-your-understanding/",
+   "source": "/check-your-understanding-periodic-table/",
    "target": "https://periodic-table.rsc.org/",
    "kind": "cites"
   },
   {
-   "source": "/check-your-understanding/",
+   "source": "/check-your-understanding-periodic-table/",
    "target": "https://en.wikipedia.org/wiki/History_of_the_periodic_table",
    "kind": "cites"
   },
   {
-   "source": "/check-your-understanding/",
+   "source": "/check-your-understanding-periodic-table/",
    "target": "https://doi.org/10.1002/andp.18290910217",
    "kind": "cites"
   },
   {
-   "source": "/check-your-understanding/",
+   "source": "/check-your-understanding-periodic-table/",
    "target": "https://doi.org/10.1515/pac-2019-0603",
    "kind": "cites"
   },
   {
-   "source": "/check-your-understanding/",
+   "source": "/check-your-understanding-periodic-table/",
    "target": "https://www.bbc.co.uk/bitesize/topics/zv9nhcw/articles/ztmrr2p",
    "kind": "cites"
   },
   {
-   "source": "/check-your-understanding/",
+   "source": "/check-your-understanding-periodic-table/",
    "target": "https://theconversation.com/understanding-the-periodic-table-through-the-lens-of-the-volatile-group-i-metals-109406",
    "kind": "cites"
   },
   {
-   "source": "/check-your-understanding/",
+   "source": "/check-your-understanding-periodic-table/",
    "target": "https://www.bbc.co.uk/bitesize/topics/zv9nhcw/articles/ztmrr2p",
    "kind": "cites"
   },
   {
-   "source": "/check-your-understanding/",
+   "source": "/check-your-understanding-periodic-table/",
    "target": "https://chem.libretexts.org/Bookshelves/General_Chemistry/Map%3A_Chemistry_(Zumdahl_and_Decoste)/10%3A_Atomic_Theory_and_Quantum_Mechanics/10.12%3A_The_History_of_the_Periodic_Table",
    "kind": "cites"
   },
   {
-   "source": "/check-your-understanding/",
+   "source": "/check-your-understanding-periodic-table/",
    "target": "https://www.bbc.co.uk/bitesize/topics/zv9nhcw/articles/ztmrr2p",
    "kind": "cites"
   },
   {
-   "source": "/check-your-understanding/",
+   "source": "/check-your-understanding-periodic-table/",
    "target": "https://chem.libretexts.org/Bookshelves/Introductory_Chemistry/Chemistry_for_Changing_Times_(Hill_and_McCreary)/02%3A_Atoms/2.05%3A_Mendeleev_and_Periodic_Table",
    "kind": "cites"
   },
   {
-   "source": "/check-your-understanding/",
+   "source": "/check-your-understanding-periodic-table/",
    "target": "https://www.bbc.co.uk/bitesize/topics/zv9nhcw/articles/ztmrr2p",
    "kind": "cites"
   },
   {
-   "source": "/check-your-understanding/",
+   "source": "/check-your-understanding-periodic-table/",
    "target": "https://chem.libretexts.org/Bookshelves/General_Chemistry/Map%3A_Chemistry_(Zumdahl_and_Decoste)/10%3A_Atomic_Theory_and_Quantum_Mechanics/10.12%3A_The_History_of_the_Periodic_Table",
    "kind": "cites"
   },
   {
-   "source": "/check-your-understanding/",
+   "source": "/check-your-understanding-periodic-table/",
    "target": "https://chem.libretexts.org/Bookshelves/Introductory_Chemistry/Chemistry_for_Changing_Times_(Hill_and_McCreary)/02%3A_Atoms/2.05%3A_Mendeleev_and_Periodic_Table",
    "kind": "cites"
   },
   {
-   "source": "/check-your-understanding/",
+   "source": "/check-your-understanding-periodic-table/",
    "target": "https://chem.libretexts.org/Bookshelves/General_Chemistry/Map%3A_Chemistry_(Zumdahl_and_Decoste)/10%3A_Atomic_Theory_and_Quantum_Mechanics/10.12%3A_The_History_of_the_Periodic_Table",
    "kind": "cites"
   },
   {
-   "source": "/check-your-understanding/",
+   "source": "/check-your-understanding-periodic-table/",
    "target": "https://chem.libretexts.org/Bookshelves/Introductory_Chemistry/Chemistry_for_Changing_Times_(Hill_and_McCreary)/02%3A_Atoms/2.05%3A_Mendeleev_and_Periodic_Table",
    "kind": "cites"
   },
   {
-   "source": "/check-your-understanding/",
+   "source": "/check-your-understanding-periodic-table/",
    "target": "https://doi.org/10.1080/14786441308634955",
    "kind": "cites"
   },
   {
-   "source": "/check-your-understanding/",
+   "source": "/check-your-understanding-periodic-table/",
    "target": "https://www.ciaaw.org/atomic-weights.htm",
    "kind": "cites"
   },
   {
-   "source": "/check-your-understanding/",
+   "source": "/check-your-understanding-periodic-table/",
    "target": "https://www.nist.gov/pml/atomic-weights-and-isotopic-compositions-relative-atomic-masses",
    "kind": "cites"
   },
   {
-   "source": "/check-your-understanding/",
+   "source": "/check-your-understanding-periodic-table/",
    "target": "https://www.nist.gov/pml/atomic-weights-and-isotopic-compositions-relative-atomic-masses",
    "kind": "cites"
   },
   {
-   "source": "/check-your-understanding/",
+   "source": "/check-your-understanding-periodic-table/",
    "target": "https://www.iaea.org/newscenter/news/what-are-isotopes",
    "kind": "cites"
   },
   {
-   "source": "/check-your-understanding/",
+   "source": "/check-your-understanding-periodic-table/",
    "target": "https://openstax.org/books/chemistry-2e/pages/6-4-electronic-structure-of-atoms-electron-configurations",
    "kind": "cites"
   },
   {
-   "source": "/check-your-understanding/",
+   "source": "/check-your-understanding-periodic-table/",
    "target": "https://openstax.org/books/chemistry-2e/pages/6-4-electronic-structure-of-atoms-electron-configurations",
    "kind": "cites"
   },
   {
-   "source": "/check-your-understanding/",
+   "source": "/check-your-understanding-periodic-table/",
    "target": "https://chem.libretexts.org/Bookshelves/General_Chemistry/Map%3A_Chemistry_-_The_Molecular_Nature_of_Matter_and_Change_%28Silberberg%29/08%3A_Electron_Configuration_and_Chemical_Periodicity/8.02%3A_The_Quantum-Mechanical_Model_and_the_Periodic_Table",
    "kind": "cites"
   },
   {
-   "source": "/check-your-understanding/",
+   "source": "/check-your-understanding-periodic-table/",
    "target": "https://chem.libretexts.org/Bookshelves/General_Chemistry/Map%3A_Chemistry_-_The_Molecular_Nature_of_Matter_and_Change_%28Silberberg%29/08%3A_Electron_Configuration_and_Chemical_Periodicity/8.02%3A_The_Quantum-Mechanical_Model_and_the_Periodic_Table",
    "kind": "cites"
   },
   {
-   "source": "/check-your-understanding/",
+   "source": "/check-your-understanding-periodic-table/",
    "target": "https://openstax.org/books/chemistry-2e/pages/6-4-electronic-structure-of-atoms-electron-configurations",
    "kind": "cites"
   },
   {
-   "source": "/check-your-understanding/",
+   "source": "/check-your-understanding-periodic-table/",
    "target": "https://chem.libretexts.org/Bookshelves/General_Chemistry/Map%3A_Chemistry_-_The_Molecular_Nature_of_Matter_and_Change_%28Silberberg%29/08%3A_Electron_Configuration_and_Chemical_Periodicity/8.02%3A_The_Quantum-Mechanical_Model_and_the_Periodic_Table",
    "kind": "cites"
   },
   {
-   "source": "/check-your-understanding/",
+   "source": "/check-your-understanding-periodic-table/",
    "target": "https://physics.nist.gov/PhysRefData/ASD/levels_form.html",
    "kind": "cites"
   },
   {
-   "source": "/check-your-understanding/",
+   "source": "/check-your-understanding-periodic-table/",
    "target": "https://pubs.acs.org/doi/10.1021/ed8001286",
    "kind": "cites"
   },
   {
-   "source": "/check-your-understanding/",
+   "source": "/check-your-understanding-periodic-table/",
    "target": "https://openstax.org/books/chemistry-2e/pages/6-4-electronic-structure-of-atoms-electron-configurations",
    "kind": "cites"
   },
   {
-   "source": "/check-your-understanding/",
+   "source": "/check-your-understanding-periodic-table/",
    "target": "https://phys.libretexts.org/Bookshelves/Quantum_Mechanics/Advanced_Quantum_Mechanics_(Kok)/15%3A_The_Periodic_Table_of_the_Elements",
    "kind": "cites"
   },
   {
-   "source": "/check-your-understanding/",
+   "source": "/check-your-understanding-periodic-table/",
    "target": "https://phys.libretexts.org/Bookshelves/Quantum_Mechanics/Advanced_Quantum_Mechanics_(Kok)/15%3A_The_Periodic_Table_of_the_Elements",
    "kind": "cites"
   },
   {
-   "source": "/check-your-understanding/",
+   "source": "/check-your-understanding-periodic-table/",
    "target": "https://openstax.org/books/chemistry-2e/pages/6-4-electronic-structure-of-atoms-electron-configurations",
    "kind": "cites"
   },
   {
-   "source": "/check-your-understanding/",
+   "source": "/check-your-understanding-periodic-table/",
    "target": "https://openstax.org/books/chemistry-2e/pages/6-3-development-of-quantum-theory",
    "kind": "cites"
   },
   {
-   "source": "/check-your-understanding/",
+   "source": "/check-your-understanding-periodic-table/",
    "target": "https://openstax.org/books/chemistry-2e/pages/6-3-development-of-quantum-theory",
    "kind": "cites"
   },
   {
-   "source": "/check-your-understanding/",
+   "source": "/check-your-understanding-periodic-table/",
    "target": "https://physics.nist.gov/PhysRefData/ASD/ionEnergy.html",
    "kind": "cites"
   },
   {
-   "source": "/check-your-understanding/",
+   "source": "/check-your-understanding-periodic-table/",
    "target": "https://physics.nist.gov/PhysRefData/ASD/ionEnergy.html",
    "kind": "cites"
   },
   {
-   "source": "/check-your-understanding/",
+   "source": "/check-your-understanding-periodic-table/",
    "target": "https://doi.org/10.1103/PhysRev.36.57",
    "kind": "cites"
   },
   {
-   "source": "/check-your-understanding/",
+   "source": "/check-your-understanding-periodic-table/",
    "target": "https://chem.libretexts.org/Courses/University_of_Florida/CHM2047%3A_One-Semester_General_Chemistry_(Kleiman)/04%3A_Periodic_Trends_in_Elements_and_Compounds/4.03%3A_Sizes_of_Atoms_and_Ions",
    "kind": "cites"
   },
   {
-   "source": "/check-your-understanding/",
+   "source": "/check-your-understanding-periodic-table/",
    "target": "https://physics.nist.gov/PhysRefData/ASD/ionEnergy.html",
    "kind": "cites"
   },
   {
-   "source": "/check-your-understanding/",
+   "source": "/check-your-understanding-periodic-table/",
    "target": "https://chem.libretexts.org/Courses/University_of_Florida/CHM2047%3A_One-Semester_General_Chemistry_(Kleiman)/04%3A_Periodic_Trends_in_Elements_and_Compounds/4.04%3A_Ionization_Energy",
    "kind": "cites"
   },
   {
-   "source": "/check-your-understanding/",
+   "source": "/check-your-understanding-periodic-table/",
    "target": "https://chem.libretexts.org/Courses/University_of_Florida/CHM2047%3A_One-Semester_General_Chemistry_(Kleiman)/04%3A_Periodic_Trends_in_Elements_and_Compounds/4.04%3A_Ionization_Energy",
    "kind": "cites"
   },
   {
-   "source": "/check-your-understanding/",
+   "source": "/check-your-understanding-periodic-table/",
    "target": "https://doi.org/10.1103/PhysRev.36.57",
    "kind": "cites"
   },
   {
-   "source": "/check-your-understanding/",
+   "source": "/check-your-understanding-periodic-table/",
    "target": "https://chem.libretexts.org/Courses/University_of_Florida/CHM2047%3A_One-Semester_General_Chemistry_(Kleiman)/04%3A_Periodic_Trends_in_Elements_and_Compounds/4.03%3A_Sizes_of_Atoms_and_Ions",
    "kind": "cites"
   },
   {
-   "source": "/check-your-understanding/",
+   "source": "/check-your-understanding-periodic-table/",
    "target": "https://chem.libretexts.org/Bookshelves/Introductory_Chemistry/Introductory_Chemistry_(LibreTexts)/09%3A_Electrons_in_Atoms_and_the_Periodic_Table/9.09%3A_Periodic_Trends_-_Atomic_Size_Ionization_Energy_and_Metallic_Character",
    "kind": "cites"
   },
   {
-   "source": "/check-your-understanding/",
+   "source": "/check-your-understanding-periodic-table/",
    "target": "https://chem.libretexts.org/Bookshelves/General_Chemistry/Map%3A_Chemistry_-_The_Molecular_Nature_of_Matter_and_Change_%28Silberberg%29/08%3A_Electron_Configuration_and_Chemical_Periodicity/8.03%3A_Trends_in_Three_Atomic_Properties",
    "kind": "cites"
   },
   {
-   "source": "/check-your-understanding/",
+   "source": "/check-your-understanding-periodic-table/",
    "target": "https://chem.libretexts.org/Bookshelves/General_Chemistry/Map%3A_Chemistry_-_The_Molecular_Nature_of_Matter_and_Change_%28Silberberg%29/08%3A_Electron_Configuration_and_Chemical_Periodicity/8.03%3A_Trends_in_Three_Atomic_Properties",
    "kind": "cites"
   },
   {
-   "source": "/check-your-understanding/",
+   "source": "/check-your-understanding-periodic-table/",
    "target": "https://chem.libretexts.org/Courses/University_of_Florida/CHM2047%3A_One-Semester_General_Chemistry_(Kleiman)/04%3A_Periodic_Trends_in_Elements_and_Compounds/4.05%3A_Electron_Affinity",
    "kind": "cites"
   },
   {
-   "source": "/check-your-understanding/",
+   "source": "/check-your-understanding-periodic-table/",
    "target": "https://chem.libretexts.org/Courses/University_of_Florida/CHM2047%3A_One-Semester_General_Chemistry_(Kleiman)/04%3A_Periodic_Trends_in_Elements_and_Compounds/4.06%3A_Electronegativity",
    "kind": "cites"
   },
   {
-   "source": "/check-your-understanding/",
+   "source": "/check-your-understanding-periodic-table/",
    "target": "https://chem.libretexts.org/Courses/University_of_Florida/CHM2047%3A_One-Semester_General_Chemistry_(Kleiman)/04%3A_Periodic_Trends_in_Elements_and_Compounds/4.05%3A_Electron_Affinity",
    "kind": "cites"
   },
   {
-   "source": "/check-your-understanding/",
+   "source": "/check-your-understanding-periodic-table/",
    "target": "https://chem.libretexts.org/Courses/University_of_Florida/CHM2047%3A_One-Semester_General_Chemistry_(Kleiman)/04%3A_Periodic_Trends_in_Elements_and_Compounds/4.06%3A_Electronegativity",
    "kind": "cites"
   },
   {
-   "source": "/check-your-understanding/",
+   "source": "/check-your-understanding-periodic-table/",
    "target": "https://physics.nist.gov/PhysRefData/ASD/ionEnergy.html",
    "kind": "cites"
   },
   {
-   "source": "/check-your-understanding/",
+   "source": "/check-your-understanding-periodic-table/",
    "target": "https://chem.libretexts.org/Courses/University_of_Florida/CHM2047%3A_One-Semester_General_Chemistry_(Kleiman)/04%3A_Periodic_Trends_in_Elements_and_Compounds/4.01%3A_Development_of_the_Periodic_Table",
    "kind": "cites"
   },
   {
-   "source": "/check-your-understanding/",
+   "source": "/check-your-understanding-periodic-table/",
    "target": "https://chem.libretexts.org/Courses/University_of_Florida/CHM2047%3A_One-Semester_General_Chemistry_(Kleiman)/04%3A_Periodic_Trends_in_Elements_and_Compounds/4.01%3A_Development_of_the_Periodic_Table",
    "kind": "cites"
   }

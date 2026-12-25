@@ -7,8 +7,8 @@
    "url": "/the-periodic-table-from-triads/",
    "title": "The periodic table: from triads to quantum mechanics",
    "description": "The periodic table is a predictive map of how electrons arrange themselves around nuclei. That is the single most important idea to hold onto.",
-   "word_count": 2201,
-   "section_count": 13,
+   "word_count": 2304,
+   "section_count": 14,
    "sections": [
     {
      "level": 2,
@@ -40,6 +40,10 @@
     },
     {
      "level": 2,
+     "text": "Comparison: triads, Mendeleev's law and the quantum table"
+    },
+    {
+     "level": 2,
      "text": "Quantum mechanics explains the table's shape"
     },
     {
@@ -68,12 +72,12 @@
    "modality_counts": {
     "statement": 85,
     "inference": 5,
-    "reported_fact": 5
+    "reported_fact": 6
    }
   },
   {
    "url": "/further-reading-periodic-table-books/",
-   "title": "Further reading: periodic table books, papers and primary sources",
+   "title": "Further reading: periodic table books and papers",
    "description": "Further reading page: curated books, papers, courses and primary sources with author, year and a one-line why-read note, at least 10 resources.",
    "word_count": 2130,
    "section_count": 6,
@@ -158,7 +162,7 @@
   },
   {
    "url": "/learning-path-the-periodic-table/",
-   "title": "Learning path: the periodic table from triads to quantum mechanics",
+   "title": "Learning path: the periodic table from triads",
    "description": "Learning path page: a staged curriculum that sequences the lessons from D\u00f6bereiner's triads to quantum mechanics, with study time, prerequisites, checkpoints...",
    "word_count": 1907,
    "section_count": 10,
@@ -215,10 +219,10 @@
   },
   {
    "url": "/lesson-1-triads-and-octaves/",
-   "title": "Lesson 1: Triads, octaves and the first periodic patterns",
+   "title": "Lesson 1: Triads, octaves and periodic patterns",
    "description": "Lesson page: a teachable lesson on the early periodic patterns (D\u00f6bereiner's triads, Newlands's octaves, Meyer's atomic volume curves) with learning...",
-   "word_count": 2746,
-   "section_count": 10,
+   "word_count": 2847,
+   "section_count": 11,
    "sections": [
     {
      "level": 2,
@@ -250,6 +254,10 @@
     },
     {
      "level": 2,
+     "text": "Comparison: D\u00f6bereiner's triads, Newlands' octaves and Meyer's curve"
+    },
+    {
+     "level": 2,
      "text": "Worked example: testing a triad against atomic weights"
     },
     {
@@ -264,7 +272,7 @@
    "citation_count": 50,
    "unique_sources": 11,
    "modality_counts": {
-    "statement": 88,
+    "statement": 89,
     "speculation": 2,
     "reported_fact": 11,
     "inference": 10
@@ -272,10 +280,10 @@
   },
   {
    "url": "/lesson-2-mendeleevs-periodic-law/",
-   "title": "Lesson 2: Mendeleev's 1869 periodic law and its predictions",
+   "title": "Lesson 2: Mendeleev's 1869 periodic law",
    "description": "Lesson page: Mendeleev's 1869 periodic law, his table and its successful predictions, with learning objectives, key ideas, a worked example and practice...",
-   "word_count": 2600,
-   "section_count": 9,
+   "word_count": 2673,
+   "section_count": 10,
    "sections": [
     {
      "level": 2,
@@ -299,6 +307,10 @@
     },
     {
      "level": 2,
+     "text": "Comparison: predicted versus measured properties of the three eka-elements"
+    },
+    {
+     "level": 2,
      "text": "Worked example: predicting gallium from eka-aluminium"
     },
     {
@@ -319,17 +331,17 @@
    "modality_counts": {
     "statement": 84,
     "reported_fact": 12,
-    "inference": 16,
+    "inference": 17,
     "disputed": 1,
     "speculation": 1
    }
   },
   {
    "url": "/lesson-3-atomic-number-and-moseley/",
-   "title": "Lesson 3: Atomic number, isotopes and Moseley's reordering",
+   "title": "Lesson 3: Atomic number and Moseley's reordering",
    "description": "Lesson page: atomic number, isotopes and Moseley's reordering of the periodic table, with learning objectives, key ideas, a worked example and practice...",
-   "word_count": 2809,
-   "section_count": 10,
+   "word_count": 2906,
+   "section_count": 11,
    "sections": [
     {
      "level": 2,
@@ -346,6 +358,10 @@
     {
      "level": 2,
      "text": "Moseley's X-ray spectra and the reordering of the table"
+    },
+    {
+     "level": 2,
+     "text": "Comparison: ordering by atomic weight versus atomic number"
     },
     {
      "level": 2,
@@ -375,7 +391,7 @@
    "citation_count": 39,
    "unique_sources": 17,
    "modality_counts": {
-    "statement": 103,
+    "statement": 104,
     "inference": 10,
     "reported_fact": 13,
     "speculation": 2
@@ -438,8 +454,8 @@
    "url": "/lesson-5-periodic-trends-with-worked/",
    "title": "Lesson 5: Periodic trends with worked examples",
    "description": "Lesson page: periodic trends (atomic radius, ionisation energy, electron affinity and electronegativity) explained from electron configuration, with learning...",
-   "word_count": 3041,
-   "section_count": 9,
+   "word_count": 3116,
+   "section_count": 10,
    "sections": [
     {
      "level": 2,
@@ -467,6 +483,10 @@
     },
     {
      "level": 2,
+     "text": "Comparison: how the main periodic trends behave"
+    },
+    {
+     "level": 2,
      "text": "Worked example: ranking Na, Mg, Al and K by first ionisation energy"
     },
     {
@@ -481,14 +501,14 @@
    "citation_count": 28,
    "unique_sources": 9,
    "modality_counts": {
-    "statement": 122,
+    "statement": 123,
     "reported_fact": 6,
     "inference": 9
    }
   },
   {
    "url": "/lesson-6-timeline-of-discovery/",
-   "title": "Lesson 6: Timeline of discovery \u2014 from triads to quantum mechanics",
+   "title": "Lesson 6: Timeline of discovery",
    "description": "Lesson page: a dated timeline of the periodic table's discovery from Lavoisier and D\u00f6bereiner to Mendeleev, Moseley, Seaborg and the superheavy elements,...",
    "word_count": 2897,
    "section_count": 10,
@@ -546,7 +566,7 @@
   },
   {
    "url": "/lesson-7-mendeleev-vs-the-quantum-table/",
-   "title": "Lesson 7: Mendeleev's table versus the modern quantum table",
+   "title": "Lesson 7: Mendeleev's table vs the quantum table",
    "description": "Lesson page with a comparison: Mendeleev's 1869 table versus the modern quantum-mechanical periodic table, covering ordering, structure, predictive power,...",
    "word_count": 3178,
    "section_count": 11,
@@ -605,11 +625,11 @@
    }
   },
   {
-   "url": "/check-your-understanding/",
-   "title": "Check your understanding: periodic table self test with explained answers",
+   "url": "/check-your-understanding-periodic-table/",
+   "title": "Check your understanding: periodic table self test",
    "description": "Check your understanding page: a retrieval-practice self-test with at least 12 questions, each with a clear answer and explanation, covering history,...",
-   "word_count": 3169,
-   "section_count": 7,
+   "word_count": 3226,
+   "section_count": 8,
    "sections": [
     {
      "level": 2,
@@ -633,6 +653,10 @@
     },
     {
      "level": 2,
+     "text": "Comparison: the isoelectronic series N\u00b3\u207b, O\u00b2\u207b, F\u207b, Na\u207a and Mg\u00b2\u207a"
+    },
+    {
+     "level": 2,
      "text": "What your mistakes are telling you"
     },
     {
@@ -643,7 +667,7 @@
    "citation_count": 56,
    "unique_sources": 29,
    "modality_counts": {
-    "statement": 112,
+    "statement": 113,
     "reported_fact": 11,
     "inference": 18,
     "speculation": 1
@@ -736,7 +760,7 @@
    "cited_by": 13
   },
   {
-   "href": "https://iupac.org/iupac-announces-the-names-of-the-four-new-elements-nihonium-moscovium-tennessine-and-oganesson/",
+   "href": "https://iupac.org/iupac-announces-the-names-of-the-elements-113-115-117-and-118/",
    "label": "iupac.org",
    "domain": "iupac.org",
    "cited_by": 13
@@ -970,9 +994,9 @@
    "cited_by": 3
   },
   {
-   "href": "https://en.unesco.org/themes/international-year-periodic-table-2019",
-   "label": "en.unesco.org",
-   "domain": "en.unesco.org",
+   "href": "https://www.unesco.org/en/years/international-year-periodic-table-chemical-elements-2019",
+   "label": "unesco.org",
+   "domain": "unesco.org",
    "cited_by": 3
   },
   {
@@ -2324,9 +2348,9 @@
    "refs": [
     {
      "marker": 20,
-     "href": "https://en.unesco.org/themes/international-year-periodic-table-2019",
-     "domain": "en.unesco.org",
-     "label": "en.unesco.org"
+     "href": "https://www.unesco.org/en/years/international-year-periodic-table-chemical-elements-2019",
+     "domain": "unesco.org",
+     "label": "unesco.org"
     }
    ]
   },
@@ -2767,7 +2791,7 @@
     },
     {
      "marker": 7,
-     "href": "https://iupac.org/iupac-announces-the-names-of-the-four-new-elements-nihonium-moscovium-tennessine-and-oganesson/",
+     "href": "https://iupac.org/iupac-announces-the-names-of-the-elements-113-115-117-and-118/",
      "domain": "iupac.org",
      "label": "iupac.org"
     },
@@ -2868,7 +2892,7 @@
    "refs": [
     {
      "marker": 7,
-     "href": "https://iupac.org/iupac-announces-the-names-of-the-four-new-elements-nihonium-moscovium-tennessine-and-oganesson/",
+     "href": "https://iupac.org/iupac-announces-the-names-of-the-elements-113-115-117-and-118/",
      "domain": "iupac.org",
      "label": "iupac.org"
     },
@@ -3376,7 +3400,7 @@
    "refs": [
     {
      "marker": 7,
-     "href": "https://iupac.org/iupac-announces-the-names-of-the-four-new-elements-nihonium-moscovium-tennessine-and-oganesson/",
+     "href": "https://iupac.org/iupac-announces-the-names-of-the-elements-113-115-117-and-118/",
      "domain": "iupac.org",
      "label": "iupac.org"
     },
@@ -6415,7 +6439,7 @@
    "refs": [
     {
      "marker": 9,
-     "href": "https://iupac.org/iupac-announces-the-names-of-the-four-new-elements-nihonium-moscovium-tennessine-and-oganesson/",
+     "href": "https://iupac.org/iupac-announces-the-names-of-the-elements-113-115-117-and-118/",
      "domain": "iupac.org",
      "label": "iupac.org"
     },
@@ -6963,7 +6987,7 @@
    "refs": [
     {
      "marker": 9,
-     "href": "https://iupac.org/iupac-announces-the-names-of-the-four-new-elements-nihonium-moscovium-tennessine-and-oganesson/",
+     "href": "https://iupac.org/iupac-announces-the-names-of-the-elements-113-115-117-and-118/",
      "domain": "iupac.org",
      "label": "iupac.org"
     }
@@ -6995,7 +7019,7 @@
    "refs": [
     {
      "marker": 9,
-     "href": "https://iupac.org/iupac-announces-the-names-of-the-four-new-elements-nihonium-moscovium-tennessine-and-oganesson/",
+     "href": "https://iupac.org/iupac-announces-the-names-of-the-elements-113-115-117-and-118/",
      "domain": "iupac.org",
      "label": "iupac.org"
     }
@@ -7011,9 +7035,9 @@
    "refs": [
     {
      "marker": 11,
-     "href": "https://en.unesco.org/themes/international-year-periodic-table-2019",
-     "domain": "en.unesco.org",
-     "label": "en.unesco.org"
+     "href": "https://www.unesco.org/en/years/international-year-periodic-table-chemical-elements-2019",
+     "domain": "unesco.org",
+     "label": "unesco.org"
     }
    ]
   },
@@ -7027,7 +7051,7 @@
    "refs": [
     {
      "marker": 9,
-     "href": "https://iupac.org/iupac-announces-the-names-of-the-four-new-elements-nihonium-moscovium-tennessine-and-oganesson/",
+     "href": "https://iupac.org/iupac-announces-the-names-of-the-elements-113-115-117-and-118/",
      "domain": "iupac.org",
      "label": "iupac.org"
     }
@@ -7218,7 +7242,7 @@
    "refs": [
     {
      "marker": 9,
-     "href": "https://iupac.org/iupac-announces-the-names-of-the-four-new-elements-nihonium-moscovium-tennessine-and-oganesson/",
+     "href": "https://iupac.org/iupac-announces-the-names-of-the-elements-113-115-117-and-118/",
      "domain": "iupac.org",
      "label": "iupac.org"
     },
@@ -7309,7 +7333,7 @@
     },
     {
      "marker": 6,
-     "href": "https://iupac.org/iupac-announces-the-names-of-the-four-new-elements-nihonium-moscovium-tennessine-and-oganesson/",
+     "href": "https://iupac.org/iupac-announces-the-names-of-the-elements-113-115-117-and-118/",
      "domain": "iupac.org",
      "label": "iupac.org"
     }
@@ -7770,9 +7794,9 @@
     },
     {
      "marker": 15,
-     "href": "https://en.unesco.org/themes/international-year-periodic-table-2019",
-     "domain": "en.unesco.org",
-     "label": "en.unesco.org"
+     "href": "https://www.unesco.org/en/years/international-year-periodic-table-chemical-elements-2019",
+     "domain": "unesco.org",
+     "label": "unesco.org"
     }
    ]
   },
@@ -7880,7 +7904,7 @@
    "refs": [
     {
      "marker": 6,
-     "href": "https://iupac.org/iupac-announces-the-names-of-the-four-new-elements-nihonium-moscovium-tennessine-and-oganesson/",
+     "href": "https://iupac.org/iupac-announces-the-names-of-the-elements-113-115-117-and-118/",
      "domain": "iupac.org",
      "label": "iupac.org"
     }
@@ -7945,7 +7969,7 @@
    "refs": [
     {
      "marker": 6,
-     "href": "https://iupac.org/iupac-announces-the-names-of-the-four-new-elements-nihonium-moscovium-tennessine-and-oganesson/",
+     "href": "https://iupac.org/iupac-announces-the-names-of-the-elements-113-115-117-and-118/",
      "domain": "iupac.org",
      "label": "iupac.org"
     },
@@ -8100,7 +8124,7 @@
     },
     {
      "marker": 6,
-     "href": "https://iupac.org/iupac-announces-the-names-of-the-four-new-elements-nihonium-moscovium-tennessine-and-oganesson/",
+     "href": "https://iupac.org/iupac-announces-the-names-of-the-elements-113-115-117-and-118/",
      "domain": "iupac.org",
      "label": "iupac.org"
     }
@@ -8208,7 +8232,7 @@
     },
     {
      "marker": 6,
-     "href": "https://iupac.org/iupac-announces-the-names-of-the-four-new-elements-nihonium-moscovium-tennessine-and-oganesson/",
+     "href": "https://iupac.org/iupac-announces-the-names-of-the-elements-113-115-117-and-118/",
      "domain": "iupac.org",
      "label": "iupac.org"
     }
@@ -8247,7 +8271,7 @@
    ]
   },
   {
-   "page": "/check-your-understanding/",
+   "page": "/check-your-understanding-periodic-table/",
    "text": "Chemistry demands tellurium before iodine, and only atomic number delivers that .",
    "modality": "statement",
    "markers": [
@@ -8270,7 +8294,7 @@
    ]
   },
   {
-   "page": "/check-your-understanding/",
+   "page": "/check-your-understanding-periodic-table/",
    "text": "Explanation: Moseley's 1913 measurement of X-ray line frequencies showed that the square root of the frequency is linear in an integer, which he identified with nuclear charge .",
    "modality": "statement",
    "markers": [
@@ -8286,7 +8310,7 @@
    ]
   },
   {
-   "page": "/check-your-understanding/",
+   "page": "/check-your-understanding-periodic-table/",
    "text": "Ordering by mass agreed with ordering by proton number most of the time, which is why Mendeleev's table worked; where it disagreed, mass was wrong and chemistry was right .",
    "modality": "statement",
    "markers": [
@@ -8309,7 +8333,7 @@
    ]
   },
   {
-   "page": "/check-your-understanding/",
+   "page": "/check-your-understanding-periodic-table/",
    "text": "Use D\u00f6bereiner's triad rule to predict sodium's atomic weight, then say how much agreement the calculation gives .",
    "modality": "reported_fact",
    "markers": [
@@ -8325,7 +8349,7 @@
    ]
   },
   {
-   "page": "/check-your-understanding/",
+   "page": "/check-your-understanding-periodic-table/",
    "text": "Sodium's actual standard atomic weight is 22.99, so the prediction is out by 0.03 units, about 0.13% .",
    "modality": "inference",
    "markers": [
@@ -8341,7 +8365,7 @@
    ]
   },
   {
-   "page": "/check-your-understanding/",
+   "page": "/check-your-understanding-periodic-table/",
    "text": "The triad works because the members of a chemical family are equally spaced in proton count, eight or eighteen apart, while the mass added per period varies with the neutron composition of the naturally occurring isotopes .",
    "modality": "statement",
    "markers": [
@@ -8364,7 +8388,7 @@
    ]
   },
   {
-   "page": "/check-your-understanding/",
+   "page": "/check-your-understanding-periodic-table/",
    "text": "From scandium onwards the ten transition metals occupy positions in the sequence, and the repeat distance becomes eighteen .",
    "modality": "statement",
    "markers": [
@@ -8387,7 +8411,7 @@
    ]
   },
   {
-   "page": "/check-your-understanding/",
+   "page": "/check-your-understanding-periodic-table/",
    "text": "Answer: Eka-aluminium became gallium, discovered by Paul-\u00c9mile Lecoq de Boisbaudran in 1875; eka-boron became scandium, found by Lars Fredrik Nilson in 1879; eka-silicon became germanium, isolated by Clemens Winkler in 1886 .",
    "modality": "reported_fact",
    "markers": [
@@ -8410,7 +8434,7 @@
    ]
   },
   {
-   "page": "/check-your-understanding/",
+   "page": "/check-your-understanding-periodic-table/",
    "text": "Lecoq's first report of about 4.7 g cm\u207b\u00b3 was corrected after Mendeleev's intervention, which is the clearest sign that a table had begun to function as an instrument rather than a catalogue .",
    "modality": "inference",
    "markers": [
@@ -8426,7 +8450,7 @@
    ]
   },
   {
-   "page": "/check-your-understanding/",
+   "page": "/check-your-understanding-periodic-table/",
    "text": "He eventually admitted a new group 0 in a 1902 revision .",
    "modality": "statement",
    "markers": [
@@ -8449,7 +8473,7 @@
    ]
   },
   {
-   "page": "/check-your-understanding/",
+   "page": "/check-your-understanding-periodic-table/",
    "text": "Z = 43 was technetium, identified by Carlo Perrier and Emilio Segr\u00e8 in 1937, and Z = 61 was promethium, separated from fission products in 1945 .",
    "modality": "statement",
    "markers": [
@@ -8472,7 +8496,7 @@
    ]
   },
   {
-   "page": "/check-your-understanding/",
+   "page": "/check-your-understanding-periodic-table/",
    "text": "Hafnium came from Bohr's electron-structure prediction that element 72 would resemble zirconium rather than the rare earths; rhenium from X-ray spectroscopy; technetium from cyclotron bombardment; promethium from reactor chemistry .",
    "modality": "statement",
    "markers": [
@@ -8488,7 +8512,7 @@
    ]
   },
   {
-   "page": "/check-your-understanding/",
+   "page": "/check-your-understanding-periodic-table/",
    "text": "For elements with no stable isotope, tables show the mass number of the longest-lived isotope in parentheses instead .",
    "modality": "statement",
    "markers": [
@@ -8511,7 +8535,7 @@
    ]
   },
   {
-   "page": "/check-your-understanding/",
+   "page": "/check-your-understanding-periodic-table/",
    "text": "Sets (a) and (c) are allowed, describing a 2p electron and a 3d electron respectively .",
    "modality": "statement",
    "markers": [
@@ -8527,7 +8551,7 @@
    ]
   },
   {
-   "page": "/check-your-understanding/",
+   "page": "/check-your-understanding-periodic-table/",
    "text": "Answer: Iron is [Ar]3d\u20764s\u00b2, with four unpaired electrons .",
    "modality": "statement",
    "markers": [
@@ -8550,7 +8574,7 @@
    ]
   },
   {
-   "page": "/check-your-understanding/",
+   "page": "/check-your-understanding-periodic-table/",
    "text": "Removing the two 4s electrons gives Fe\u00b2\u207a, [Ar]3d\u2076; removing three gives Fe\u00b3\u207a, [Ar]3d\u2075, with five unpaired electrons and the extra stability of a half-filled subshell .",
    "modality": "reported_fact",
    "markers": [
@@ -8566,7 +8590,7 @@
    ]
   },
   {
-   "page": "/check-your-understanding/",
+   "page": "/check-your-understanding-periodic-table/",
    "text": "Placing one electron in 3d rather than 4s produces a half-filled d subshell, which gains exchange stabilisation from five parallel-spin electrons in degenerate orbitals; the energy difference between the two candidate configurations is small enough for that gain to win .",
    "modality": "statement",
    "markers": [
@@ -8589,7 +8613,7 @@
    ]
   },
   {
-   "page": "/check-your-understanding/",
+   "page": "/check-your-understanding-periodic-table/",
    "text": "What is not convention is the measured ground state, which comes from atomic spectra .",
    "modality": "reported_fact",
    "markers": [
@@ -8612,7 +8636,7 @@
    ]
   },
   {
-   "page": "/check-your-understanding/",
+   "page": "/check-your-understanding-periodic-table/",
    "text": "Smaller n + l fills first, so 4s fills before 3d .",
    "modality": "statement",
    "markers": [
@@ -8635,7 +8659,7 @@
    ]
   },
   {
-   "page": "/check-your-understanding/",
+   "page": "/check-your-understanding-periodic-table/",
    "text": "That splitting of subshell energies in multi-electron atoms is what creates the block structure of the table .",
    "modality": "statement",
    "markers": [
@@ -8651,7 +8675,7 @@
    ]
   },
   {
-   "page": "/check-your-understanding/",
+   "page": "/check-your-understanding-periodic-table/",
    "text": "Since n, l and m\u2097 fix the orbital and the spin quantum number m\u209b has only two values, \u00b1\u00bd, each orbital accommodates two electrons with opposite spins .",
    "modality": "statement",
    "markers": [
@@ -8674,7 +8698,7 @@
    ]
   },
   {
-   "page": "/check-your-understanding/",
+   "page": "/check-your-understanding-periodic-table/",
    "text": "The exclusion principle is the single assumption from which the whole block structure of the table follows .",
    "modality": "statement",
    "markers": [
@@ -8690,7 +8714,7 @@
    ]
   },
   {
-   "page": "/check-your-understanding/",
+   "page": "/check-your-understanding-periodic-table/",
    "text": "Magnesium's 3s\u00b2 electrons sit at the bottom of the available subshells in a period where effective nuclear charge has risen to about 2.85, making it the hardest of the four to remove .",
    "modality": "inference",
    "markers": [
@@ -8720,7 +8744,7 @@
    ]
   },
   {
-   "page": "/check-your-understanding/",
+   "page": "/check-your-understanding-periodic-table/",
    "text": "The 2p level is higher in energy and more shielded from the nucleus than 2s, so the added proton's pull does not compensate and boron's electron is removed more easily .",
    "modality": "statement",
    "markers": [
@@ -8743,7 +8767,7 @@
    ]
   },
   {
-   "page": "/check-your-understanding/",
+   "page": "/check-your-understanding-periodic-table/",
    "text": "Recognizing these two distinct mechanisms \u2014 subshell change and half-filled stability \u2014 is the point of the question .",
    "modality": "statement",
    "markers": [
@@ -8759,7 +8783,7 @@
    ]
   },
   {
-   "page": "/check-your-understanding/",
+   "page": "/check-your-understanding-periodic-table/",
    "text": "The electron also sits further from the nucleus, so it is held less tightly .",
    "modality": "statement",
    "markers": [
@@ -8782,7 +8806,7 @@
    ]
   },
   {
-   "page": "/check-your-understanding/",
+   "page": "/check-your-understanding-periodic-table/",
    "text": "Reactivity follows: potassium reacts more violently with water than sodium because it loses its outer electron more readily .",
    "modality": "statement",
    "markers": [
@@ -8798,7 +8822,7 @@
    ]
   },
   {
-   "page": "/check-your-understanding/",
+   "page": "/check-your-understanding-periodic-table/",
    "text": "Note the comparison with neutral atoms: sodium is 186 pm as an atom and about 102 pm as Na\u207a, while fluorine is 64 pm as an atom and larger as F\u207b, because cations lose an electron and anions gain one .",
    "modality": "inference",
    "markers": [
@@ -8814,7 +8838,7 @@
    ]
   },
   {
-   "page": "/check-your-understanding/",
+   "page": "/check-your-understanding-periodic-table/",
    "text": "Chlorine's electron affinity is about 349 kJ mol\u207b\u00b9 against fluorine's 328 kJ mol\u207b\u00b9, but fluorine's Pauling electronegativity is 3.98 against chlorine's 3.16 .",
    "modality": "inference",
    "markers": [
@@ -8837,7 +8861,7 @@
    ]
   },
   {
-   "page": "/check-your-understanding/",
+   "page": "/check-your-understanding-periodic-table/",
    "text": "The two measures also use different definitions and scales, so one should never be substituted for the other .",
    "modality": "statement",
    "markers": [
@@ -8860,7 +8884,7 @@
    ]
   },
   {
-   "page": "/check-your-understanding/",
+   "page": "/check-your-understanding-periodic-table/",
    "text": "Magnesium has two electrons it can lose relatively cheaply, which is why its characteristic oxidation state is +2 .",
    "modality": "statement",
    "markers": [
@@ -8883,7 +8907,7 @@
    ]
   },
   {
-   "page": "/check-your-understanding/",
+   "page": "/check-your-understanding-periodic-table/",
    "text": "The positions of the jumps tell you the element's core and hence its common ionic charge .",
    "modality": "statement",
    "markers": [

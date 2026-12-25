@@ -337,12 +337,12 @@ ui_strings:
   not_found_description: The page you were looking for does not exist or may have moved.
   not_found_home: Go to the homepage
   not_found_contents: Browse the full site index
-  home_stat_shape: Topics
-  home_stat_pages: Pages
-  home_stat_depth: Guides
-  home_stat_widest_layer: Sections
+  home_stat_shape: Coverage
+  home_stat_pages: Length
+  home_stat_depth: Reading guides
+  home_stat_widest_layer: Structure
   home_stat_main_branches: Main branches
-  home_stat_major_sections: Major sections
+  home_stat_major_sections: Structure
   topics_label: topics
   guides_label: guides
   levels_label: levels
@@ -424,40 +424,40 @@ breadcrumb_links:
   heading_title: 'The periodic table: from triads to quantum mechanics'
 sibling_links:
 - basename: The_periodic_table_from_triads_to_b6199b_self_test_e87b9e
-  title: 'Check your understanding | The periodic table: from triads to quantum mechanics'
-  permalink: /check-your-understanding/
-  short_title: Check your understanding
-  heading_title: 'Check your understanding: periodic table self test with explained answers'
+  title: 'Check your understanding: periodic table self test | The periodic table: from triads to quantum mechanics'
+  permalink: /check-your-understanding-periodic-table/
+  short_title: 'Check your understanding: periodic table self test'
+  heading_title: 'Check your understanding: periodic table self test'
 - basename: The_periodic_table_from_triads_to_b6199b_further_reading_e99a0a
-  title: 'Further reading: periodic table books, papers and primary sources | The periodic table: from triads to quantum mechanics'
+  title: 'Further reading: periodic table books and papers | The periodic table: from triads to quantum mechanics'
   permalink: /further-reading-periodic-table-books/
-  short_title: 'Further reading: periodic table books, papers and primary sources'
-  heading_title: 'Further reading: periodic table books, papers and primary sources'
+  short_title: 'Further reading: periodic table books and papers'
+  heading_title: 'Further reading: periodic table books and papers'
 - basename: The_periodic_table_from_triads_to_b6199b_glossary_407257
   title: 'Glossary: periodic table terms from triad to orbital | The periodic table: from triads to quantum mechanics'
   permalink: /glossary-periodic-table-terms-from-triad/
   short_title: 'Glossary: periodic table terms from triad to orbital'
   heading_title: 'Glossary: periodic table terms from triad to orbital'
 - basename: The_periodic_table_from_triads_to_b6199b_learning_path_6bbdd8
-  title: 'Learning path: the periodic table from triads... | The periodic table: from triads to quantum mechanics'
+  title: 'Learning path: the periodic table from triads | The periodic table: from triads to quantum mechanics'
   permalink: /learning-path-the-periodic-table/
-  short_title: 'Learning path: the periodic table from triads...'
-  heading_title: 'Learning path: the periodic table from triads to quantum mechanics'
+  short_title: 'Learning path: the periodic table from triads'
+  heading_title: 'Learning path: the periodic table from triads'
 - basename: The_periodic_table_from_triads_to_b6199b_lesson_1_triads_octaves_early_patt_29a07a
   title: 'Lesson 1: Triads and octaves | The periodic table: from triads to quantum mechanics'
   permalink: /lesson-1-triads-and-octaves/
   short_title: 'Lesson 1: Triads and octaves'
-  heading_title: 'Lesson 1: Triads, octaves and the first periodic patterns'
+  heading_title: 'Lesson 1: Triads, octaves and periodic patterns'
 - basename: The_periodic_table_from_triads_to_b6199b_lesson_2_mendeleev_periodic_law_ce2dad
   title: 'Lesson 2: Mendeleev''s periodic law | The periodic table: from triads to quantum mechanics'
   permalink: /lesson-2-mendeleevs-periodic-law/
   short_title: 'Lesson 2: Mendeleev''s periodic law'
-  heading_title: 'Lesson 2: Mendeleev''s 1869 periodic law and its predictions'
+  heading_title: 'Lesson 2: Mendeleev''s 1869 periodic law'
 - basename: The_periodic_table_from_triads_to_b6199b_lesson_3_atomic_number_moseley_iso_4dcb53
   title: 'Lesson 3: Atomic number and Moseley | The periodic table: from triads to quantum mechanics'
   permalink: /lesson-3-atomic-number-and-moseley/
   short_title: 'Lesson 3: Atomic number and Moseley'
-  heading_title: 'Lesson 3: Atomic number, isotopes and Moseley''s reordering'
+  heading_title: 'Lesson 3: Atomic number and Moseley''s reordering'
 - basename: The_periodic_table_from_triads_to_b6199b_lesson_5_periodic_trends_worked_ex_73c087
   title: 'Lesson 5: Periodic trends | The periodic table: from triads to quantum mechanics'
   permalink: /lesson-5-periodic-trends-with-worked/
@@ -467,12 +467,12 @@ sibling_links:
   title: 'Lesson 6: Timeline of discovery | The periodic table: from triads to quantum mechanics'
   permalink: /lesson-6-timeline-of-discovery/
   short_title: 'Lesson 6: Timeline of discovery'
-  heading_title: 'Lesson 6: Timeline of discovery — from triads to quantum mechanics'
+  heading_title: 'Lesson 6: Timeline of discovery'
 - basename: The_periodic_table_from_triads_to_b6199b_lesson_7_mendeleev_versus_modern_q_af56c8
   title: 'Lesson 7: Mendeleev vs the quantum table | The periodic table: from triads to quantum mechanics'
   permalink: /lesson-7-mendeleev-vs-the-quantum-table/
   short_title: 'Lesson 7: Mendeleev vs the quantum table'
-  heading_title: 'Lesson 7: Mendeleev''s table versus the modern quantum table'
+  heading_title: 'Lesson 7: Mendeleev''s table vs the quantum table'
 branch_preview_limit: 99
 up_link:
   basename: The_periodic_table_from_triads_to_b6199b
@@ -515,15 +515,15 @@ prev_link:
   title: 'Lesson 3: Atomic number and Moseley | The periodic table: from triads to quantum mechanics'
   permalink: /lesson-3-atomic-number-and-moseley/
   short_title: 'Lesson 3: Atomic number and Moseley'
-  heading_title: 'Lesson 3: Atomic number, isotopes and Moseley''s reordering'
+  heading_title: 'Lesson 3: Atomic number and Moseley''s reordering'
 next_link:
   basename: The_periodic_table_from_triads_to_b6199b_lesson_5_periodic_trends_worked_ex_73c087
   title: 'Lesson 5: Periodic trends | The periodic table: from triads to quantum mechanics'
   permalink: /lesson-5-periodic-trends-with-worked/
   short_title: 'Lesson 5: Periodic trends'
   heading_title: 'Lesson 5: Periodic trends with worked examples'
-date: '2026-12-25 12:27:48'
-last_modified_at: '2026-12-25 12:27:48'
+date: '2026-12-25 15:22:57'
+last_modified_at: '2026-12-25 15:22:57'
 header:
   og_image: /assets/images/The_periodic_table_from_triads_to_b6199b_lesson_4_quantum_mechanics_electro_db907f-overview-social-011b902e5a.jpg
   preview_image: /assets/images/The_periodic_table_from_triads_to_b6199b_lesson_4_quantum_mechanics_electro_db907f-overview.webp
@@ -568,6 +568,12 @@ role_data:
   - How many orbitals and how many electrons can a shell with n = 3 hold?
   - Why does Hund's rule place the two 2p electrons in separate orbitals rather than pairing them?
   duration: 90 minutes
+  key_facts:
+  - State the four quantum numbers, their allowed values and what each describes, and calculate the number of orbitals and maximum electron count for any given subshell.
+  - Explain the Pauli exclusion principle and electron spin, and derive the 2n² shell capacity from them.
+  - Apply the aufbau principle, Hund's rule and the Madelung ordering rule to write ground-state electron configurations for first-row transition metals.
+  - Write configurations for iron, copper and chromium, explain why the second and third depart from the simple rule, and count unpaired electrons from an orbital box diagram.
+  - Map the s-, p-, d- and f-blocks onto the subshells being filled, and explain why the periods have the lengths they do.
   heading: 'Lesson 4: Quantum mechanics and electron configuration'
 source_count: 15
 ---
@@ -599,11 +605,11 @@ By the end of this lesson you should be able to:
 <section class="related-reports-section related-reports-section-closest">
 <h3>More in this section</h3>
 <ul>
-<li><a href="{{ '/learning-path-the-periodic-table/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Learning path: the periodic table from triads to quantum mechanics</span></a></li>
-<li><a href="{{ '/lesson-2-mendeleevs-periodic-law/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Lesson 2: Mendeleev&#x27;s periodic law</span><span class="article-branch-link-heading">Lesson 2: Mendeleev&#x27;s 1869 periodic law and its predictions</span></a></li>
-<li><a href="{{ '/glossary-periodic-table-terms-from-triad/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Glossary: periodic table terms from triad to orbital</span></a></li>
-<li><a href="{{ '/lesson-7-mendeleev-vs-the-quantum-table/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Lesson 7: Mendeleev vs the quantum table</span><span class="article-branch-link-heading">Lesson 7: Mendeleev&#x27;s table versus the modern quantum table</span></a></li>
-<li><a href="{{ '/lesson-3-atomic-number-and-moseley/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Lesson 3: Atomic number and Moseley</span><span class="article-branch-link-heading">Lesson 3: Atomic number, isotopes and Moseley&#x27;s reordering</span></a></li>
+<li><a href="{{ '/lesson-2-mendeleevs-periodic-law/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Lesson 2: Mendeleev&#x27;s periodic law</span><span class="article-branch-link-heading">Lesson 2: Mendeleev&#x27;s 1869 periodic law</span></a></li>
+<li><a href="{{ '/lesson-7-mendeleev-vs-the-quantum-table/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Lesson 7: Mendeleev vs the quantum table</span><span class="article-branch-link-heading">Lesson 7: Mendeleev&#x27;s table vs the quantum table</span></a></li>
+<li><a href="{{ '/lesson-3-atomic-number-and-moseley/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Lesson 3: Atomic number and Moseley</span><span class="article-branch-link-heading">Lesson 3: Atomic number and Moseley&#x27;s reordering</span></a></li>
+<li><a href="{{ '/lesson-6-timeline-of-discovery/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Lesson 6: Timeline of discovery</span></a></li>
+<li><a href="{{ '/lesson-1-triads-and-octaves/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Lesson 1: Triads and octaves</span><span class="article-branch-link-heading">Lesson 1: Triads, octaves and periodic patterns</span></a></li>
 </ul>
 </section>
 </div>
@@ -642,7 +648,7 @@ The counting follows immediately. Because mₗ runs over 2l + 1 values, an s-sub
 
 The shapes are worth knowing qualitatively because they underpin bonding. An s-orbital is spherical. A p-orbital is a two-lobed dumbbell with a plane of zero probability (a nodal plane) through the nucleus; there are three of them, conventionally called pₓ, p_y and p_z. d-orbitals have four lobes each (except the d_z² form, which looks like two lobes plus a ring), and f-orbitals are more intricate still. The node count follows from the quantum numbers: an orbital with principal number n and angular momentum l has l angular nodes and n − l − 1 radial nodes. So 3p has one radial node, while 3d has none.
 
-In a hydrogen atom, all orbitals with the same n have the same energy: 2s and 2p are degenerate, as are 3s, 3p and 3d. That degeneracy breaks in atoms with more than one electron. Repulsion between electrons **screens** the nuclear charge, and orbitals that penetrate close to the nucleus — the s-orbitals most, then p, then d — feel that charge more strongly and are lowered in energy relative to orbitals that spend more time further out. This splitting of subshell energies by penetration and screening is the physical mechanism behind the entire block structure, and it is why the ordering of levels is a property of multi-electron atoms rather than of the quantum numbers alone<span class="citation-chip-wrap"><a class="citation-chip" href="https://chem.libretexts.org/Bookshelves/General_Chemistry/Map%3A_Chemistry_-_The_Molecular_Nature_of_Matter_and_Change_%28Silberberg%29/08%3A_Electron_Configuration_and_Chemical_Periodicity/8.02%3A_The_Quantum-Mechanical_Model_and_the_Periodic_Table" target="_blank" rel="noopener noreferrer nofollow" aria-label="[8] View source: chem.libretexts.org">[8]</a><span class="citation-popover" role="note"><span class="citation-popover-source">chem.libretexts.org</span><span class="citation-popover-title">Chemistry LibreTexts — 8.2: The Quantum-Mechanical Model and the Periodic Table</span></span></span>.
+In a hydrogen atom, all orbitals with the same n have the same energy: 2s and 2p are degenerate, as are 3s, 3p and 3d. That degeneracy breaks in atoms with more than one electron. Repulsion between electrons **screens** the nuclear charge, and orbitals that penetrate close to the nucleus — the s-orbitals most, then p, then d — feel that charge more strongly and are lowered in energy relative to orbitals that spend more time further out. This splitting of subshell energies by penetration and screening is the physical mechanism behind the entire block structure, and it is why the ordering of levels is a property of multi-electron atoms rather than of the quantum numbers alone<span class="citation-chip-wrap"><a class="citation-chip" href="https://chem.libretexts.org/Bookshelves/General_Chemistry/Map%3A_Chemistry_-_The_Molecular_Nature_of_Matter_and_Change_%28Silberberg%29/08%3A_Electron_Configuration_and_Chemical_Periodicity/8.02%3A_The_Quantum-Mechanical_Model_and_the_Periodic_Table" target="_blank" rel="noopener noreferrer nofollow" aria-label="[8] View source: chem.libretexts.org">[8]</a><span class="citation-popover" role="note"><span class="citation-popover-source">chem.libretexts.org</span><span class="citation-popover-title">Chemistry LibreTexts — 8.2: The Quantum-Mechanical Model and the Periodic Table (updated 2017</span></span></span>.
 
 
 
@@ -671,7 +677,7 @@ Check two steps. For 4s and 3d, n + l is 4 for 4s and 5 for 3d, so 4s fills firs
 
 **Hund's rule of maximum multiplicity** governs degenerate orbitals — those with the same n and l, which are equal in energy while empty. Electrons occupy them singly with parallel spins before any pairing occurs. Carbon's 2p² has two electrons in different p-orbitals rather than one doubly occupied, and oxygen's 2p⁴ has one paired pair plus two singly occupied orbitals. The driving force is twofold: keeping the electrons in different orbitals reduces electrostatic repulsion, and parallel spins gain exchange stabilisation arising from the antisymmetry of the wavefunction. "Degenerate" is the key word — Hund's rule has nothing to say about subshells of different energy.
 
-Two honest qualifications should be built into [your understanding]({{ 'check-your-understanding/' | relative_url }}) from the start. First, the Madelung rule is **empirical, not derived**. No general theorem predicts it, and it fails for roughly twenty elements: chromium and copper, niobium, molybdenum, ruthenium, rhodium, palladium and silver in the second transition row, lanthanum, cerium and gadolinium, platinum and gold, actinium, thorium, protactinium and uranium. Second, the familiar claim that the 4s subshell fills before the 3d subshell is a **bookkeeping convention**, not a literal account of what happens inside the atom. In self-consistent calculations of atoms such as chromium, the 3d orbitals are actually occupied first, and the 4s orbital lies above them; the standard configuration labels reproduce the observed energies but the assignment rests partly on convention<span class="citation-chip-wrap"><a class="citation-chip" href="https://chem.libretexts.org/Bookshelves/General_Chemistry/Map%3A_Chemistry_-_The_Molecular_Nature_of_Matter_and_Change_%28Silberberg%29/08%3A_Electron_Configuration_and_Chemical_Periodicity/8.02%3A_The_Quantum-Mechanical_Model_and_the_Periodic_Table" target="_blank" rel="noopener noreferrer nofollow" aria-label="[8] View source: chem.libretexts.org">[8]</a><span class="citation-popover" role="note"><span class="citation-popover-source">chem.libretexts.org</span><span class="citation-popover-title">Chemistry LibreTexts — 8.2: The Quantum-Mechanical Model and the Periodic Table</span></span></span>. What is not convention is the measured configuration itself, which comes from the atomic spectra tabulated in the NIST Atomic Spectra Database<span class="citation-chip-wrap"><a class="citation-chip" href="https://physics.nist.gov/PhysRefData/ASD/levels_form.html" target="_blank" rel="noopener noreferrer nofollow" aria-label="[11] View source: physics.nist.gov">[11]</a><span class="citation-popover" role="note"><span class="citation-popover-source">physics.nist.gov</span><span class="citation-popover-title">NIST — Atomic Spectra Database, Energy Levels of Atoms and Ions</span></span></span>.
+Two honest qualifications should be built into [your understanding]({{ 'check-your-understanding-periodic-table/' | relative_url }}) from the start. First, the Madelung rule is **empirical, not derived**. No general theorem predicts it, and it fails for roughly twenty elements: chromium and copper, niobium, molybdenum, ruthenium, rhodium, palladium and silver in the second transition row, lanthanum, cerium and gadolinium, platinum and gold, actinium, thorium, protactinium and uranium. Second, the familiar claim that the 4s subshell fills before the 3d subshell is a **bookkeeping convention**, not a literal account of what happens inside the atom. In self-consistent calculations of atoms such as chromium, the 3d orbitals are actually occupied first, and the 4s orbital lies above them; the standard configuration labels reproduce the observed energies but the assignment rests partly on convention<span class="citation-chip-wrap"><a class="citation-chip" href="https://chem.libretexts.org/Bookshelves/General_Chemistry/Map%3A_Chemistry_-_The_Molecular_Nature_of_Matter_and_Change_%28Silberberg%29/08%3A_Electron_Configuration_and_Chemical_Periodicity/8.02%3A_The_Quantum-Mechanical_Model_and_the_Periodic_Table" target="_blank" rel="noopener noreferrer nofollow" aria-label="[8] View source: chem.libretexts.org">[8]</a><span class="citation-popover" role="note"><span class="citation-popover-source">chem.libretexts.org</span><span class="citation-popover-title">Chemistry LibreTexts — 8.2: The Quantum-Mechanical Model and the Periodic Table (updated 2017</span></span></span>. What is not convention is the measured configuration itself, which comes from the atomic spectra tabulated in the NIST Atomic Spectra Database<span class="citation-chip-wrap"><a class="citation-chip" href="https://physics.nist.gov/PhysRefData/ASD/levels_form.html" target="_blank" rel="noopener noreferrer nofollow" aria-label="[11] View source: physics.nist.gov">[11]</a><span class="citation-popover" role="note"><span class="citation-popover-source">physics.nist.gov</span><span class="citation-popover-title">NIST — Atomic Spectra Database, Energy Levels of Atoms and Ions</span></span></span>.
 
 
 
@@ -733,7 +739,7 @@ Subshells are 3s (l = 0, 1 orbital), 3p (l = 1, 3 orbitals) and 3d (l = 2, 5 orb
 The alternative configuration is only slightly higher in energy, and placing the electron in 3d gives a half-filled d-subshell, gaining exchange stabilisation from five parallel-spin electrons in degenerate orbitals. The observed ground state is therefore 3d⁵4s¹<span class="citation-chip-wrap"><a class="citation-chip" href="https://physics.nist.gov/PhysRefData/ASD/levels_form.html" target="_blank" rel="noopener noreferrer nofollow" aria-label="[11] View source: physics.nist.gov">[11]</a><span class="citation-popover" role="note"><span class="citation-popover-source">physics.nist.gov</span><span class="citation-popover-title">NIST — Atomic Spectra Database, Energy Levels of Atoms and Ions</span></span></span>. The lesson is that Madelung's rule is a good empirical guide, not a physical law: it predicts the majority of configurations correctly but fails where subshells are close in energy and exchange effects matter. *Explanation:* rules of thumb in chemistry tend to be reliable approximations with a known failure pattern rather than exact statements.
 
 **4. Write the configuration of Fe³⁺ and determine whether it is paramagnetic or diamagnetic.**
-Fe is [Ar]3d⁶4s²; removing three electrons gives [Ar]3d⁵. The five d electrons occupy the five d orbitals singly with parallel spins, so there are five unpaired electrons and the ion is strongly paramagnetic, with a spin-only moment of about √35 ≈ 5.9 Bohr magnetons. *Explanation:* in a free transition-metal atom or ion the 4s orbitals lie above 3d, so the outer s-electrons are the first to be removed<span class="citation-chip-wrap"><a class="citation-chip" href="https://chem.libretexts.org/Bookshelves/General_Chemistry/Map%3A_Chemistry_-_The_Molecular_Nature_of_Matter_and_Change_%28Silberberg%29/08%3A_Electron_Configuration_and_Chemical_Periodicity/8.02%3A_The_Quantum-Mechanical_Model_and_the_Periodic_Table" target="_blank" rel="noopener noreferrer nofollow" aria-label="[8] View source: chem.libretexts.org">[8]</a><span class="citation-popover" role="note"><span class="citation-popover-source">chem.libretexts.org</span><span class="citation-popover-title">Chemistry LibreTexts — 8.2: The Quantum-Mechanical Model and the Periodic Table</span></span></span>.
+Fe is [Ar]3d⁶4s²; removing three electrons gives [Ar]3d⁵. The five d electrons occupy the five d orbitals singly with parallel spins, so there are five unpaired electrons and the ion is strongly paramagnetic, with a spin-only moment of about √35 ≈ 5.9 Bohr magnetons. *Explanation:* in a free transition-metal atom or ion the 4s orbitals lie above 3d, so the outer s-electrons are the first to be removed<span class="citation-chip-wrap"><a class="citation-chip" href="https://chem.libretexts.org/Bookshelves/General_Chemistry/Map%3A_Chemistry_-_The_Molecular_Nature_of_Matter_and_Change_%28Silberberg%29/08%3A_Electron_Configuration_and_Chemical_Periodicity/8.02%3A_The_Quantum-Mechanical_Model_and_the_Periodic_Table" target="_blank" rel="noopener noreferrer nofollow" aria-label="[8] View source: chem.libretexts.org">[8]</a><span class="citation-popover" role="note"><span class="citation-popover-source">chem.libretexts.org</span><span class="citation-popover-title">Chemistry LibreTexts — 8.2: The Quantum-Mechanical Model and the Periodic Table (updated 2017</span></span></span>.
 
 **5. Carbon has the configuration 1s²2s²2p². Why does Hund's rule place the two 2p electrons in separate orbitals rather than pairing them?**
 Because the three 2p orbitals are degenerate, placing the electrons singly in two different orbitals with parallel spins minimises electrostatic repulsion between them and gains exchange stabilisation from the antisymmetry of the wavefunction. The result is two unpaired electrons and a paramagnetic atom; pairing would cost energy and leave a diamagnetic atom. *Explanation:* Hund's rule applies only to degenerate orbitals — it says nothing about whether an electron goes into 2s or 2p.
@@ -744,7 +750,7 @@ Cu⁺: [Ar]3d¹⁰, zero unpaired electrons, diamagnetic. Cu²⁺: [Ar]3d⁹, on
 **7. Explain why the fourth period contains 18 elements rather than 8.**
 Beyond calcium the 3d subshell becomes available, and its five orbitals hold ten electrons. Period 4 therefore contains 4s² (2 electrons), 3d¹⁰ (10 electrons) and 4p⁶ (6 electrons), giving 18. The transition metals appear at exactly this point because the d subshell of the n = 3 shell is filled after the 4s orbital has been populated<span class="citation-chip-wrap"><a class="citation-chip" href="https://phys.libretexts.org/Bookshelves/Quantum_Mechanics/Advanced_Quantum_Mechanics_(Kok)/15%3A_The_Periodic_Table_of_the_Elements" target="_blank" rel="noopener noreferrer nofollow" aria-label="[9] View source: phys.libretexts.org">[9]</a><span class="citation-popover" role="note"><span class="citation-popover-source">phys.libretexts.org</span><span class="citation-popover-title">Physics LibreTexts — 15: The Periodic Table of the Elements</span></span></span>. *Explanation:* period lengths are sums of subshell capacities in filling order, so the appearance of each new type of subshell lengthens the following period.
 
-For definitions of quantum number, orbital, degenerate, paramagnetic and related terms, use the [glossary]({{ 'glossary-periodic-table-terms-from-triad/' | relative_url }}), and test your recall against the [self-test]({{ 'check-your-understanding/' | relative_url }}). [Lesson 5]({{ 'lesson-5-periodic-trends-with-worked/' | relative_url }}) puts these configurations to work on trends; [Lesson 7]({{ 'lesson-7-mendeleev-vs-the-quantum-table/' | relative_url }}) compares the quantum table with Mendeleev's mass-ordered one; the [learning path]({{ 'learning-path-the-periodic-table/' | relative_url }}) shows where this stage sits in the full course, and the hub gives the overview of the route from triads to quantum mechanics.
+For definitions of quantum number, orbital, degenerate, paramagnetic and related terms, use the [glossary]({{ 'glossary-periodic-table-terms-from-triad/' | relative_url }}), and test your recall against the [self-test]({{ 'check-your-understanding-periodic-table/' | relative_url }}). [Lesson 5]({{ 'lesson-5-periodic-trends-with-worked/' | relative_url }}) puts these configurations to work on trends; [Lesson 7]({{ 'lesson-7-mendeleev-vs-the-quantum-table/' | relative_url }}) compares the quantum table with Mendeleev's mass-ordered one; the [learning path]({{ 'learning-path-the-periodic-table/' | relative_url }}) shows where this stage sits in the full course, and the hub gives the overview of the route from triads to quantum mechanics.
 
 
 
@@ -759,7 +765,7 @@ For definitions of quantum number, orbital, degenerate, paramagnetic and related
 5. <a id="endnote-5"></a> **The Nobel Prize in Physics 1932 — Werner Heisenberg.** [https://www.nobelprize.org/prizes/physics/1932/summary/](https://www.nobelprize.org/prizes/physics/1932/summary/). Accessed December 25, 2026.
 6. <a id="endnote-6"></a> **The Nobel Prize in Physics 1945 — Wolfgang Pauli.** [https://www.nobelprize.org/prizes/physics/1945/summary/](https://www.nobelprize.org/prizes/physics/1945/summary/). Accessed December 25, 2026.
 7. <a id="endnote-7"></a> **The Nobel Prize in Physics 1933 — Erwin Schrödinger and Paul Dirac.** [https://www.nobelprize.org/prizes/physics/1933/summary/](https://www.nobelprize.org/prizes/physics/1933/summary/). Accessed December 25, 2026.
-8. <a id="endnote-8"></a> **Chemistry LibreTexts — 8.2: The Quantum-Mechanical Model and the Periodic Table.** [https://chem.libretexts.org/Bookshelves/General\_Chemistry/Map%3A\_Chemistry\_-\_The\_Molecular\_Nature\_of\_Matter\_and\_Change\_%28Silberberg%29/08%3A\_Electron\_Configuration\_and\_Chemical\_Periodicity/8.02%3A\_The\_Quantum-Mechanical\_Model\_and\_the\_Periodic\_Table](https://chem.libretexts.org/Bookshelves/General_Chemistry/Map%3A_Chemistry_-_The_Molecular_Nature_of_Matter_and_Change_%28Silberberg%29/08%3A_Electron_Configuration_and_Chemical_Periodicity/8.02%3A_The_Quantum-Mechanical_Model_and_the_Periodic_Table). Accessed December 25, 2026.
+8. <a id="endnote-8"></a> **Chemistry LibreTexts — 8.2: The Quantum-Mechanical Model and the Periodic Table (updated 2017).** [https://chem.libretexts.org/Bookshelves/General\_Chemistry/Map%3A\_Chemistry\_-\_The\_Molecular\_Nature\_of\_Matter\_and\_Change\_%28Silberberg%29/08%3A\_Electron\_Configuration\_and\_Chemical\_Periodicity/8.02%3A\_The\_Quantum-Mechanical\_Model\_and\_the\_Periodic\_Table](https://chem.libretexts.org/Bookshelves/General_Chemistry/Map%3A_Chemistry_-_The_Molecular_Nature_of_Matter_and_Change_%28Silberberg%29/08%3A_Electron_Configuration_and_Chemical_Periodicity/8.02%3A_The_Quantum-Mechanical_Model_and_the_Periodic_Table). Accessed December 25, 2026.
 9. <a id="endnote-9"></a> **Physics LibreTexts — 15: The Periodic Table of the Elements.** [https://phys.libretexts.org/Bookshelves/Quantum\_Mechanics/Advanced\_Quantum\_Mechanics\_(Kok)/15%3A\_The\_Periodic\_Table\_of\_the\_Elements](https://phys.libretexts.org/Bookshelves/Quantum_Mechanics/Advanced_Quantum_Mechanics_(Kok)/15%3A_The_Periodic_Table_of_the_Elements). Accessed December 25, 2026.
 10. <a id="endnote-10"></a> **The Nobel Prize in Physics 1943 — Otto Stern.** [https://www.nobelprize.org/prizes/physics/1943/summary/](https://www.nobelprize.org/prizes/physics/1943/summary/). Accessed December 25, 2026.
 11. <a id="endnote-11"></a> **NIST — Atomic Spectra Database, Energy Levels of Atoms and Ions.** [https://physics.nist.gov/PhysRefData/ASD/levels\_form.html](https://physics.nist.gov/PhysRefData/ASD/levels_form.html). Accessed December 25, 2026.

@@ -27,12 +27,12 @@ permalink: /lesson-2-mendeleevs-periodic-law/
 sidebar_expanded_urls:
 - /the-periodic-table-from-triads/
 nav_short_title: 'Lesson 2: Mendeleev''s periodic law'
-title: 'Lesson 2: Mendeleev''s 1869 periodic law and its predictions'
-title_full: 'Lesson 2: Mendeleev''s 1869 periodic law and its predictions | Periodic Table: Triads to Quantum'
+title: 'Lesson 2: Mendeleev''s 1869 periodic law'
+title_full: 'Lesson 2: Mendeleev''s 1869 periodic law | Periodic Table: Triads to Quantum'
 display_title_short: 'Lesson 2: Mendeleev''s periodic law'
 display_title: 'Lesson 2: Mendeleev''s periodic law'
-heading_title: 'Lesson 2: Mendeleev''s 1869 periodic law and its predictions'
-page_heading_title: 'Lesson 2: Mendeleev''s 1869 periodic law and its predictions'
+heading_title: 'Lesson 2: Mendeleev''s 1869 periodic law'
+page_heading_title: 'Lesson 2: Mendeleev''s 1869 periodic law'
 infographic_count: 3
 site_visual_identity: heritage-amber
 site_visual_identity_confidence: high
@@ -337,12 +337,12 @@ ui_strings:
   not_found_description: The page you were looking for does not exist or may have moved.
   not_found_home: Go to the homepage
   not_found_contents: Browse the full site index
-  home_stat_shape: Topics
-  home_stat_pages: Pages
-  home_stat_depth: Guides
-  home_stat_widest_layer: Sections
+  home_stat_shape: Coverage
+  home_stat_pages: Length
+  home_stat_depth: Reading guides
+  home_stat_widest_layer: Structure
   home_stat_main_branches: Main branches
-  home_stat_major_sections: Major sections
+  home_stat_major_sections: Structure
   topics_label: topics
   guides_label: guides
   levels_label: levels
@@ -424,35 +424,35 @@ breadcrumb_links:
   heading_title: 'The periodic table: from triads to quantum mechanics'
 sibling_links:
 - basename: The_periodic_table_from_triads_to_b6199b_self_test_e87b9e
-  title: 'Check your understanding | The periodic table: from triads to quantum mechanics'
-  permalink: /check-your-understanding/
-  short_title: Check your understanding
-  heading_title: 'Check your understanding: periodic table self test with explained answers'
+  title: 'Check your understanding: periodic table self test | The periodic table: from triads to quantum mechanics'
+  permalink: /check-your-understanding-periodic-table/
+  short_title: 'Check your understanding: periodic table self test'
+  heading_title: 'Check your understanding: periodic table self test'
 - basename: The_periodic_table_from_triads_to_b6199b_further_reading_e99a0a
-  title: 'Further reading: periodic table books, papers and primary sources | The periodic table: from triads to quantum mechanics'
+  title: 'Further reading: periodic table books and papers | The periodic table: from triads to quantum mechanics'
   permalink: /further-reading-periodic-table-books/
-  short_title: 'Further reading: periodic table books, papers and primary sources'
-  heading_title: 'Further reading: periodic table books, papers and primary sources'
+  short_title: 'Further reading: periodic table books and papers'
+  heading_title: 'Further reading: periodic table books and papers'
 - basename: The_periodic_table_from_triads_to_b6199b_glossary_407257
   title: 'Glossary: periodic table terms from triad to orbital | The periodic table: from triads to quantum mechanics'
   permalink: /glossary-periodic-table-terms-from-triad/
   short_title: 'Glossary: periodic table terms from triad to orbital'
   heading_title: 'Glossary: periodic table terms from triad to orbital'
 - basename: The_periodic_table_from_triads_to_b6199b_learning_path_6bbdd8
-  title: 'Learning path: the periodic table from triads... | The periodic table: from triads to quantum mechanics'
+  title: 'Learning path: the periodic table from triads | The periodic table: from triads to quantum mechanics'
   permalink: /learning-path-the-periodic-table/
-  short_title: 'Learning path: the periodic table from triads...'
-  heading_title: 'Learning path: the periodic table from triads to quantum mechanics'
+  short_title: 'Learning path: the periodic table from triads'
+  heading_title: 'Learning path: the periodic table from triads'
 - basename: The_periodic_table_from_triads_to_b6199b_lesson_1_triads_octaves_early_patt_29a07a
   title: 'Lesson 1: Triads and octaves | The periodic table: from triads to quantum mechanics'
   permalink: /lesson-1-triads-and-octaves/
   short_title: 'Lesson 1: Triads and octaves'
-  heading_title: 'Lesson 1: Triads, octaves and the first periodic patterns'
+  heading_title: 'Lesson 1: Triads, octaves and periodic patterns'
 - basename: The_periodic_table_from_triads_to_b6199b_lesson_3_atomic_number_moseley_iso_4dcb53
   title: 'Lesson 3: Atomic number and Moseley | The periodic table: from triads to quantum mechanics'
   permalink: /lesson-3-atomic-number-and-moseley/
   short_title: 'Lesson 3: Atomic number and Moseley'
-  heading_title: 'Lesson 3: Atomic number, isotopes and Moseley''s reordering'
+  heading_title: 'Lesson 3: Atomic number and Moseley''s reordering'
 - basename: The_periodic_table_from_triads_to_b6199b_lesson_4_quantum_mechanics_electro_db907f
   title: 'Lesson 4: Quantum mechanics and configuration | The periodic table: from triads to quantum mechanics'
   permalink: /lesson-4-quantum-mechanics/
@@ -467,12 +467,12 @@ sibling_links:
   title: 'Lesson 6: Timeline of discovery | The periodic table: from triads to quantum mechanics'
   permalink: /lesson-6-timeline-of-discovery/
   short_title: 'Lesson 6: Timeline of discovery'
-  heading_title: 'Lesson 6: Timeline of discovery — from triads to quantum mechanics'
+  heading_title: 'Lesson 6: Timeline of discovery'
 - basename: The_periodic_table_from_triads_to_b6199b_lesson_7_mendeleev_versus_modern_q_af56c8
   title: 'Lesson 7: Mendeleev vs the quantum table | The periodic table: from triads to quantum mechanics'
   permalink: /lesson-7-mendeleev-vs-the-quantum-table/
   short_title: 'Lesson 7: Mendeleev vs the quantum table'
-  heading_title: 'Lesson 7: Mendeleev''s table versus the modern quantum table'
+  heading_title: 'Lesson 7: Mendeleev''s table vs the quantum table'
 branch_preview_limit: 99
 up_link:
   basename: The_periodic_table_from_triads_to_b6199b
@@ -497,6 +497,9 @@ toc_items:
   text: 'Predictions: eka-boron, eka-aluminium and eka-silicon'
   id: predictions-eka-boron-eka-aluminium-and-eka-silicon
 - level: 2
+  text: 'Comparison: predicted versus measured properties of the three eka-elements'
+  id: comparison-predicted-versus-measured-properties-of-the-three-eka-elements
+- level: 2
   text: 'Worked example: predicting gallium from eka-aluminium'
   id: worked-example-predicting-gallium-from-eka-aluminium
 - level: 2
@@ -515,25 +518,25 @@ prev_link:
   title: 'Lesson 1: Triads and octaves | The periodic table: from triads to quantum mechanics'
   permalink: /lesson-1-triads-and-octaves/
   short_title: 'Lesson 1: Triads and octaves'
-  heading_title: 'Lesson 1: Triads, octaves and the first periodic patterns'
+  heading_title: 'Lesson 1: Triads, octaves and periodic patterns'
 next_link:
   basename: The_periodic_table_from_triads_to_b6199b_lesson_3_atomic_number_moseley_iso_4dcb53
   title: 'Lesson 3: Atomic number and Moseley | The periodic table: from triads to quantum mechanics'
   permalink: /lesson-3-atomic-number-and-moseley/
   short_title: 'Lesson 3: Atomic number and Moseley'
-  heading_title: 'Lesson 3: Atomic number, isotopes and Moseley''s reordering'
-date: '2026-12-25 12:27:35'
-last_modified_at: '2026-12-25 12:27:35'
+  heading_title: 'Lesson 3: Atomic number and Moseley''s reordering'
+date: '2026-12-25 15:22:37'
+last_modified_at: '2026-12-25 15:22:37'
 header:
-  og_image: /assets/images/The_periodic_table_from_triads_to_b6199b_lesson_2_mendeleev_periodic_law_ce2dad-overview-social-1aba86fc8d.jpg
+  og_image: /assets/images/The_periodic_table_from_triads_to_b6199b_lesson_2_mendeleev_periodic_law_ce2dad-overview-social-ae24b1a907.jpg
   preview_image: /assets/images/The_periodic_table_from_triads_to_b6199b_lesson_2_mendeleev_periodic_law_ce2dad-overview.webp
   preview_image_width: 1344
   preview_image_height: 768
   hero_media_suppressed: true
-image: /assets/images/The_periodic_table_from_triads_to_b6199b_lesson_2_mendeleev_periodic_law_ce2dad-overview-social-1aba86fc8d.jpg
+image: /assets/images/The_periodic_table_from_triads_to_b6199b_lesson_2_mendeleev_periodic_law_ce2dad-overview-social-ae24b1a907.jpg
 share_hook: 'Mendeleev''s 1869 table: rows, groups and gaps'
 social_card_layout: image
-social_image_alt: 'Preview card for "Lesson 2: Mendeleev''s 1869 periodic law and its predictions", with the selected article image beside the title.'
+social_image_alt: 'Preview card for "Lesson 2: Mendeleev''s 1869 periodic law", with the selected article image beside the title.'
 overview_data:
   key_facts:
   - State Mendeleev's periodic law as it appeared in 1869–1871, and identify the quantity he used to order the elements.
@@ -543,7 +546,7 @@ overview_data:
   - Explain the three main limits of Mendeleev's system—mass ordering, the noble gases and the rare earths—and why each required later revision rather than vindication.
   summary: In March 1869 Dmitri Mendeleev published a table of the 63 known elements arranged by increasing atomic weight, in which elements of similar chemistry fell into vertical groups—and which contained deliberate blanks marked with question marks. Those blanks were the radical step. Instead of treating an odd gap as a defect in the data, Mendeleev treated it as a claim about an element that had not yet been found, and…
   intro: In March 1869 Dmitri Mendeleev published a table of the 63 known elements arranged by increasing atomic weight, in which elements of similar chemistry fell into vertical groups—and which contained deliberate blanks marked with question marks. Those blanks were the radical step. Instead of treating an odd gap as a defect in the data, Mendeleev treated it as a claim about an element that had not yet been found, and…
-  heading: 'Lesson 2: Mendeleev''s 1869 periodic law and its predictions'
+  heading: 'Lesson 2: Mendeleev''s 1869 periodic law'
 archetype: educational
 page_role: lesson
 role_data:
@@ -569,7 +572,13 @@ role_data:
   - Which restraint on the prediction came from the element above it in the group, and which from the elements beside it?
   - Why was this a double crisis for Mendeleev's system?
   duration: 65 minutes
-  heading: 'Lesson 2: Mendeleev''s 1869 periodic law and its predictions'
+  key_facts:
+  - State Mendeleev's periodic law as it appeared in 1869–1871, and identify the quantity he used to order the elements.
+  - Describe the layout of his table, explain why specific gaps appeared in it, and say what made leaving a gap methodologically different from merely leaving an error uncorrected.
+  - Name the predicted elements eka-boron, eka-aluminium and eka-silicon, and match each to the element that eventually filled the slot.
+  - Use the eka-aluminium prediction as a worked example of chemical interpolation, including the role of a neighbouring oxide formula and a self-correcting density prediction.
+  - Explain the three main limits of Mendeleev's system—mass ordering, the noble gases and the rare earths—and why each required later revision rather than vindication.
+  heading: 'Lesson 2: Mendeleev''s 1869 periodic law'
 source_count: 8
 ---
 <p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated 2026-12-25</span></p>
@@ -578,7 +587,7 @@ source_count: 8
 
 For the wider context, see [Glossary: periodic table terms from triad to orbital]({{ 'glossary-periodic-table-terms-from-triad/' | relative_url }}).
 
-Related pages in this guide: [Lesson 7: Mendeleev vs the quantum table]({{ 'lesson-7-mendeleev-vs-the-quantum-table/' | relative_url }}), [Lesson 1: Triads and octaves]({{ 'lesson-1-triads-and-octaves/' | relative_url }}) and [Self-test]({{ 'check-your-understanding/' | relative_url }}).
+Related pages in this guide: [Lesson 7: Mendeleev vs the quantum table]({{ 'lesson-7-mendeleev-vs-the-quantum-table/' | relative_url }}), [Lesson 1: Triads and octaves]({{ 'lesson-1-triads-and-octaves/' | relative_url }}) and [Self-test]({{ 'check-your-understanding-periodic-table/' | relative_url }}).
 
 
 
@@ -598,11 +607,11 @@ In March 1869 Dmitri Mendeleev published a table of the 63 known elements arrang
 <section class="related-reports-section related-reports-section-closest">
 <h3>More in this section</h3>
 <ul>
-<li><a href="{{ '/glossary-periodic-table-terms-from-triad/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Glossary: periodic table terms from triad to orbital</span></a></li>
-<li><a href="{{ '/learning-path-the-periodic-table/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Learning path: the periodic table from triads to quantum mechanics</span></a></li>
-<li><a href="{{ '/lesson-7-mendeleev-vs-the-quantum-table/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Lesson 7: Mendeleev vs the quantum table</span><span class="article-branch-link-heading">Lesson 7: Mendeleev&#x27;s table versus the modern quantum table</span></a></li>
+<li><a href="{{ '/lesson-7-mendeleev-vs-the-quantum-table/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Lesson 7: Mendeleev vs the quantum table</span><span class="article-branch-link-heading">Lesson 7: Mendeleev&#x27;s table vs the quantum table</span></a></li>
 <li><a href="{{ '/lesson-5-periodic-trends-with-worked/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Lesson 5: Periodic trends</span><span class="article-branch-link-heading">Lesson 5: Periodic trends with worked examples</span></a></li>
-<li><a href="{{ '/further-reading-periodic-table-books/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Further reading: periodic table books, papers and primary sources</span></a></li>
+<li><a href="{{ '/glossary-periodic-table-terms-from-triad/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Glossary: periodic table terms from triad to orbital</span></a></li>
+<li><a href="{{ '/check-your-understanding-periodic-table/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Check your understanding: periodic table self test</span></a></li>
+<li><a href="{{ '/further-reading-periodic-table-books/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Further reading: periodic table books and papers</span></a></li>
 </ul>
 </section>
 </div>
@@ -654,6 +663,19 @@ The three confirmed predictions are summarised below. Predicted figures are Mend
 
 Two further predictions were filled only in the twentieth century: eka-manganese became technetium, the first artificially produced element, made by Carlo Perrier and Emilio Segrè in 1937, and dvi-manganese became rhenium, identified by Walter Noddack, Ida Tacke and Otto Berg in 1925<span class="citation-chip-wrap"><a class="citation-chip" href="https://chem.libretexts.org/Bookshelves/Introductory_Chemistry/Chemistry_for_Changing_Times_(Hill_and_McCreary)/02%3A_Atoms/2.05%3A_Mendeleev_and_Periodic_Table" target="_blank" rel="noopener noreferrer nofollow" aria-label="[3] View source: chem.libretexts.org">[3]</a><span class="citation-popover" role="note"><span class="citation-popover-source">chem.libretexts.org</span><span class="citation-popover-title">Chemistry LibreTexts — 2.5: Mendeleev and Periodic Table</span></span></span>. The prediction therefore had a record extending well beyond the nineteenth century. The oxide and chloride predictions were often sharper than the density predictions. For eka-silicon, Mendeleev forecast an oxide EsO₂ with a density near 4.7 g cm⁻³ and a volatile liquid chloride EsCl₄ boiling below 100 °C. Germanium dioxide comes in a rutile form of density about 4.7 g cm⁻³, and germanium tetrachloride boils at 83 °C<span class="citation-chip-wrap"><a class="citation-chip" href="https://chem.libretexts.org/Bookshelves/Introductory_Chemistry/Chemistry_for_Changing_Times_(Hill_and_McCreary)/02%3A_Atoms/2.05%3A_Mendeleev_and_Periodic_Table" target="_blank" rel="noopener noreferrer nofollow" aria-label="[3] View source: chem.libretexts.org">[3]</a><span class="citation-popover" role="note"><span class="citation-popover-source">chem.libretexts.org</span><span class="citation-popover-title">Chemistry LibreTexts — 2.5: Mendeleev and Periodic Table</span></span></span><span class="citation-chip-wrap"><a class="citation-chip" href="https://periodic-table.rsc.org/" target="_blank" rel="noopener noreferrer nofollow" aria-label="[5] View source: periodic-table.rsc.org">[5]</a><span class="citation-popover" role="note"><span class="citation-popover-source">periodic-table.rsc.org</span><span class="citation-popover-title">Royal Society of Chemistry — Periodic Table (element data for gallium, scandium, germanium</span></span></span>.
 
+## Comparison: predicted versus measured properties of the three eka-elements {#comparison-predicted-versus-measured-properties-of-the-three-eka-elements}
+
+| Feature | Eka-boron → scandium | Eka-aluminium → gallium | Eka-silicon → germanium |
+|---|---|---|---|
+| Predicted atomic weight | 44 | 68 | 72 |
+| Measured atomic weight | 44.96 | 69.72 | 72.63 |
+| Predicted density (g cm⁻³) | about 3.5 | 5.9–6.0 | 5.5 |
+| Measured density (g cm⁻³) | 2.99 | 5.91 | 5.34 |
+| Year found | 1879 | 1875 | 1886 |
+
+
+
+
 ## Worked example: predicting gallium from eka-aluminium {#worked-example-predicting-gallium-from-eka-aluminium}
 
 Here is the full prediction chain for the gap below aluminium, reconstructed step by step from Mendeleev's own method.
@@ -670,9 +692,6 @@ Here is the full prediction chain for the gap below aluminium, reconstructed ste
 
 **Step 6 — Watch the prediction correct the measurement.** Lecoq's first published density for gallium was about 4.7 g cm⁻³. Mendeleev wrote to him pointing out the discrepancy with the prediction and suggesting that the sample was impure; re-measurement on purified gallium gave 5.904 g cm⁻³, matching the predicted 5.9–6.0<span class="citation-chip-wrap"><a class="citation-chip" href="https://chem.libretexts.org/Bookshelves/Introductory_Chemistry/Chemistry_for_Changing_Times_(Hill_and_McCreary)/02%3A_Atoms/2.05%3A_Mendeleev_and_Periodic_Table" target="_blank" rel="noopener noreferrer nofollow" aria-label="[3] View source: chem.libretexts.org">[3]</a><span class="citation-popover" role="note"><span class="citation-popover-source">chem.libretexts.org</span><span class="citation-popover-title">Chemistry LibreTexts — 2.5: Mendeleev and Periodic Table</span></span></span><span class="citation-chip-wrap"><a class="citation-chip" href="https://periodic-table.rsc.org/" target="_blank" rel="noopener noreferrer nofollow" aria-label="[5] View source: periodic-table.rsc.org">[5]</a><span class="citation-popover" role="note"><span class="citation-popover-source">periodic-table.rsc.org</span><span class="citation-popover-title">Royal Society of Chemistry — Periodic Table (element data for gallium, scandium, germanium</span></span></span>. This is the most instructive moment in the episode. A prediction that had merely turned out right would be a lucky guess; a prediction that could tell a professional discoverer to remeasure his own sample and be vindicated had begun to act as a law, in the same way that astronomical predictions identified Neptune. Note also what would have counted as a failure: gallium forming a divalent oxide, or a density genuinely near 4.7, would have broken the group assignment.
 
-
-
-
 ## Limits and revisions of Mendeleev's table {#limits-and-revisions-of-mendeleevs-table}
 
 Mendeleev's system succeeded so decisively that its failures tend to be forgotten. Four of them matter for any student who wants to understand the table as evidence rather than anecdote.
@@ -684,6 +703,9 @@ Mendeleev's system succeeded so decisively that its failures tend to be forgotte
 **The rare earths were a knot.** The lanthanides (atomic numbers 57–71) are chemically so similar that mass-ordered tables could not separate them: several occupied one or two slots and arguments over their number confused the table for decades. They were only placed properly after Moseley's atomic numbers and Niels Bohr's shell interpretation gave criteria independent of mass and chemistry<span class="citation-chip-wrap"><a class="citation-chip" href="https://ufn.ru/en/articles/1970/1/a/" target="_blank" rel="noopener noreferrer nofollow" aria-label="[2] View source: ufn.ru">[2]</a><span class="citation-popover" role="note"><span class="citation-popover-source">ufn.ru</span><span class="citation-popover-title">El&#x27;yashevich, M. A. — The Mendeleev periodic law, atomic spectra, and atomic structure, Soviet Physics Uspekhi 13 (1970</span></span></span>. This is the clearest case where the periodic law was sound but its organising variable was not.
 
 **Some predictions were simply false.** Mendeleev predicted elements lighter than hydrogen to fill the supposed ether, including one he called newtonium, and a "coronium" in the solar corona, alongside his fruitful predictions of eka-caesium (francium, 1939) and eka-tantalum (protactinium)<span class="citation-chip-wrap"><a class="citation-chip" href="https://chem.libretexts.org/Bookshelves/General_Chemistry/Map%3A_Chemistry_(Zumdahl_and_Decoste)/10%3A_Atomic_Theory_and_Quantum_Mechanics/10.12%3A_The_History_of_the_Periodic_Table" target="_blank" rel="noopener noreferrer nofollow" aria-label="[4] View source: chem.libretexts.org">[4]</a><span class="citation-popover" role="note"><span class="citation-popover-source">chem.libretexts.org</span><span class="citation-popover-title">Chemistry LibreTexts — 10.12: The History of the Periodic Table (Zumdahl and Decoste</span></span></span>. He also never accepted that atoms were divisible: radioactivity, understood from about 1896 and recognised by the 1903 Nobel Prize in Physics to Becquerel and the Curies, implied elements could transform into other elements, which he resisted<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.nobelprize.org/prizes/physics/1903/summary/" target="_blank" rel="noopener noreferrer nofollow" aria-label="[6] View source: nobelprize.org">[6]</a><span class="citation-popover" role="note"><span class="citation-popover-source">nobelprize.org</span><span class="citation-popover-title">The Nobel Prize in Physics 1903 — summary</span></span></span>. The law he established became the framework within which atomic structure was decoded, but Mendeleev himself did not take part in that decoding.
+
+
+
 
 ## Practice questions with explained answers {#practice-questions-with-explained-answers}
 
@@ -706,10 +728,7 @@ It created a weight-ordering reversal, pushing argon ahead of potassium, and arg
 **6. The tellurium–iodine anomaly did not undermine the periodic law, but it did undermine one assumption built into Mendeleev's version of it. Explain the difference.**
 The law says that properties repeat periodically as a numerical quantity increases. That claim holds whether the quantity is atomic weight or atomic number. What failed was the identification of the ordering quantity with averaged atomic mass, since naturally occurring tellurium includes heavy isotopes that push its standard atomic weight above iodine's while its nuclear charge is one less<span class="citation-chip-wrap"><a class="citation-chip" href="https://doi.org/10.1515/pac-2019-0603" target="_blank" rel="noopener noreferrer nofollow" aria-label="[8] View source: doi.org">[8]</a><span class="citation-popover" role="note"><span class="citation-popover-source">doi.org</span><span class="citation-popover-title">Prohaska, T. et al. (2022) — Standard atomic weights of the elements 2021 (IUPAC Technical Report), Pure and Applied Chemistry 94(5), 573–600</span></span></span>. Mendeleev's table kept the correct order by trusting chemistry over mass; Moseley then supplied the variable that agreed with both<span class="citation-chip-wrap"><a class="citation-chip" href="https://ufn.ru/en/articles/1970/1/a/" target="_blank" rel="noopener noreferrer nofollow" aria-label="[2] View source: ufn.ru">[2]</a><span class="citation-popover" role="note"><span class="citation-popover-source">ufn.ru</span><span class="citation-popover-title">El&#x27;yashevich, M. A. — The Mendeleev periodic law, atomic spectra, and atomic structure, Soviet Physics Uspekhi 13 (1970</span></span></span>.
 
-For definitions of any unfamiliar terms here—*eka-*, valence, oxide formula, group—use the [glossary]({{ 'glossary-periodic-table-terms-from-triad/' | relative_url }}), and test yourself further with the [self-test]({{ 'check-your-understanding/' | relative_url }}). [Lesson 1]({{ 'lesson-1-triads-and-octaves/' | relative_url }}) covers the triads and octaves that Mendeleev built on; [Lesson 6]({{ 'lesson-6-timeline-of-discovery/' | relative_url }}) places these dates on a single chronology; and [Lesson 7]({{ 'lesson-7-mendeleev-vs-the-quantum-table/' | relative_url }}) compares the completed mass-ordered system with the quantum table that replaced its ordering variable. The course hub shows how this stage connects to the rest of the route from triads to quantum mechanics.
-
-
-
+For definitions of any unfamiliar terms here—*eka-*, valence, oxide formula, group—use the [glossary]({{ 'glossary-periodic-table-terms-from-triad/' | relative_url }}), and test yourself further with the [self-test]({{ 'check-your-understanding-periodic-table/' | relative_url }}). [Lesson 1]({{ 'lesson-1-triads-and-octaves/' | relative_url }}) covers the triads and octaves that Mendeleev built on; [Lesson 6]({{ 'lesson-6-timeline-of-discovery/' | relative_url }}) places these dates on a single chronology; and [Lesson 7]({{ 'lesson-7-mendeleev-vs-the-quantum-table/' | relative_url }}) compares the completed mass-ordered system with the quantum table that replaced its ordering variable. The course hub shows how this stage connects to the rest of the route from triads to quantum mechanics.
 
 ## Endnotes {#endnotes}
 

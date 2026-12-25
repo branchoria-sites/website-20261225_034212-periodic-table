@@ -337,12 +337,12 @@ ui_strings:
   not_found_description: The page you were looking for does not exist or may have moved.
   not_found_home: Go to the homepage
   not_found_contents: Browse the full site index
-  home_stat_shape: Topics
-  home_stat_pages: Pages
-  home_stat_depth: Guides
-  home_stat_widest_layer: Sections
+  home_stat_shape: Coverage
+  home_stat_pages: Length
+  home_stat_depth: Reading guides
+  home_stat_widest_layer: Structure
   home_stat_main_branches: Main branches
-  home_stat_major_sections: Major sections
+  home_stat_major_sections: Structure
   topics_label: topics
   guides_label: guides
   levels_label: levels
@@ -424,40 +424,40 @@ breadcrumb_links:
   heading_title: 'The periodic table: from triads to quantum mechanics'
 sibling_links:
 - basename: The_periodic_table_from_triads_to_b6199b_self_test_e87b9e
-  title: 'Check your understanding | The periodic table: from triads to quantum mechanics'
-  permalink: /check-your-understanding/
-  short_title: Check your understanding
-  heading_title: 'Check your understanding: periodic table self test with explained answers'
+  title: 'Check your understanding: periodic table self test | The periodic table: from triads to quantum mechanics'
+  permalink: /check-your-understanding-periodic-table/
+  short_title: 'Check your understanding: periodic table self test'
+  heading_title: 'Check your understanding: periodic table self test'
 - basename: The_periodic_table_from_triads_to_b6199b_further_reading_e99a0a
-  title: 'Further reading: periodic table books, papers... | The periodic table: from triads to quantum mechanics'
+  title: 'Further reading: periodic table books and papers | The periodic table: from triads to quantum mechanics'
   permalink: /further-reading-periodic-table-books/
-  short_title: 'Further reading: periodic table books, papers...'
-  heading_title: 'Further reading: periodic table books, papers and primary sources'
+  short_title: 'Further reading: periodic table books and papers'
+  heading_title: 'Further reading: periodic table books and papers'
 - basename: The_periodic_table_from_triads_to_b6199b_glossary_407257
   title: 'Glossary: periodic table terms from triad to orbital | The periodic table: from triads to quantum mechanics'
   permalink: /glossary-periodic-table-terms-from-triad/
   short_title: 'Glossary: periodic table terms from triad to orbital'
   heading_title: 'Glossary: periodic table terms from triad to orbital'
 - basename: The_periodic_table_from_triads_to_b6199b_learning_path_6bbdd8
-  title: 'Learning path: the periodic table from triads to quantum mechanics | The periodic table: from triads to quantum mechanics'
+  title: 'Learning path: the periodic table from triads | The periodic table: from triads to quantum mechanics'
   permalink: /learning-path-the-periodic-table/
-  short_title: 'Learning path: the periodic table from triads to quantum mechanics'
-  heading_title: 'Learning path: the periodic table from triads to quantum mechanics'
+  short_title: 'Learning path: the periodic table from triads'
+  heading_title: 'Learning path: the periodic table from triads'
 - basename: The_periodic_table_from_triads_to_b6199b_lesson_1_triads_octaves_early_patt_29a07a
   title: 'Lesson 1: Triads and octaves | The periodic table: from triads to quantum mechanics'
   permalink: /lesson-1-triads-and-octaves/
   short_title: 'Lesson 1: Triads and octaves'
-  heading_title: 'Lesson 1: Triads, octaves and the first periodic patterns'
+  heading_title: 'Lesson 1: Triads, octaves and periodic patterns'
 - basename: The_periodic_table_from_triads_to_b6199b_lesson_2_mendeleev_periodic_law_ce2dad
   title: 'Lesson 2: Mendeleev''s periodic law | The periodic table: from triads to quantum mechanics'
   permalink: /lesson-2-mendeleevs-periodic-law/
   short_title: 'Lesson 2: Mendeleev''s periodic law'
-  heading_title: 'Lesson 2: Mendeleev''s 1869 periodic law and its predictions'
+  heading_title: 'Lesson 2: Mendeleev''s 1869 periodic law'
 - basename: The_periodic_table_from_triads_to_b6199b_lesson_3_atomic_number_moseley_iso_4dcb53
   title: 'Lesson 3: Atomic number and Moseley | The periodic table: from triads to quantum mechanics'
   permalink: /lesson-3-atomic-number-and-moseley/
   short_title: 'Lesson 3: Atomic number and Moseley'
-  heading_title: 'Lesson 3: Atomic number, isotopes and Moseley''s reordering'
+  heading_title: 'Lesson 3: Atomic number and Moseley''s reordering'
 - basename: The_periodic_table_from_triads_to_b6199b_lesson_4_quantum_mechanics_electro_db907f
   title: 'Lesson 4: Quantum mechanics and configuration | The periodic table: from triads to quantum mechanics'
   permalink: /lesson-4-quantum-mechanics/
@@ -467,12 +467,12 @@ sibling_links:
   title: 'Lesson 6: Timeline of discovery | The periodic table: from triads to quantum mechanics'
   permalink: /lesson-6-timeline-of-discovery/
   short_title: 'Lesson 6: Timeline of discovery'
-  heading_title: 'Lesson 6: Timeline of discovery — from triads to quantum mechanics'
+  heading_title: 'Lesson 6: Timeline of discovery'
 - basename: The_periodic_table_from_triads_to_b6199b_lesson_7_mendeleev_versus_modern_q_af56c8
   title: 'Lesson 7: Mendeleev vs the quantum table | The periodic table: from triads to quantum mechanics'
   permalink: /lesson-7-mendeleev-vs-the-quantum-table/
   short_title: 'Lesson 7: Mendeleev vs the quantum table'
-  heading_title: 'Lesson 7: Mendeleev''s table versus the modern quantum table'
+  heading_title: 'Lesson 7: Mendeleev''s table vs the quantum table'
 branch_preview_limit: 99
 up_link:
   basename: The_periodic_table_from_triads_to_b6199b
@@ -500,6 +500,9 @@ toc_items:
   text: Electronegativity and electron affinity
   id: electronegativity-and-electron-affinity
 - level: 2
+  text: 'Comparison: how the main periodic trends behave'
+  id: comparison-how-the-main-periodic-trends-behave
+- level: 2
   text: 'Worked example: ranking Na, Mg, Al and K by first ionisation energy'
   id: worked-example-ranking-na-mg-al-and-k-by-first-ionisation-energy
 - level: 2
@@ -521,9 +524,9 @@ next_link:
   title: 'Lesson 6: Timeline of discovery | The periodic table: from triads to quantum mechanics'
   permalink: /lesson-6-timeline-of-discovery/
   short_title: 'Lesson 6: Timeline of discovery'
-  heading_title: 'Lesson 6: Timeline of discovery — from triads to quantum mechanics'
-date: '2026-12-25 12:27:50'
-last_modified_at: '2026-12-25 12:27:50'
+  heading_title: 'Lesson 6: Timeline of discovery'
+date: '2026-12-25 15:23:15'
+last_modified_at: '2026-12-25 15:23:15'
 header:
   og_image: /assets/images/The_periodic_table_from_triads_to_b6199b_lesson_5_periodic_trends_worked_ex_73c087-overview-social-4203bb5221.jpg
   preview_image: /assets/images/The_periodic_table_from_triads_to_b6199b_lesson_5_periodic_trends_worked_ex_73c087-overview.webp
@@ -578,6 +581,13 @@ role_data:
     explanation: ''
     options: []
   count: 7
+  key_facts:
+  - Calculate an approximate effective nuclear charge using Slater's rules and explain why it rises across a period and barely changes down a group.
+  - Describe and explain the variation of atomic (and ionic) radius across periods and down groups, including the change from cations to anions in an isoelectronic series.
+  - Describe the trend in first ionisation energy, and explain the four main anomalies using subshell filling, electron pairing and penetration.
+  - Distinguish electron affinity from electronegativity, explain the two best-known electron-affinity anomalies, and say why electronegativity has no single definition.
+  - Rank a set of elements by first ionisation energy using configuration arguments alone, and justify each ordering step.
+  - Electrons in shells with principal number n + 1 or higher contribute nothing to σ.
   heading: 'Lesson 5: Periodic trends with worked examples'
 source_count: 9
 ---
@@ -585,7 +595,7 @@ source_count: 9
 
 <!-- phoenix-provider: api model=deepseek-v4.1-flash-free mode=thinking+web_search requested_mode=thinking+web_search retrieval=enabled sources=15 grounding=retrieved citations=from-retrieved-sources -->
 
-Related pages in this guide: [Lesson 7: Mendeleev vs the quantum table]({{ 'lesson-7-mendeleev-vs-the-quantum-table/' | relative_url }}), [Lesson 1: Triads and octaves]({{ 'lesson-1-triads-and-octaves/' | relative_url }}), [Glossary]({{ 'glossary-periodic-table-terms-from-triad/' | relative_url }}) and [Self-test]({{ 'check-your-understanding/' | relative_url }}).
+Related pages in this guide: [Lesson 7: Mendeleev vs the quantum table]({{ 'lesson-7-mendeleev-vs-the-quantum-table/' | relative_url }}), [Lesson 1: Triads and octaves]({{ 'lesson-1-triads-and-octaves/' | relative_url }}), [Glossary]({{ 'glossary-periodic-table-terms-from-triad/' | relative_url }}) and [Self-test]({{ 'check-your-understanding-periodic-table/' | relative_url }}).
 
 
 
@@ -609,11 +619,11 @@ By the end of this lesson you should be able to:
 <section class="related-reports-section related-reports-section-closest">
 <h3>More in this section</h3>
 <ul>
-<li><a href="{{ '/further-reading-periodic-table-books/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Further reading: periodic table books, papers and primary sources</span></a></li>
-<li><a href="{{ '/lesson-1-triads-and-octaves/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Lesson 1: Triads and octaves</span><span class="article-branch-link-heading">Lesson 1: Triads, octaves and the first periodic patterns</span></a></li>
+<li><a href="{{ '/glossary-periodic-table-terms-from-triad/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Glossary: periodic table terms from triad to orbital</span></a></li>
+<li><a href="{{ '/further-reading-periodic-table-books/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Further reading: periodic table books and papers</span></a></li>
+<li><a href="{{ '/lesson-1-triads-and-octaves/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Lesson 1: Triads and octaves</span><span class="article-branch-link-heading">Lesson 1: Triads, octaves and periodic patterns</span></a></li>
 <li><a href="{{ '/the-periodic-table-from-triads/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">The periodic table from triads to quantum mechanic</span><span class="article-branch-link-heading">The periodic table: from triads to quantum mechanics</span></a></li>
-<li><a href="{{ '/lesson-7-mendeleev-vs-the-quantum-table/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Lesson 7: Mendeleev vs the quantum table</span><span class="article-branch-link-heading">Lesson 7: Mendeleev&#x27;s table versus the modern quantum table</span></a></li>
-<li><a href="{{ '/lesson-2-mendeleevs-periodic-law/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Lesson 2: Mendeleev&#x27;s periodic law</span><span class="article-branch-link-heading">Lesson 2: Mendeleev&#x27;s 1869 periodic law and its predictions</span></a></li>
+<li><a href="{{ '/lesson-7-mendeleev-vs-the-quantum-table/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Lesson 7: Mendeleev vs the quantum table</span><span class="article-branch-link-heading">Lesson 7: Mendeleev&#x27;s table vs the quantum table</span></a></li>
 </ul>
 </section>
 </div>
@@ -653,10 +663,7 @@ Slater's rules (1930) give a workable recipe<span class="citation-chip-wrap"><a 
 
 The trend across a period follows directly. Sodium's outer electron is 3s¹, screened by two 1s electrons (2 × 1.00 = 2.00) and the eight n = 2 electrons (8 × 0.85 = 6.80), giving σ = 8.80 and Z_eff = 11 − 8.80 = 2.20. Magnesium has 3s², so the extra same-shell electron adds 0.35: σ = 9.15, Z_eff = 12 − 9.15 = 2.85. Adding one proton and one same-shell electron raises the net pull on the outer electrons by 0.65 units. Across the whole period the pattern continues: for chlorine's 3s electron, σ is unchanged from magnesium's shell content but Z is 17, so Z_eff is around 5 or more. The outer electrons are pulled in harder while remaining in the same shell.
 
-Down a group the calculation refuses to deliver a similar increase. Potassium's 4s¹ electron is screened by eighteen inner electrons, of which eight (the n = 3 shell) contribute 0.85 and ten contribute 1.00, giving σ = 16.80 and Z_eff = 19 − 16.80 = 2.20 — the same value as sodium. The extra protons are exactly cancelled by the extra screening, and crucially the electron sits in a shell one level further out. So the outer electron is not held more strongly; it is held less strongly. Slater's rules are a 1930 approximation and modern calculations differ in detail, but the qualitative conclusion is right and it is what the trends are built on<span class="citation-chip-wrap"><a class="citation-chip" href="https://chem.libretexts.org/Bookshelves/Introductory_Chemistry/Introductory_Chemistry_(LibreTexts)/09%3A_Electrons_in_Atoms_and_the_Periodic_Table/9.09%3A_Periodic_Trends_-_Atomic_Size_Ionization_Energy_and_Metallic_Character" target="_blank" rel="noopener noreferrer nofollow" aria-label="[2] View source: chem.libretexts.org">[2]</a><span class="citation-popover" role="note"><span class="citation-popover-source">chem.libretexts.org</span><span class="citation-popover-title">Chemistry LibreTexts — 9.9: Periodic Trends: Atomic Size, Ionization Energy and Metallic Character</span></span></span><span class="citation-chip-wrap"><a class="citation-chip" href="https://chem.libretexts.org/Bookshelves/General_Chemistry/Map%3A_Chemistry_-_The_Molecular_Nature_of_Matter_and_Change_%28Silberberg%29/08%3A_Electron_Configuration_and_Chemical_Periodicity/8.03%3A_Trends_in_Three_Atomic_Properties" target="_blank" rel="noopener noreferrer nofollow" aria-label="[4] View source: chem.libretexts.org">[4]</a><span class="citation-popover" role="note"><span class="citation-popover-source">chem.libretexts.org</span><span class="citation-popover-title">Chemistry LibreTexts — 8.3: Trends in Three Atomic Properties (Silberberg</span></span></span>.
-
-
-
+Down a group the calculation refuses to deliver a similar increase. Potassium's 4s¹ electron is screened by eighteen inner electrons, of which eight (the n = 3 shell) contribute 0.85 and ten contribute 1.00, giving σ = 16.80 and Z_eff = 19 − 16.80 = 2.20 — the same value as sodium. The extra protons are exactly cancelled by the extra screening, and crucially the electron sits in a shell one level further out. So the outer electron is not held more strongly; it is held less strongly. Slater's rules are a 1930 approximation and modern calculations differ in detail, but the qualitative conclusion is right and it is what the trends are built on<span class="citation-chip-wrap"><a class="citation-chip" href="https://chem.libretexts.org/Bookshelves/Introductory_Chemistry/Introductory_Chemistry_(LibreTexts)/09%3A_Electrons_in_Atoms_and_the_Periodic_Table/9.09%3A_Periodic_Trends_-_Atomic_Size_Ionization_Energy_and_Metallic_Character" target="_blank" rel="noopener noreferrer nofollow" aria-label="[2] View source: chem.libretexts.org">[2]</a><span class="citation-popover" role="note"><span class="citation-popover-source">chem.libretexts.org</span><span class="citation-popover-title">Chemistry LibreTexts — 9.9: Periodic Trends: Atomic Size, Ionization Energy and Metallic Character</span></span></span><span class="citation-chip-wrap"><a class="citation-chip" href="https://chem.libretexts.org/Bookshelves/General_Chemistry/Map%3A_Chemistry_-_The_Molecular_Nature_of_Matter_and_Change_%28Silberberg%29/08%3A_Electron_Configuration_and_Chemical_Periodicity/8.03%3A_Trends_in_Three_Atomic_Properties" target="_blank" rel="noopener noreferrer nofollow" aria-label="[4] View source: chem.libretexts.org">[4]</a><span class="citation-popover" role="note"><span class="citation-popover-source">chem.libretexts.org</span><span class="citation-popover-title">Chemistry LibreTexts — 8.3: Trends in Three Atomic Properties (Silberberg) (updated 2017</span></span></span>.
 
 ## Atomic radius across periods and down groups {#atomic-radius-across-periods-and-down-groups}
 
@@ -665,6 +672,9 @@ Sizes cannot be measured by a ruler; an "atomic radius" is defined from the dist
 With that caveat, the trends are unambiguous. **Across a period**, the radius decreases. Lithium (Z = 3) to fluorine (Z = 9), shown on a common empirical scale, runs roughly 152, 112, 88, 77, 70, 66 and 64 pm: a factor of more than two in shrinking. The cause is the rising Z_eff on electrons that all belong to the n = 2 shell; fewer than half a shell of charge separates lithium and fluorine, yet the added protons pull that shell inward steadily<span class="citation-chip-wrap"><a class="citation-chip" href="https://chem.libretexts.org/Courses/University_of_Florida/CHM2047%3A_One-Semester_General_Chemistry_(Kleiman)/04%3A_Periodic_Trends_in_Elements_and_Compounds/4.03%3A_Sizes_of_Atoms_and_Ions" target="_blank" rel="noopener noreferrer nofollow" aria-label="[5] View source: chem.libretexts.org">[5]</a><span class="citation-popover" role="note"><span class="citation-popover-source">chem.libretexts.org</span><span class="citation-popover-title">Chemistry LibreTexts — 4.03: Sizes of Atoms and Ions (University of Florida, Kleiman</span></span></span>. **Down a group**, the radius increases: 152 pm for lithium, 186 for sodium, 227 for potassium, 248 for rubidium, 265 for caesium. Each step adds a whole new shell, so the outer electrons start further from the nucleus and are screened more heavily. Even though Z increases by eight every step, the new shell wins.
 
 Ions sharpen the point. In an **isoelectronic series** — different elements with the same electron count — radius depends on charge. The series N³⁻, O²⁻, F⁻, Na⁺, Mg²⁺ and Al³⁺ all have ten electrons, but the nuclear charges run from 7 to 13. With the same electron count, the stronger nuclear charge simply pulls the same cloud in tighter, so radii fall monotonically from about 146 pm at N³⁻ to about 53 pm at Al³⁺<span class="citation-chip-wrap"><a class="citation-chip" href="https://chem.libretexts.org/Courses/University_of_Florida/CHM2047%3A_One-Semester_General_Chemistry_(Kleiman)/04%3A_Periodic_Trends_in_Elements_and_Compounds/4.03%3A_Sizes_of_Atoms_and_Ions" target="_blank" rel="noopener noreferrer nofollow" aria-label="[5] View source: chem.libretexts.org">[5]</a><span class="citation-popover" role="note"><span class="citation-popover-source">chem.libretexts.org</span><span class="citation-popover-title">Chemistry LibreTexts — 4.03: Sizes of Atoms and Ions (University of Florida, Kleiman</span></span></span>. A sodium atom (11 electrons, radius 186 pm) losing an electron gives Na⁺ (10 electrons, radius about 102 pm) — cations are smaller than their parent atoms, and anions larger, because they respectively reduce and increase electron repulsion. The explanation is not chemistry-specific: it is the same Z_eff argument, applied to ions.
+
+
+
 
 ## Ionisation energy and its anomalies {#ionisation-energy-and-its-anomalies}
 
@@ -709,6 +719,16 @@ On that scale, fluorine ranks highest at 3.98, oxygen second at 3.44, chlorine t
 
 Electronegativity increases across a period and decreases down a group, following the radius and ionisation-energy arguments. Note the recurring pattern: fluorine is the most *electronegative* element yet chlorine has the higher *electron affinity*. These are not contradictory because the two quantities answer different questions: electron affinity measures adding an electron to an isolated atom in a vacuum, electronegativity measures attracting an electron within a bond where it is already sharing one. Explaining the distinction is a common exam question and a fair one.
 
+## Comparison: how the main periodic trends behave {#comparison-how-the-main-periodic-trends-behave}
+
+| Feature | Across a period (left to right) | Down a group (top to bottom) |
+|---|---|---|
+| Effective nuclear charge | Increases | Increases slowly, offset by extra shells |
+| Atomic radius | Decreases | Increases |
+| First ionisation energy | Generally increases, with anomalies at Be→B and N→O | Decreases |
+| Electronegativity | Increases | Decreases |
+| Electron affinity | Generally more negative | Generally less negative |
+
 
 
 
@@ -730,6 +750,7 @@ Suppose you are asked to place sodium, magnesium, aluminium and potassium in ord
 
 
 
+<figure class="article-media-figure article-media-figure-illustration"><img src="{{ "/assets/images/The_periodic_table_from_triads_to_b6199b_lesson_5_periodic_trends_worked_ex_73c087-Illustration-3-dark.svg" | relative_url }}" alt="Halogen and Boron Property Anomalies" data-theme-src-dark="{{ "/assets/images/The_periodic_table_from_triads_to_b6199b_lesson_5_periodic_trends_worked_ex_73c087-Illustration-3-dark.svg" | relative_url }}" data-theme-src-light="{{ "/assets/images/The_periodic_table_from_triads_to_b6199b_lesson_5_periodic_trends_worked_ex_73c087-Illustration-3-light.svg" | relative_url }}" width="1920" height="1080" loading="lazy" decoding="async" fetchpriority="low"><figcaption class="article-media-caption"><span class="article-media-caption-label">Illustration 3</span><span class="article-media-caption-text">Halogen and Boron Property Anomalies</span></figcaption></figure>
 
 ## Practice questions with explained answers {#practice-questions-with-explained-answers}
 
@@ -754,18 +775,17 @@ For magnesium, the jump between the second and third ionisation energies marks t
 **7. Why is electronegativity described as having no single agreed definition, and what practical consequence does that have?**
 Because it is measured indirectly — from bond energies (Pauling), from ionisation energy and electron affinity (Mulliken), from electrostatic force on a valence electron (Allred and Rochow) — and different scales assign slightly different numbers<span class="citation-chip-wrap"><a class="citation-chip" href="https://chem.libretexts.org/Courses/University_of_Florida/CHM2047%3A_One-Semester_General_Chemistry_(Kleiman)/04%3A_Periodic_Trends_in_Elements_and_Compounds/4.06%3A_Electronegativity" target="_blank" rel="noopener noreferrer nofollow" aria-label="[7] View source: chem.libretexts.org">[7]</a><span class="citation-popover" role="note"><span class="citation-popover-source">chem.libretexts.org</span><span class="citation-popover-title">Chemistry LibreTexts — 4.06: Electronegativity</span></span></span>. The consequence is that you should never quote a single electronegativity to more precision than the scale warrants, and you should not compare values from different scales. Caesium at about 0.79 and fluorine at 3.98 are safe to use for direction; differences below a few tenths of a unit are not meaningful.
 
-For definitions of effective nuclear charge, isoelectronic series, electron affinity and electronegativity, use the [glossary]({{ 'glossary-periodic-table-terms-from-triad/' | relative_url }}), and test yourself with the [self-test]({{ 'check-your-understanding/' | relative_url }}). [Lesson 4]({{ 'lesson-4-quantum-mechanics/' | relative_url }}) supplies the configurations these arguments depend on; [Lesson 7]({{ 'lesson-7-mendeleev-vs-the-quantum-table/' | relative_url }}) takes the comparison between the classical and quantum tables further; the [learning path]({{ 'learning-path-the-periodic-table/' | relative_url }}) shows where this stage fits in the sequence, and the hub provides the overview.
+For definitions of effective nuclear charge, isoelectronic series, electron affinity and electronegativity, use the [glossary]({{ 'glossary-periodic-table-terms-from-triad/' | relative_url }}), and test yourself with the [self-test]({{ 'check-your-understanding-periodic-table/' | relative_url }}). [Lesson 4]({{ 'lesson-4-quantum-mechanics/' | relative_url }}) supplies the configurations these arguments depend on; [Lesson 7]({{ 'lesson-7-mendeleev-vs-the-quantum-table/' | relative_url }}) takes the comparison between the classical and quantum tables further; the [learning path]({{ 'learning-path-the-periodic-table/' | relative_url }}) shows where this stage fits in the sequence, and the hub provides the overview.
 
 
 
-<figure class="article-media-figure article-media-figure-illustration"><img src="{{ "/assets/images/The_periodic_table_from_triads_to_b6199b_lesson_5_periodic_trends_worked_ex_73c087-Illustration-3-dark.svg" | relative_url }}" alt="Halogen and Boron Property Anomalies" data-theme-src-dark="{{ "/assets/images/The_periodic_table_from_triads_to_b6199b_lesson_5_periodic_trends_worked_ex_73c087-Illustration-3-dark.svg" | relative_url }}" data-theme-src-light="{{ "/assets/images/The_periodic_table_from_triads_to_b6199b_lesson_5_periodic_trends_worked_ex_73c087-Illustration-3-light.svg" | relative_url }}" width="1920" height="1080" loading="lazy" decoding="async" fetchpriority="low"><figcaption class="article-media-caption"><span class="article-media-caption-label">Illustration 3</span><span class="article-media-caption-text">Halogen and Boron Property Anomalies</span></figcaption></figure>
 
 ## Endnotes {#endnotes}
 
 1. <a id="endnote-1"></a> **NIST — Atomic Spectra Database, Ionization Energies Data.** [https://physics.nist.gov/PhysRefData/ASD/ionEnergy.html](https://physics.nist.gov/PhysRefData/ASD/ionEnergy.html). Accessed December 25, 2026.
 2. <a id="endnote-2"></a> **Chemistry LibreTexts — 9.9: Periodic Trends: Atomic Size, Ionization Energy and Metallic Character.** [https://chem.libretexts.org/Bookshelves/Introductory\_Chemistry/Introductory\_Chemistry\_(LibreTexts)/09%3A\_Electrons\_in\_Atoms\_and\_the\_Periodic\_Table/9.09%3A\_Periodic\_Trends\_-\_Atomic\_Size\_Ionization\_Energy\_and\_Metallic\_Character](https://chem.libretexts.org/Bookshelves/Introductory_Chemistry/Introductory_Chemistry_(LibreTexts)/09%3A_Electrons_in_Atoms_and_the_Periodic_Table/9.09%3A_Periodic_Trends_-_Atomic_Size_Ionization_Energy_and_Metallic_Character). Accessed December 25, 2026.
 3. <a id="endnote-3"></a> **Slater, J. C. — Atomic Shielding Constants, Physical Review 36 (1930), 57–64.** [https://doi.org/10.1103/PhysRev.36.57](https://doi.org/10.1103/PhysRev.36.57). Accessed December 25, 2026.
-4. <a id="endnote-4"></a> **Chemistry LibreTexts — 8.3: Trends in Three Atomic Properties (Silberberg).** [https://chem.libretexts.org/Bookshelves/General\_Chemistry/Map%3A\_Chemistry\_-\_The\_Molecular\_Nature\_of\_Matter\_and\_Change\_%28Silberberg%29/08%3A\_Electron\_Configuration\_and\_Chemical\_Periodicity/8.03%3A\_Trends\_in\_Three\_Atomic\_Properties](https://chem.libretexts.org/Bookshelves/General_Chemistry/Map%3A_Chemistry_-_The_Molecular_Nature_of_Matter_and_Change_%28Silberberg%29/08%3A_Electron_Configuration_and_Chemical_Periodicity/8.03%3A_Trends_in_Three_Atomic_Properties). Accessed December 25, 2026.
+4. <a id="endnote-4"></a> **Chemistry LibreTexts — 8.3: Trends in Three Atomic Properties (Silberberg) (updated 2017).** [https://chem.libretexts.org/Bookshelves/General\_Chemistry/Map%3A\_Chemistry\_-\_The\_Molecular\_Nature\_of\_Matter\_and\_Change\_%28Silberberg%29/08%3A\_Electron\_Configuration\_and\_Chemical\_Periodicity/8.03%3A\_Trends\_in\_Three\_Atomic\_Properties](https://chem.libretexts.org/Bookshelves/General_Chemistry/Map%3A_Chemistry_-_The_Molecular_Nature_of_Matter_and_Change_%28Silberberg%29/08%3A_Electron_Configuration_and_Chemical_Periodicity/8.03%3A_Trends_in_Three_Atomic_Properties). Accessed December 25, 2026.
 5. <a id="endnote-5"></a> **Chemistry LibreTexts — 4.03: Sizes of Atoms and Ions (University of Florida, Kleiman).** [https://chem.libretexts.org/Courses/University\_of\_Florida/CHM2047%3A\_One-Semester\_General\_Chemistry\_(Kleiman)/04%3A\_Periodic\_Trends\_in\_Elements\_and\_Compounds/4.03%3A\_Sizes\_of\_Atoms\_and\_Ions](https://chem.libretexts.org/Courses/University_of_Florida/CHM2047%3A_One-Semester_General_Chemistry_(Kleiman)/04%3A_Periodic_Trends_in_Elements_and_Compounds/4.03%3A_Sizes_of_Atoms_and_Ions). Accessed December 25, 2026.
 6. <a id="endnote-6"></a> **Chemistry LibreTexts — 4.04: Ionization Energy.** [https://chem.libretexts.org/Courses/University\_of\_Florida/CHM2047%3A\_One-Semester\_General\_Chemistry\_(Kleiman)/04%3A\_Periodic\_Trends\_in\_Elements\_and\_Compounds/4.04%3A\_Ionization\_Energy](https://chem.libretexts.org/Courses/University_of_Florida/CHM2047%3A_One-Semester_General_Chemistry_(Kleiman)/04%3A_Periodic_Trends_in_Elements_and_Compounds/4.04%3A_Ionization_Energy). Accessed December 25, 2026.
 7. <a id="endnote-7"></a> **Chemistry LibreTexts — 4.06: Electronegativity.** [https://chem.libretexts.org/Courses/University\_of\_Florida/CHM2047%3A\_One-Semester\_General\_Chemistry\_(Kleiman)/04%3A\_Periodic\_Trends\_in\_Elements\_and\_Compounds/4.06%3A\_Electronegativity](https://chem.libretexts.org/Courses/University_of_Florida/CHM2047%3A_One-Semester_General_Chemistry_(Kleiman)/04%3A_Periodic_Trends_in_Elements_and_Compounds/4.06%3A_Electronegativity). Accessed December 25, 2026.

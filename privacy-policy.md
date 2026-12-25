@@ -3,7 +3,7 @@ layout: default
 title: "Privacy Policy"
 permalink: /privacy-policy/
 description: "How this site handles privacy, analytics, cookies and affiliate links."
-last_modified_at: "2026-12-25 12:27:57"
+last_modified_at: "2026-12-25 15:23:33"
 structured_data_article: false
 toc_items:
   - level: 2
@@ -44,7 +44,7 @@ Pages may embed YouTube video players. When a page with an embedded player loads
 
 ## Affiliate links and advertising cookies {#affiliate-links-and-advertising-cookies}
 
-Some outbound links to retailers are affiliate links. Following them may set cookies used to attribute a purchase to this site, which can earn us a commission at no additional cost to you. Retailer sites have their own privacy policies once you leave this site. See the [Affiliate & AI Disclosure](../disclosure/) for details.
+Outbound links to retailers are ordinary links and are not affiliate-tracked by this site, so following them does not set affiliate cookies or earn this site a commission. Retailer sites have their own privacy policies once you leave this site. See the [Affiliate & AI Disclosure](../disclosure/) for details.
 
 ## What we do not do {#what-we-do-not-do}
 

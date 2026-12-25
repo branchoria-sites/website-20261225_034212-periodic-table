@@ -28,13 +28,13 @@ layout: default
 permalink: /learning-path-the-periodic-table/
 sidebar_expanded_urls:
 - /the-periodic-table-from-triads/
-nav_short_title: 'Learning path: the periodic table from triads...'
-title: 'Learning path: the periodic table from triads to quantum mechanics'
-title_full: 'Learning path: the periodic table from triads to quantum mechanics | Periodic Table: Triads to Quantum'
-display_title_short: 'Learning path: the periodic table from triads...'
-display_title: 'Learning path: the periodic table from triads to quantum mechanics'
-heading_title: 'Learning path: the periodic table from triads to quantum mechanics'
-page_heading_title: 'Learning path: the periodic table from triads to quantum mechanics'
+nav_short_title: 'Learning path: the periodic table from triads'
+title: 'Learning path: the periodic table from triads'
+title_full: 'Learning path: the periodic table from triads | Periodic Table: Triads to Quantum'
+display_title_short: 'Learning path: the periodic table from triads'
+display_title: 'Learning path: the periodic table from triads'
+heading_title: 'Learning path: the periodic table from triads'
+page_heading_title: 'Learning path: the periodic table from triads'
 infographic_count: 3
 site_visual_identity: heritage-amber
 site_visual_identity_confidence: high
@@ -339,12 +339,12 @@ ui_strings:
   not_found_description: The page you were looking for does not exist or may have moved.
   not_found_home: Go to the homepage
   not_found_contents: Browse the full site index
-  home_stat_shape: Topics
-  home_stat_pages: Pages
-  home_stat_depth: Guides
-  home_stat_widest_layer: Sections
+  home_stat_shape: Coverage
+  home_stat_pages: Length
+  home_stat_depth: Reading guides
+  home_stat_widest_layer: Structure
   home_stat_main_branches: Main branches
-  home_stat_major_sections: Major sections
+  home_stat_major_sections: Structure
   topics_label: topics
   guides_label: guides
   levels_label: levels
@@ -426,15 +426,15 @@ breadcrumb_links:
   heading_title: 'The periodic table: from triads to quantum mechanics'
 sibling_links:
 - basename: The_periodic_table_from_triads_to_b6199b_self_test_e87b9e
-  title: 'Check your understanding | The periodic table: from triads to quantum mechanics'
-  permalink: /check-your-understanding/
-  short_title: Check your understanding
-  heading_title: 'Check your understanding: periodic table self test with explained answers'
+  title: 'Check your understanding: periodic table self test | The periodic table: from triads to quantum mechanics'
+  permalink: /check-your-understanding-periodic-table/
+  short_title: 'Check your understanding: periodic table self test'
+  heading_title: 'Check your understanding: periodic table self test'
 - basename: The_periodic_table_from_triads_to_b6199b_further_reading_e99a0a
-  title: 'Further reading: periodic table books, papers and primary sources | The periodic table: from triads to quantum mechanics'
+  title: 'Further reading: periodic table books and papers | The periodic table: from triads to quantum mechanics'
   permalink: /further-reading-periodic-table-books/
-  short_title: 'Further reading: periodic table books, papers and primary sources'
-  heading_title: 'Further reading: periodic table books, papers and primary sources'
+  short_title: 'Further reading: periodic table books and papers'
+  heading_title: 'Further reading: periodic table books and papers'
 - basename: The_periodic_table_from_triads_to_b6199b_glossary_407257
   title: 'Glossary: periodic table terms from triad to orbital | The periodic table: from triads to quantum mechanics'
   permalink: /glossary-periodic-table-terms-from-triad/
@@ -444,17 +444,17 @@ sibling_links:
   title: 'Lesson 1: Triads and octaves | The periodic table: from triads to quantum mechanics'
   permalink: /lesson-1-triads-and-octaves/
   short_title: 'Lesson 1: Triads and octaves'
-  heading_title: 'Lesson 1: Triads, octaves and the first periodic patterns'
+  heading_title: 'Lesson 1: Triads, octaves and periodic patterns'
 - basename: The_periodic_table_from_triads_to_b6199b_lesson_2_mendeleev_periodic_law_ce2dad
   title: 'Lesson 2: Mendeleev''s periodic law | The periodic table: from triads to quantum mechanics'
   permalink: /lesson-2-mendeleevs-periodic-law/
   short_title: 'Lesson 2: Mendeleev''s periodic law'
-  heading_title: 'Lesson 2: Mendeleev''s 1869 periodic law and its predictions'
+  heading_title: 'Lesson 2: Mendeleev''s 1869 periodic law'
 - basename: The_periodic_table_from_triads_to_b6199b_lesson_3_atomic_number_moseley_iso_4dcb53
   title: 'Lesson 3: Atomic number and Moseley | The periodic table: from triads to quantum mechanics'
   permalink: /lesson-3-atomic-number-and-moseley/
   short_title: 'Lesson 3: Atomic number and Moseley'
-  heading_title: 'Lesson 3: Atomic number, isotopes and Moseley''s reordering'
+  heading_title: 'Lesson 3: Atomic number and Moseley''s reordering'
 - basename: The_periodic_table_from_triads_to_b6199b_lesson_4_quantum_mechanics_electro_db907f
   title: 'Lesson 4: Quantum mechanics and configuration | The periodic table: from triads to quantum mechanics'
   permalink: /lesson-4-quantum-mechanics/
@@ -469,12 +469,12 @@ sibling_links:
   title: 'Lesson 6: Timeline of discovery | The periodic table: from triads to quantum mechanics'
   permalink: /lesson-6-timeline-of-discovery/
   short_title: 'Lesson 6: Timeline of discovery'
-  heading_title: 'Lesson 6: Timeline of discovery — from triads to quantum mechanics'
+  heading_title: 'Lesson 6: Timeline of discovery'
 - basename: The_periodic_table_from_triads_to_b6199b_lesson_7_mendeleev_versus_modern_q_af56c8
   title: 'Lesson 7: Mendeleev vs the quantum table | The periodic table: from triads to quantum mechanics'
   permalink: /lesson-7-mendeleev-vs-the-quantum-table/
   short_title: 'Lesson 7: Mendeleev vs the quantum table'
-  heading_title: 'Lesson 7: Mendeleev''s table versus the modern quantum table'
+  heading_title: 'Lesson 7: Mendeleev''s table vs the quantum table'
 branch_preview_limit: 99
 up_link:
   basename: The_periodic_table_from_triads_to_b6199b
@@ -526,23 +526,30 @@ next_link:
   title: 'Lesson 1: Triads and octaves | The periodic table: from triads to quantum mechanics'
   permalink: /lesson-1-triads-and-octaves/
   short_title: 'Lesson 1: Triads and octaves'
-  heading_title: 'Lesson 1: Triads, octaves and the first periodic patterns'
-date: '2026-12-25 12:27:21'
-last_modified_at: '2026-12-25 12:27:21'
+  heading_title: 'Lesson 1: Triads, octaves and periodic patterns'
+date: '2026-12-25 15:22:19'
+last_modified_at: '2026-12-25 15:22:19'
 header:
-  og_image: /assets/images/The_periodic_table_from_triads_to_b6199b_learning_path_6bbdd8-overview-social-0d7a9335c0.jpg
+  og_image: /assets/images/The_periodic_table_from_triads_to_b6199b_learning_path_6bbdd8-overview-social-76b4027430.jpg
   preview_image: /assets/images/The_periodic_table_from_triads_to_b6199b_learning_path_6bbdd8-overview.webp
   preview_image_width: 1344
   preview_image_height: 768
   hero_media_suppressed: true
-image: /assets/images/The_periodic_table_from_triads_to_b6199b_learning_path_6bbdd8-overview-social-0d7a9335c0.jpg
+image: /assets/images/The_periodic_table_from_triads_to_b6199b_learning_path_6bbdd8-overview-social-76b4027430.jpg
 share_hook: Stage 1 — Triads, octaves and the first periodic patterns
 social_card_layout: image
-social_image_alt: 'Preview card for "Learning path: the periodic table from triads to quantum mechanics", with the selected article image beside the title.'
+social_image_alt: 'Preview card for "Learning path: the periodic table from triads", with the selected article image beside the title.'
 overview_data:
+  key_facts:
+  - The most efficient way to learn this material is not to memorise the table and then bolt on quantum mechanics.
+  - 'Follow the problem historically instead: chemists found a repeating pattern, Mendeleev turned it into predictions, Moseley identified the ordering quantity, and quantum mechanics explained why.'
+  - This learning path sequences that argument into six stages, totalling roughly 5.5–7 hours of study plus a short self-test.
+  - It assumes you can read an element symbol and understand that atoms contain protons, neutrons and electrons; it does not assume calculus or prior quantum mechanics.
+  - Each stage names its lesson, states a checkpoint and ends with a concrete outcome you should be able to demonstrate before moving on.
+  - Each stage has one main job.
   summary: 'The most efficient way to learn this material is not to memorise the table and then bolt on quantum mechanics. Follow the problem historically instead: chemists found a repeating pattern, Mendeleev turned it into predictions, Moseley identified the ordering quantity, and quantum mechanics explained why. This learning path sequences that argument into six stages, totalling roughly 5.5–7 hours of study plus a short…'
   intro: 'The most efficient way to learn this material is not to memorise the table and then bolt on quantum mechanics. Follow the problem historically instead: chemists found a repeating pattern, Mendeleev turned it into predictions, Moseley identified the ordering quantity, and quantum mechanics explained why. This learning path sequences that argument into six stages, totalling roughly 5.5–7 hours of study plus a short…'
-  heading: 'Learning path: the periodic table from triads to quantum mechanics'
+  heading: 'Learning path: the periodic table from triads'
 archetype: educational
 page_role: learning_path
 role_data:
@@ -584,7 +591,14 @@ role_data:
     duration: ''
   estimated_time: 7 hours
   count: 7
-  heading: 'Learning path: the periodic table from triads to quantum mechanics'
+  key_facts:
+  - The most efficient way to learn this material is not to memorise the table and then bolt on quantum mechanics.
+  - 'Follow the problem historically instead: chemists found a repeating pattern, Mendeleev turned it into predictions, Moseley identified the ordering quantity, and quantum mechanics explained why.'
+  - This learning path sequences that argument into six stages, totalling roughly 5.5–7 hours of study plus a short self-test.
+  - It assumes you can read an element symbol and understand that atoms contain protons, neutrons and electrons; it does not assume calculus or prior quantum mechanics.
+  - Each stage names its lesson, states a checkpoint and ends with a concrete outcome you should be able to demonstrate before moving on.
+  - Each stage has one main job.
+  heading: 'Learning path: the periodic table from triads'
 source_count: 16
 ---
 <p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated 2026-12-25</span></p>
@@ -595,11 +609,11 @@ Related pages in this guide: [Lesson 7: Mendeleev vs the quantum table]({{ 'less
 
 
 
-<figure class="article-media-figure article-media-figure-overview"><img src="{{ "/assets/images/The_periodic_table_from_triads_to_b6199b_learning_path_6bbdd8-overview.webp" | relative_url }}" alt="Overview image for Learning path: the periodic table from triads to quantum mechanics" width="1344" height="768" loading="lazy" decoding="async" fetchpriority="low"><figcaption class="article-media-caption"><span class="article-media-caption-label">Illustrative overview</span></figcaption></figure>
+<figure class="article-media-figure article-media-figure-overview"><img src="{{ "/assets/images/The_periodic_table_from_triads_to_b6199b_learning_path_6bbdd8-overview.webp" | relative_url }}" alt="Overview image for Learning path: the periodic table from triads" width="1344" height="768" loading="lazy" decoding="async" fetchpriority="low"><figcaption class="article-media-caption"><span class="article-media-caption-label">Illustrative overview</span></figcaption></figure>
 
 ## Introduction {#introduction}
 
-The most efficient way to learn this material is not to memorise the table and then bolt on quantum mechanics. Follow the problem historically instead: chemists found a repeating pattern, Mendeleev turned it into predictions, Moseley identified the ordering quantity, and quantum mechanics explained why. This learning path sequences that argument into six stages, totalling roughly 5.5–7 hours of study plus a short [self-test]({{ 'check-your-understanding/' | relative_url }}). It assumes you can read an element symbol and understand that atoms contain protons, neutrons and electrons; it does not assume calculus or prior quantum mechanics. Each stage names its lesson, states a checkpoint and ends with a concrete outcome you should be able to demonstrate before moving on.
+The most efficient way to learn this material is not to memorise the table and then bolt on quantum mechanics. Follow the problem historically instead: chemists found a repeating pattern, Mendeleev turned it into predictions, Moseley identified the ordering quantity, and quantum mechanics explained why. This learning path sequences that argument into six stages, totalling roughly 5.5–7 hours of study plus a short [self-test]({{ 'check-your-understanding-periodic-table/' | relative_url }}). It assumes you can read an element symbol and understand that atoms contain protons, neutrons and electrons; it does not assume calculus or prior quantum mechanics. Each stage names its lesson, states a checkpoint and ends with a concrete outcome you should be able to demonstrate before moving on.
 
 ## Learning path overview {#learning-path-overview}
 
@@ -615,11 +629,11 @@ Each stage has one main job. Stage 1 establishes that periodicity was discovered
 <section class="related-reports-section related-reports-section-closest">
 <h3>More in this section</h3>
 <ul>
+<li><a href="{{ '/check-your-understanding-periodic-table/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Check your understanding: periodic table self test</span></a></li>
 <li><a href="{{ '/glossary-periodic-table-terms-from-triad/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Glossary: periodic table terms from triad to orbital</span></a></li>
-<li><a href="{{ '/further-reading-periodic-table-books/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Further reading: periodic table books, papers and primary sources</span></a></li>
-<li><a href="{{ '/lesson-4-quantum-mechanics/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Lesson 4: Quantum mechanics and configuration</span><span class="article-branch-link-heading">Lesson 4: Quantum mechanics and electron configuration</span></a></li>
-<li><a href="{{ '/lesson-7-mendeleev-vs-the-quantum-table/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Lesson 7: Mendeleev vs the quantum table</span><span class="article-branch-link-heading">Lesson 7: Mendeleev&#x27;s table versus the modern quantum table</span></a></li>
-<li><a href="{{ '/the-periodic-table-from-triads/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">The periodic table from triads to quantum mechanic</span><span class="article-branch-link-heading">The periodic table: from triads to quantum mechanics</span></a></li>
+<li><a href="{{ '/further-reading-periodic-table-books/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Further reading: periodic table books and papers</span></a></li>
+<li><a href="{{ '/lesson-7-mendeleev-vs-the-quantum-table/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Lesson 7: Mendeleev vs the quantum table</span><span class="article-branch-link-heading">Lesson 7: Mendeleev&#x27;s table vs the quantum table</span></a></li>
+<li><a href="{{ '/lesson-2-mendeleevs-periodic-law/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Lesson 2: Mendeleev&#x27;s periodic law</span><span class="article-branch-link-heading">Lesson 2: Mendeleev&#x27;s 1869 periodic law</span></a></li>
 </ul>
 </section>
 </div>
@@ -635,7 +649,7 @@ Each stage has one main job. Stage 1 establishes that periodicity was discovered
 | 5 | Periodic trends with worked examples | 60–75 min | Stage 4 | Explain a trend from shell and shielding language |
 | 6 | Modern table, superheavy elements and open questions | 40–50 min | Stages 4–5 | Evaluate a placement or classification debate |
 
-The full route is the default. Learners who already know the basic layout can use the [self-test]({{ 'check-your-understanding/' | relative_url }}) as a diagnostic, but should still complete Stage 2 and Stage 6: the historical evidence and the open-question framing are central to this path, not optional decoration.
+The full route is the default. Learners who already know the basic layout can use the [self-test]({{ 'check-your-understanding-periodic-table/' | relative_url }}) as a diagnostic, but should still complete Stage 2 and Stage 6: the historical evidence and the open-question framing are central to this path, not optional decoration.
 
 
 
@@ -674,9 +688,9 @@ The lesson also faces the awkward cases. Mendeleev sometimes reversed the accept
 
 ## Stage 3 — Atomic number, isotopes and Moseley's reordering {#stage-3--atomic-number-isotopes-and-moseleys-reordering}
 
-Mendeleev ordered elements by atomic mass, but mass is not the defining property of an element. Natural samples contain isotopes: atoms with the same number of protons but different numbers of neutrons. Because their abundances vary, an element’s standard atomic weight is an average rather than a simple whole number<span class="citation-chip-wrap"><a class="citation-chip" href="https://periodic-table.rsc.org/" target="_blank" rel="noopener noreferrer nofollow" aria-label="[1] View source: periodic-table.rsc.org">[1]</a><span class="citation-popover" role="note"><span class="citation-popover-source">periodic-table.rsc.org</span><span class="citation-popover-title">Royal Society of Chemistry — Periodic Table</span></span></span><span class="citation-chip-wrap"><a class="citation-chip" href="https://doi.org/10.1515/pac-2019-0603" target="_blank" rel="noopener noreferrer nofollow" aria-label="[15] View source: doi.org">[15]</a><span class="citation-popover" role="note"><span class="citation-popover-source">doi.org</span><span class="citation-popover-title">Prohaska, T. et al. (2022) — Standard atomic weights of the elements 2021 (IUPAC Technical Report), Pure and Applied Chemistry 94(5), 573–600</span></span></span>. For unstable elements with no stable isotope, modern tables often show the mass number of the longest-lived isotope in parentheses instead<span class="citation-chip-wrap"><a class="citation-chip" href="https://ptable.com/?lang=en" target="_blank" rel="noopener noreferrer nofollow" aria-label="[10] View source: ptable.com">[10]</a><span class="citation-popover" role="note"><span class="citation-popover-source">ptable.com</span><span class="citation-popover-title">Ptable — Periodic Table</span></span></span>.
+Mendeleev ordered elements by atomic mass, but mass is not the defining property of an element. Natural samples contain isotopes: atoms with the same number of protons but different numbers of neutrons. Because their abundances vary, an element’s standard atomic weight is an average rather than a simple whole number<span class="citation-chip-wrap"><a class="citation-chip" href="https://periodic-table.rsc.org/" target="_blank" rel="noopener noreferrer nofollow" aria-label="[1] View source: periodic-table.rsc.org">[1]</a><span class="citation-popover" role="note"><span class="citation-popover-source">periodic-table.rsc.org</span><span class="citation-popover-title">Royal Society of Chemistry — Periodic Table</span></span></span><span class="citation-chip-wrap"><a class="citation-chip" href="https://doi.org/10.1515/pac-2019-0603" target="_blank" rel="noopener noreferrer nofollow" aria-label="[15] View source: doi.org">[15]</a><span class="citation-popover" role="note"><span class="citation-popover-source">doi.org</span><span class="citation-popover-title">Prohaska, T. et al. (2022) — Standard atomic weights of the elements 2021 (IUPAC Technical Report), Pure and Applied Chemistry 94(5), 573–600</span></span></span>. For unstable elements with no stable isotope, modern tables often show the mass number of the longest-lived isotope in parentheses instead<span class="citation-chip-wrap"><a class="citation-chip" href="https://ptable.com/?lang=en" target="_blank" rel="noopener noreferrer nofollow" aria-label="[10] View source: ptable.com">[10]</a><span class="citation-popover" role="note"><span class="citation-popover-source">ptable.com</span><span class="citation-popover-title">Ptable — Periodic Table (updated 2026</span></span></span>.
 
-Henry Moseley’s X-ray measurements provided the decisive correction. His work showed that the periodic ordering follows nuclear charge—atomic number—rather than atomic weight<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.scirp.org/journal/paperinformation?paperid=43128" target="_blank" rel="noopener noreferrer nofollow" aria-label="[3] View source: scirp.org">[3]</a><span class="citation-popover" role="note"><span class="citation-popover-source">scirp.org</span><span class="citation-popover-title">Schaeffer, B. — IUPAC Periodic Table Quantum Mechanics Consistent</span></span></span>. The modern table is therefore arranged by increasing atomic number, which is why isotopes share a box even though they have different masses<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.bbc.co.uk/bitesize/articles/zgj9tcw" target="_blank" rel="noopener noreferrer nofollow" aria-label="[4] View source: bbc.co.uk">[4]</a><span class="citation-popover" role="note"><span class="citation-popover-source">bbc.co.uk</span><span class="citation-popover-title">BBC Bitesize — The periodic table (CCEA</span></span></span>. The lesson introduces how isotope masses are measured and why IUPAC atomic weights are not integers, then uses that distinction to explain why Mendeleev’s ordering occasionally needed correction.
+Henry Moseley’s X-ray measurements provided the decisive correction. His work showed that the periodic ordering follows nuclear charge—atomic number—rather than atomic weight<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.scirp.org/journal/paperinformation?paperid=43128" target="_blank" rel="noopener noreferrer nofollow" aria-label="[3] View source: scirp.org">[3]</a><span class="citation-popover" role="note"><span class="citation-popover-source">scirp.org</span><span class="citation-popover-title">Schaeffer, B. — IUPAC Periodic Table Quantum Mechanics Consistent (updated 2014</span></span></span>. The modern table is therefore arranged by increasing atomic number, which is why isotopes share a box even though they have different masses<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.bbc.co.uk/bitesize/articles/zgj9tcw" target="_blank" rel="noopener noreferrer nofollow" aria-label="[4] View source: bbc.co.uk">[4]</a><span class="citation-popover" role="note"><span class="citation-popover-source">bbc.co.uk</span><span class="citation-popover-title">BBC Bitesize — The periodic table (CCEA) (updated 2026</span></span></span>. The lesson introduces how isotope masses are measured and why IUPAC atomic weights are not integers, then uses that distinction to explain why Mendeleev’s ordering occasionally needed correction.
 
 **Lesson:** [Lesson 3: Atomic]({{ 'lesson-3-atomic-number-and-moseley/' | relative_url }}) number, isotopes and Moseley’s reordering. **Time:** 45–55 minutes. **Prerequisite:** Stage 2.
 
@@ -689,7 +703,7 @@ Henry Moseley’s X-ray measurements provided the decisive correction. His work 
 
 ## Stage 4 — Quantum mechanics and electron configuration {#stage-4--quantum-mechanics-and-electron-configuration}
 
-Stage 4 is the conceptual pivot. Electrons occupy orbitals—s, p, d and f—described by wavefunctions, and the Pauli exclusion principle allows at most two electrons with opposite spins in each orbital<span class="citation-chip-wrap"><a class="citation-chip" href="https://chem.libretexts.org/Bookshelves/General_Chemistry/Map%3A_Chemistry_-_The_Molecular_Nature_of_Matter_and_Change_%28Silberberg%29/08%3A_Electron_Configuration_and_Chemical_Periodicity/8.02%3A_The_Quantum-Mechanical_Model_and_the_Periodic_Table" target="_blank" rel="noopener noreferrer nofollow" aria-label="[2] View source: chem.libretexts.org">[2]</a><span class="citation-popover" role="note"><span class="citation-popover-source">chem.libretexts.org</span><span class="citation-popover-title">Chemistry LibreTexts — 8.2: The Quantum-Mechanical Model and the Periodic Table</span></span></span><span class="citation-chip-wrap"><a class="citation-chip" href="https://doi.org/10.1002/andp.19263840404" target="_blank" rel="noopener noreferrer nofollow" aria-label="[16] View source: doi.org">[16]</a><span class="citation-popover" role="note"><span class="citation-popover-source">doi.org</span><span class="citation-popover-title">Schrödinger, E. (1926) — Quantisierung als Eigenwertproblem, Annalen der Physik 384(4), 361–376</span></span></span>. The capacities of the subshells are 2, 6, 10 and 14, which is why the s-, p-, d- and f-blocks have their characteristic widths. Bohr’s shell model of the early 1920s was an important bridge toward this picture, even though spin and exchange effects were not yet properly understood<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.cambridge.org/core/books/abs/quantum-concepts-in-physics/bohrs-model-of-the-periodic-table-and-the-origin-of-spin/6CC26F33825536A185CC736E70E62D1B" target="_blank" rel="noopener noreferrer nofollow" aria-label="[12] View source: cambridge.org">[12]</a><span class="citation-popover" role="note"><span class="citation-popover-source">cambridge.org</span><span class="citation-popover-title">Cambridge University Press — Bohr&#x27;s model of the periodic table and the origin of spin (2013</span></span></span>.
+Stage 4 is the conceptual pivot. Electrons occupy orbitals—s, p, d and f—described by wavefunctions, and the Pauli exclusion principle allows at most two electrons with opposite spins in each orbital<span class="citation-chip-wrap"><a class="citation-chip" href="https://chem.libretexts.org/Bookshelves/General_Chemistry/Map%3A_Chemistry_-_The_Molecular_Nature_of_Matter_and_Change_%28Silberberg%29/08%3A_Electron_Configuration_and_Chemical_Periodicity/8.02%3A_The_Quantum-Mechanical_Model_and_the_Periodic_Table" target="_blank" rel="noopener noreferrer nofollow" aria-label="[2] View source: chem.libretexts.org">[2]</a><span class="citation-popover" role="note"><span class="citation-popover-source">chem.libretexts.org</span><span class="citation-popover-title">Chemistry LibreTexts — 8.2: The Quantum-Mechanical Model and the Periodic Table (updated 2017</span></span></span><span class="citation-chip-wrap"><a class="citation-chip" href="https://doi.org/10.1002/andp.19263840404" target="_blank" rel="noopener noreferrer nofollow" aria-label="[16] View source: doi.org">[16]</a><span class="citation-popover" role="note"><span class="citation-popover-source">doi.org</span><span class="citation-popover-title">Schrödinger, E. (1926) — Quantisierung als Eigenwertproblem, Annalen der Physik 384(4), 361–376</span></span></span>. The capacities of the subshells are 2, 6, 10 and 14, which is why the s-, p-, d- and f-blocks have their characteristic widths. Bohr’s shell model of the early 1920s was an important bridge toward this picture, even though spin and exchange effects were not yet properly understood<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.cambridge.org/core/books/abs/quantum-concepts-in-physics/bohrs-model-of-the-periodic-table-and-the-origin-of-spin/6CC26F33825536A185CC736E70E62D1B" target="_blank" rel="noopener noreferrer nofollow" aria-label="[12] View source: cambridge.org">[12]</a><span class="citation-popover" role="note"><span class="citation-popover-source">cambridge.org</span><span class="citation-popover-title">Cambridge University Press — Bohr&#x27;s model of the periodic table and the origin of spin (2013</span></span></span>.
 
 The lesson teaches the aufbau principle and Hund’s rule as working rules, then immediately tests them against multi-electron reality. Electron–electron repulsion and screening mean that orbital energies are not simply those of a hydrogen atom, so the familiar filling order is an approximation rather than an exact law of arithmetic<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.cambridge.org/core/books/abs/fundamentals-of-quantum-mechanics/multielectron-ions-and-the-periodic-table/FF1CA32859F709BD864E1A6D31A4BD62" target="_blank" rel="noopener noreferrer nofollow" aria-label="[11] View source: cambridge.org">[11]</a><span class="citation-popover" role="note"><span class="citation-popover-source">cambridge.org</span><span class="citation-popover-title">Cambridge University Press — Multi-electron ions and the periodic table (2012</span></span></span>. Exceptions such as chromium are treated as tests of the model, not as arbitrary facts to memorise. The aim is to read the table as a diagram of orbital filling while knowing where that diagram becomes subtle.
 
@@ -705,7 +719,7 @@ The lesson teaches the aufbau principle and Hund’s rule as working rules, then
 
 ## Stage 5 — Periodic trends and worked examples {#stage-5--periodic-trends-and-worked-examples}
 
-Periodic trends are not separate facts. They are consequences of the same electron bookkeeping. Atomic radius generally decreases across a period and increases down a group; first ionisation energy generally does the opposite; electronegativity generally rises across a period and falls down a group<span class="citation-chip-wrap"><a class="citation-chip" href="https://chem.libretexts.org/Bookshelves/Introductory_Chemistry/Introductory_Chemistry_(LibreTexts)/09%3A_Electrons_in_Atoms_and_the_Periodic_Table/9.08%3A_The_Explanatory_Power_of_the_Quantum-Mechanical_Model" target="_blank" rel="noopener noreferrer nofollow" aria-label="[8] View source: chem.libretexts.org">[8]</a><span class="citation-popover" role="note"><span class="citation-popover-source">chem.libretexts.org</span><span class="citation-popover-title">Chemistry LibreTexts — 9.8: The Explanatory Power of the Quantum-Mechanical Model</span></span></span>. Group 1 reactivity increases down the group because the outer electron is lost more easily as the atom gets larger and the outer shell is better shielded<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.bbc.co.uk/bitesize/guides/zqwtcj6/revision/5" target="_blank" rel="noopener noreferrer nofollow" aria-label="[5] View source: bbc.co.uk">[5]</a><span class="citation-popover" role="note"><span class="citation-popover-source">bbc.co.uk</span><span class="citation-popover-title">BBC Bitesize — Groups in the periodic table (AQA</span></span></span>.
+Periodic trends are not separate facts. They are consequences of the same electron bookkeeping. Atomic radius generally decreases across a period and increases down a group; first ionisation energy generally does the opposite; electronegativity generally rises across a period and falls down a group<span class="citation-chip-wrap"><a class="citation-chip" href="https://chem.libretexts.org/Bookshelves/Introductory_Chemistry/Introductory_Chemistry_(LibreTexts)/09%3A_Electrons_in_Atoms_and_the_Periodic_Table/9.08%3A_The_Explanatory_Power_of_the_Quantum-Mechanical_Model" target="_blank" rel="noopener noreferrer nofollow" aria-label="[8] View source: chem.libretexts.org">[8]</a><span class="citation-popover" role="note"><span class="citation-popover-source">chem.libretexts.org</span><span class="citation-popover-title">Chemistry LibreTexts — 9.8: The Explanatory Power of the Quantum-Mechanical Model</span></span></span>. Group 1 reactivity increases down the group because the outer electron is lost more easily as the atom gets larger and the outer shell is better shielded<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.bbc.co.uk/bitesize/guides/zqwtcj6/revision/5" target="_blank" rel="noopener noreferrer nofollow" aria-label="[5] View source: bbc.co.uk">[5]</a><span class="citation-popover" role="note"><span class="citation-popover-source">bbc.co.uk</span><span class="citation-popover-title">BBC Bitesize — Groups in the periodic table (AQA) (updated 2024</span></span></span>.
 
 The lesson works through comparisons that force the reasoning into the open: sodium versus magnesium, and potassium versus sodium. Magnesium has a higher first ionisation energy than sodium because the added proton raises nuclear charge while the outer electron remains in the same shell. Potassium has a lower first ionisation energy than sodium because its outer electron is in a new, more shielded shell. Anomalies are then used as checks on the model rather than as exceptions to memorise.
 
@@ -720,9 +734,9 @@ The lesson works through comparisons that force the reasoning into the open: sod
 
 ## Stage 6 — The modern table, superheavy elements and open questions {#stage-6--the-modern-table-superheavy-elements-and-open-questions}
 
-Stage 6 returns to the modern table as an object with conventions as well as physics. The 1–18 group numbering was adopted internationally in the 1980s, replacing older schemes that used Roman numerals and a confusing “VIII” group for several columns<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.scirp.org/journal/paperinformation?paperid=43128" target="_blank" rel="noopener noreferrer nofollow" aria-label="[3] View source: scirp.org">[3]</a><span class="citation-popover" role="note"><span class="citation-popover-source">scirp.org</span><span class="citation-popover-title">Schaeffer, B. — IUPAC Periodic Table Quantum Mechanics Consistent</span></span></span>. The table now lists 118 elements, and the lanthanides and actinides are usually placed below the main body for compactness<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.bbc.com/news/science-environment-47008289" target="_blank" rel="noopener noreferrer nofollow" aria-label="[7] View source: bbc.com">[7]</a><span class="citation-popover" role="note"><span class="citation-popover-source">bbc.com</span><span class="citation-popover-title">BBC News — 150 years of the periodic table: Test your knowledge (2019</span></span></span><span class="citation-chip-wrap"><a class="citation-chip" href="https://www.scirp.org/journal/paperinformation?paperid=43128" target="_blank" rel="noopener noreferrer nofollow" aria-label="[3] View source: scirp.org">[3]</a><span class="citation-popover" role="note"><span class="citation-popover-source">scirp.org</span><span class="citation-popover-title">Schaeffer, B. — IUPAC Periodic Table Quantum Mechanics Consistent</span></span></span>.
+Stage 6 returns to the modern table as an object with conventions as well as physics. The 1–18 group numbering was adopted internationally in the 1980s, replacing older schemes that used Roman numerals and a confusing “VIII” group for several columns<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.scirp.org/journal/paperinformation?paperid=43128" target="_blank" rel="noopener noreferrer nofollow" aria-label="[3] View source: scirp.org">[3]</a><span class="citation-popover" role="note"><span class="citation-popover-source">scirp.org</span><span class="citation-popover-title">Schaeffer, B. — IUPAC Periodic Table Quantum Mechanics Consistent (updated 2014</span></span></span>. The table now lists 118 elements, and the lanthanides and actinides are usually placed below the main body for compactness<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.bbc.com/news/science-environment-47008289" target="_blank" rel="noopener noreferrer nofollow" aria-label="[7] View source: bbc.com">[7]</a><span class="citation-popover" role="note"><span class="citation-popover-source">bbc.com</span><span class="citation-popover-title">BBC News — 150 years of the periodic table: Test your knowledge (2019</span></span></span><span class="citation-chip-wrap"><a class="citation-chip" href="https://www.scirp.org/journal/paperinformation?paperid=43128" target="_blank" rel="noopener noreferrer nofollow" aria-label="[3] View source: scirp.org">[3]</a><span class="citation-popover" role="note"><span class="citation-popover-source">scirp.org</span><span class="citation-popover-title">Schaeffer, B. — IUPAC Periodic Table Quantum Mechanics Consistent (updated 2014</span></span></span>.
 
-The lesson also examines where classification remains genuinely contested. Helium is 1s², yet it sits with the noble gases; lutetium and lawrencium have been argued to belong with the d-block rather than the f-block. These are not errors to be swept away but useful stress tests of how the table balances electron configuration, chemical behaviour and visual convention<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.scirp.org/journal/paperinformation?paperid=43128" target="_blank" rel="noopener noreferrer nofollow" aria-label="[3] View source: scirp.org">[3]</a><span class="citation-popover" role="note"><span class="citation-popover-source">scirp.org</span><span class="citation-popover-title">Schaeffer, B. — IUPAC Periodic Table Quantum Mechanics Consistent</span></span></span>. The final lesson separates settled science from open questions about the heaviest elements and how far periodic trends can be extrapolated.
+The lesson also examines where classification remains genuinely contested. Helium is 1s², yet it sits with the noble gases; lutetium and lawrencium have been argued to belong with the d-block rather than the f-block. These are not errors to be swept away but useful stress tests of how the table balances electron configuration, chemical behaviour and visual convention<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.scirp.org/journal/paperinformation?paperid=43128" target="_blank" rel="noopener noreferrer nofollow" aria-label="[3] View source: scirp.org">[3]</a><span class="citation-popover" role="note"><span class="citation-popover-source">scirp.org</span><span class="citation-popover-title">Schaeffer, B. — IUPAC Periodic Table Quantum Mechanics Consistent (updated 2014</span></span></span>. The final lesson separates settled science from open questions about the heaviest elements and how far periodic trends can be extrapolated.
 
 **Lesson:** [Lesson 6: Timeline of discovery — from triads to quantum mechanics]({{ 'lesson-6-timeline-of-discovery/' | relative_url }}) and [Lesson 7: Mendeleev's table versus the modern quantum table]({{ 'lesson-7-mendeleev-vs-the-quantum-table/' | relative_url }}). **Time:** 40–50 minutes. **Prerequisite:** Stages 4–5.
 
@@ -732,22 +746,22 @@ The lesson also examines where classification remains genuinely contested. Heliu
 
 ## Prerequisites and study time {#prerequisites-and-study-time}
 
-The path assumes only that you can read an element symbol, state an element’s atomic number and relative atomic mass, and describe an atom as a nucleus surrounded by electrons. No prior quantum mechanics or calculus is required. If you have studied GCSE-level chemistry or equivalent, you can begin at Stage 1; if you already write electron configurations confidently, take the [self-test]({{ 'check-your-understanding/' | relative_url }}) first and use the result to decide which stages to skim.
+The path assumes only that you can read an element symbol, state an element’s atomic number and relative atomic mass, and describe an atom as a nucleus surrounded by electrons. No prior quantum mechanics or calculus is required. If you have studied GCSE-level chemistry or equivalent, you can begin at Stage 1; if you already write electron configurations confidently, take the [self-test]({{ 'check-your-understanding-periodic-table/' | relative_url }}) first and use the result to decide which stages to skim.
 
 The six stages take about 5.5–7 hours in total; add 20–30 minutes for the self-test. Stage 4 is the longest and should be split across two sittings if necessary. Work in 45–60 minute blocks, stopping at each checkpoint rather than pushing on. If a checkpoint fails, use the [glossary]({{ 'glossary-periodic-table-terms-from-triad/' | relative_url }}) for definitions and return to the relevant lesson before continuing. The hub page provides the conceptual overview that connects the stages, while the self-test and [glossary]({{ 'glossary-periodic-table-terms-from-triad/' | relative_url }}) are designed as retrieval tools rather than extra reading.
 
 ## Endnotes {#endnotes}
 
 1. <a id="endnote-1"></a> **Royal Society of Chemistry — Periodic Table.** [https://periodic-table.rsc.org/](https://periodic-table.rsc.org/). Accessed December 25, 2026.
-2. <a id="endnote-2"></a> **Chemistry LibreTexts — 8.2: The Quantum-Mechanical Model and [the Periodic Table]({{ '/the-periodic-table-from-triads/' | relative_url }}).** [https://chem.libretexts.org/Bookshelves/General\_Chemistry/Map%3A\_Chemistry\_-\_The\_Molecular\_Nature\_of\_Matter\_and\_Change\_%28Silberberg%29/08%3A\_Electron\_Configuration\_and\_Chemical\_Periodicity/8.02%3A\_The\_Quantum-Mechanical\_Model\_and\_the\_Periodic\_Table](https://chem.libretexts.org/Bookshelves/General_Chemistry/Map%3A_Chemistry_-_The_Molecular_Nature_of_Matter_and_Change_%28Silberberg%29/08%3A_Electron_Configuration_and_Chemical_Periodicity/8.02%3A_The_Quantum-Mechanical_Model_and_the_Periodic_Table). Accessed December 25, 2026.
-3. <a id="endnote-3"></a> **Schaeffer, B. — IUPAC Periodic Table Quantum Mechanics Consistent.** [https://www.scirp.org/journal/paperinformation?paperid=43128](https://www.scirp.org/journal/paperinformation?paperid=43128). Accessed December 25, 2026.
-4. <a id="endnote-4"></a> **BBC Bitesize — The periodic table (CCEA).** [https://www.bbc.co.uk/bitesize/articles/zgj9tcw](https://www.bbc.co.uk/bitesize/articles/zgj9tcw). Accessed December 25, 2026.
-5. <a id="endnote-5"></a> **BBC Bitesize — Groups in the periodic table (AQA).** [https://www.bbc.co.uk/bitesize/guides/zqwtcj6/revision/5](https://www.bbc.co.uk/bitesize/guides/zqwtcj6/revision/5). Accessed December 25, 2026.
+2. <a id="endnote-2"></a> **Chemistry LibreTexts — 8.2: The Quantum-Mechanical Model and [the Periodic Table]({{ '/the-periodic-table-from-triads/' | relative_url }}) (updated 2017).** [https://chem.libretexts.org/Bookshelves/General\_Chemistry/Map%3A\_Chemistry\_-\_The\_Molecular\_Nature\_of\_Matter\_and\_Change\_%28Silberberg%29/08%3A\_Electron\_Configuration\_and\_Chemical\_Periodicity/8.02%3A\_The\_Quantum-Mechanical\_Model\_and\_the\_Periodic\_Table](https://chem.libretexts.org/Bookshelves/General_Chemistry/Map%3A_Chemistry_-_The_Molecular_Nature_of_Matter_and_Change_%28Silberberg%29/08%3A_Electron_Configuration_and_Chemical_Periodicity/8.02%3A_The_Quantum-Mechanical_Model_and_the_Periodic_Table). Accessed December 25, 2026.
+3. <a id="endnote-3"></a> **Schaeffer, B. — IUPAC Periodic Table Quantum Mechanics Consistent (updated 2014).** [https://www.scirp.org/journal/paperinformation?paperid=43128](https://www.scirp.org/journal/paperinformation?paperid=43128). Accessed December 25, 2026.
+4. <a id="endnote-4"></a> **BBC Bitesize — The periodic table (CCEA) (updated 2026).** [https://www.bbc.co.uk/bitesize/articles/zgj9tcw](https://www.bbc.co.uk/bitesize/articles/zgj9tcw). Accessed December 25, 2026.
+5. <a id="endnote-5"></a> **BBC Bitesize — Groups in the periodic table (AQA) (updated 2024).** [https://www.bbc.co.uk/bitesize/guides/zqwtcj6/revision/5](https://www.bbc.co.uk/bitesize/guides/zqwtcj6/revision/5). Accessed December 25, 2026.
 6. <a id="endnote-6"></a> **Chemistry LibreTexts — 2.5: Mendeleev and Periodic Table.** [https://chem.libretexts.org/Bookshelves/Introductory\_Chemistry/Chemistry\_for\_Changing\_Times\_(Hill\_and\_McCreary)/02%3A\_Atoms/2.05%3A\_Mendeleev\_and\_Periodic\_Table](https://chem.libretexts.org/Bookshelves/Introductory_Chemistry/Chemistry_for_Changing_Times_(Hill_and_McCreary)/02%3A_Atoms/2.05%3A_Mendeleev_and_Periodic_Table). Accessed December 25, 2026.
 7. <a id="endnote-7"></a> **BBC News — 150 years of the periodic table: Test your knowledge (2019).** [https://www.bbc.com/news/science-environment-47008289](https://www.bbc.com/news/science-environment-47008289). Accessed December 25, 2026.
 8. <a id="endnote-8"></a> **Chemistry LibreTexts — 9.8: The Explanatory Power of the Quantum-Mechanical Model.** [https://chem.libretexts.org/Bookshelves/Introductory\_Chemistry/Introductory\_Chemistry\_(LibreTexts)/09%3A\_Electrons\_in\_Atoms\_and\_the\_Periodic\_Table/9.08%3A\_The\_Explanatory\_Power\_of\_the\_Quantum-Mechanical\_Model](https://chem.libretexts.org/Bookshelves/Introductory_Chemistry/Introductory_Chemistry_(LibreTexts)/09%3A_Electrons_in_Atoms_and_the_Periodic_Table/9.08%3A_The_Explanatory_Power_of_the_Quantum-Mechanical_Model). Accessed December 25, 2026.
 9. <a id="endnote-9"></a> **Chemistry LibreTexts — 10.12: The History of the Periodic Table.** [https://chem.libretexts.org/Bookshelves/General\_Chemistry/Map%3A\_Chemistry\_(Zumdahl\_and\_Decoste)/10%3A\_Atomic\_Theory\_and\_Quantum\_Mechanics/10.12%3A\_The\_History\_of\_the\_Periodic\_Table](https://chem.libretexts.org/Bookshelves/General_Chemistry/Map%3A_Chemistry_(Zumdahl_and_Decoste)/10%3A_Atomic_Theory_and_Quantum_Mechanics/10.12%3A_The_History_of_the_Periodic_Table). Accessed December 25, 2026.
-10. <a id="endnote-10"></a> **Ptable — Periodic Table.** [https://ptable.com/?lang=en](https://ptable.com/?lang=en). Accessed December 25, 2026.
+10. <a id="endnote-10"></a> **Ptable — Periodic Table (updated 2026).** [https://ptable.com/?lang=en](https://ptable.com/?lang=en). Accessed December 25, 2026.
 11. <a id="endnote-11"></a> **Cambridge University Press — Multi-electron ions and the periodic table (2012).** [https://www.cambridge.org/core/books/abs/fundamentals-of-quantum-mechanics/multielectron-ions-and-the-periodic-table/FF1CA32859F709BD864E1A6D31A4BD62](https://www.cambridge.org/core/books/abs/fundamentals-of-quantum-mechanics/multielectron-ions-and-the-periodic-table/FF1CA32859F709BD864E1A6D31A4BD62). Accessed December 25, 2026.
 12. <a id="endnote-12"></a> **Cambridge University Press — Bohr's model of the periodic table and the origin of spin (2013).** [https://www.cambridge.org/core/books/abs/quantum-concepts-in-physics/bohrs-model-of-the-periodic-table-and-the-origin-of-spin/6CC26F33825536A185CC736E70E62D1B](https://www.cambridge.org/core/books/abs/quantum-concepts-in-physics/bohrs-model-of-the-periodic-table-and-the-origin-of-spin/6CC26F33825536A185CC736E70E62D1B). Accessed December 25, 2026.
 13. <a id="endnote-13"></a> **Johnson, D. A. and Williams, A. F. — The Gestation and Growth of the Periodic Table (2019).** [https://www.chimia.ch/chimia/article/view/2019\_144](https://www.chimia.ch/chimia/article/view/2019_144). Accessed December 25, 2026.

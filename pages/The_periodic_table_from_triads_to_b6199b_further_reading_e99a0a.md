@@ -28,13 +28,13 @@ layout: default
 permalink: /further-reading-periodic-table-books/
 sidebar_expanded_urls:
 - /the-periodic-table-from-triads/
-nav_short_title: 'Further reading: periodic table books, papers...'
-title: 'Further reading: periodic table books, papers and primary sources'
-title_full: 'Further reading: periodic table books, papers and primary sources | Periodic Table: Triads to Quantum'
-display_title_short: 'Further reading: periodic table books, papers...'
-display_title: 'Further reading: periodic table books, papers and primary sources'
-heading_title: 'Further reading: periodic table books, papers and primary sources'
-page_heading_title: 'Further reading: periodic table books, papers and primary sources'
+nav_short_title: 'Further reading: periodic table books and papers'
+title: 'Further reading: periodic table books and papers'
+title_full: 'Further reading: periodic table books and papers | Periodic Table: Triads to Quantum'
+display_title_short: 'Further reading: periodic table books and papers'
+display_title: 'Further reading: periodic table books and papers'
+heading_title: 'Further reading: periodic table books and papers'
+page_heading_title: 'Further reading: periodic table books and papers'
 infographic_count: 3
 site_visual_identity: heritage-amber
 site_visual_identity_confidence: high
@@ -339,12 +339,12 @@ ui_strings:
   not_found_description: The page you were looking for does not exist or may have moved.
   not_found_home: Go to the homepage
   not_found_contents: Browse the full site index
-  home_stat_shape: Topics
-  home_stat_pages: Pages
-  home_stat_depth: Guides
-  home_stat_widest_layer: Sections
+  home_stat_shape: Coverage
+  home_stat_pages: Length
+  home_stat_depth: Reading guides
+  home_stat_widest_layer: Structure
   home_stat_main_branches: Main branches
-  home_stat_major_sections: Major sections
+  home_stat_major_sections: Structure
   topics_label: topics
   guides_label: guides
   levels_label: levels
@@ -426,35 +426,35 @@ breadcrumb_links:
   heading_title: 'The periodic table: from triads to quantum mechanics'
 sibling_links:
 - basename: The_periodic_table_from_triads_to_b6199b_self_test_e87b9e
-  title: 'Check your understanding | The periodic table: from triads to quantum mechanics'
-  permalink: /check-your-understanding/
-  short_title: Check your understanding
-  heading_title: 'Check your understanding: periodic table self test with explained answers'
+  title: 'Check your understanding: periodic table self test | The periodic table: from triads to quantum mechanics'
+  permalink: /check-your-understanding-periodic-table/
+  short_title: 'Check your understanding: periodic table self test'
+  heading_title: 'Check your understanding: periodic table self test'
 - basename: The_periodic_table_from_triads_to_b6199b_glossary_407257
   title: 'Glossary: periodic table terms from triad to orbital | The periodic table: from triads to quantum mechanics'
   permalink: /glossary-periodic-table-terms-from-triad/
   short_title: 'Glossary: periodic table terms from triad to orbital'
   heading_title: 'Glossary: periodic table terms from triad to orbital'
 - basename: The_periodic_table_from_triads_to_b6199b_learning_path_6bbdd8
-  title: 'Learning path: the periodic table from triads to quantum mechanics | The periodic table: from triads to quantum mechanics'
+  title: 'Learning path: the periodic table from triads | The periodic table: from triads to quantum mechanics'
   permalink: /learning-path-the-periodic-table/
-  short_title: 'Learning path: the periodic table from triads to quantum mechanics'
-  heading_title: 'Learning path: the periodic table from triads to quantum mechanics'
+  short_title: 'Learning path: the periodic table from triads'
+  heading_title: 'Learning path: the periodic table from triads'
 - basename: The_periodic_table_from_triads_to_b6199b_lesson_1_triads_octaves_early_patt_29a07a
   title: 'Lesson 1: Triads and octaves | The periodic table: from triads to quantum mechanics'
   permalink: /lesson-1-triads-and-octaves/
   short_title: 'Lesson 1: Triads and octaves'
-  heading_title: 'Lesson 1: Triads, octaves and the first periodic patterns'
+  heading_title: 'Lesson 1: Triads, octaves and periodic patterns'
 - basename: The_periodic_table_from_triads_to_b6199b_lesson_2_mendeleev_periodic_law_ce2dad
   title: 'Lesson 2: Mendeleev''s periodic law | The periodic table: from triads to quantum mechanics'
   permalink: /lesson-2-mendeleevs-periodic-law/
   short_title: 'Lesson 2: Mendeleev''s periodic law'
-  heading_title: 'Lesson 2: Mendeleev''s 1869 periodic law and its predictions'
+  heading_title: 'Lesson 2: Mendeleev''s 1869 periodic law'
 - basename: The_periodic_table_from_triads_to_b6199b_lesson_3_atomic_number_moseley_iso_4dcb53
   title: 'Lesson 3: Atomic number and Moseley | The periodic table: from triads to quantum mechanics'
   permalink: /lesson-3-atomic-number-and-moseley/
   short_title: 'Lesson 3: Atomic number and Moseley'
-  heading_title: 'Lesson 3: Atomic number, isotopes and Moseley''s reordering'
+  heading_title: 'Lesson 3: Atomic number and Moseley''s reordering'
 - basename: The_periodic_table_from_triads_to_b6199b_lesson_4_quantum_mechanics_electro_db907f
   title: 'Lesson 4: Quantum mechanics and configuration | The periodic table: from triads to quantum mechanics'
   permalink: /lesson-4-quantum-mechanics/
@@ -469,12 +469,12 @@ sibling_links:
   title: 'Lesson 6: Timeline of discovery | The periodic table: from triads to quantum mechanics'
   permalink: /lesson-6-timeline-of-discovery/
   short_title: 'Lesson 6: Timeline of discovery'
-  heading_title: 'Lesson 6: Timeline of discovery — from triads to quantum mechanics'
+  heading_title: 'Lesson 6: Timeline of discovery'
 - basename: The_periodic_table_from_triads_to_b6199b_lesson_7_mendeleev_versus_modern_q_af56c8
   title: 'Lesson 7: Mendeleev vs the quantum table | The periodic table: from triads to quantum mechanics'
   permalink: /lesson-7-mendeleev-vs-the-quantum-table/
   short_title: 'Lesson 7: Mendeleev vs the quantum table'
-  heading_title: 'Lesson 7: Mendeleev''s table versus the modern quantum table'
+  heading_title: 'Lesson 7: Mendeleev''s table vs the quantum table'
 branch_preview_limit: 99
 up_link:
   basename: The_periodic_table_from_triads_to_b6199b
@@ -505,39 +505,39 @@ has_inline_related_reports_panel: true
 branch_nav_suppressed: false
 prev_link:
   basename: The_periodic_table_from_triads_to_b6199b_self_test_e87b9e
-  title: 'Check your understanding | The periodic table: from triads to quantum mechanics'
-  permalink: /check-your-understanding/
-  short_title: Check your understanding
-  heading_title: 'Check your understanding: periodic table self test with explained answers'
+  title: 'Check your understanding: periodic table self test | The periodic table: from triads to quantum mechanics'
+  permalink: /check-your-understanding-periodic-table/
+  short_title: 'Check your understanding: periodic table self test'
+  heading_title: 'Check your understanding: periodic table self test'
 next_link:
   basename: The_periodic_table_from_triads_to_b6199b_glossary_407257
   title: 'Glossary: periodic table terms from triad to orbital | The periodic table: from triads to quantum mechanics'
   permalink: /glossary-periodic-table-terms-from-triad/
   short_title: 'Glossary: periodic table terms from triad to orbital'
   heading_title: 'Glossary: periodic table terms from triad to orbital'
-date: '2026-12-25 12:27:23'
-last_modified_at: '2026-12-25 12:27:23'
+date: '2026-12-25 15:22:37'
+last_modified_at: '2026-12-25 15:22:37'
 header:
-  og_image: /assets/images/The_periodic_table_from_triads_to_b6199b_further_reading_e99a0a-overview-social-87ce5b2a67.jpg
+  og_image: /assets/images/The_periodic_table_from_triads_to_b6199b_further_reading_e99a0a-overview-social-dd07ed2044.jpg
   preview_image: /assets/images/The_periodic_table_from_triads_to_b6199b_further_reading_e99a0a-overview.webp
   preview_image_width: 1344
   preview_image_height: 768
   hero_media_suppressed: true
-image: /assets/images/The_periodic_table_from_triads_to_b6199b_further_reading_e99a0a-overview-social-87ce5b2a67.jpg
+image: /assets/images/The_periodic_table_from_triads_to_b6199b_further_reading_e99a0a-overview-social-dd07ed2044.jpg
 share_hook: 'Further reading page: curated books, papers, courses and primary sources with author, year and a one-line why-read note, at least 10 resources.'
 social_card_layout: image
-social_image_alt: 'Preview card for "Further reading: periodic table books, papers and primary sources", with the selected article image beside the title.'
+social_image_alt: 'Preview card for "Further reading: periodic table books and papers", with the selected article image beside the title.'
 overview_data:
   key_facts:
-  - The Disappearing Spoon by Sam Kean (2010) — element-by-element stories of discovery, rivalry and misuse. Suits school students who want motivation before the harder material.
-  - The Periodic Kingdom by P. W. Atkins (1995) — a short conceptual tour that treats the table as a landscape with geography and trends. A good bridge from the trends lesson to the quantum chapter for sixth-formers.
-  - 'A Tale of Seven Elements by Eric Scerri (2013) — the sequel to Lesson 2: how elements 43, 61, 72, 75, 85, 87 and 91 were finally found, and why each one resisted discovery. Suits readers who enjoyed the story of technetium.'
-  - 'The Elements: A Visual Exploration of Every Known Atom in the Universe by Theodore Gray (2009) — photographs, physical data and readable commentary for every element; useful for teachers assembling visual material and for curious adults.'
-  - Mendeleev, "An Attempt at a System of Elements Based on Their Atomic Weight and Chemical Affinity" (1869), in English translation — the founding paper; short, and less polished than the later version.
-  - Mendeleev's 1871 revision — the paper that numbered the groups, gave the missing elements provisional names and listed their predicted properties. Read alongside the 1869 paper to see how the system matured in two years.
+  - 'The Periodic Table: Its Story and Its Significance by Eric R. Scerri (2007; second edition 2020) — the standard scholarly history of the table, from Lavoisier through Mendeleev to the transfermium disputes, with full references. The best…'
+  - 'The Periodic System of Chemical Elements: A History of the First Hundred Years by J. W. van Spronsen (1969) — older and more encyclopaedic, strongest on the neglected precursors: Döbereiner''s triads, Chancourtois''s helix, Newlands''s…'
+  - 'A Well-Ordered Thing: Dmitrii Mendeleev and the Shadow of the Periodic Table by Michael D. Gordin (2004; revised edition 2019) — puts the table back into Russian science and Mendeleev''s wider obsessions, including the claims he got badly…'
+  - 'Mendeleev on the Periodic Law: Selected Writings, 1869–1905, edited by William B. Jensen (2005) — translations of the primary papers and correspondence with commentary, including the eka-element predictions. The volume to consult when you…'
+  - 'H. G. J. Moseley: The Life and Letters of an English Physicist, 1887–1915 by J. L. Heilbron (1974) — the standard account of Moseley''s short life and of the X-ray work that established atomic number. Suits readers who want the science and…'
+  - The Periodic Table by Primo Levi (1975) — short essays named after elements, written by a chemist and survivor of Auschwitz; not a chemistry text, but the book that makes most students care about the subject. Suits general readers and…
   summary: 'What you read next depends on what you want from it. If you want the narrative of how the table was built, start with a scholarly history; if you want the evidence behind a specific claim, go to the primary paper; if you want a number you can quote, go to the official database. The three tiers do different jobs and are not interchangeable: popular accounts get the story right but often blur dates and simplify the…'
   intro: 'What you read next depends on what you want from it. If you want the narrative of how the table was built, start with a scholarly history; if you want the evidence behind a specific claim, go to the primary paper; if you want a number you can quote, go to the official database. The three tiers do different jobs and are not interchangeable: popular accounts get the story right but often blur dates and simplify the…'
-  heading: 'Further reading: periodic table books, papers and primary sources'
+  heading: 'Further reading: periodic table books and papers'
 archetype: educational
 page_role: further_reading
 role_data:
@@ -547,31 +547,31 @@ role_data:
     year: '2007'
     kind: Source
     why: the standard scholarly history of the table, from Lavoisier through Mendeleev to the transfermium disputes, with full references. The best single next read for trainee teachers and motivated students.
-    url: ''
+    url: '#endnote-4'
   - title: 'The Periodic System of Chemical Elements: A History of the First Hundred Years'
     author: J. W.
     year: '1969'
     kind: Source
     why: 'older and more encyclopaedic, strongest on the neglected precursors: Döbereiner''s triads, Chancourtois''s helix, Newlands''s octaves and Meyer''s curves. Use it when you need detail on the pre-1869 schemes.'
-    url: ''
+    url: '#endnote-5'
   - title: 'A Well-Ordered Thing: Dmitrii Mendeleev and the Shadow of the Periodic Table'
     author: Michael D. Gordin
     year: '2004'
     kind: Source
     why: puts the table back into Russian science and Mendeleev's wider obsessions, including the claims he got badly wrong. Suits readers who want the human and institutional context rather than a linear discovery story.
-    url: ''
+    url: '#endnote-6'
   - title: 'Mendeleev on the Periodic Law: Selected Writings, 1869–1905'
     author: William B. Jensen
     year: '2005'
     kind: Letter
     why: translations of the primary papers and correspondence with commentary, including the eka-element predictions. The volume to consult when you are writing an essay and need the original wording.
-    url: ''
+    url: '#endnote-7'
   - title: 'H. G. J. Moseley: The Life and Letters of an English Physicist, 1887–1915'
     author: J. L. Heilbron
     year: '1974'
     kind: Letter
     why: the standard account of Moseley's short life and of the X-ray work that established atomic number. Suits readers who want the science and the biography together.
-    url: ''
+    url: '#endnote-8'
   - title: The Periodic Table
     author: Primo Levi
     year: '1975'
@@ -583,31 +583,31 @@ role_data:
     year: '2010'
     kind: Source
     why: element-by-element stories of discovery, rivalry and misuse. Suits school students who want motivation before the harder material.
-    url: ''
+    url: '#endnote-10'
   - title: The Periodic Kingdom
     author: P. W. Atkins
     year: '1995'
     kind: Source
     why: a short conceptual tour that treats the table as a landscape with geography and trends. A good bridge from the trends lesson to the quantum chapter for sixth-formers.
-    url: ''
+    url: '#endnote-11'
   - title: A Tale of Seven Elements
     author: Eric Scerri
     year: '2013'
     kind: Source
     why: 'the sequel to Lesson 2: how elements 43, 61, 72, 75, 85, 87 and 91 were finally found, and why each one resisted discovery. Suits readers who enjoyed the story of technetium.'
-    url: ''
+    url: '#endnote-12'
   - title: 'The Elements: A Visual Exploration of Every Known Atom in the Universe'
     author: Theodore Gray
     year: '2009'
     kind: Image or map
     why: photographs, physical data and readable commentary for every element; useful for teachers assembling visual material and for curious adults.
-    url: ''
+    url: '#endnote-13'
   - title: The Principles of Chemistry
     author: Dmitri Mendeleev
     year: '1891'
     kind: Official document
     why: the textbook in which the periodic law was applied, in Mendeleev's own exposition. Heavy going, but rewarding for teachers and strong readers who want to see how he argued.
-    url: ''
+    url: '#endnote-14'
   - title: Mendeleev, "An Attempt at a System of Elements Based on Their Atomic Weight and Chemical Affinity" (1869)
     author: ''
     year: ''
@@ -687,22 +687,29 @@ role_data:
     why: the original triad paper; short, and the starting point of the whole story.
     url: '#endnote-25'
   count: 24
-  heading: 'Further reading: periodic table books, papers and primary sources'
+  key_facts:
+  - 'The Periodic Table: Its Story and Its Significance by Eric R. Scerri (2007; second edition 2020) — the standard scholarly history of the table, from Lavoisier through Mendeleev to the transfermium disputes, with full references. The best…'
+  - 'The Periodic System of Chemical Elements: A History of the First Hundred Years by J. W. van Spronsen (1969) — older and more encyclopaedic, strongest on the neglected precursors: Döbereiner''s triads, Chancourtois''s helix, Newlands''s…'
+  - 'A Well-Ordered Thing: Dmitrii Mendeleev and the Shadow of the Periodic Table by Michael D. Gordin (2004; revised edition 2019) — puts the table back into Russian science and Mendeleev''s wider obsessions, including the claims he got badly…'
+  - 'Mendeleev on the Periodic Law: Selected Writings, 1869–1905, edited by William B. Jensen (2005) — translations of the primary papers and correspondence with commentary, including the eka-element predictions. The volume to consult when you…'
+  - 'H. G. J. Moseley: The Life and Letters of an English Physicist, 1887–1915 by J. L. Heilbron (1974) — the standard account of Moseley''s short life and of the X-ray work that established atomic number. Suits readers who want the science and…'
+  - The Periodic Table by Primo Levi (1975) — short essays named after elements, written by a chemist and survivor of Auschwitz; not a chemistry text, but the book that makes most students care about the subject. Suits general readers and…
+  heading: 'Further reading: periodic table books and papers'
 source_count: 29
 ---
 <p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated 2026-12-25</span></p>
 
 <!-- phoenix-provider: api model=deepseek-v4.1-flash-free mode=thinking+web_search requested_mode=thinking+web_search retrieval=enabled sources=25 grounding=retrieved citations=from-retrieved-sources -->
 
-Related pages in this guide: [Lesson 7: Mendeleev vs the quantum table]({{ 'lesson-7-mendeleev-vs-the-quantum-table/' | relative_url }}), [Learning path]({{ 'learning-path-the-periodic-table/' | relative_url }}), [Glossary]({{ 'glossary-periodic-table-terms-from-triad/' | relative_url }}) and [Self-test]({{ 'check-your-understanding/' | relative_url }}).
+Related pages in this guide: [Lesson 7: Mendeleev vs the quantum table]({{ 'lesson-7-mendeleev-vs-the-quantum-table/' | relative_url }}), [Learning path]({{ 'learning-path-the-periodic-table/' | relative_url }}), [Glossary]({{ 'glossary-periodic-table-terms-from-triad/' | relative_url }}) and [Self-test]({{ 'check-your-understanding-periodic-table/' | relative_url }}).
 
 
 
-<figure class="article-media-figure article-media-figure-overview"><img src="{{ "/assets/images/The_periodic_table_from_triads_to_b6199b_further_reading_e99a0a-overview.webp" | relative_url }}" alt="Overview image for Further reading: periodic table books, papers and primary sources" width="1344" height="768" loading="lazy" decoding="async" fetchpriority="low"><figcaption class="article-media-caption"><span class="article-media-caption-label">Illustrative overview</span></figcaption></figure>
+<figure class="article-media-figure article-media-figure-overview"><img src="{{ "/assets/images/The_periodic_table_from_triads_to_b6199b_further_reading_e99a0a-overview.webp" | relative_url }}" alt="Overview image for Further reading: periodic table books and papers" width="1344" height="768" loading="lazy" decoding="async" fetchpriority="low"><figcaption class="article-media-caption"><span class="article-media-caption-label">Illustrative overview</span></figcaption></figure>
 
 ## Introduction {#introduction}
 
-What you read next depends on what you want from it. If you want the narrative of how the table was built, start with a scholarly history; if you want the evidence behind a specific claim, go to the primary paper; if you want a number you can quote, go to the official database. The three tiers do different jobs and are not interchangeable: popular accounts get the story right but often blur dates and simplify the exceptions, while papers such as Moseley's 1913 report assume you want the measurements<span class="citation-chip-wrap"><a class="citation-chip" href="https://web.lemoyne.edu/~giunta/mendeleev.html" target="_blank" rel="noopener noreferrer nofollow" aria-label="[5] View source: web.lemoyne.edu">[5]</a><span class="citation-popover" role="note"><span class="citation-popover-source">web.lemoyne.edu</span><span class="citation-popover-title">Mendeleev, D. (1869) — An Attempt at a System of Elements Based on Their Atomic Weight and Chemical Affinity, English translation (Classic Chemistry, Le...</span></span></span>. For figures, use the IUPAC Commission on Isotopic Abundances and Atomic Weights for standard atomic weights and NIST for atomic spectra and ionisation energies<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.ciaaw.org/atomic-weights.htm" target="_blank" rel="noopener noreferrer nofollow" aria-label="[1] View source: ciaaw.org">[1]</a><span class="citation-popover" role="note"><span class="citation-popover-source">ciaaw.org</span><span class="citation-popover-title">CIAAW / IUPAC — Standard Atomic Weights</span></span></span><span class="citation-chip-wrap"><a class="citation-chip" href="https://www.nist.gov/pml/atomic-weights-and-isotopic-compositions-relative-atomic-masses" target="_blank" rel="noopener noreferrer nofollow" aria-label="[2] View source: nist.gov">[2]</a><span class="citation-popover" role="note"><span class="citation-popover-source">nist.gov</span><span class="citation-popover-title">NIST — Atomic Weights and Isotopic Compositions with Relative Atomic Masses; Atomic Spectra Database</span></span></span>; for names and the table itself, IUPAC is the authority<span class="citation-chip-wrap"><a class="citation-chip" href="https://iupac.org/what-we-do/periodic-table-of-elements/" target="_blank" rel="noopener noreferrer nofollow" aria-label="[3] View source: iupac.org">[3]</a><span class="citation-popover" role="note"><span class="citation-popover-source">iupac.org</span><span class="citation-popover-title">IUPAC — Periodic Table of Elements; announcement of the names nihonium, moscovium, tennessine and oganesson (2016</span></span></span>. This page curates roughly thirty resources across books, papers and online sources, with a note on why each is worth your time and who it suits.
+What you read next depends on what you want from it. If you want the narrative of how the table was built, start with a scholarly history; if you want the evidence behind a specific claim, go to the primary paper; if you want a number you can quote, go to the official database. The three tiers do different jobs and are not interchangeable: popular accounts get the story right but often blur dates and simplify the exceptions, while papers such as Moseley's 1913 report assume you want the measurements<span class="citation-chip-wrap"><a class="citation-chip" href="https://web.lemoyne.edu/~giunta/mendeleev.html" target="_blank" rel="noopener noreferrer nofollow" aria-label="[5] View source: web.lemoyne.edu">[5]</a><span class="citation-popover" role="note"><span class="citation-popover-source">web.lemoyne.edu</span><span class="citation-popover-title">Mendeleev, D. (1869) — An Attempt at a System of Elements Based on Their Atomic Weight and Chemical Affinity, English translation (Classic Chemistry, Le...</span></span></span>. For figures, use the IUPAC Commission on Isotopic Abundances and Atomic Weights for standard atomic weights and NIST for atomic spectra and ionisation energies<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.ciaaw.org/atomic-weights.htm" target="_blank" rel="noopener noreferrer nofollow" aria-label="[1] View source: ciaaw.org">[1]</a><span class="citation-popover" role="note"><span class="citation-popover-source">ciaaw.org</span><span class="citation-popover-title">CIAAW / IUPAC — Standard Atomic Weights</span></span></span><span class="citation-chip-wrap"><a class="citation-chip" href="https://www.nist.gov/pml/atomic-weights-and-isotopic-compositions-relative-atomic-masses" target="_blank" rel="noopener noreferrer nofollow" aria-label="[2] View source: nist.gov">[2]</a><span class="citation-popover" role="note"><span class="citation-popover-source">nist.gov</span><span class="citation-popover-title">NIST — Atomic Weights and Isotopic Compositions with Relative Atomic Masses; Atomic Spectra Database (updated 2009</span></span></span>; for names and the table itself, IUPAC is the authority<span class="citation-chip-wrap"><a class="citation-chip" href="https://iupac.org/what-we-do/periodic-table-of-elements/" target="_blank" rel="noopener noreferrer nofollow" aria-label="[3] View source: iupac.org">[3]</a><span class="citation-popover" role="note"><span class="citation-popover-source">iupac.org</span><span class="citation-popover-title">IUPAC — Periodic Table of Elements; IUPAC Announces the Names of the Elements 113, 115, 117, and 118 (2016</span></span></span>. This page curates roughly thirty resources across books, papers and online sources, with a note on why each is worth your time and who it suits.
 
 
 
@@ -714,11 +721,11 @@ What you read next depends on what you want from it. If you want the narrative o
 <section class="related-reports-section related-reports-section-closest">
 <h3>More in this section</h3>
 <ul>
-<li><a href="{{ '/the-periodic-table-from-triads/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">The periodic table from triads to quantum mechanic</span><span class="article-branch-link-heading">The periodic table: from triads to quantum mechanics</span></a></li>
-<li><a href="{{ '/lesson-7-mendeleev-vs-the-quantum-table/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Lesson 7: Mendeleev vs the quantum table</span><span class="article-branch-link-heading">Lesson 7: Mendeleev&#x27;s table versus the modern quantum table</span></a></li>
 <li><a href="{{ '/glossary-periodic-table-terms-from-triad/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Glossary: periodic table terms from triad to orbital</span></a></li>
-<li><a href="{{ '/learning-path-the-periodic-table/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Learning path: the periodic table from triads to quantum mechanics</span></a></li>
-<li><a href="{{ '/lesson-2-mendeleevs-periodic-law/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Lesson 2: Mendeleev&#x27;s periodic law</span><span class="article-branch-link-heading">Lesson 2: Mendeleev&#x27;s 1869 periodic law and its predictions</span></a></li>
+<li><a href="{{ '/the-periodic-table-from-triads/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">The periodic table from triads to quantum mechanic</span><span class="article-branch-link-heading">The periodic table: from triads to quantum mechanics</span></a></li>
+<li><a href="{{ '/lesson-7-mendeleev-vs-the-quantum-table/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Lesson 7: Mendeleev vs the quantum table</span><span class="article-branch-link-heading">Lesson 7: Mendeleev&#x27;s table vs the quantum table</span></a></li>
+<li><a href="{{ '/check-your-understanding-periodic-table/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Check your understanding: periodic table self test</span></a></li>
+<li><a href="{{ '/learning-path-the-periodic-table/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Learning path: the periodic table from triads</span></a></li>
 </ul>
 </section>
 </div>
@@ -781,14 +788,14 @@ Free online material is uneven, but a small number of sources are consistently r
 - **OpenStax, Chemistry 2e** — a complete, free, peer-reviewed general chemistry textbook; chapters 6.3–6.5 cover quantum theory, electron configurations and periodic variations, and form a good second reading for the quantum lesson<span class="citation-chip-wrap"><a class="citation-chip" href="https://openstax.org/books/chemistry-2e/pages/1-introduction" target="_blank" rel="noopener noreferrer nofollow" aria-label="[14] View source: openstax.org">[14]</a><span class="citation-popover" role="note"><span class="citation-popover-source">openstax.org</span><span class="citation-popover-title">OpenStax — Chemistry 2e (2019</span></span></span>.
 - **MIT OpenCourseWare 5.111, Principles of Chemical Science** — full lecture notes, assignments and lecture recordings from the introductory MIT course; suits students who want a taught course with problem sets rather than a book<span class="citation-chip-wrap"><a class="citation-chip" href="https://ocw.mit.edu/courses/5-111-principles-of-chemical-science-fall-2008/" target="_blank" rel="noopener noreferrer nofollow" aria-label="[15] View source: ocw.mit.edu">[15]</a><span class="citation-popover" role="note"><span class="citation-popover-source">ocw.mit.edu</span><span class="citation-popover-title">MIT OpenCourseWare — 5.111 Principles of Chemical Science (2008</span></span></span>.
 - **Royal Society of Chemistry periodic table** — element data, isotope lists, electron configurations and the Visual Elements artwork; the most readable element-by-element reference for school use<span class="citation-chip-wrap"><a class="citation-chip" href="https://periodic-table.rsc.org/" target="_blank" rel="noopener noreferrer nofollow" aria-label="[16] View source: periodic-table.rsc.org">[16]</a><span class="citation-popover" role="note"><span class="citation-popover-source">periodic-table.rsc.org</span><span class="citation-popover-title">Royal Society of Chemistry — Periodic Table</span></span></span>.
-- **NIST Atomic Spectra Database and Atomic Weights and Isotopic Compositions** — the reference values for ionisation energies, energy levels and isotopic masses; the place to check a number before quoting it<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.nist.gov/pml/atomic-weights-and-isotopic-compositions-relative-atomic-masses" target="_blank" rel="noopener noreferrer nofollow" aria-label="[2] View source: nist.gov">[2]</a><span class="citation-popover" role="note"><span class="citation-popover-source">nist.gov</span><span class="citation-popover-title">NIST — Atomic Weights and Isotopic Compositions with Relative Atomic Masses; Atomic Spectra Database</span></span></span>.
+- **NIST Atomic Spectra Database and Atomic Weights and Isotopic Compositions** — the reference values for ionisation energies, energy levels and isotopic masses; the place to check a number before quoting it<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.nist.gov/pml/atomic-weights-and-isotopic-compositions-relative-atomic-masses" target="_blank" rel="noopener noreferrer nofollow" aria-label="[2] View source: nist.gov">[2]</a><span class="citation-popover" role="note"><span class="citation-popover-source">nist.gov</span><span class="citation-popover-title">NIST — Atomic Weights and Isotopic Compositions with Relative Atomic Masses; Atomic Spectra Database (updated 2009</span></span></span>.
 - **CIAAW, Standard Atomic Weights** — the IUPAC body that decides what appears under each element's symbol, including the intervals used where isotopic abundance varies with source<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.ciaaw.org/atomic-weights.htm" target="_blank" rel="noopener noreferrer nofollow" aria-label="[1] View source: ciaaw.org">[1]</a><span class="citation-popover" role="note"><span class="citation-popover-source">ciaaw.org</span><span class="citation-popover-title">CIAAW / IUPAC — Standard Atomic Weights</span></span></span>.
-- **IUPAC periodic table and element-naming announcements** — the official table and the announcements approving names, including the 2016 approval of nihonium, moscovium, tennessine and oganesson<span class="citation-chip-wrap"><a class="citation-chip" href="https://iupac.org/what-we-do/periodic-table-of-elements/" target="_blank" rel="noopener noreferrer nofollow" aria-label="[3] View source: iupac.org">[3]</a><span class="citation-popover" role="note"><span class="citation-popover-source">iupac.org</span><span class="citation-popover-title">IUPAC — Periodic Table of Elements; announcement of the names nihonium, moscovium, tennessine and oganesson (2016</span></span></span>.
+- **IUPAC periodic table and element-naming announcements** — the official table and the announcements approving names, including the 2016 approval of nihonium, moscovium, tennessine and oganesson<span class="citation-chip-wrap"><a class="citation-chip" href="https://iupac.org/what-we-do/periodic-table-of-elements/" target="_blank" rel="noopener noreferrer nofollow" aria-label="[3] View source: iupac.org">[3]</a><span class="citation-popover" role="note"><span class="citation-popover-source">iupac.org</span><span class="citation-popover-title">IUPAC — Periodic Table of Elements; IUPAC Announces the Names of the Elements 113, 115, 117, and 118 (2016</span></span></span>.
 - **Chemistry LibreTexts** — free, chapter-level textbooks including OpenStax's chapter on the periodic table and an introduction pitched at first-year students<span class="citation-chip-wrap"><a class="citation-chip" href="https://chem.libretexts.org/Bookshelves/General_Chemistry/Book:_General_Chemistry:_Principles_Patterns_and_Applications_(Averill)/01:_Introduction_to_Chemistry/1.08:_Introduction_to_the_Periodic_Table" target="_blank" rel="noopener noreferrer nofollow" aria-label="[17] View source: chem.libretexts.org">[17]</a><span class="citation-popover" role="note"><span class="citation-popover-source">chem.libretexts.org</span><span class="citation-popover-title">Chemistry LibreTexts — 1.8: Introduction to the Periodic Table (General Chemistry: Principles, Patterns, and Applications, Averill</span></span></span><span class="citation-chip-wrap"><a class="citation-chip" href="https://chem.libretexts.org/Bookshelves/General_Chemistry/Chemistry_1e_(OpenSTAX)/02%3A_Atoms_Molecules_and_Ions/2.06%3A_The_Periodic_Table" target="_blank" rel="noopener noreferrer nofollow" aria-label="[18] View source: chem.libretexts.org">[18]</a><span class="citation-popover" role="note"><span class="citation-popover-source">chem.libretexts.org</span><span class="citation-popover-title">Chemistry LibreTexts — 2.6: The Periodic Table (Chemistry 1e, OpenStax</span></span></span>.
 - **Periodic Videos, University of Nottingham** — a short video for each element, filmed in real laboratories with commentary on the chemistry and the discovery. Optional viewing, but the videos on the superheavy elements are unusually good<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.periodicvideos.com/" target="_blank" rel="noopener noreferrer nofollow" aria-label="[19] View source: periodicvideos.com">[19]</a><span class="citation-popover" role="note"><span class="citation-popover-source">periodicvideos.com</span><span class="citation-popover-title">Periodic Videos — University of Nottingham</span></span></span>.
-- **UNESCO, International Year of the Periodic Table 2019** — background material and short historical accounts produced for the 150th anniversary of Mendeleev's table<span class="citation-chip-wrap"><a class="citation-chip" href="https://en.unesco.org/themes/international-year-periodic-table-2019" target="_blank" rel="noopener noreferrer nofollow" aria-label="[20] View source: en.unesco.org">[20]</a><span class="citation-popover" role="note"><span class="citation-popover-source">en.unesco.org</span><span class="citation-popover-title">UNESCO — International Year of the Periodic Table of Chemical Elements 2019</span></span></span>.
+- **UNESCO, International Year of the Periodic Table 2019** — background material and short historical accounts produced for the 150th anniversary of Mendeleev's table<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.unesco.org/en/years/international-year-periodic-table-chemical-elements-2019" target="_blank" rel="noopener noreferrer nofollow" aria-label="[20] View source: unesco.org">[20]</a><span class="citation-popover" role="note"><span class="citation-popover-source">unesco.org</span><span class="citation-popover-title">UNESCO — International Year of the Periodic Table of Chemical Elements 2019</span></span></span>.
 - **Science History Institute (Othmer Library) and the Library of Congress** — archives and explainers for primary sources, including digitised historical texts and the Library of Congress's account of who invented the periodic table<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.loc.gov/everyday-mysteries/chemistry/item/who-invented-the-periodic-table/" target="_blank" rel="noopener noreferrer nofollow" aria-label="[21] View source: loc.gov">[21]</a><span class="citation-popover" role="note"><span class="citation-popover-source">loc.gov</span><span class="citation-popover-title">Library of Congress — Who invented the periodic table?</span></span></span>.
-- **Wikipedia's "History of the periodic table"** — a single acceptable entry point for orientation and for finding the names of the primary papers; treat it as an index to the sources above rather than as a citation for a date or a number<span class="citation-chip-wrap"><a class="citation-chip" href="https://en.wikipedia.org/wiki/History_of_the_periodic_table" target="_blank" rel="noopener noreferrer nofollow" aria-label="[22] View source: en.wikipedia.org">[22]</a><span class="citation-popover" role="note"><span class="citation-popover-source">en.wikipedia.org</span><span class="citation-popover-title">Wikipedia — History of the periodic table</span></span></span>.
+- **Wikipedia's "History of the periodic table"** — a single acceptable entry point for orientation and for finding the names of the primary papers; treat it as an index to the sources above rather than as a citation for a date or a number<span class="citation-chip-wrap"><a class="citation-chip" href="https://en.wikipedia.org/wiki/History_of_the_periodic_table" target="_blank" rel="noopener noreferrer nofollow" aria-label="[22] View source: en.wikipedia.org">[22]</a><span class="citation-popover" role="note"><span class="citation-popover-source">en.wikipedia.org</span><span class="citation-popover-title">Wikipedia — History of the periodic table (updated 2026</span></span></span>.
 
 
 
@@ -801,15 +808,15 @@ Free online material is uneven, but a small number of sources are consistently r
 
 Four checks will catch most of the problems a learner meets in this area.
 
-**Trace every number to an official source.** Standard atomic weights come from CIAAW and are sometimes published as intervals rather than single values, because natural isotopic composition varies; ionisation energies and spectra come from NIST<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.ciaaw.org/atomic-weights.htm" target="_blank" rel="noopener noreferrer nofollow" aria-label="[1] View source: ciaaw.org">[1]</a><span class="citation-popover" role="note"><span class="citation-popover-source">ciaaw.org</span><span class="citation-popover-title">CIAAW / IUPAC — Standard Atomic Weights</span></span></span><span class="citation-chip-wrap"><a class="citation-chip" href="https://www.nist.gov/pml/atomic-weights-and-isotopic-compositions-relative-atomic-masses" target="_blank" rel="noopener noreferrer nofollow" aria-label="[2] View source: nist.gov">[2]</a><span class="citation-popover" role="note"><span class="citation-popover-source">nist.gov</span><span class="citation-popover-title">NIST — Atomic Weights and Isotopic Compositions with Relative Atomic Masses; Atomic Spectra Database</span></span></span>. Textbook tables round these figures, which is fine for teaching but means you should not quote a textbook against a database in an argument.
+**Trace every number to an official source.** Standard atomic weights come from CIAAW and are sometimes published as intervals rather than single values, because natural isotopic composition varies; ionisation energies and spectra come from NIST<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.ciaaw.org/atomic-weights.htm" target="_blank" rel="noopener noreferrer nofollow" aria-label="[1] View source: ciaaw.org">[1]</a><span class="citation-popover" role="note"><span class="citation-popover-source">ciaaw.org</span><span class="citation-popover-title">CIAAW / IUPAC — Standard Atomic Weights</span></span></span><span class="citation-chip-wrap"><a class="citation-chip" href="https://www.nist.gov/pml/atomic-weights-and-isotopic-compositions-relative-atomic-masses" target="_blank" rel="noopener noreferrer nofollow" aria-label="[2] View source: nist.gov">[2]</a><span class="citation-popover" role="note"><span class="citation-popover-source">nist.gov</span><span class="citation-popover-title">NIST — Atomic Weights and Isotopic Compositions with Relative Atomic Masses; Atomic Spectra Database (updated 2009</span></span></span>. Textbook tables round these figures, which is fine for teaching but means you should not quote a textbook against a database in an argument.
 
-**Check the date against the claim.** Element names change: elements 113, 115, 117 and 118 were ununennium-style placeholders until IUPAC approved nihonium, moscovium, tennessine and oganesson in 2016<span class="citation-chip-wrap"><a class="citation-chip" href="https://iupac.org/what-we-do/periodic-table-of-elements/" target="_blank" rel="noopener noreferrer nofollow" aria-label="[3] View source: iupac.org">[3]</a><span class="citation-popover" role="note"><span class="citation-popover-source">iupac.org</span><span class="citation-popover-title">IUPAC — Periodic Table of Elements; announcement of the names nihonium, moscovium, tennessine and oganesson (2016</span></span></span>. There are 118 confirmed elements, and any source describing an element beyond that as "discovered" is reporting a proposal, not a finding<span class="citation-chip-wrap"><a class="citation-chip" href="https://doi.org/10.1039/C0CP01575J" target="_blank" rel="noopener noreferrer nofollow" aria-label="[13] View source: doi.org">[13]</a><span class="citation-popover" role="note"><span class="citation-popover-source">doi.org</span><span class="citation-popover-title">Pyykkö, P. (2011) — A suggested periodic table up to Z ≤ 172, Physical Chemistry Chemical Physics 13, 161–168</span></span></span>. Conversely, older accounts that call technetium "masurium" or argue against argon's existence are historical documents rather than current references<span class="citation-chip-wrap"><a class="citation-chip" href="https://en.wikipedia.org/wiki/History_of_the_periodic_table" target="_blank" rel="noopener noreferrer nofollow" aria-label="[22] View source: en.wikipedia.org">[22]</a><span class="citation-popover" role="note"><span class="citation-popover-source">en.wikipedia.org</span><span class="citation-popover-title">Wikipedia — History of the periodic table</span></span></span>.
+**Check the date against the claim.** Element names change: elements 113, 115, 117 and 118 were ununennium-style placeholders until IUPAC approved nihonium, moscovium, tennessine and oganesson in 2016<span class="citation-chip-wrap"><a class="citation-chip" href="https://iupac.org/what-we-do/periodic-table-of-elements/" target="_blank" rel="noopener noreferrer nofollow" aria-label="[3] View source: iupac.org">[3]</a><span class="citation-popover" role="note"><span class="citation-popover-source">iupac.org</span><span class="citation-popover-title">IUPAC — Periodic Table of Elements; IUPAC Announces the Names of the Elements 113, 115, 117, and 118 (2016</span></span></span>. There are 118 confirmed elements, and any source describing an element beyond that as "discovered" is reporting a proposal, not a finding<span class="citation-chip-wrap"><a class="citation-chip" href="https://doi.org/10.1039/C0CP01575J" target="_blank" rel="noopener noreferrer nofollow" aria-label="[13] View source: doi.org">[13]</a><span class="citation-popover" role="note"><span class="citation-popover-source">doi.org</span><span class="citation-popover-title">Pyykkö, P. (2011) — A suggested periodic table up to Z ≤ 172, Physical Chemistry Chemical Physics 13, 161–168</span></span></span>. Conversely, older accounts that call technetium "masurium" or argue against argon's existence are historical documents rather than current references<span class="citation-chip-wrap"><a class="citation-chip" href="https://en.wikipedia.org/wiki/History_of_the_periodic_table" target="_blank" rel="noopener noreferrer nofollow" aria-label="[22] View source: en.wikipedia.org">[22]</a><span class="citation-popover" role="note"><span class="citation-popover-source">en.wikipedia.org</span><span class="citation-popover-title">Wikipedia — History of the periodic table (updated 2026</span></span></span>.
 
 **Separate settled science from live convention.** The table's blocks and periods follow from established quantum mechanics, but the placement of helium, lutetium and lawrencium, and the question of where group 3 ends, are matters of reasoned convention rather than measurement<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.chimia.ch/chimia/article/view/2019_144" target="_blank" rel="noopener noreferrer nofollow" aria-label="[11] View source: chimia.ch">[11]</a><span class="citation-popover" role="note"><span class="citation-popover-source">chimia.ch</span><span class="citation-popover-title">Johnson, D. A. and Williams, A. F. (2019) — The Gestation and Growth of the Periodic Table, Chimia 73, 144</span></span></span>. Similarly, the Madelung ordering rule is an empirical guide with roughly twenty exceptions, not a theorem; a source that presents it as a law has simplified too far<span class="citation-chip-wrap"><a class="citation-chip" href="https://pubs.acs.org/doi/10.1021/ed8001286" target="_blank" rel="noopener noreferrer nofollow" aria-label="[10] View source: pubs.acs.org">[10]</a><span class="citation-popover" role="note"><span class="citation-popover-source">pubs.acs.org</span><span class="citation-popover-title">Schwarz, W. H. E. (2010) — The Full Story of the Electron Configurations of the Transition Elements, Journal of Chemical Education 87, 444–448</span></span></span>.
 
 **Prefer sources that show their evidence.** The strongest materials on this list give the measurement, the paper or the reference: Moseley's plots in the 1913 paper, the spectra in the NIST database, the wording of Mendeleev's own predictions in translation<span class="citation-chip-wrap"><a class="citation-chip" href="https://web.lemoyne.edu/~giunta/mendeleev.html" target="_blank" rel="noopener noreferrer nofollow" aria-label="[5] View source: web.lemoyne.edu">[5]</a><span class="citation-popover" role="note"><span class="citation-popover-source">web.lemoyne.edu</span><span class="citation-popover-title">Mendeleev, D. (1869) — An Attempt at a System of Elements Based on Their Atomic Weight and Chemical Affinity, English translation (Classic Chemistry, Le...</span></span></span><span class="citation-chip-wrap"><a class="citation-chip" href="https://doi.org/10.1080/14786441308635052" target="_blank" rel="noopener noreferrer nofollow" aria-label="[6] View source: doi.org">[6]</a><span class="citation-popover" role="note"><span class="citation-popover-source">doi.org</span><span class="citation-popover-title">Moseley, H. G. J. (1913) — The High-Frequency Spectra of the Elements, Philosophical Magazine 26, 1024–1034</span></span></span>. Content-farm pages that copy each other's summaries of the periodic table are not worth your time, and no single popular book should be your only source for a claim you intend to rely on.
 
-For version-matched study within this course, pair this list with the [learning path]({{ 'learning-path-the-periodic-table/' | relative_url }}), which shows which stage each resource supports. Use the [timeline of discovery]({{ 'lesson-6-timeline-of-discovery/' | relative_url }}) for dates, the [glossary]({{ 'glossary-periodic-table-terms-from-triad/' | relative_url }}) for definitions, the [self-test]({{ 'check-your-understanding/' | relative_url }}) for retrieval practice, and [Lesson 7]({{ 'lesson-7-mendeleev-vs-the-quantum-table/' | relative_url }}) for the direct comparison of the classical and quantum tables. The hub gives the overall route from triads to quantum mechanics.
+For version-matched study within this course, pair this list with the [learning path]({{ 'learning-path-the-periodic-table/' | relative_url }}), which shows which stage each resource supports. Use the [timeline of discovery]({{ 'lesson-6-timeline-of-discovery/' | relative_url }}) for dates, the [glossary]({{ 'glossary-periodic-table-terms-from-triad/' | relative_url }}) for definitions, the [self-test]({{ 'check-your-understanding-periodic-table/' | relative_url }}) for retrieval practice, and [Lesson 7]({{ 'lesson-7-mendeleev-vs-the-quantum-table/' | relative_url }}) for the direct comparison of the classical and quantum tables. The hub gives the overall route from triads to quantum mechanics.
 
 
 
@@ -818,8 +825,8 @@ For version-matched study within this course, pair this list with the [learning 
 ## Endnotes {#endnotes}
 
 1. <a id="endnote-1"></a> **CIAAW / IUPAC — Standard Atomic Weights.** [https://www.ciaaw.org/atomic-weights.htm](https://www.ciaaw.org/atomic-weights.htm). Accessed December 25, 2026.
-2. <a id="endnote-2"></a> **NIST — Atomic Weights and Isotopic Compositions with Relative Atomic Masses; Atomic Spectra Database.** [https://www.nist.gov/pml/atomic-weights-and-isotopic-compositions-relative-atomic-masses](https://www.nist.gov/pml/atomic-weights-and-isotopic-compositions-relative-atomic-masses); [https://physics.nist.gov/PhysRefData/ASD/ionEnergy.html](https://physics.nist.gov/PhysRefData/ASD/ionEnergy.html). Accessed December 25, 2026.
-3. <a id="endnote-3"></a> **IUPAC — Periodic Table of Elements; announcement of the names nihonium, moscovium, tennessine and oganesson (2016).** [https://iupac.org/what-we-do/periodic-table-of-elements/](https://iupac.org/what-we-do/periodic-table-of-elements/); [https://iupac.org/iupac-announces-the-names-of-the-four-new-elements-nihonium-moscovium-tennessine-and-oganesson/](https://iupac.org/iupac-announces-the-names-of-the-four-new-elements-nihonium-moscovium-tennessine-and-oganesson/). Accessed December 25, 2026.
+2. <a id="endnote-2"></a> **NIST — Atomic Weights and Isotopic Compositions with Relative Atomic Masses; Atomic Spectra Database (updated 2009).** [https://www.nist.gov/pml/atomic-weights-and-isotopic-compositions-relative-atomic-masses](https://www.nist.gov/pml/atomic-weights-and-isotopic-compositions-relative-atomic-masses); [https://physics.nist.gov/PhysRefData/ASD/ionEnergy.html](https://physics.nist.gov/PhysRefData/ASD/ionEnergy.html). Accessed December 25, 2026.
+3. <a id="endnote-3"></a> **IUPAC — Periodic Table of Elements; IUPAC Announces the Names of the Elements 113, 115, 117, and 118 (2016).** [https://iupac.org/what-we-do/periodic-table-of-elements/](https://iupac.org/what-we-do/periodic-table-of-elements/); [https://iupac.org/iupac-announces-the-names-of-the-elements-113-115-117-and-118/](https://iupac.org/iupac-announces-the-names-of-the-elements-113-115-117-and-118/). Accessed December 25, 2026.
 4. <a id="endnote-4"></a> **Levi, P. (1975) — The Periodic Table (discussion and summary).** [https://www.bookey.app/book/the-periodic-table-by-primo-levi/qa](https://www.bookey.app/book/the-periodic-table-by-primo-levi/qa). Accessed December 25, 2026.
 5. <a id="endnote-5"></a> **Mendeleev, D. (1869) — An Attempt at a System of Elements Based on Their Atomic Weight and Chemical Affinity, English translation (Classic Chemistry, Le Moyne College).** [https://web.lemoyne.edu/~giunta/mendeleev.html](https://web.lemoyne.edu/~giunta/mendeleev.html). Accessed December 25, 2026.
 6. <a id="endnote-6"></a> **Moseley, H. G. J. (1913) — The High-Frequency Spectra of the Elements, Philosophical Magazine 26, 1024–1034.** [https://doi.org/10.1080/14786441308635052](https://doi.org/10.1080/14786441308635052). Accessed December 25, 2026.
@@ -836,9 +843,9 @@ For version-matched study within this course, pair this list with the [learning 
 17. <a id="endnote-17"></a> **Chemistry LibreTexts — 1.8: Introduction to the Periodic Table (General Chemistry: Principles, Patterns, and Applications, Averill).** [https://chem.libretexts.org/Bookshelves/General\_Chemistry/Book:\_General\_Chemistry:\_Principles\_Patterns\_and\_Applications\_(Averill)/01:\_Introduction\_to\_Chemistry/1.08:\_Introduction\_to\_the\_Periodic\_Table](https://chem.libretexts.org/Bookshelves/General_Chemistry/Book:_General_Chemistry:_Principles_Patterns_and_Applications_(Averill)/01:_Introduction_to_Chemistry/1.08:_Introduction_to_the_Periodic_Table). Accessed December 25, 2026.
 18. <a id="endnote-18"></a> **Chemistry LibreTexts — 2.6: The Periodic Table (Chemistry 1e, OpenStax).** [https://chem.libretexts.org/Bookshelves/General\_Chemistry/Chemistry\_1e\_(OpenSTAX)/02%3A\_Atoms\_Molecules\_and\_Ions/2.06%3A\_The\_Periodic\_Table](https://chem.libretexts.org/Bookshelves/General_Chemistry/Chemistry_1e_(OpenSTAX)/02%3A_Atoms_Molecules_and_Ions/2.06%3A_The_Periodic_Table). Accessed December 25, 2026.
 19. <a id="endnote-19"></a> **Periodic Videos — University of Nottingham.** [https://www.periodicvideos.com/](https://www.periodicvideos.com/). Accessed December 25, 2026.
-20. <a id="endnote-20"></a> **UNESCO — International Year of the Periodic Table of Chemical Elements 2019.** [https://en.unesco.org/themes/international-year-periodic-table-2019](https://en.unesco.org/themes/international-year-periodic-table-2019). Accessed December 25, 2026.
+20. <a id="endnote-20"></a> **UNESCO — International Year of the Periodic Table of Chemical Elements 2019.** [https://www.unesco.org/en/years/international-year-periodic-table-chemical-elements-2019](https://www.unesco.org/en/years/international-year-periodic-table-chemical-elements-2019). Accessed December 25, 2026.
 21. <a id="endnote-21"></a> **Library of Congress — Who invented the periodic table?** [https://www.loc.gov/everyday-mysteries/chemistry/item/who-invented-the-periodic-table/](https://www.loc.gov/everyday-mysteries/chemistry/item/who-invented-the-periodic-table/). Accessed December 25, 2026.
-22. <a id="endnote-22"></a> **Wikipedia — History of the periodic table.** [https://en.wikipedia.org/wiki/History\_of\_the\_periodic\_table](https://en.wikipedia.org/wiki/History_of_the_periodic_table). Accessed December 25, 2026.
+22. <a id="endnote-22"></a> **Wikipedia — History of the periodic table (updated 2026).** [https://en.wikipedia.org/wiki/History\_of\_the\_periodic\_table](https://en.wikipedia.org/wiki/History_of_the_periodic_table). Accessed December 25, 2026.
 23. <a id="endnote-23"></a> **Prohaska, T. et al. (2022) — Standard atomic weights of the elements 2021 (IUPAC Technical Report), Pure and Applied Chemistry 94(5), 573–600.** [https://doi.org/10.1515/pac-2019-0603](https://doi.org/10.1515/pac-2019-0603). Accessed 25 December 2026.
 24. <a id="endnote-24"></a> **Koppenol, W. H. et al. (2016) — How to name new chemical elements (IUPAC Recommendations 2016), Pure and Applied Chemistry 88(4), 401–405.** [https://doi.org/10.1515/pac-2015-0802](https://doi.org/10.1515/pac-2015-0802). Accessed 25 December 2026.
 25. <a id="endnote-25"></a> **Döbereiner, J. W. (1829) — Versuch zu einer Gruppirung der elementaren Stoffe nach ihrer Analogie, Annalen der Physik und Chemie 91, 301–307.** [https://doi.org/10.1002/andp.18290910217](https://doi.org/10.1002/andp.18290910217). Accessed 25 December 2026.

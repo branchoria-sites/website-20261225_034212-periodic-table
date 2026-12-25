@@ -23,7 +23,7 @@
       "0": 1,
       "1": 11
     },
-    "p90_card_title_length": 48,
+    "p90_card_title_length": 50,
     "p90_page_title_length": 52,
     "root_density_tier": "balanced",
     "top_branch_density_counts": {
@@ -33,7 +33,7 @@
       "very-dense": 0
     },
     "long_card_title_branch_count": 0,
-    "p90_title_length": 48,
+    "p90_title_length": 50,
     "long_title_branch_count": 0,
     "single_root_tree": true,
     "topic_labels": [

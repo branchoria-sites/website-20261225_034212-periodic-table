@@ -2777,7 +2777,10 @@ body.page-article .page-tools,
 .article-branch-section a {
   color: var(--text);
   text-decoration: none;
-  display: block;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-height: 24px;
   padding: 0.12rem 0;
 }
 

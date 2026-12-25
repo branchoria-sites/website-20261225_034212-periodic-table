@@ -3,7 +3,7 @@ layout: default
 title: "Affiliate & AI Disclosure"
 permalink: /disclosure/
 description: "How this site uses AI assistance and affiliate links."
-last_modified_at: "2026-12-25 12:27:57"
+last_modified_at: "2026-12-25 15:23:33"
 structured_data_article: false
 toc_items:
   - level: 2
@@ -19,7 +19,7 @@ toc_items:
     text: "Corrections"
     id: "corrections"
 ---
-Pages are researched and written with AI assistance and may contain errors. Some outbound links may earn Periodic Table: Triads to Quantum a commission.
+Pages are researched and written with AI assistance and may contain errors. Outbound retailer links are not affiliate-tracked.
 
 ## AI assistance {#ai-assistance}
 
@@ -27,7 +27,7 @@ Research, drafting and page assembly are assisted by AI tools, followed by autom
 
 ## Affiliate links {#affiliate-links}
 
-Some outbound links are affiliate links, meaning the site may earn a commission on qualifying purchases made after clicking them, at no additional cost to you. As an Amazon Associate, Periodic Table: Triads to Quantum earns from qualifying purchases.
+Outbound links on this site are ordinary links: no affiliate tracking is configured for this build, and purchases made after following them do not earn the site a commission.
 
 ## Editorial independence {#editorial-independence}
 

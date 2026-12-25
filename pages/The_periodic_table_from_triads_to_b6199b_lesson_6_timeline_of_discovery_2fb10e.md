@@ -27,12 +27,12 @@ permalink: /lesson-6-timeline-of-discovery/
 sidebar_expanded_urls:
 - /the-periodic-table-from-triads/
 nav_short_title: 'Lesson 6: Timeline of discovery'
-title: 'Lesson 6: Timeline of discovery — from triads to quantum mechanics'
-title_full: 'Lesson 6: Timeline of discovery — from triads to quantum mechanics | Periodic Table: Triads to Quantum'
+title: 'Lesson 6: Timeline of discovery'
+title_full: 'Lesson 6: Timeline of discovery | Periodic Table: Triads to Quantum'
 display_title_short: 'Lesson 6: Timeline of discovery'
-display_title: 'Lesson 6: Timeline of discovery — from triads to quantum mechanics'
-heading_title: 'Lesson 6: Timeline of discovery — from triads to quantum mechanics'
-page_heading_title: 'Lesson 6: Timeline of discovery — from triads to quantum mechanics'
+display_title: 'Lesson 6: Timeline of discovery'
+heading_title: 'Lesson 6: Timeline of discovery'
+page_heading_title: 'Lesson 6: Timeline of discovery'
 infographic_count: 3
 site_visual_identity: heritage-amber
 site_visual_identity_confidence: high
@@ -337,12 +337,12 @@ ui_strings:
   not_found_description: The page you were looking for does not exist or may have moved.
   not_found_home: Go to the homepage
   not_found_contents: Browse the full site index
-  home_stat_shape: Topics
-  home_stat_pages: Pages
-  home_stat_depth: Guides
-  home_stat_widest_layer: Sections
+  home_stat_shape: Coverage
+  home_stat_pages: Length
+  home_stat_depth: Reading guides
+  home_stat_widest_layer: Structure
   home_stat_main_branches: Main branches
-  home_stat_major_sections: Major sections
+  home_stat_major_sections: Structure
   topics_label: topics
   guides_label: guides
   levels_label: levels
@@ -424,40 +424,40 @@ breadcrumb_links:
   heading_title: 'The periodic table: from triads to quantum mechanics'
 sibling_links:
 - basename: The_periodic_table_from_triads_to_b6199b_self_test_e87b9e
-  title: 'Check your understanding | The periodic table: from triads to quantum mechanics'
-  permalink: /check-your-understanding/
-  short_title: Check your understanding
-  heading_title: 'Check your understanding: periodic table self test with explained answers'
+  title: 'Check your understanding: periodic table self test | The periodic table: from triads to quantum mechanics'
+  permalink: /check-your-understanding-periodic-table/
+  short_title: 'Check your understanding: periodic table self test'
+  heading_title: 'Check your understanding: periodic table self test'
 - basename: The_periodic_table_from_triads_to_b6199b_further_reading_e99a0a
-  title: 'Further reading: periodic table books, papers and primary sources | The periodic table: from triads to quantum mechanics'
+  title: 'Further reading: periodic table books and papers | The periodic table: from triads to quantum mechanics'
   permalink: /further-reading-periodic-table-books/
-  short_title: 'Further reading: periodic table books, papers and primary sources'
-  heading_title: 'Further reading: periodic table books, papers and primary sources'
+  short_title: 'Further reading: periodic table books and papers'
+  heading_title: 'Further reading: periodic table books and papers'
 - basename: The_periodic_table_from_triads_to_b6199b_glossary_407257
   title: 'Glossary: periodic table terms from triad to orbital | The periodic table: from triads to quantum mechanics'
   permalink: /glossary-periodic-table-terms-from-triad/
   short_title: 'Glossary: periodic table terms from triad to orbital'
   heading_title: 'Glossary: periodic table terms from triad to orbital'
 - basename: The_periodic_table_from_triads_to_b6199b_learning_path_6bbdd8
-  title: 'Learning path: the periodic table from triads to quantum mechanics | The periodic table: from triads to quantum mechanics'
+  title: 'Learning path: the periodic table from triads | The periodic table: from triads to quantum mechanics'
   permalink: /learning-path-the-periodic-table/
-  short_title: 'Learning path: the periodic table from triads to quantum mechanics'
-  heading_title: 'Learning path: the periodic table from triads to quantum mechanics'
+  short_title: 'Learning path: the periodic table from triads'
+  heading_title: 'Learning path: the periodic table from triads'
 - basename: The_periodic_table_from_triads_to_b6199b_lesson_1_triads_octaves_early_patt_29a07a
   title: 'Lesson 1: Triads and octaves | The periodic table: from triads to quantum mechanics'
   permalink: /lesson-1-triads-and-octaves/
   short_title: 'Lesson 1: Triads and octaves'
-  heading_title: 'Lesson 1: Triads, octaves and the first periodic patterns'
+  heading_title: 'Lesson 1: Triads, octaves and periodic patterns'
 - basename: The_periodic_table_from_triads_to_b6199b_lesson_2_mendeleev_periodic_law_ce2dad
   title: 'Lesson 2: Mendeleev''s periodic law | The periodic table: from triads to quantum mechanics'
   permalink: /lesson-2-mendeleevs-periodic-law/
   short_title: 'Lesson 2: Mendeleev''s periodic law'
-  heading_title: 'Lesson 2: Mendeleev''s 1869 periodic law and its predictions'
+  heading_title: 'Lesson 2: Mendeleev''s 1869 periodic law'
 - basename: The_periodic_table_from_triads_to_b6199b_lesson_3_atomic_number_moseley_iso_4dcb53
   title: 'Lesson 3: Atomic number and Moseley | The periodic table: from triads to quantum mechanics'
   permalink: /lesson-3-atomic-number-and-moseley/
   short_title: 'Lesson 3: Atomic number and Moseley'
-  heading_title: 'Lesson 3: Atomic number, isotopes and Moseley''s reordering'
+  heading_title: 'Lesson 3: Atomic number and Moseley''s reordering'
 - basename: The_periodic_table_from_triads_to_b6199b_lesson_4_quantum_mechanics_electro_db907f
   title: 'Lesson 4: Quantum mechanics and configuration | The periodic table: from triads to quantum mechanics'
   permalink: /lesson-4-quantum-mechanics/
@@ -472,7 +472,7 @@ sibling_links:
   title: 'Lesson 7: Mendeleev vs the quantum table | The periodic table: from triads to quantum mechanics'
   permalink: /lesson-7-mendeleev-vs-the-quantum-table/
   short_title: 'Lesson 7: Mendeleev vs the quantum table'
-  heading_title: 'Lesson 7: Mendeleev''s table versus the modern quantum table'
+  heading_title: 'Lesson 7: Mendeleev''s table vs the quantum table'
 branch_preview_limit: 99
 up_link:
   basename: The_periodic_table_from_triads_to_b6199b
@@ -524,19 +524,19 @@ next_link:
   title: 'Lesson 7: Mendeleev vs the quantum table | The periodic table: from triads to quantum mechanics'
   permalink: /lesson-7-mendeleev-vs-the-quantum-table/
   short_title: 'Lesson 7: Mendeleev vs the quantum table'
-  heading_title: 'Lesson 7: Mendeleev''s table versus the modern quantum table'
-date: '2026-12-25 12:27:25'
-last_modified_at: '2026-12-25 12:27:25'
+  heading_title: 'Lesson 7: Mendeleev''s table vs the quantum table'
+date: '2026-12-25 15:22:37'
+last_modified_at: '2026-12-25 15:22:37'
 header:
-  og_image: /assets/images/The_periodic_table_from_triads_to_b6199b_lesson_6_timeline_of_discovery_2fb10e-overview-social-a4ddbf2bc0.jpg
+  og_image: /assets/images/The_periodic_table_from_triads_to_b6199b_lesson_6_timeline_of_discovery_2fb10e-overview-social-aa012f692b.jpg
   preview_image: /assets/images/The_periodic_table_from_triads_to_b6199b_lesson_6_timeline_of_discovery_2fb10e-overview.webp
   preview_image_width: 1344
   preview_image_height: 768
   hero_media_suppressed: true
-image: /assets/images/The_periodic_table_from_triads_to_b6199b_lesson_6_timeline_of_discovery_2fb10e-overview-social-a4ddbf2bc0.jpg
+image: /assets/images/The_periodic_table_from_triads_to_b6199b_lesson_6_timeline_of_discovery_2fb10e-overview-social-aa012f692b.jpg
 share_hook: 'Timeline: 1789–1869 — from Lavoisier to Mendeleev'
 social_card_layout: image
-social_image_alt: 'Preview card for "Lesson 6: Timeline of discovery — from triads to quantum mechanics", with the selected article image beside the title.'
+social_image_alt: 'Preview card for "Lesson 6: Timeline of discovery", with the selected article image beside the title.'
 overview_data:
   key_facts:
   - Place at least twenty dated milestones on a timeline running from Lavoisier's 1789 list of elements to the IUPAC approval of oganesson in 2016.
@@ -544,10 +544,10 @@ overview_data:
   - Explain why some discoveries preceded the theory that explained them, and why others had to wait for theory to make them visible.
   - Describe the roles of international bodies — the Karlsruhe Congress of 1860, and IUPAC from 1919 onwards — in fixing atomic weights and element names.
   - Trace a single element through the timeline as a worked example, distinguishing prediction, discovery, identification and naming as separate events.
-  - '1897. J. J. Thomson identifies the electron. Significance: the first indication that atoms are divisible, the precondition for understanding periodicity as electron behaviour.'
+  - 1789. Antoine-Laurent Lavoisier publishes the Traité élémentaire de chimie, with a table of 33 "simple substances" — substances he could not decompose. The list includes oxygen, nitrogen, hydrogen and the metals, but also heat ("caloric")…
   summary: The periodic table was not discovered on one day. It was assembled over roughly 130 years, and the order in which things happened explains why the table looks as it does. Chemists found repeating families before they had reliable atomic weights. Mendeleev built a predictive system before anyone knew about protons, and Moseley found the ordering integer before quantum mechanics explained the shells. The heaviest…
   intro: The periodic table was not discovered on one day. It was assembled over roughly 130 years, and the order in which things happened explains why the table looks as it does. Chemists found repeating families before they had reliable atomic weights. Mendeleev built a predictive system before anyone knew about protons, and Moseley found the ordering integer before quantum mechanics explained the shells. The heaviest…
-  heading: 'Lesson 6: Timeline of discovery — from triads to quantum mechanics'
+  heading: 'Lesson 6: Timeline of discovery'
 archetype: educational
 page_role: lesson
 role_data:
@@ -574,7 +574,14 @@ role_data:
   - What was the significance of the actinide concept of 1944, and why is it a genuine structural change rather than an addition?
   - Why does the discovery of element 118 in 2002 and its naming in 2016 count as two separate milestones?
   duration: 50 minutes
-  heading: 'Lesson 6: Timeline of discovery — from triads to quantum mechanics'
+  key_facts:
+  - Place at least twenty dated milestones on a timeline running from Lavoisier's 1789 list of elements to the IUPAC approval of oganesson in 2016.
+  - State, for each milestone, what changed in the periodic table as a result — not just who did what, but what the table gained or lost.
+  - Explain why some discoveries preceded the theory that explained them, and why others had to wait for theory to make them visible.
+  - Describe the roles of international bodies — the Karlsruhe Congress of 1860, and IUPAC from 1919 onwards — in fixing atomic weights and element names.
+  - Trace a single element through the timeline as a worked example, distinguishing prediction, discovery, identification and naming as separate events.
+  - 1789. Antoine-Laurent Lavoisier publishes the Traité élémentaire de chimie, with a table of 33 "simple substances" — substances he could not decompose. The list includes oxygen, nitrogen, hydrogen and the metals, but also heat ("caloric")…
+  heading: 'Lesson 6: Timeline of discovery'
 source_count: 16
 ---
 <p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated 2026-12-25</span></p>
@@ -583,7 +590,7 @@ source_count: 16
 
 For the wider context, see [Glossary: periodic table terms from triad to orbital]({{ 'glossary-periodic-table-terms-from-triad/' | relative_url }}).
 
-Related pages in this guide: [Lesson 7: Mendeleev vs the quantum table]({{ 'lesson-7-mendeleev-vs-the-quantum-table/' | relative_url }}), [Lesson 1: Triads and octaves]({{ 'lesson-1-triads-and-octaves/' | relative_url }}), [Learning path]({{ 'learning-path-the-periodic-table/' | relative_url }}) and [Self-test]({{ 'check-your-understanding/' | relative_url }}).
+Related pages in this guide: [Lesson 7: Mendeleev vs the quantum table]({{ 'lesson-7-mendeleev-vs-the-quantum-table/' | relative_url }}), [Lesson 1: Triads and octaves]({{ 'lesson-1-triads-and-octaves/' | relative_url }}), [Learning path]({{ 'learning-path-the-periodic-table/' | relative_url }}) and [Self-test]({{ 'check-your-understanding-periodic-table/' | relative_url }}).
 
 
 
@@ -607,27 +614,22 @@ By the end of this lesson you should be able to:
 <section class="related-reports-section related-reports-section-closest">
 <h3>More in this section</h3>
 <ul>
-<li><a href="{{ '/check-your-understanding/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Check your understanding</span><span class="article-branch-link-heading">Check your understanding: periodic table self test with explained answers</span></a></li>
-<li><a href="{{ '/lesson-7-mendeleev-vs-the-quantum-table/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Lesson 7: Mendeleev vs the quantum table</span><span class="article-branch-link-heading">Lesson 7: Mendeleev&#x27;s table versus the modern quantum table</span></a></li>
+<li><a href="{{ '/check-your-understanding-periodic-table/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Check your understanding: periodic table self test</span></a></li>
+<li><a href="{{ '/learning-path-the-periodic-table/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Learning path: the periodic table from triads</span></a></li>
+<li><a href="{{ '/lesson-7-mendeleev-vs-the-quantum-table/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Lesson 7: Mendeleev vs the quantum table</span><span class="article-branch-link-heading">Lesson 7: Mendeleev&#x27;s table vs the quantum table</span></a></li>
 <li><a href="{{ '/lesson-4-quantum-mechanics/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Lesson 4: Quantum mechanics and configuration</span><span class="article-branch-link-heading">Lesson 4: Quantum mechanics and electron configuration</span></a></li>
-<li><a href="{{ '/lesson-3-atomic-number-and-moseley/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Lesson 3: Atomic number and Moseley</span><span class="article-branch-link-heading">Lesson 3: Atomic number, isotopes and Moseley&#x27;s reordering</span></a></li>
-<li><a href="{{ '/lesson-2-mendeleevs-periodic-law/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Lesson 2: Mendeleev&#x27;s periodic law</span><span class="article-branch-link-heading">Lesson 2: Mendeleev&#x27;s 1869 periodic law and its predictions</span></a></li>
+<li><a href="{{ '/lesson-3-atomic-number-and-moseley/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Lesson 3: Atomic number and Moseley</span><span class="article-branch-link-heading">Lesson 3: Atomic number and Moseley&#x27;s reordering</span></a></li>
 </ul>
 </section>
 </div>
 </aside>
 <!-- HIERARCHY_NAV_END -->
 
-
-<div class="content-enhancement content-enhancement--example" markdown="1">
-
 - Place at least twenty dated milestones on a timeline running from Lavoisier's 1789 list of elements to the IUPAC approval of oganesson in 2016<span class="citation-chip-wrap"><a class="citation-chip" href="https://chem.libretexts.org/Bookshelves/General_Chemistry/Map%3A_Chemistry_(Zumdahl_and_Decoste)/10%3A_Atomic_Theory_and_Quantum_Mechanics/10.12%3A_The_History_of_the_Periodic_Table" target="_blank" rel="noopener noreferrer nofollow" aria-label="[1] View source: chem.libretexts.org">[1]</a><span class="citation-popover" role="note"><span class="citation-popover-source">chem.libretexts.org</span><span class="citation-popover-title">Chemistry LibreTexts — 10.12: The History of the Periodic Table (Zumdahl and Decoste</span></span></span>.
 - State, for each milestone, what changed in the periodic table as a result — not just who did what, but what the table gained or lost.
 - Explain why some discoveries preceded the theory that explained them, and why others had to wait for theory to make them visible<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.cambridge.org/core/books/abs/quantum-mechanics/from-classical-mechanics-to-quantum-mechanics/4AFECBCC8C22BCF3F0DB55111DEC5CE1" target="_blank" rel="noopener noreferrer nofollow" aria-label="[2] View source: cambridge.org">[2]</a><span class="citation-popover" role="note"><span class="citation-popover-source">cambridge.org</span><span class="citation-popover-title">Cambridge University Press — From classical mechanics to quantum mechanics, in Quantum Mechanics (2012</span></span></span>.
-- Describe the roles of international bodies — the Karlsruhe Congress of 1860, and IUPAC from 1919 onwards — in fixing atomic weights and element names<span class="citation-chip-wrap"><a class="citation-chip" href="https://iupac.org/iupac-announces-the-names-of-the-four-new-elements-nihonium-moscovium-tennessine-and-oganesson/" target="_blank" rel="noopener noreferrer nofollow" aria-label="[9] View source: iupac.org">[9]</a><span class="citation-popover" role="note"><span class="citation-popover-source">iupac.org</span><span class="citation-popover-title">IUPAC announces the names of the four new elements (2016</span></span></span><span class="citation-chip-wrap"><a class="citation-chip" href="https://iupac.org/what-we-do/periodic-table-of-elements/" target="_blank" rel="noopener noreferrer nofollow" aria-label="[10] View source: iupac.org">[10]</a><span class="citation-popover" role="note"><span class="citation-popover-source">iupac.org</span><span class="citation-popover-title">IUPAC — Periodic Table of Elements</span></span></span>.
+- Describe the roles of international bodies — the Karlsruhe Congress of 1860, and IUPAC from 1919 onwards — in fixing atomic weights and element names<span class="citation-chip-wrap"><a class="citation-chip" href="https://iupac.org/iupac-announces-the-names-of-the-elements-113-115-117-and-118/" target="_blank" rel="noopener noreferrer nofollow" aria-label="[9] View source: iupac.org">[9]</a><span class="citation-popover" role="note"><span class="citation-popover-source">iupac.org</span><span class="citation-popover-title">IUPAC Announces the Names of the Elements 113, 115, 117, and 118 (2016</span></span></span><span class="citation-chip-wrap"><a class="citation-chip" href="https://iupac.org/what-we-do/periodic-table-of-elements/" target="_blank" rel="noopener noreferrer nofollow" aria-label="[10] View source: iupac.org">[10]</a><span class="citation-popover" role="note"><span class="citation-popover-source">iupac.org</span><span class="citation-popover-title">IUPAC — Periodic Table of Elements (updated 2022</span></span></span>.
 - Trace a single element through the timeline as a worked example, distinguishing prediction, discovery, identification and naming as separate events.
-
-</div>
 
 
 
@@ -696,11 +698,11 @@ The theory that explains the table arrives in a burst of twelve years, and the l
 The final stage is industrial and bureaucratic as much as chemical: heavy-element synthesis becomes a matter of accelerators, and naming becomes a matter of international agreement<span class="citation-chip-wrap"><a class="citation-chip" href="https://doi.org/10.1515/pac-2015-0802" target="_blank" rel="noopener noreferrer nofollow" aria-label="[16] View source: doi.org">[16]</a><span class="citation-popover" role="note"><span class="citation-popover-source">doi.org</span><span class="citation-popover-title">Koppenol, W. H. et al. (2016) — How to name new chemical elements (IUPAC Recommendations 2016), Pure and Applied Chemistry 88(4), 401–405</span></span></span>.
 
 - **1945–1961.** Seaborg's group at Berkeley and Lawrence Livermore produce einsteinium and fermium (1952, from the debris of the first hydrogen bomb test), mendelevium (1955) and lawrencium (1961). Significance: elements beyond a hundred protons become detectable only by their decay properties and position in column 3<span class="citation-chip-wrap"><a class="citation-chip" href="https://chem.libretexts.org/Bookshelves/General_Chemistry/Map%3A_Chemistry_(Zumdahl_and_Decoste)/10%3A_Atomic_Theory_and_Quantum_Mechanics/10.12%3A_The_History_of_the_Periodic_Table" target="_blank" rel="noopener noreferrer nofollow" aria-label="[1] View source: chem.libretexts.org">[1]</a><span class="citation-popover" role="note"><span class="citation-popover-source">chem.libretexts.org</span><span class="citation-popover-title">Chemistry LibreTexts — 10.12: The History of the Periodic Table (Zumdahl and Decoste</span></span></span>.
-- **1964–1974.** The emerging rivalry between the Lawrence Berkeley Laboratory and the JINR in Dubna produces disputed claims for rutherfordium (Z = 104), dubnium (105) and seaborgium (106). Significance: priority disputes were resolved only through joint IUPAP/IUPAC working groups, and the episode made an agreed naming procedure necessary<span class="citation-chip-wrap"><a class="citation-chip" href="https://iupac.org/iupac-announces-the-names-of-the-four-new-elements-nihonium-moscovium-tennessine-and-oganesson/" target="_blank" rel="noopener noreferrer nofollow" aria-label="[9] View source: iupac.org">[9]</a><span class="citation-popover" role="note"><span class="citation-popover-source">iupac.org</span><span class="citation-popover-title">IUPAC announces the names of the four new elements (2016</span></span></span>.
-- **1982–2002.** The GSI laboratory in Darmstadt synthesises meitnerium (1982), hassium (1984), darmstadtium (1994), roentgenium (1994) and copernicium (1996); Dubna reports flerovium (1999) and oganesson (2002); RIKEN reports nihonium (2004); Dubna reports moscovium (2003) and tennessine (2010). Significance: element 118 completes the seventh period; each discovery must be independently confirmed before it counts<span class="citation-chip-wrap"><a class="citation-chip" href="https://iupac.org/what-we-do/periodic-table-of-elements/" target="_blank" rel="noopener noreferrer nofollow" aria-label="[10] View source: iupac.org">[10]</a><span class="citation-popover" role="note"><span class="citation-popover-source">iupac.org</span><span class="citation-popover-title">IUPAC — Periodic Table of Elements</span></span></span>.
-- **2016.** IUPAC approves the names nihonium, moscovium, tennessine and oganesson for elements 113, 115, 117 and 118. Significance: the modern table reaches 118 elements under a formal international naming procedure<span class="citation-chip-wrap"><a class="citation-chip" href="https://iupac.org/iupac-announces-the-names-of-the-four-new-elements-nihonium-moscovium-tennessine-and-oganesson/" target="_blank" rel="noopener noreferrer nofollow" aria-label="[9] View source: iupac.org">[9]</a><span class="citation-popover" role="note"><span class="citation-popover-source">iupac.org</span><span class="citation-popover-title">IUPAC announces the names of the four new elements (2016</span></span></span>.
-- **2019.** The United Nations and UNESCO mark the International Year of the Periodic Table of Chemical Elements, the 150th anniversary of Mendeleev's 1869 paper. Significance: the table is recognised as one of science's most significant achievements<span class="citation-chip-wrap"><a class="citation-chip" href="https://en.unesco.org/themes/international-year-periodic-table-2019" target="_blank" rel="noopener noreferrer nofollow" aria-label="[11] View source: en.unesco.org">[11]</a><span class="citation-popover" role="note"><span class="citation-popover-source">en.unesco.org</span><span class="citation-popover-title">UNESCO — International Year of the Periodic Table of Chemical Elements 2019</span></span></span>.
-- **2019–present.** IUPAC's project on the membership of group 3 debates whether lanthanum and actinium or lutetium and lawrencium belong in that column; no element beyond 118 has been confirmed. Significance: the table's layout is still a matter of reasoned convention, and its upper edge remains an open research area<span class="citation-chip-wrap"><a class="citation-chip" href="https://iupac.org/iupac-announces-the-names-of-the-four-new-elements-nihonium-moscovium-tennessine-and-oganesson/" target="_blank" rel="noopener noreferrer nofollow" aria-label="[9] View source: iupac.org">[9]</a><span class="citation-popover" role="note"><span class="citation-popover-source">iupac.org</span><span class="citation-popover-title">IUPAC announces the names of the four new elements (2016</span></span></span>.
+- **1964–1974.** The emerging rivalry between the Lawrence Berkeley Laboratory and the JINR in Dubna produces disputed claims for rutherfordium (Z = 104), dubnium (105) and seaborgium (106). Significance: priority disputes were resolved only through joint IUPAP/IUPAC working groups, and the episode made an agreed naming procedure necessary<span class="citation-chip-wrap"><a class="citation-chip" href="https://iupac.org/iupac-announces-the-names-of-the-elements-113-115-117-and-118/" target="_blank" rel="noopener noreferrer nofollow" aria-label="[9] View source: iupac.org">[9]</a><span class="citation-popover" role="note"><span class="citation-popover-source">iupac.org</span><span class="citation-popover-title">IUPAC Announces the Names of the Elements 113, 115, 117, and 118 (2016</span></span></span>.
+- **1982–2002.** The GSI laboratory in Darmstadt synthesises meitnerium (1982), hassium (1984), darmstadtium (1994), roentgenium (1994) and copernicium (1996); Dubna reports flerovium (1999) and oganesson (2002); RIKEN reports nihonium (2004); Dubna reports moscovium (2003) and tennessine (2010). Significance: element 118 completes the seventh period; each discovery must be independently confirmed before it counts<span class="citation-chip-wrap"><a class="citation-chip" href="https://iupac.org/what-we-do/periodic-table-of-elements/" target="_blank" rel="noopener noreferrer nofollow" aria-label="[10] View source: iupac.org">[10]</a><span class="citation-popover" role="note"><span class="citation-popover-source">iupac.org</span><span class="citation-popover-title">IUPAC — Periodic Table of Elements (updated 2022</span></span></span>.
+- **2016.** IUPAC approves the names nihonium, moscovium, tennessine and oganesson for elements 113, 115, 117 and 118. Significance: the modern table reaches 118 elements under a formal international naming procedure<span class="citation-chip-wrap"><a class="citation-chip" href="https://iupac.org/iupac-announces-the-names-of-the-elements-113-115-117-and-118/" target="_blank" rel="noopener noreferrer nofollow" aria-label="[9] View source: iupac.org">[9]</a><span class="citation-popover" role="note"><span class="citation-popover-source">iupac.org</span><span class="citation-popover-title">IUPAC Announces the Names of the Elements 113, 115, 117, and 118 (2016</span></span></span>.
+- **2019.** The United Nations and UNESCO mark the International Year of the Periodic Table of Chemical Elements, the 150th anniversary of Mendeleev's 1869 paper. Significance: the table is recognised as one of science's most significant achievements<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.unesco.org/en/years/international-year-periodic-table-chemical-elements-2019" target="_blank" rel="noopener noreferrer nofollow" aria-label="[11] View source: unesco.org">[11]</a><span class="citation-popover" role="note"><span class="citation-popover-source">unesco.org</span><span class="citation-popover-title">UNESCO — International Year of the Periodic Table of Chemical Elements 2019</span></span></span>.
+- **2019–present.** IUPAC's project on the membership of group 3 debates whether lanthanum and actinium or lutetium and lawrencium belong in that column; no element beyond 118 has been confirmed. Significance: the table's layout is still a matter of reasoned convention, and its upper edge remains an open research area<span class="citation-chip-wrap"><a class="citation-chip" href="https://iupac.org/iupac-announces-the-names-of-the-elements-113-115-117-and-118/" target="_blank" rel="noopener noreferrer nofollow" aria-label="[9] View source: iupac.org">[9]</a><span class="citation-popover" role="note"><span class="citation-popover-source">iupac.org</span><span class="citation-popover-title">IUPAC Announces the Names of the Elements 113, 115, 117, and 118 (2016</span></span></span>.
 
 
 
@@ -746,9 +748,9 @@ Before 1860 chemists disagreed about atomic weights because equivalent weights w
 Placing the actinides in a separate f-block beneath the lanthanides changed the architecture of the heavy end of the table rather than merely appending elements. It explained why elements 57–71 and 89–103 share such similar chemistry, and it made predictions about transuranium elements possible<span class="citation-chip-wrap"><a class="citation-chip" href="https://chem.libretexts.org/Bookshelves/General_Chemistry/Map%3A_Chemistry_(Zumdahl_and_Decoste)/10%3A_Atomic_Theory_and_Quantum_Mechanics/10.12%3A_The_History_of_the_Periodic_Table" target="_blank" rel="noopener noreferrer nofollow" aria-label="[1] View source: chem.libretexts.org">[1]</a><span class="citation-popover" role="note"><span class="citation-popover-source">chem.libretexts.org</span><span class="citation-popover-title">Chemistry LibreTexts — 10.12: The History of the Periodic Table (Zumdahl and Decoste</span></span></span>. It is the only milestone after Mendeleev that alters the table's shape, not just its contents.
 
 **7. Why does the discovery of element 118 in 2002 and its naming in 2016 count as two separate milestones?**
-Because discovery and naming follow different evidentiary standards. Discovery requires independent confirmation of decay chains and sufficient production of the nuclide, assessed by a joint IUPAC/IUPAP working party; naming requires the discoverers' proposal and IUPAC's formal approval, here given in 2016 for nihonium, moscovium, tennessine and oganesson<span class="citation-chip-wrap"><a class="citation-chip" href="https://iupac.org/iupac-announces-the-names-of-the-four-new-elements-nihonium-moscovium-tennessine-and-oganesson/" target="_blank" rel="noopener noreferrer nofollow" aria-label="[9] View source: iupac.org">[9]</a><span class="citation-popover" role="note"><span class="citation-popover-source">iupac.org</span><span class="citation-popover-title">IUPAC announces the names of the four new elements (2016</span></span></span><span class="citation-chip-wrap"><a class="citation-chip" href="https://iupac.org/what-we-do/periodic-table-of-elements/" target="_blank" rel="noopener noreferrer nofollow" aria-label="[10] View source: iupac.org">[10]</a><span class="citation-popover" role="note"><span class="citation-popover-source">iupac.org</span><span class="citation-popover-title">IUPAC — Periodic Table of Elements</span></span></span>. Between 2002 and 2016 the element existed in the literature under a systematic placeholder name.
+Because discovery and naming follow different evidentiary standards. Discovery requires independent confirmation of decay chains and sufficient production of the nuclide, assessed by a joint IUPAC/IUPAP working party; naming requires the discoverers' proposal and IUPAC's formal approval, here given in 2016 for nihonium, moscovium, tennessine and oganesson<span class="citation-chip-wrap"><a class="citation-chip" href="https://iupac.org/iupac-announces-the-names-of-the-elements-113-115-117-and-118/" target="_blank" rel="noopener noreferrer nofollow" aria-label="[9] View source: iupac.org">[9]</a><span class="citation-popover" role="note"><span class="citation-popover-source">iupac.org</span><span class="citation-popover-title">IUPAC Announces the Names of the Elements 113, 115, 117, and 118 (2016</span></span></span><span class="citation-chip-wrap"><a class="citation-chip" href="https://iupac.org/what-we-do/periodic-table-of-elements/" target="_blank" rel="noopener noreferrer nofollow" aria-label="[10] View source: iupac.org">[10]</a><span class="citation-popover" role="note"><span class="citation-popover-source">iupac.org</span><span class="citation-popover-title">IUPAC — Periodic Table of Elements (updated 2022</span></span></span>. Between 2002 and 2016 the element existed in the literature under a systematic placeholder name.
 
-For definitions of eka-element, atomic number, isotope, f-block and related terms, use the [glossary]({{ 'glossary-periodic-table-terms-from-triad/' | relative_url }}), and consolidate your memory with the [self-test]({{ 'check-your-understanding/' | relative_url }}). [Lesson 1]({{ 'lesson-1-triads-and-octaves/' | relative_url }}) covers the pre-Mendeleev schemes in detail; [Lesson 7]({{ 'lesson-7-mendeleev-vs-the-quantum-table/' | relative_url }}) compares the classical and quantum tables directly; the [learning path]({{ 'learning-path-the-periodic-table/' | relative_url }}) shows where this consolidation stage sits; and the hub gives the overview of the route from triads to quantum mechanics.
+For definitions of eka-element, atomic number, isotope, f-block and related terms, use the [glossary]({{ 'glossary-periodic-table-terms-from-triad/' | relative_url }}), and consolidate your memory with the [self-test]({{ 'check-your-understanding-periodic-table/' | relative_url }}). [Lesson 1]({{ 'lesson-1-triads-and-octaves/' | relative_url }}) covers the pre-Mendeleev schemes in detail; [Lesson 7]({{ 'lesson-7-mendeleev-vs-the-quantum-table/' | relative_url }}) compares the classical and quantum tables directly; the [learning path]({{ 'learning-path-the-periodic-table/' | relative_url }}) shows where this consolidation stage sits; and the hub gives the overview of the route from triads to quantum mechanics.
 
 
 
@@ -763,9 +765,9 @@ For definitions of eka-element, atomic number, isotope, f-block and related term
 6. <a id="endnote-6"></a> **The Nobel Prize in Chemistry 1922 — Francis William Aston.** [https://www.nobelprize.org/prizes/chemistry/1922/summary/](https://www.nobelprize.org/prizes/chemistry/1922/summary/). Accessed December 25, 2026.
 7. <a id="endnote-7"></a> **The Nobel Prize in Physics 1922 — Niels Bohr.** [https://www.nobelprize.org/prizes/physics/1922/summary/](https://www.nobelprize.org/prizes/physics/1922/summary/). Accessed December 25, 2026.
 8. <a id="endnote-8"></a> **The Nobel Prize in Physics 1943 — Otto Stern.** [https://www.nobelprize.org/prizes/physics/1943/summary/](https://www.nobelprize.org/prizes/physics/1943/summary/). Accessed December 25, 2026.
-9. <a id="endnote-9"></a> **IUPAC announces the names of the four new elements (2016).** [https://iupac.org/iupac-announces-the-names-of-the-four-new-elements-nihonium-moscovium-tennessine-and-oganesson/](https://iupac.org/iupac-announces-the-names-of-the-four-new-elements-nihonium-moscovium-tennessine-and-oganesson/). Accessed December 25, 2026.
-10. <a id="endnote-10"></a> **IUPAC — Periodic Table of Elements.** [https://iupac.org/what-we-do/periodic-table-of-elements/](https://iupac.org/what-we-do/periodic-table-of-elements/). Accessed December 25, 2026.
-11. <a id="endnote-11"></a> **UNESCO — International Year of the Periodic Table of Chemical Elements 2019.** [https://en.unesco.org/themes/international-year-periodic-table-2019](https://en.unesco.org/themes/international-year-periodic-table-2019). Accessed December 25, 2026.
+9. <a id="endnote-9"></a> **IUPAC Announces the Names of the Elements 113, 115, 117, and 118 (2016).** [https://iupac.org/iupac-announces-the-names-of-the-elements-113-115-117-and-118/](https://iupac.org/iupac-announces-the-names-of-the-elements-113-115-117-and-118/). Accessed December 25, 2026.
+10. <a id="endnote-10"></a> **IUPAC — Periodic Table of Elements (updated 2022).** [https://iupac.org/what-we-do/periodic-table-of-elements/](https://iupac.org/what-we-do/periodic-table-of-elements/). Accessed December 25, 2026.
+11. <a id="endnote-11"></a> **UNESCO — International Year of the Periodic Table of Chemical Elements 2019.** [https://www.unesco.org/en/years/international-year-periodic-table-chemical-elements-2019](https://www.unesco.org/en/years/international-year-periodic-table-chemical-elements-2019). Accessed December 25, 2026.
 12. <a id="endnote-12"></a> **Döbereiner, J. W. (1829) — Versuch zu einer Gruppirung der elementaren Stoffe nach ihrer Analogie, Annalen der Physik und Chemie 91, 301–307.** [https://doi.org/10.1002/andp.18290910217](https://doi.org/10.1002/andp.18290910217). Accessed 25 December 2026.
 13. <a id="endnote-13"></a> **Bohr, N. (1913) — On the constitution of atoms and molecules, Philosophical Magazine 26(151), 1–25.** [https://doi.org/10.1080/14786441308634955](https://doi.org/10.1080/14786441308634955). Accessed 25 December 2026.
 14. <a id="endnote-14"></a> **Schrödinger, E. (1926) — Quantisierung als Eigenwertproblem, Annalen der Physik 384(4), 361–376.** [https://doi.org/10.1002/andp.19263840404](https://doi.org/10.1002/andp.19263840404). Accessed 25 December 2026.

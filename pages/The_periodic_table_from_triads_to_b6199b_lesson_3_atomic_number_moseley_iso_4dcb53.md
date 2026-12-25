@@ -27,12 +27,12 @@ permalink: /lesson-3-atomic-number-and-moseley/
 sidebar_expanded_urls:
 - /the-periodic-table-from-triads/
 nav_short_title: 'Lesson 3: Atomic number and Moseley'
-title: 'Lesson 3: Atomic number, isotopes and Moseley''s reordering'
-title_full: 'Lesson 3: Atomic number, isotopes and Moseley''s reordering | Periodic Table: Triads to Quantum'
+title: 'Lesson 3: Atomic number and Moseley''s reordering'
+title_full: 'Lesson 3: Atomic number and Moseley''s reordering | Periodic Table: Triads to Quantum'
 display_title_short: 'Lesson 3: Atomic number and Moseley'
-display_title: 'Lesson 3: Atomic number and Moseley'
-heading_title: 'Lesson 3: Atomic number, isotopes and Moseley''s reordering'
-page_heading_title: 'Lesson 3: Atomic number, isotopes and Moseley''s reordering'
+display_title: 'Lesson 3: Atomic number and Moseley''s reordering'
+heading_title: 'Lesson 3: Atomic number and Moseley''s reordering'
+page_heading_title: 'Lesson 3: Atomic number and Moseley''s reordering'
 infographic_count: 3
 site_visual_identity: heritage-amber
 site_visual_identity_confidence: high
@@ -337,12 +337,12 @@ ui_strings:
   not_found_description: The page you were looking for does not exist or may have moved.
   not_found_home: Go to the homepage
   not_found_contents: Browse the full site index
-  home_stat_shape: Topics
-  home_stat_pages: Pages
-  home_stat_depth: Guides
-  home_stat_widest_layer: Sections
+  home_stat_shape: Coverage
+  home_stat_pages: Length
+  home_stat_depth: Reading guides
+  home_stat_widest_layer: Structure
   home_stat_main_branches: Main branches
-  home_stat_major_sections: Major sections
+  home_stat_major_sections: Structure
   topics_label: topics
   guides_label: guides
   levels_label: levels
@@ -424,35 +424,35 @@ breadcrumb_links:
   heading_title: 'The periodic table: from triads to quantum mechanics'
 sibling_links:
 - basename: The_periodic_table_from_triads_to_b6199b_self_test_e87b9e
-  title: 'Check your understanding | The periodic table: from triads to quantum mechanics'
-  permalink: /check-your-understanding/
-  short_title: Check your understanding
-  heading_title: 'Check your understanding: periodic table self test with explained answers'
+  title: 'Check your understanding: periodic table self test | The periodic table: from triads to quantum mechanics'
+  permalink: /check-your-understanding-periodic-table/
+  short_title: 'Check your understanding: periodic table self test'
+  heading_title: 'Check your understanding: periodic table self test'
 - basename: The_periodic_table_from_triads_to_b6199b_further_reading_e99a0a
-  title: 'Further reading: periodic table books, papers and primary sources | The periodic table: from triads to quantum mechanics'
+  title: 'Further reading: periodic table books and papers | The periodic table: from triads to quantum mechanics'
   permalink: /further-reading-periodic-table-books/
-  short_title: 'Further reading: periodic table books, papers and primary sources'
-  heading_title: 'Further reading: periodic table books, papers and primary sources'
+  short_title: 'Further reading: periodic table books and papers'
+  heading_title: 'Further reading: periodic table books and papers'
 - basename: The_periodic_table_from_triads_to_b6199b_glossary_407257
   title: 'Glossary: periodic table terms from triad to orbital | The periodic table: from triads to quantum mechanics'
   permalink: /glossary-periodic-table-terms-from-triad/
   short_title: 'Glossary: periodic table terms from triad to orbital'
   heading_title: 'Glossary: periodic table terms from triad to orbital'
 - basename: The_periodic_table_from_triads_to_b6199b_learning_path_6bbdd8
-  title: 'Learning path: the periodic table from triads to quantum mechanics | The periodic table: from triads to quantum mechanics'
+  title: 'Learning path: the periodic table from triads | The periodic table: from triads to quantum mechanics'
   permalink: /learning-path-the-periodic-table/
-  short_title: 'Learning path: the periodic table from triads to quantum mechanics'
-  heading_title: 'Learning path: the periodic table from triads to quantum mechanics'
+  short_title: 'Learning path: the periodic table from triads'
+  heading_title: 'Learning path: the periodic table from triads'
 - basename: The_periodic_table_from_triads_to_b6199b_lesson_1_triads_octaves_early_patt_29a07a
   title: 'Lesson 1: Triads and octaves | The periodic table: from triads to quantum mechanics'
   permalink: /lesson-1-triads-and-octaves/
   short_title: 'Lesson 1: Triads and octaves'
-  heading_title: 'Lesson 1: Triads, octaves and the first periodic patterns'
+  heading_title: 'Lesson 1: Triads, octaves and periodic patterns'
 - basename: The_periodic_table_from_triads_to_b6199b_lesson_2_mendeleev_periodic_law_ce2dad
   title: 'Lesson 2: Mendeleev''s periodic law | The periodic table: from triads to quantum mechanics'
   permalink: /lesson-2-mendeleevs-periodic-law/
   short_title: 'Lesson 2: Mendeleev''s periodic law'
-  heading_title: 'Lesson 2: Mendeleev''s 1869 periodic law and its predictions'
+  heading_title: 'Lesson 2: Mendeleev''s 1869 periodic law'
 - basename: The_periodic_table_from_triads_to_b6199b_lesson_4_quantum_mechanics_electro_db907f
   title: 'Lesson 4: Quantum mechanics and configuration | The periodic table: from triads to quantum mechanics'
   permalink: /lesson-4-quantum-mechanics/
@@ -467,12 +467,12 @@ sibling_links:
   title: 'Lesson 6: Timeline of discovery | The periodic table: from triads to quantum mechanics'
   permalink: /lesson-6-timeline-of-discovery/
   short_title: 'Lesson 6: Timeline of discovery'
-  heading_title: 'Lesson 6: Timeline of discovery — from triads to quantum mechanics'
+  heading_title: 'Lesson 6: Timeline of discovery'
 - basename: The_periodic_table_from_triads_to_b6199b_lesson_7_mendeleev_versus_modern_q_af56c8
   title: 'Lesson 7: Mendeleev vs the quantum table | The periodic table: from triads to quantum mechanics'
   permalink: /lesson-7-mendeleev-vs-the-quantum-table/
   short_title: 'Lesson 7: Mendeleev vs the quantum table'
-  heading_title: 'Lesson 7: Mendeleev''s table versus the modern quantum table'
+  heading_title: 'Lesson 7: Mendeleev''s table vs the quantum table'
 branch_preview_limit: 99
 up_link:
   basename: The_periodic_table_from_triads_to_b6199b
@@ -493,6 +493,9 @@ toc_items:
 - level: 2
   text: Moseley's X-ray spectra and the reordering of the table
   id: moseleys-x-ray-spectra-and-the-reordering-of-the-table
+- level: 2
+  text: 'Comparison: ordering by atomic weight versus atomic number'
+  id: comparison-ordering-by-atomic-weight-versus-atomic-number
 - level: 2
   text: 'Worked example: finding the element from its X-ray wavelength'
   id: worked-example-finding-the-element-from-its-x-ray-wavelength
@@ -518,25 +521,25 @@ prev_link:
   title: 'Lesson 2: Mendeleev''s periodic law | The periodic table: from triads to quantum mechanics'
   permalink: /lesson-2-mendeleevs-periodic-law/
   short_title: 'Lesson 2: Mendeleev''s periodic law'
-  heading_title: 'Lesson 2: Mendeleev''s 1869 periodic law and its predictions'
+  heading_title: 'Lesson 2: Mendeleev''s 1869 periodic law'
 next_link:
   basename: The_periodic_table_from_triads_to_b6199b_lesson_4_quantum_mechanics_electro_db907f
   title: 'Lesson 4: Quantum mechanics and configuration | The periodic table: from triads to quantum mechanics'
   permalink: /lesson-4-quantum-mechanics/
   short_title: 'Lesson 4: Quantum mechanics and configuration'
   heading_title: 'Lesson 4: Quantum mechanics and electron configuration'
-date: '2026-12-25 12:27:39'
-last_modified_at: '2026-12-25 12:27:39'
+date: '2026-12-25 15:22:57'
+last_modified_at: '2026-12-25 15:22:57'
 header:
-  og_image: /assets/images/The_periodic_table_from_triads_to_b6199b_lesson_3_atomic_number_moseley_iso_4dcb53-overview-social-b6d19c478b.jpg
+  og_image: /assets/images/The_periodic_table_from_triads_to_b6199b_lesson_3_atomic_number_moseley_iso_4dcb53-overview-social-347e25b817.jpg
   preview_image: /assets/images/The_periodic_table_from_triads_to_b6199b_lesson_3_atomic_number_moseley_iso_4dcb53-overview.webp
   preview_image_width: 1344
   preview_image_height: 768
   hero_media_suppressed: true
-image: /assets/images/The_periodic_table_from_triads_to_b6199b_lesson_3_atomic_number_moseley_iso_4dcb53-overview-social-b6d19c478b.jpg
+image: /assets/images/The_periodic_table_from_triads_to_b6199b_lesson_3_atomic_number_moseley_iso_4dcb53-overview-social-347e25b817.jpg
 share_hook: Moseley's X ray spectra and the reordering of the table
 social_card_layout: image
-social_image_alt: 'Preview card for "Lesson 3: Atomic number, isotopes and Moseley''s reordering", with the selected article image beside the title.'
+social_image_alt: 'Preview card for "Lesson 3: Atomic number and Moseley''s reordering", with the selected article image beside the title.'
 overview_data:
   key_facts:
   - Distinguish atomic number (proton count), mass number (protons plus neutrons) and standard atomic weight (an abundance-weighted average), and say what each is used for.
@@ -546,7 +549,7 @@ overview_data:
   - Explain how the noble gases and the radioactive elements reshaped the table between 1894 and 1923.
   summary: Mendeleev's table worked brilliantly and was still built on the wrong number. Between 1913 and 1914, Henry Moseley measured the X-ray emission lines of about forty elements and showed that their frequencies depend on a single integer — the charge on the nucleus — with a precision that made the ordering unambiguous. That integer, the atomic number, replaced atomic weight as the periodic table's organising principle…
   intro: Mendeleev's table worked brilliantly and was still built on the wrong number. Between 1913 and 1914, Henry Moseley measured the X-ray emission lines of about forty elements and showed that their frequencies depend on a single integer — the charge on the nucleus — with a precision that made the ordering unambiguous. That integer, the atomic number, replaced atomic weight as the periodic table's organising principle…
-  heading: 'Lesson 3: Atomic number, isotopes and Moseley''s reordering'
+  heading: 'Lesson 3: Atomic number and Moseley''s reordering'
 archetype: educational
 page_role: lesson
 role_data:
@@ -570,14 +573,20 @@ role_data:
   - Why is the standard atomic weight of chlorine 35.45 rather than a whole number, and what would a mass spectrometer show for a single chlorine atom?
   - Why was the gap at 72 particularly troublesome for rare-earth chemistry, and how was it filled?
   duration: 55 minutes
-  heading: 'Lesson 3: Atomic number, isotopes and Moseley''s reordering'
+  key_facts:
+  - Distinguish atomic number (proton count), mass number (protons plus neutrons) and standard atomic weight (an abundance-weighted average), and say what each is used for.
+  - Explain how Moseley's X-ray measurements established atomic number as the ordering principle, and why his plot of the square root of frequency against an integer produced straight lines.
+  - Use Moseley's law to assign an element from a measured X-ray wavelength, and state the accuracy you should expect.
+  - Describe how isotopes were discovered and how mass spectrometry determines atomic weights.
+  - Explain how the noble gases and the radioactive elements reshaped the table between 1894 and 1923.
+  heading: 'Lesson 3: Atomic number and Moseley''s reordering'
 source_count: 17
 ---
 <p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated 2026-12-25</span></p>
 
 <!-- phoenix-provider: api model=deepseek-v4.1-flash-free mode=thinking+web_search requested_mode=thinking+web_search retrieval=enabled sources=7 grounding=retrieved citations=from-retrieved-sources -->
 
-Related pages in this guide: [Lesson 1: Triads and octaves]({{ 'lesson-1-triads-and-octaves/' | relative_url }}), [Glossary]({{ 'glossary-periodic-table-terms-from-triad/' | relative_url }}) and [Self-test]({{ 'check-your-understanding/' | relative_url }}).
+Related pages in this guide: [Lesson 1: Triads and octaves]({{ 'lesson-1-triads-and-octaves/' | relative_url }}), [Glossary]({{ 'glossary-periodic-table-terms-from-triad/' | relative_url }}) and [Self-test]({{ 'check-your-understanding-periodic-table/' | relative_url }}).
 
 
 
@@ -601,11 +610,11 @@ By the end of this lesson you should be able to:
 <section class="related-reports-section related-reports-section-closest">
 <h3>More in this section</h3>
 <ul>
-<li><a href="{{ '/lesson-6-timeline-of-discovery/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Lesson 6: Timeline of discovery</span><span class="article-branch-link-heading">Lesson 6: Timeline of discovery — from triads to quantum mechanics</span></a></li>
-<li><a href="{{ '/check-your-understanding/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Check your understanding</span><span class="article-branch-link-heading">Check your understanding: periodic table self test with explained answers</span></a></li>
-<li><a href="{{ '/lesson-7-mendeleev-vs-the-quantum-table/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Lesson 7: Mendeleev vs the quantum table</span><span class="article-branch-link-heading">Lesson 7: Mendeleev&#x27;s table versus the modern quantum table</span></a></li>
+<li><a href="{{ '/lesson-6-timeline-of-discovery/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Lesson 6: Timeline of discovery</span></a></li>
+<li><a href="{{ '/check-your-understanding-periodic-table/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Check your understanding: periodic table self test</span></a></li>
+<li><a href="{{ '/learning-path-the-periodic-table/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Learning path: the periodic table from triads</span></a></li>
+<li><a href="{{ '/lesson-7-mendeleev-vs-the-quantum-table/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Lesson 7: Mendeleev vs the quantum table</span><span class="article-branch-link-heading">Lesson 7: Mendeleev&#x27;s table vs the quantum table</span></a></li>
 <li><a href="{{ '/lesson-4-quantum-mechanics/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Lesson 4: Quantum mechanics and configuration</span><span class="article-branch-link-heading">Lesson 4: Quantum mechanics and electron configuration</span></a></li>
-<li><a href="{{ '/lesson-2-mendeleevs-periodic-law/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Lesson 2: Mendeleev&#x27;s periodic law</span><span class="article-branch-link-heading">Lesson 2: Mendeleev&#x27;s 1869 periodic law and its predictions</span></a></li>
 </ul>
 </section>
 </div>
@@ -653,6 +662,15 @@ The Dutch physicist Antonius van den Broek had suggested in 1911 that an element
 
 
 
+## Comparison: ordering by atomic weight versus atomic number {#comparison-ordering-by-atomic-weight-versus-atomic-number}
+
+| Feature | Atomic weight order | Atomic number order |
+|---|---|---|
+| Quantity used | Average mass of the natural isotope mixture | Nuclear charge (proton count) |
+| Argon and potassium | Argon (39.95 u) before potassium (39.10 u) by chemistry, not by mass | Argon (Z = 18) before potassium (Z = 19) |
+| Tellurium and iodine | Tellurium (127.60 u) before iodine (126.90 u) by chemistry, not by mass | Tellurium (Z = 52) before iodine (Z = 53) |
+| Basis | Empirical, with anomalies accepted | Moseley's X-ray frequencies |
+
 ## Worked example: finding the element from its X-ray wavelength {#worked-example-finding-the-element-from-its-x-ray-wavelength}
 
 A laboratory measures a Kα emission line at λ = 0.154 nm from a metallic sample and wants to identify the element.
@@ -689,7 +707,7 @@ This is where identifying an element and identifying a nuclide part company. Nuc
 
 ## Worked example: computing a standard atomic weight from isotope abundances {#worked-example-computing-a-standard-atomic-weight-from-isotope-abundances}
 
-A mass spectrum of chlorine shows two peaks, at 34.9689 u and 36.9659 u, with relative abundances of 75.76% and 24.24%<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.nist.gov/pml/atomic-weights-and-isotopic-compositions-relative-atomic-masses" target="_blank" rel="noopener noreferrer nofollow" aria-label="[12] View source: nist.gov">[12]</a><span class="citation-popover" role="note"><span class="citation-popover-source">nist.gov</span><span class="citation-popover-title">NIST — Atomic Weights and Isotopic Compositions with Relative Atomic Masses</span></span></span>.
+A mass spectrum of chlorine shows two peaks, at 34.9689 u and 36.9659 u, with relative abundances of 75.76% and 24.24%<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.nist.gov/pml/atomic-weights-and-isotopic-compositions-relative-atomic-masses" target="_blank" rel="noopener noreferrer nofollow" aria-label="[12] View source: nist.gov">[12]</a><span class="citation-popover" role="note"><span class="citation-popover-source">nist.gov</span><span class="citation-popover-title">NIST — Atomic Weights and Isotopic Compositions with Relative Atomic Masses (updated 2009</span></span></span>.
 
 **Step 1 — Multiply each isotopic mass by its fractional abundance.**
 0.7576 × 34.9689 = 26.492
@@ -726,7 +744,7 @@ Isotopes are nuclides of the same element with differing numbers of neutrons, so
 **3. A Kα line is measured at 0.194 nm. Identify the element.** Use (Z − 1)² = (1/λ) ÷ (3R/4), with (3R/4) = 8.230 × 10⁶ m⁻¹. Then 1/λ = 5.155 × 10⁹ m⁻¹, so (Z − 1)² = 626.3, √626.3 = 25.03, giving Z ≈ 26. The element is iron, whose measured Kα wavelength is 0.1936 nm<span class="citation-chip-wrap"><a class="citation-chip" href="https://physics.nist.gov/PhysRefData/XrayTrans/Html/search.html" target="_blank" rel="noopener noreferrer nofollow" aria-label="[2] View source: physics.nist.gov">[2]</a><span class="citation-popover" role="note"><span class="citation-popover-source">physics.nist.gov</span><span class="citation-popover-title">NIST — X-Ray Transition Energies Database</span></span></span>. *Explanation:* the small discrepancy comes from approximating the screening constant as exactly 1.
 
 **4. Why is the standard atomic weight of chlorine 35.45 rather than a whole number, and what would a mass spectrometer show for a single chlorine atom?**
-Because a single chlorine atom is one isotope or the other, never an average: it weighs about 34.97 u if it is ³⁵Cl or 36.97 u if it is ³⁷Cl. The 35.45 figure is the abundance-weighted mean over the natural mixture, computed as 0.7576 × 34.9689 + 0.2424 × 36.9659 ≈ 35.45. The individual masses are also slightly below whole numbers because of nuclear binding energy<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.ciaaw.org/atomic-weights.htm" target="_blank" rel="noopener noreferrer nofollow" aria-label="[10] View source: ciaaw.org">[10]</a><span class="citation-popover" role="note"><span class="citation-popover-source">ciaaw.org</span><span class="citation-popover-title">CIAAW / IUPAC — Standard Atomic Weights</span></span></span><span class="citation-chip-wrap"><a class="citation-chip" href="https://www.nist.gov/pml/atomic-weights-and-isotopic-compositions-relative-atomic-masses" target="_blank" rel="noopener noreferrer nofollow" aria-label="[12] View source: nist.gov">[12]</a><span class="citation-popover" role="note"><span class="citation-popover-source">nist.gov</span><span class="citation-popover-title">NIST — Atomic Weights and Isotopic Compositions with Relative Atomic Masses</span></span></span>.
+Because a single chlorine atom is one isotope or the other, never an average: it weighs about 34.97 u if it is ³⁵Cl or 36.97 u if it is ³⁷Cl. The 35.45 figure is the abundance-weighted mean over the natural mixture, computed as 0.7576 × 34.9689 + 0.2424 × 36.9659 ≈ 35.45. The individual masses are also slightly below whole numbers because of nuclear binding energy<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.ciaaw.org/atomic-weights.htm" target="_blank" rel="noopener noreferrer nofollow" aria-label="[10] View source: ciaaw.org">[10]</a><span class="citation-popover" role="note"><span class="citation-popover-source">ciaaw.org</span><span class="citation-popover-title">CIAAW / IUPAC — Standard Atomic Weights</span></span></span><span class="citation-chip-wrap"><a class="citation-chip" href="https://www.nist.gov/pml/atomic-weights-and-isotopic-compositions-relative-atomic-masses" target="_blank" rel="noopener noreferrer nofollow" aria-label="[12] View source: nist.gov">[12]</a><span class="citation-popover" role="note"><span class="citation-popover-source">nist.gov</span><span class="citation-popover-title">NIST — Atomic Weights and Isotopic Compositions with Relative Atomic Masses (updated 2009</span></span></span>.
 
 **5. Moseley found gaps at Z = 43, 61, 72 and 75. Why was the gap at 72 particularly troublesome for rare-earth chemistry, and how was it filled?**
 The rare earths (lanthanides) are so similar chemically that mass-ordered tables could not separate them, and element 72 was expected to be another of them. Bohr's electronic-structure reasoning predicted it would instead resemble zirconium, a group 4 transition metal. Coster and Hevesy searched zirconium ores in 1923 and found hafnium, confirming the prediction<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.britannica.com/biography/Henry-Gwyn-Jeffreys-Moseley" target="_blank" rel="noopener noreferrer nofollow" aria-label="[5] View source: britannica.com">[5]</a><span class="citation-popover" role="note"><span class="citation-popover-source">britannica.com</span><span class="citation-popover-title">Encyclopaedia Britannica — Henry Gwyn Jeffreys Moseley</span></span></span>. *Explanation:* the gap was located by a nuclear quantity (Z) and filled by a structural prediction (electron shells), not by mass alone.
@@ -734,7 +752,7 @@ The rare earths (lanthanides) are so similar chemically that mass-ordered tables
 **6. A student says: "Moseley discovered the atomic number." Assess this claim.**
 It is generous in both directions. Van den Broek had proposed in 1911 that an element's table position equals its nuclear charge, so the concept was in the air. What Moseley did was measure the quantity directly, show that it is an integer and that it scales as a single variable, and use it to re-order the elements and count the gaps. Discovery of the concept and demonstration of its central role are different achievements, and he accomplished the second<span class="citation-chip-wrap"><a class="citation-chip" href="https://doi.org/10.1080/14786441308635052" target="_blank" rel="noopener noreferrer nofollow" aria-label="[1] View source: doi.org">[1]</a><span class="citation-popover" role="note"><span class="citation-popover-source">doi.org</span><span class="citation-popover-title">Moseley, H. G. J. — The High-Frequency Spectra of the Elements, Philosophical Magazine 26 (1913), 1024–1034</span></span></span><span class="citation-chip-wrap"><a class="citation-chip" href="https://www.britannica.com/biography/Henry-Gwyn-Jeffreys-Moseley" target="_blank" rel="noopener noreferrer nofollow" aria-label="[5] View source: britannica.com">[5]</a><span class="citation-popover" role="note"><span class="citation-popover-source">britannica.com</span><span class="citation-popover-title">Encyclopaedia Britannica — Henry Gwyn Jeffreys Moseley</span></span></span>.
 
-For the definitions used here — atomic number, mass number, isotope, mass spectrometer, standard atomic weight — use the [glossary]({{ 'glossary-periodic-table-terms-from-triad/' | relative_url }}), and test yourself with the [self-test]({{ 'check-your-understanding/' | relative_url }}). [Lesson 2]({{ 'lesson-2-mendeleevs-periodic-law/' | relative_url }}) establishes the table Moseley re-ordered; [Lesson 6]({{ 'lesson-6-timeline-of-discovery/' | relative_url }}) places these events on a single chronology; and [Lesson 7]({{ 'lesson-7-mendeleev-vs-the-quantum-table/' | relative_url }}) compares Mendeleev's system with the modern one. The course hub shows how this stage fits the route from triads to quantum mechanics.
+For the definitions used here — atomic number, mass number, isotope, mass spectrometer, standard atomic weight — use the [glossary]({{ 'glossary-periodic-table-terms-from-triad/' | relative_url }}), and test yourself with the [self-test]({{ 'check-your-understanding-periodic-table/' | relative_url }}). [Lesson 2]({{ 'lesson-2-mendeleevs-periodic-law/' | relative_url }}) establishes the table Moseley re-ordered; [Lesson 6]({{ 'lesson-6-timeline-of-discovery/' | relative_url }}) places these events on a single chronology; and [Lesson 7]({{ 'lesson-7-mendeleev-vs-the-quantum-table/' | relative_url }}) compares Mendeleev's system with the modern one. The course hub shows how this stage fits the route from triads to quantum mechanics.
 
 
 
@@ -753,7 +771,7 @@ For the definitions used here — atomic number, mass number, isotope, mass spec
 9. <a id="endnote-9"></a> **Coplen, T., Friedman, I. and O'Neil, J. R. (1984) — Comment on the IAEA report on stable isotope reference samples, USGS Water-Resources Investigations Report 84-4136.** [https://pubs.usgs.gov/publication/wri844136](https://pubs.usgs.gov/publication/wri844136). Accessed December 25, 2026.
 10. <a id="endnote-10"></a> **CIAAW / IUPAC — Standard Atomic Weights.** [https://www.ciaaw.org/atomic-weights.htm](https://www.ciaaw.org/atomic-weights.htm). Accessed December 25, 2026.
 11. <a id="endnote-11"></a> **Thompson, S. G., Ghiorso, A., Rasmussen, J. O. and Seaborg, G. T. (1949) — Alpha-Decay in Isotopes of Atomic Number Less Than 83, US Atomic Energy Commission / OSTI.** [https://www.osti.gov/biblio/932505](https://www.osti.gov/biblio/932505). Accessed December 25, 2026.
-12. <a id="endnote-12"></a> **NIST — Atomic Weights and Isotopic Compositions with Relative Atomic Masses.** [https://www.nist.gov/pml/atomic-weights-and-isotopic-compositions-relative-atomic-masses](https://www.nist.gov/pml/atomic-weights-and-isotopic-compositions-relative-atomic-masses). Accessed December 25, 2026.
+12. <a id="endnote-12"></a> **NIST — Atomic Weights and Isotopic Compositions with Relative Atomic Masses (updated 2009).** [https://www.nist.gov/pml/atomic-weights-and-isotopic-compositions-relative-atomic-masses](https://www.nist.gov/pml/atomic-weights-and-isotopic-compositions-relative-atomic-masses). Accessed December 25, 2026.
 13. <a id="endnote-13"></a> **The Nobel Prize in Physics 1903 — Henri Becquerel, Pierre Curie and Marie Curie.** [https://www.nobelprize.org/prizes/physics/1903/summary/](https://www.nobelprize.org/prizes/physics/1903/summary/). Accessed December 25, 2026.
 14. <a id="endnote-14"></a> **The Nobel Prize in Chemistry 1908 — Ernest Rutherford.** [https://www.nobelprize.org/prizes/chemistry/1908/summary/](https://www.nobelprize.org/prizes/chemistry/1908/summary/). Accessed December 25, 2026.
 15. <a id="endnote-15"></a> **Moseley, H. G. J. (1914) — The high-frequency spectra of the elements. Part II, Philosophical Magazine 27(160), 703–713.** [https://doi.org/10.1080/14786440408635141](https://doi.org/10.1080/14786440408635141). Accessed 25 December 2026.
