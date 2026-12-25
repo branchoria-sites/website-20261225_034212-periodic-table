@@ -637,7 +637,6 @@ It deliberately does **not** attempt a full course in quantum chemistry, molecul
 
 - [Learning path: the periodic table from triads to quantum mechanics]({{ 'learning-path-the-periodic-table/' | relative_url }})
 
-| --- | --- |
 - [Lesson 1: Triads, octaves and the first periodic patterns]({{ 'lesson-1-triads-and-octaves/' | relative_url }})
 - [Lesson 2: Mendeleev's 1869 periodic law and its predictions]({{ 'lesson-2-mendeleevs-periodic-law/' | relative_url }})
 - [Lesson 3: Atomic number, isotopes and Moseley's reordering]({{ 'lesson-3-atomic-number-and-moseley/' | relative_url }})
