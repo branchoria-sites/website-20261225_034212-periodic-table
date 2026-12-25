@@ -1,0 +1,31 @@
+{
+  "generated_at": "2026-12-25T09:14:41",
+  "gate": "stage4_built_site_commerce",
+  "mode": "fail",
+  "passed": true,
+  "measured": true,
+  "reason": "",
+  "site_roots": [
+    "D:\\Pholi2\\worktrees\\pm-periodic-site\\output\\_WORKFLOW_2026-12-25_001453\\_stage4_publish_repo_20261225_051556\\_site_local_smoke"
+  ],
+  "html_pages": 21,
+  "rendered_totals": {
+    "amazon_book_cards": 0,
+    "ebay_listing_cards": 0,
+    "affiliate_search_blocks": 0,
+    "total_rendered_commerce_units": 0
+  },
+  "pre_build_totals": {
+    "amazon_book_cards": 0,
+    "ebay_listing_cards": 0,
+    "affiliate_search_blocks": 0,
+    "total_rendered_commerce_units": 0
+  },
+  "census_status": "configured_but_zero_rendered",
+  "defect": "",
+  "commerce_intent": false,
+  "commerce_intent_reason": "brief_excludes_commerce: Commercial product recommendations or affiliate sales pitches",
+  "waived_commerce_findings": [
+    "configured commerce lane(s) rendered 0 commerce units (amazon_further_reading) across 13 article page(s)"
+  ]
+}

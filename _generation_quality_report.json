@@ -21,6 +21,7 @@
     "total_rendered_commerce_units": 0,
     "total_pages": 12,
     "status": "configured_but_zero_rendered",
+    "expected_commerce_units": 0,
     "cta_gate": null,
     "cta_gate_enabled": true,
     "cta_suppression_reason_counts": {}
@@ -3748,11 +3749,35 @@
         "schema_version": 1,
         "kind": "stage3_branding_fallback",
         "reason": "placeholder_replaced_by_site_title",
-        "site_url_host": "",
+        "site_url_host": "branchoria-sites.github.io",
         "placeholder_brand": "Branchoria",
         "resolved_brand": "Periodic Table: Triads to Quantum",
         "grants_authority": false
       }
     ]
+  },
+  "commerce_render_census_built_site": {
+    "schema_version": 1,
+    "kind": "built_site_dom_commerce_census",
+    "render_basis": "rendered_dom",
+    "measured": true,
+    "site_roots": [
+      "D:\\Pholi2\\worktrees\\pm-periodic-site\\output\\_WORKFLOW_2026-12-25_001453\\_stage4_publish_repo_20261225_051556\\_site_local_smoke"
+    ],
+    "html_pages": 21,
+    "totals": {
+      "amazon_book_cards": 0,
+      "ebay_listing_cards": 0,
+      "affiliate_search_blocks": 0,
+      "total_rendered_commerce_units": 0
+    },
+    "pre_build_totals": {
+      "amazon_book_cards": 0,
+      "ebay_listing_cards": 0,
+      "affiliate_search_blocks": 0,
+      "total_rendered_commerce_units": 0
+    },
+    "pre_build_status": "configured_but_zero_rendered",
+    "refreshed_at_utc": "2026-12-25T09:14:41.537752Z"
   }
 }

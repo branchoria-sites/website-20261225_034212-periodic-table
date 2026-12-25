@@ -563,7 +563,7 @@ role_data:
   heading: 'Lesson 3: Atomic number, isotopes and Moseley''s reordering'
 source_count: 17
 ---
-<p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated</span></p>
+<p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated 2026-12-25</span></p>
 
 <!-- phoenix-provider: api model=deepseek-v4.1-flash-free mode=thinking+web_search requested_mode=thinking+web_search retrieval=enabled sources=7 grounding=retrieved citations=from-retrieved-sources -->
 
