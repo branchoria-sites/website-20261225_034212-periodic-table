@@ -1,0 +1,4446 @@
+{
+ "schema": "phoenix-knowledge/1",
+ "page_count": 12,
+ "source_count": 0,
+ "pages": [
+  {
+   "url": "/the-periodic-table-from-triads/",
+   "title": "The periodic table: from triads to quantum mechanics",
+   "description": "The periodic table is a predictive map of how electrons arrange themselves around nuclei. That is the single most important idea to hold onto.",
+   "word_count": 2343,
+   "section_count": 13,
+   "sections": [
+    {
+     "level": 2,
+     "text": "Introduction"
+    },
+    {
+     "level": 2,
+     "text": "The short answer"
+    },
+    {
+     "level": 2,
+     "text": "Why this matters: a map that predicts"
+    },
+    {
+     "level": 2,
+     "text": "From triads and octaves to Mendeleev's gaps"
+    },
+    {
+     "level": 3,
+     "text": "Döbereiner, Newlands and the first repeating patterns"
+    },
+    {
+     "level": 3,
+     "text": "Mendeleev's predictions and how the gaps were filled"
+    },
+    {
+     "level": 2,
+     "text": "Atomic number, isotopes and Moseley's correction"
+    },
+    {
+     "level": 2,
+     "text": "Quantum mechanics explains the table's shape"
+    },
+    {
+     "level": 2,
+     "text": "Periodic trends are electron bookkeeping in action"
+    },
+    {
+     "level": 2,
+     "text": "Groups, periods, blocks and naming new elements"
+    },
+    {
+     "level": 2,
+     "text": "What this guide covers and what it deliberately leaves out"
+    },
+    {
+     "level": 2,
+     "text": "How to use this guide"
+    },
+    {
+     "level": 2,
+     "text": "Endnotes"
+    }
+   ],
+   "citation_count": 0,
+   "unique_sources": 0,
+   "modality_counts": {
+    "statement": 89,
+    "inference": 5,
+    "reported_fact": 5
+   }
+  },
+  {
+   "url": "/further-reading-periodic-table-books/",
+   "title": "Further reading: periodic table books, papers and primary sources",
+   "description": "Further reading page: curated books, papers, courses and primary sources with author, year and a one-line why-read note, at least 10 resources.",
+   "word_count": 2017,
+   "section_count": 6,
+   "sections": [
+    {
+     "level": 2,
+     "text": "Introduction"
+    },
+    {
+     "level": 2,
+     "text": "Further reading: start with these books"
+    },
+    {
+     "level": 2,
+     "text": "Further reading: primary sources and papers"
+    },
+    {
+     "level": 2,
+     "text": "Further reading: courses, museums and online resources"
+    },
+    {
+     "level": 2,
+     "text": "How to judge what you are reading"
+    },
+    {
+     "level": 2,
+     "text": "Endnotes"
+    }
+   ],
+   "citation_count": 0,
+   "unique_sources": 0,
+   "modality_counts": {
+    "statement": 67,
+    "inference": 3,
+    "reported_fact": 10,
+    "disputed": 1
+   }
+  },
+  {
+   "url": "/glossary-periodic-table-terms-from-triad/",
+   "title": "Glossary: periodic table terms from triad to orbital",
+   "description": "Glossary page: key terms defined plainly, grouped by theme (history and classification, atomic structure, quantum mechanics, periodic trends), with at least...",
+   "word_count": 2540,
+   "section_count": 7,
+   "sections": [
+    {
+     "level": 2,
+     "text": "Introduction"
+    },
+    {
+     "level": 2,
+     "text": "History and classification: from triads to systematic placeholder names"
+    },
+    {
+     "level": 2,
+     "text": "Atomic structure: what the number under the symbol means"
+    },
+    {
+     "level": 2,
+     "text": "Quantum mechanics: shells, subshells and orbitals"
+    },
+    {
+     "level": 2,
+     "text": "Periodic trends: charge, shielding and their consequences"
+    },
+    {
+     "level": 2,
+     "text": "Terms that get confused with each other"
+    },
+    {
+     "level": 2,
+     "text": "Endnotes"
+    }
+   ],
+   "citation_count": 0,
+   "unique_sources": 0,
+   "modality_counts": {
+    "statement": 117,
+    "inference": 5,
+    "reported_fact": 8
+   }
+  },
+  {
+   "url": "/learning-path-the-periodic-table/",
+   "title": "Learning path: the periodic table from triads to quantum mechanics",
+   "description": "Learning path page: a staged curriculum that sequences the lessons from Döbereiner's triads to quantum mechanics, with study time, prerequisites, checkpoints...",
+   "word_count": 2043,
+   "section_count": 10,
+   "sections": [
+    {
+     "level": 2,
+     "text": "Introduction"
+    },
+    {
+     "level": 2,
+     "text": "Learning path overview"
+    },
+    {
+     "level": 2,
+     "text": "Stage 1 — Triads, octaves and the first periodic patterns"
+    },
+    {
+     "level": 2,
+     "text": "Stage 2 — Mendeleev's periodic law and its predictions"
+    },
+    {
+     "level": 2,
+     "text": "Stage 3 — Atomic number, isotopes and Moseley's reordering"
+    },
+    {
+     "level": 2,
+     "text": "Stage 4 — Quantum mechanics and electron configuration"
+    },
+    {
+     "level": 2,
+     "text": "Stage 5 — Periodic trends and worked examples"
+    },
+    {
+     "level": 2,
+     "text": "Stage 6 — The modern table, superheavy elements and open questions"
+    },
+    {
+     "level": 2,
+     "text": "Prerequisites and study time"
+    },
+    {
+     "level": 2,
+     "text": "Endnotes"
+    }
+   ],
+   "citation_count": 0,
+   "unique_sources": 0,
+   "modality_counts": {
+    "statement": 77,
+    "reported_fact": 3,
+    "inference": 5,
+    "disputed": 1
+   }
+  },
+  {
+   "url": "/lesson-1-triads-and-octaves/",
+   "title": "Lesson 1: Triads, octaves and the first periodic patterns",
+   "description": "Lesson page: a teachable lesson on the early periodic patterns (Döbereiner's triads, Newlands's octaves, Meyer's atomic volume curves) with learning...",
+   "word_count": 2880,
+   "section_count": 10,
+   "sections": [
+    {
+     "level": 2,
+     "text": "Introduction"
+    },
+    {
+     "level": 2,
+     "text": "Learning objectives"
+    },
+    {
+     "level": 2,
+     "text": "Key ideas: from elements to atomic weights"
+    },
+    {
+     "level": 2,
+     "text": "Triads: Döbereiner's early groups"
+    },
+    {
+     "level": 2,
+     "text": "Octaves and telluric screws: Newlands and Chancourtois"
+    },
+    {
+     "level": 2,
+     "text": "Meyer's atomic volume curve and periodic patterns"
+    },
+    {
+     "level": 2,
+     "text": "What the early schemes got right—and where each one broke"
+    },
+    {
+     "level": 2,
+     "text": "Worked example: testing a triad against atomic weights"
+    },
+    {
+     "level": 2,
+     "text": "Practice questions with explained answers"
+    },
+    {
+     "level": 2,
+     "text": "Endnotes"
+    }
+   ],
+   "citation_count": 0,
+   "unique_sources": 0,
+   "modality_counts": {
+    "statement": 87,
+    "speculation": 2,
+    "reported_fact": 11,
+    "inference": 10
+   }
+  },
+  {
+   "url": "/lesson-2-mendeleevs-periodic-law/",
+   "title": "Lesson 2: Mendeleev's 1869 periodic law and its predictions",
+   "description": "Lesson page: Mendeleev's 1869 periodic law, his table and its successful predictions, with learning objectives, key ideas, a worked example and practice...",
+   "word_count": 2726,
+   "section_count": 9,
+   "sections": [
+    {
+     "level": 2,
+     "text": "Introduction"
+    },
+    {
+     "level": 2,
+     "text": "Learning objectives"
+    },
+    {
+     "level": 2,
+     "text": "Key ideas: the periodic law of 1869"
+    },
+    {
+     "level": 2,
+     "text": "Mendeleev's 1869 table: rows, groups and gaps"
+    },
+    {
+     "level": 2,
+     "text": "Predictions: eka-boron, eka-aluminium and eka-silicon"
+    },
+    {
+     "level": 2,
+     "text": "Worked example: predicting gallium from eka-aluminium"
+    },
+    {
+     "level": 2,
+     "text": "Limits and revisions of Mendeleev's table"
+    },
+    {
+     "level": 2,
+     "text": "Practice questions with explained answers"
+    },
+    {
+     "level": 2,
+     "text": "Endnotes"
+    }
+   ],
+   "citation_count": 0,
+   "unique_sources": 0,
+   "modality_counts": {
+    "statement": 86,
+    "reported_fact": 12,
+    "inference": 16,
+    "disputed": 1,
+    "speculation": 1
+   }
+  },
+  {
+   "url": "/lesson-3-atomic-number-and-moseley/",
+   "title": "Lesson 3: Atomic number, isotopes and Moseley's reordering",
+   "description": "Lesson page: atomic number, isotopes and Moseley's reordering of the periodic table, with learning objectives, key ideas, a worked example and practice...",
+   "word_count": 2973,
+   "section_count": 10,
+   "sections": [
+    {
+     "level": 2,
+     "text": "Introduction"
+    },
+    {
+     "level": 2,
+     "text": "Learning objectives"
+    },
+    {
+     "level": 2,
+     "text": "Key ideas: atomic number versus atomic weight"
+    },
+    {
+     "level": 2,
+     "text": "Moseley's X-ray spectra and the reordering of the table"
+    },
+    {
+     "level": 2,
+     "text": "Worked example: finding the element from its X-ray wavelength"
+    },
+    {
+     "level": 2,
+     "text": "Isotopes, mass spectrometry and what the number under the symbol means"
+    },
+    {
+     "level": 2,
+     "text": "Worked example: computing a standard atomic weight from isotope abundances"
+    },
+    {
+     "level": 2,
+     "text": "How the noble gases and radioactive elements reshaped the table"
+    },
+    {
+     "level": 2,
+     "text": "Practice questions with explained answers"
+    },
+    {
+     "level": 2,
+     "text": "Endnotes"
+    }
+   ],
+   "citation_count": 0,
+   "unique_sources": 0,
+   "modality_counts": {
+    "statement": 104,
+    "inference": 10,
+    "reported_fact": 12,
+    "speculation": 2
+   }
+  },
+  {
+   "url": "/lesson-4-quantum-mechanics/",
+   "title": "Lesson 4: Quantum mechanics and electron configuration",
+   "description": "Lesson page: quantum mechanics and electron configuration, explaining quantum numbers, orbitals, the Pauli exclusion principle, the aufbau principle...",
+   "word_count": 3396,
+   "section_count": 9,
+   "sections": [
+    {
+     "level": 2,
+     "text": "Introduction"
+    },
+    {
+     "level": 2,
+     "text": "Learning objectives"
+    },
+    {
+     "level": 2,
+     "text": "Quantum numbers and the shapes of orbitals"
+    },
+    {
+     "level": 2,
+     "text": "The Pauli exclusion principle and electron spin"
+    },
+    {
+     "level": 2,
+     "text": "Aufbau, Hund and the Madelung ordering rule"
+    },
+    {
+     "level": 2,
+     "text": "Worked example: iron, copper and why the exceptions matter"
+    },
+    {
+     "level": 2,
+     "text": "From electron configuration to the blocks of the table"
+    },
+    {
+     "level": 2,
+     "text": "Practice questions with explained answers"
+    },
+    {
+     "level": 2,
+     "text": "Endnotes"
+    }
+   ],
+   "citation_count": 0,
+   "unique_sources": 0,
+   "modality_counts": {
+    "statement": 127,
+    "inference": 10,
+    "reported_fact": 10,
+    "speculation": 1
+   }
+  },
+  {
+   "url": "/lesson-5-periodic-trends-with-worked/",
+   "title": "Lesson 5: Periodic trends with worked examples",
+   "description": "Lesson page: periodic trends (atomic radius, ionisation energy, electron affinity and electronegativity) explained from electron configuration, with learning...",
+   "word_count": 3182,
+   "section_count": 9,
+   "sections": [
+    {
+     "level": 2,
+     "text": "Introduction"
+    },
+    {
+     "level": 2,
+     "text": "Learning objectives"
+    },
+    {
+     "level": 2,
+     "text": "Key ideas: effective nuclear charge and shielding"
+    },
+    {
+     "level": 2,
+     "text": "Atomic radius across periods and down groups"
+    },
+    {
+     "level": 2,
+     "text": "Ionisation energy and its anomalies"
+    },
+    {
+     "level": 2,
+     "text": "Electronegativity and electron affinity"
+    },
+    {
+     "level": 2,
+     "text": "Worked example: ranking Na, Mg, Al and K by first ionisation energy"
+    },
+    {
+     "level": 2,
+     "text": "Practice questions with explained answers"
+    },
+    {
+     "level": 2,
+     "text": "Endnotes"
+    }
+   ],
+   "citation_count": 0,
+   "unique_sources": 0,
+   "modality_counts": {
+    "statement": 118,
+    "reported_fact": 6,
+    "inference": 9
+   }
+  },
+  {
+   "url": "/lesson-6-timeline-of-discovery/",
+   "title": "Lesson 6: Timeline of discovery — from triads to quantum mechanics",
+   "description": "Lesson page: a dated timeline of the periodic table's discovery from Lavoisier and Döbereiner to Mendeleev, Moseley, Seaborg and the superheavy elements,...",
+   "word_count": 3040,
+   "section_count": 10,
+   "sections": [
+    {
+     "level": 2,
+     "text": "Introduction"
+    },
+    {
+     "level": 2,
+     "text": "Learning objectives"
+    },
+    {
+     "level": 2,
+     "text": "Key ideas: reading a history of science timeline"
+    },
+    {
+     "level": 2,
+     "text": "Timeline: 1789–1869 — from Lavoisier to Mendeleev"
+    },
+    {
+     "level": 2,
+     "text": "Timeline: 1869–1913 — Mendeleev, the noble gases and Moseley"
+    },
+    {
+     "level": 2,
+     "text": "Timeline: 1913–1945 — quantum mechanics and the transuranium elements"
+    },
+    {
+     "level": 2,
+     "text": "Timeline: 1945–today — Seaborg, IUPAC naming and the superheavy elements"
+    },
+    {
+     "level": 2,
+     "text": "Worked example: tracing element 43 from prediction to name"
+    },
+    {
+     "level": 2,
+     "text": "Practice questions with explained answers"
+    },
+    {
+     "level": 2,
+     "text": "Endnotes"
+    }
+   ],
+   "citation_count": 0,
+   "unique_sources": 0,
+   "modality_counts": {
+    "statement": 126,
+    "inference": 7,
+    "speculation": 3,
+    "reported_fact": 12,
+    "disputed": 1
+   }
+  },
+  {
+   "url": "/lesson-7-mendeleev-vs-the-quantum-table/",
+   "title": "Lesson 7: Mendeleev's table versus the modern quantum table",
+   "description": "Lesson page with a comparison: Mendeleev's 1869 table versus the modern quantum-mechanical periodic table, covering ordering, structure, predictive power,...",
+   "word_count": 3320,
+   "section_count": 11,
+   "sections": [
+    {
+     "level": 2,
+     "text": "Introduction"
+    },
+    {
+     "level": 2,
+     "text": "Learning objectives"
+    },
+    {
+     "level": 2,
+     "text": "The verdict in one comparison"
+    },
+    {
+     "level": 2,
+     "text": "Key ideas: two tables, two logics"
+    },
+    {
+     "level": 2,
+     "text": "Comparison: ordering principle and structure"
+    },
+    {
+     "level": 2,
+     "text": "Comparison: predictive power and anomalies"
+    },
+    {
+     "level": 2,
+     "text": "The modern IUPAC table: groups, periods, blocks and naming"
+    },
+    {
+     "level": 2,
+     "text": "Open questions: relativistic effects, superheavy elements and where the table ends"
+    },
+    {
+     "level": 2,
+     "text": "Worked example: placing hafnium in both tables"
+    },
+    {
+     "level": 2,
+     "text": "Practice questions with explained answers"
+    },
+    {
+     "level": 2,
+     "text": "Endnotes"
+    }
+   ],
+   "citation_count": 0,
+   "unique_sources": 0,
+   "modality_counts": {
+    "statement": 100,
+    "reported_fact": 14,
+    "inference": 11
+   }
+  },
+  {
+   "url": "/check-your-understanding/",
+   "title": "Check your understanding: periodic table self test with explained answers",
+   "description": "Check your understanding page: a retrieval-practice self-test with at least 12 questions, each with a clear answer and explanation, covering history,...",
+   "word_count": 3310,
+   "section_count": 7,
+   "sections": [
+    {
+     "level": 2,
+     "text": "Introduction"
+    },
+    {
+     "level": 2,
+     "text": "How to use this self-test"
+    },
+    {
+     "level": 2,
+     "text": "History and classification: six questions"
+    },
+    {
+     "level": 2,
+     "text": "Atomic structure and quantum mechanics: six questions"
+    },
+    {
+     "level": 2,
+     "text": "Periodic trends and worked problems: six questions"
+    },
+    {
+     "level": 2,
+     "text": "What your mistakes are telling you"
+    },
+    {
+     "level": 2,
+     "text": "Endnotes"
+    }
+   ],
+   "citation_count": 0,
+   "unique_sources": 0,
+   "modality_counts": {
+    "statement": 110,
+    "reported_fact": 11,
+    "inference": 18,
+    "speculation": 1
+   }
+  }
+ ],
+ "sources": [],
+ "claims": [
+  {
+   "page": "/the-periodic-table-from-triads/",
+   "text": "In practice, the modern table is a compact diagram of orbital filling: s-, p-, d- and f-blocks show where the differentiating electrons go, while groups collect atoms with analogous outer-shell behaviour .",
+   "modality": "statement",
+   "markers": [
+    1,
+    2,
+    8
+   ],
+   "refs": []
+  },
+  {
+   "page": "/the-periodic-table-from-triads/",
+   "text": "Mendeleev’s table earned scientific authority because it predicted missing elements and their properties with enough accuracy to guide experimental discovery .",
+   "modality": "statement",
+   "markers": [
+    8,
+    15
+   ],
+   "refs": []
+  },
+  {
+   "page": "/the-periodic-table-from-triads/",
+   "text": "The modern quantum table goes further: it explains why alkali metals form +1 ions, why halogens are powerfully oxidising, why noble gases are largely unreactive and why first ionisation energy generally rises across a period but falls down a group .",
+   "modality": "statement",
+   "markers": [
+    6,
+    14
+   ],
+   "refs": []
+  },
+  {
+   "page": "/the-periodic-table-from-triads/",
+   "text": "Its 150th anniversary in 2019 was marked by the United Nations as the International Year of the Periodic Table, recognising it as one of science’s most significant achievements .",
+   "modality": "statement",
+   "markers": [
+    8
+   ],
+   "refs": []
+  },
+  {
+   "page": "/the-periodic-table-from-triads/",
+   "text": "In the 1820s, Johann Wolfgang Döbereiner noticed that sets of three chemically similar elements—for example chlorine, bromine and iodine—had atomic weights in an approximately arithmetic progression, with the middle element close to the average of the other two .",
+   "modality": "statement",
+   "markers": [
+    15,
+    16
+   ],
+   "refs": []
+  },
+  {
+   "page": "/the-periodic-table-from-triads/",
+   "text": "In the 1860s, John Newlands arranged the known elements by increasing atomic weight and proposed his “law of octaves”: every eighth element seemed to resemble the first, rather like notes in a musical scale .",
+   "modality": "statement",
+   "markers": [
+    15,
+    16
+   ],
+   "refs": []
+  },
+  {
+   "page": "/the-periodic-table-from-triads/",
+   "text": "The analogy was memorable, but the pattern broke down beyond the lighter elements, and Newlands’s presentation was not received with much enthusiasm at the time .",
+   "modality": "statement",
+   "markers": [
+    16
+   ],
+   "refs": []
+  },
+  {
+   "page": "/the-periodic-table-from-triads/",
+   "text": "He arranged the 63 then-known elements mainly by atomic weight, placed chemically similar elements in vertical groups and deliberately left gaps where the pattern demanded an element that had not yet been found .",
+   "modality": "reported_fact",
+   "markers": [
+    8,
+    13
+   ],
+   "refs": []
+  },
+  {
+   "page": "/the-periodic-table-from-triads/",
+   "text": "He also adjusted the order and some atomic weights when chemical similarity seemed more trustworthy than the measured mass—an important sign that the deeper organising principle had not yet been identified .",
+   "modality": "reported_fact",
+   "markers": [
+    12,
+    13
+   ],
+   "refs": []
+  },
+  {
+   "page": "/the-periodic-table-from-triads/",
+   "text": "Gallium was discovered in 1875 and matched Mendeleev’s predicted “eka-aluminium” closely; scandium followed in 1879 as “eka-boron”; germanium arrived in 1886 as “eka-silicon” .",
+   "modality": "statement",
+   "markers": [
+    15
+   ],
+   "refs": []
+  },
+  {
+   "page": "/the-periodic-table-from-triads/",
+   "text": "Mendeleev had predicted gallium’s density at roughly 5.9–6.0 g cm⁻³, and the measured value was close to 5.94 g cm⁻³ .",
+   "modality": "inference",
+   "markers": [
+    15
+   ],
+   "refs": []
+  },
+  {
+   "page": "/the-periodic-table-from-triads/",
+   "text": "Mendeleev’s law was not merely “put similar things together”; it asserted that the properties of the elements are periodic functions of a quantitative ordering variable .",
+   "modality": "statement",
+   "markers": [
+    12,
+    13
+   ],
+   "refs": []
+  },
+  {
+   "page": "/the-periodic-table-from-triads/",
+   "text": "Atomic weight is an average mass for the naturally occurring mixture of an element’s isotopes, whereas an element is defined by its number of protons .",
+   "modality": "reported_fact",
+   "markers": [
+    9
+   ],
+   "refs": []
+  },
+  {
+   "page": "/the-periodic-table-from-triads/",
+   "text": "His work showed that the characteristic X-ray frequencies of elements track their nuclear charge, allowing each element to be assigned an atomic number rather than merely a relative mass .",
+   "modality": "statement",
+   "markers": [
+    2
+   ],
+   "refs": []
+  },
+  {
+   "page": "/the-periodic-table-from-triads/",
+   "text": "It also explained why the table could accommodate isotopes without creating new places: isotopes share the same atomic number and belong in the same box, even though their masses differ .",
+   "modality": "statement",
+   "markers": [
+    9,
+    11
+   ],
+   "refs": []
+  },
+  {
+   "page": "/the-periodic-table-from-triads/",
+   "text": "For unstable elements with no stable isotope, modern tables often show the mass number of the longest-lived isotope in parentheses rather than a conventional atomic weight .",
+   "modality": "statement",
+   "markers": [
+    11
+   ],
+   "refs": []
+  },
+  {
+   "page": "/the-periodic-table-from-triads/",
+   "text": "Electrons occupy orbitals labelled by principal quantum number and by orbital type—s, p, d and f—and the Pauli exclusion principle allows at most two electrons, with opposite spins, in each orbital .",
+   "modality": "statement",
+   "markers": [
+    1,
+    3
+   ],
+   "refs": []
+  },
+  {
+   "page": "/the-periodic-table-from-triads/",
+   "text": "In a multi-electron atom the orbitals are not simply hydrogen-like: electron–electron repulsion and screening shift their energies, so the familiar filling order is an approximation established by calculation and experiment rather than an exact law of simple arithmetic .",
+   "modality": "statement",
+   "markers": [
+    3
+   ],
+   "refs": []
+  },
+  {
+   "page": "/the-periodic-table-from-triads/",
+   "text": "That is why the periods have lengths 2, 8, 8, 18, 18, 32 and 32, and why the table has an s-block on the left, a p-block on the right and d- and f-blocks in the middle and below .",
+   "modality": "statement",
+   "markers": [
+    1,
+    4
+   ],
+   "refs": []
+  },
+  {
+   "page": "/the-periodic-table-from-triads/",
+   "text": "Niels Bohr’s shell model of the early 1920s was an important bridge toward this picture, even though spin and exchange effects were not yet properly understood .",
+   "modality": "statement",
+   "markers": [
+    5
+   ],
+   "refs": []
+  },
+  {
+   "page": "/the-periodic-table-from-triads/",
+   "text": "First, the simple filling order has exceptions: chromium, for example, is [Ar]3d⁵4s¹ rather than [Ar]3d⁴4s², reflecting the stability of a half-filled d-subshell and the role of electron–electron interactions .",
+   "modality": "statement",
+   "markers": [
+    9
+   ],
+   "refs": []
+  },
+  {
+   "page": "/the-periodic-table-from-triads/",
+   "text": "Some chemists have argued that helium, lutetium and lawrencium expose inconsistencies in the usual block assignment, but official tables keep the familiar arrangement for chemical and practical reasons .",
+   "modality": "statement",
+   "markers": [
+    2
+   ],
+   "refs": []
+  },
+  {
+   "page": "/the-periodic-table-from-triads/",
+   "text": "Electronegativity—the tendency of an atom in a bond to attract electrons—generally rises across a period and falls down a group .",
+   "modality": "statement",
+   "markers": [
+    6,
+    14
+   ],
+   "refs": []
+  },
+  {
+   "page": "/the-periodic-table-from-triads/",
+   "text": "These are robust general patterns, not smooth laws: subshell energies, pairing and electron–electron repulsion produce dips and exceptions .",
+   "modality": "statement",
+   "markers": [
+    3
+   ],
+   "refs": []
+  },
+  {
+   "page": "/the-periodic-table-from-triads/",
+   "text": "Potassium is [Ar]4s¹; its outer electron is in a new, more shielded shell, so potassium is larger and easier to ionise than sodium .",
+   "modality": "statement",
+   "markers": [
+    6,
+    14
+   ],
+   "refs": []
+  },
+  {
+   "page": "/the-periodic-table-from-triads/",
+   "text": "The lanthanides and actinides form the f-block and are usually printed below the main body to keep the table compact .",
+   "modality": "statement",
+   "markers": [
+    2,
+    7,
+    9
+   ],
+   "refs": []
+  },
+  {
+   "page": "/the-periodic-table-from-triads/",
+   "text": "The 1–18 group numbering was adopted internationally in the 1980s, replacing older schemes that used Roman numerals and a confusing “VIII” group for several columns .",
+   "modality": "statement",
+   "markers": [
+    2
+   ],
+   "refs": []
+  },
+  {
+   "page": "/the-periodic-table-from-triads/",
+   "text": "The official table now lists 118 elements, from hydrogen to oganesson .",
+   "modality": "statement",
+   "markers": [
+    8,
+    9
+   ],
+   "refs": []
+  },
+  {
+   "page": "/the-periodic-table-from-triads/",
+   "text": "The names matter administratively, but the underlying scientific point is stricter—an element’s identity is its atomic number, while its position reflects its electron configuration and chemical family .",
+   "modality": "statement",
+   "markers": [
+    9,
+    11
+   ],
+   "refs": []
+  },
+  {
+   "page": "/the-periodic-table-from-triads/",
+   "text": "Relativistic effects become important for very heavy atoms, altering orbital energies and making simple extrapolations from lighter congeners less reliable; the possibility of superheavy elements with unusual stability is still investigated rather than settled .",
+   "modality": "statement",
+   "markers": [
+    10
+   ],
+   "refs": []
+  },
+  {
+   "page": "/the-periodic-table-from-triads/",
+   "text": "Even the familiar layout is not the only conceivable one: alternative tables have been proposed to emphasise different relationships, and placement arguments over helium, lutetium and lawrencium show that classification conventions can legitimately be debated .",
+   "modality": "statement",
+   "markers": [
+    2
+   ],
+   "refs": []
+  },
+  {
+   "page": "/the-periodic-table-from-triads/",
+   "text": "Complete Lesson 1 for triads, octaves and early periodic schemes, then Lesson 2 for Mendeleev’s 1869 law, his gaps and the successful predictions of gallium, scandium and germanium .",
+   "modality": "statement",
+   "markers": [
+    15
+   ],
+   "refs": []
+  },
+  {
+   "page": "/the-periodic-table-from-triads/",
+   "text": "Outcome: you can write configurations for common elements and use them to justify periodic trends .",
+   "modality": "statement",
+   "markers": [
+    1,
+    6
+   ],
+   "refs": []
+  },
+  {
+   "page": "/further-reading-periodic-table-books/",
+   "text": "The three tiers do different jobs and are not interchangeable: popular accounts get the story right but often blur dates and simplify the exceptions, while papers such as Moseley's 1913 report assume you want the measurements .",
+   "modality": "statement",
+   "markers": [
+    5
+   ],
+   "refs": []
+  },
+  {
+   "page": "/further-reading-periodic-table-books/",
+   "text": "For figures, use the IUPAC Commission on Isotopic Abundances and Atomic Weights for standard atomic weights and NIST for atomic spectra and ionisation energies ; for names and the table itself, IUPAC is the authority .",
+   "modality": "statement",
+   "markers": [
+    1,
+    2,
+    3
+   ],
+   "refs": []
+  },
+  {
+   "page": "/further-reading-periodic-table-books/",
+   "text": "Suits general readers and sixth-formers as a parallel read .",
+   "modality": "statement",
+   "markers": [
+    4
+   ],
+   "refs": []
+  },
+  {
+   "page": "/further-reading-periodic-table-books/",
+   "text": "Mendeleev, \"An Attempt at a System of Elements Based on Their Atomic Weight and Chemical Affinity\" (1869), in English translation — the founding paper; short, and less polished than the later version .",
+   "modality": "reported_fact",
+   "markers": [
+    5
+   ],
+   "refs": []
+  },
+  {
+   "page": "/further-reading-periodic-table-books/",
+   "text": "Read alongside the 1869 paper to see how the system matured in two years .",
+   "modality": "statement",
+   "markers": [
+    5
+   ],
+   "refs": []
+  },
+  {
+   "page": "/further-reading-periodic-table-books/",
+   "text": "Moseley, \"The High-Frequency Spectra of the Elements\", Philosophical Magazine 26 (1913), 1024–1034 — the measurements that showed the ordering variable is nuclear charge; the tables and plots are readable without advanced mathematics .",
+   "modality": "statement",
+   "markers": [
+    6
+   ],
+   "refs": []
+  },
+  {
+   "page": "/further-reading-periodic-table-books/",
+   "text": "Wolfgang Pauli's 1925 paper on the exclusion principle, Zeitschrift für Physik 31 (1925) — the origin of the rule that limits each orbital to two electrons; read it for the argument, not the algebra .",
+   "modality": "reported_fact",
+   "markers": [
+    7
+   ],
+   "refs": []
+  },
+  {
+   "page": "/further-reading-periodic-table-books/",
+   "text": "Slater, \"Atomic Shielding Constants\", Physical Review 36 (1930), 57–64 — the source of the screening rules used to estimate effective nuclear charge; short, and still a useful calibration of how rough those calculations are .",
+   "modality": "statement",
+   "markers": [
+    8
+   ],
+   "refs": []
+  },
+  {
+   "page": "/further-reading-periodic-table-books/",
+   "text": "Seaborg and Edwin McMillan (1951) — the prize was awarded for the chemistry of the transuranium elements; the site's lectures and biographical notes explain the actinide concept in accessible form .",
+   "modality": "statement",
+   "markers": [
+    9
+   ],
+   "refs": []
+  },
+  {
+   "page": "/further-reading-periodic-table-books/",
+   "text": "Schwarz, \"The Full Story of the Electron Configurations of the Transition Elements\", Journal of Chemical Education 87 (2010) — the clearest modern treatment of why the familiar filling order is a bookkeeping convention and how many elements genuinely deviate .",
+   "modality": "statement",
+   "markers": [
+    10
+   ],
+   "refs": []
+  },
+  {
+   "page": "/further-reading-periodic-table-books/",
+   "text": "Williams, \"The Gestation and Growth of the Periodic Table\", Chimia 73 (2019), 144 — a compact, well-referenced history written for the 150th anniversary, covering precursors, predictions and the modern table's conventions .",
+   "modality": "statement",
+   "markers": [
+    11
+   ],
+   "refs": []
+  },
+  {
+   "page": "/further-reading-periodic-table-books/",
+   "text": "\"The Value of Completeness: How Mendeleev Used His Periodic System to Make Predictions\", Philosophy of Science 86 (2019) — argues that the drive to make the system complete was the mechanism behind Mendeleev's successful predictions; useful for teachers who want to explain why leaving gaps worked .",
+   "modality": "disputed",
+   "markers": [
+    12
+   ],
+   "refs": []
+  },
+  {
+   "page": "/further-reading-periodic-table-books/",
+   "text": "Pekka Pyykkö, \"A suggested periodic table up to Z ≤ 172\", Physical Chemistry Chemical Physics 13 (2011), 161–168 — a serious proposal for how the table would continue beyond element 118; read it as an example of how open the question remains, not as a description of confirmed elements .",
+   "modality": "reported_fact",
+   "markers": [
+    13
+   ],
+   "refs": []
+  },
+  {
+   "page": "/further-reading-periodic-table-books/",
+   "text": "OpenStax, Chemistry 2e — a complete, free, peer-reviewed general chemistry textbook; chapters 6.3–6.5 cover quantum theory, electron configurations and periodic variations, and form a good second reading for the quantum lesson .",
+   "modality": "statement",
+   "markers": [
+    14
+   ],
+   "refs": []
+  },
+  {
+   "page": "/further-reading-periodic-table-books/",
+   "text": "MIT OpenCourseWare 5.111, Principles of Chemical Science — full lecture notes, assignments and lecture recordings from the introductory MIT course; suits students who want a taught course with problem sets rather than a book .",
+   "modality": "statement",
+   "markers": [
+    15
+   ],
+   "refs": []
+  },
+  {
+   "page": "/further-reading-periodic-table-books/",
+   "text": "Royal Society of Chemistry periodic table — element data, isotope lists, electron configurations and the Visual Elements artwork; the most readable element-by-element reference for school use .",
+   "modality": "statement",
+   "markers": [
+    16
+   ],
+   "refs": []
+  },
+  {
+   "page": "/further-reading-periodic-table-books/",
+   "text": "NIST Atomic Spectra Database and Atomic Weights and Isotopic Compositions — the reference values for ionisation energies, energy levels and isotopic masses; the place to check a number before quoting it .",
+   "modality": "statement",
+   "markers": [
+    2
+   ],
+   "refs": []
+  },
+  {
+   "page": "/further-reading-periodic-table-books/",
+   "text": "CIAAW, Standard Atomic Weights — the IUPAC body that decides what appears under each element's symbol, including the intervals used where isotopic abundance varies with source .",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/further-reading-periodic-table-books/",
+   "text": "IUPAC's periodic table and element-naming announcements, including the 2016 approval of nihonium, moscovium, tennessine and oganesson .",
+   "modality": "statement",
+   "markers": [
+    3
+   ],
+   "refs": []
+  },
+  {
+   "page": "/further-reading-periodic-table-books/",
+   "text": "Chemistry LibreTexts — free, chapter-level textbooks including OpenStax's chapter on the periodic table and an introduction pitched at first-year students .",
+   "modality": "statement",
+   "markers": [
+    17,
+    18
+   ],
+   "refs": []
+  },
+  {
+   "page": "/further-reading-periodic-table-books/",
+   "text": "Optional viewing, but the videos on the superheavy elements are unusually good .",
+   "modality": "statement",
+   "markers": [
+    19
+   ],
+   "refs": []
+  },
+  {
+   "page": "/further-reading-periodic-table-books/",
+   "text": "UNESCO, International Year of the Periodic Table 2019 — background material and short historical accounts produced for the 150th anniversary of Mendeleev's table .",
+   "modality": "statement",
+   "markers": [
+    20
+   ],
+   "refs": []
+  },
+  {
+   "page": "/further-reading-periodic-table-books/",
+   "text": "Science History Institute (Othmer Library) and the Library of Congress — archives and explainers for primary sources, including digitised historical texts and the Library of Congress's account of who invented the periodic table .",
+   "modality": "statement",
+   "markers": [
+    21
+   ],
+   "refs": []
+  },
+  {
+   "page": "/further-reading-periodic-table-books/",
+   "text": "Wikipedia's \"History of the periodic table\" — a single acceptable entry point for orientation and for finding the names of the primary papers; treat it as an index to the sources above rather than as a citation for a date or a number .",
+   "modality": "statement",
+   "markers": [
+    22
+   ],
+   "refs": []
+  },
+  {
+   "page": "/further-reading-periodic-table-books/",
+   "text": "Standard atomic weights come from CIAAW and are sometimes published as intervals rather than single values, because natural isotopic composition varies; ionisation energies and spectra come from NIST .",
+   "modality": "reported_fact",
+   "markers": [
+    1,
+    2
+   ],
+   "refs": []
+  },
+  {
+   "page": "/further-reading-periodic-table-books/",
+   "text": "Element names change: elements 113, 115, 117 and 118 were ununennium-style placeholders until IUPAC approved nihonium, moscovium, tennessine and oganesson in 2016 .",
+   "modality": "statement",
+   "markers": [
+    3
+   ],
+   "refs": []
+  },
+  {
+   "page": "/further-reading-periodic-table-books/",
+   "text": "There are 118 confirmed elements, and any source describing an element beyond that as \"discovered\" is reporting a proposal, not a finding .",
+   "modality": "reported_fact",
+   "markers": [
+    13
+   ],
+   "refs": []
+  },
+  {
+   "page": "/further-reading-periodic-table-books/",
+   "text": "Conversely, older accounts that call technetium \"masurium\" or argue against argon's existence are historical documents rather than current references .",
+   "modality": "statement",
+   "markers": [
+    22
+   ],
+   "refs": []
+  },
+  {
+   "page": "/further-reading-periodic-table-books/",
+   "text": "The table's blocks and periods follow from established quantum mechanics, but the placement of helium, lutetium and lawrencium, and the question of where group 3 ends, are matters of reasoned convention rather than measurement .",
+   "modality": "statement",
+   "markers": [
+    11
+   ],
+   "refs": []
+  },
+  {
+   "page": "/further-reading-periodic-table-books/",
+   "text": "Similarly, the Madelung ordering rule is an empirical guide with roughly twenty exceptions, not a theorem; a source that presents it as a law has simplified too far .",
+   "modality": "inference",
+   "markers": [
+    10
+   ],
+   "refs": []
+  },
+  {
+   "page": "/further-reading-periodic-table-books/",
+   "text": "The strongest materials on this list give the measurement, the paper or the reference: Moseley's plots in the 1913 paper, the spectra in the NIST database, the wording of Mendeleev's own predictions in translation .",
+   "modality": "statement",
+   "markers": [
+    5,
+    6
+   ],
+   "refs": []
+  },
+  {
+   "page": "/glossary-periodic-table-terms-from-triad/",
+   "text": "Two definitions are worth fixing before you start: an element is defined by its atomic number — its proton count — not by its mass ; and an orbital is a probability distribution, not a path .",
+   "modality": "reported_fact",
+   "markers": [
+    1,
+    2,
+    12
+   ],
+   "refs": []
+  },
+  {
+   "page": "/glossary-periodic-table-terms-from-triad/",
+   "text": "They remain in use because they explain how the table's logic was built, and because a few — group, period, block — are still its working vocabulary .",
+   "modality": "statement",
+   "markers": [
+    3
+   ],
+   "refs": []
+  },
+  {
+   "page": "/glossary-periodic-table-terms-from-triad/",
+   "text": "Döbereiner published sets such as chlorine, bromine and iodine in 1829 .",
+   "modality": "reported_fact",
+   "markers": [
+    3
+   ],
+   "refs": []
+  },
+  {
+   "page": "/glossary-periodic-table-terms-from-triad/",
+   "text": "It holds for the first two periods and fails once the ten transition metals are inserted .",
+   "modality": "statement",
+   "markers": [
+    3
+   ],
+   "refs": []
+  },
+  {
+   "page": "/glossary-periodic-table-terms-from-triad/",
+   "text": "The key diagram was omitted from the printed paper .",
+   "modality": "statement",
+   "markers": [
+    4
+   ],
+   "refs": []
+  },
+  {
+   "page": "/glossary-periodic-table-terms-from-triad/",
+   "text": "It is a wave, with maxima at the alkali metals, and it demonstrated periodicity using a purely physical measurement .",
+   "modality": "statement",
+   "markers": [
+    4
+   ],
+   "refs": []
+  },
+  {
+   "page": "/glossary-periodic-table-terms-from-triad/",
+   "text": "Periodic law — Mendeleev's 1869 statement that the properties of the elements are periodic functions of their atomic weights; the modern form substitutes atomic number for atomic weight .",
+   "modality": "statement",
+   "markers": [
+    5
+   ],
+   "refs": []
+  },
+  {
+   "page": "/glossary-periodic-table-terms-from-triad/",
+   "text": "Eka-boron became scandium, eka-aluminium became gallium and eka-silicon became germanium .",
+   "modality": "statement",
+   "markers": [
+    5
+   ],
+   "refs": []
+  },
+  {
+   "page": "/glossary-periodic-table-terms-from-triad/",
+   "text": "Members share an outer-shell configuration, so group 1 elements all have ns¹ and group 17 all have ns²np⁵ .",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/glossary-periodic-table-terms-from-triad/",
+   "text": "The lengths 2, 8, 8, 18, 18, 32 and 32 follow from the subshell capacities filled in each cycle .",
+   "modality": "statement",
+   "markers": [
+    12
+   ],
+   "refs": []
+  },
+  {
+   "page": "/glossary-periodic-table-terms-from-triad/",
+   "text": "Block — a rectangular region defined by the subshell being filled: the s-block (2 columns), p-block (6), d-block (10) and f-block (14) .",
+   "modality": "statement",
+   "markers": [
+    12
+   ],
+   "refs": []
+  },
+  {
+   "page": "/glossary-periodic-table-terms-from-triad/",
+   "text": "They are usually printed below the main body for compactness .",
+   "modality": "statement",
+   "markers": [
+    12
+   ],
+   "refs": []
+  },
+  {
+   "page": "/glossary-periodic-table-terms-from-triad/",
+   "text": "All are artificial, beginning with neptunium in 1940 .",
+   "modality": "statement",
+   "markers": [
+    3
+   ],
+   "refs": []
+  },
+  {
+   "page": "/glossary-periodic-table-terms-from-triad/",
+   "text": "Element 118, oganesson, is the highest confirmed .",
+   "modality": "reported_fact",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/glossary-periodic-table-terms-from-triad/",
+   "text": "Element 117 was ununseptium before it became tennessine .",
+   "modality": "statement",
+   "markers": [
+    6
+   ],
+   "refs": []
+  },
+  {
+   "page": "/glossary-periodic-table-terms-from-triad/",
+   "text": "IUPAC — the International Union of Pure and Applied Chemistry, the body that issues the periodic table, approves element names and publishes standard atomic weights .",
+   "modality": "statement",
+   "markers": [
+    1,
+    7
+   ],
+   "refs": []
+  },
+  {
+   "page": "/glossary-periodic-table-terms-from-triad/",
+   "text": "Any nucleus with 26 protons is iron, regardless of its mass .",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/glossary-periodic-table-terms-from-triad/",
+   "text": "It is the ordering variable of the modern periodic table, fixed by Moseley's X-ray measurements in 1913–1914 .",
+   "modality": "statement",
+   "markers": [
+    5
+   ],
+   "refs": []
+  },
+  {
+   "page": "/glossary-periodic-table-terms-from-triad/",
+   "text": "It is an integer and is not unique to an element: ³⁵Cl and ³⁷Cl have mass numbers 35 and 37 .",
+   "modality": "statement",
+   "markers": [
+    8
+   ],
+   "refs": []
+  },
+  {
+   "page": "/glossary-periodic-table-terms-from-triad/",
+   "text": "Isotopes behave the same chemically and share a single box in the table .",
+   "modality": "statement",
+   "markers": [
+    8,
+    10
+   ],
+   "refs": []
+  },
+  {
+   "page": "/glossary-periodic-table-terms-from-triad/",
+   "text": "Chlorine is 35.45, not because any atom weighs that but because the isotope mix averages there .",
+   "modality": "statement",
+   "markers": [
+    7,
+    9
+   ],
+   "refs": []
+  },
+  {
+   "page": "/glossary-periodic-table-terms-from-triad/",
+   "text": "Francis Aston's mass spectrograph of 1919 established isotopic masses precisely enough to show they fall close to whole numbers .",
+   "modality": "statement",
+   "markers": [
+    11
+   ],
+   "refs": []
+  },
+  {
+   "page": "/glossary-periodic-table-terms-from-triad/",
+   "text": "In such a series, radius depends on nuclear charge: N³⁻ is much larger than Al³⁺, though both have ten electrons .",
+   "modality": "statement",
+   "markers": [
+    11
+   ],
+   "refs": []
+  },
+  {
+   "page": "/glossary-periodic-table-terms-from-triad/",
+   "text": "Cations are smaller than their parent atoms, anions larger .",
+   "modality": "statement",
+   "markers": [
+    11
+   ],
+   "refs": []
+  },
+  {
+   "page": "/glossary-periodic-table-terms-from-triad/",
+   "text": "The Pauli exclusion principle caps each orbital at two electrons, and the resulting subshell capacities — 2, 6, 10 and 14 — are the widths of the table's blocks .",
+   "modality": "statement",
+   "markers": [
+    12,
+    13
+   ],
+   "refs": []
+  },
+  {
+   "page": "/glossary-periodic-table-terms-from-triad/",
+   "text": "There are four: n (principal, the shell), l (orbital angular momentum, the subshell shape), mₗ (orientation) and mₛ (spin, ±½) .",
+   "modality": "statement",
+   "markers": [
+    14
+   ],
+   "refs": []
+  },
+  {
+   "page": "/glossary-periodic-table-terms-from-triad/",
+   "text": "A shell holds up to 2n² electrons: 2 for n = 1, 8 for n = 2, 18 for n = 3 .",
+   "modality": "statement",
+   "markers": [
+    15
+   ],
+   "refs": []
+  },
+  {
+   "page": "/glossary-periodic-table-terms-from-triad/",
+   "text": "An s-subshell has 1 orbital, p has 3, d has 5 and f has 7 .",
+   "modality": "statement",
+   "markers": [
+    12
+   ],
+   "refs": []
+  },
+  {
+   "page": "/glossary-periodic-table-terms-from-triad/",
+   "text": "An orbital has l angular nodes and n − l − 1 radial nodes, which is why 2p has one node and 3d has none .",
+   "modality": "statement",
+   "markers": [
+    14
+   ],
+   "refs": []
+  },
+  {
+   "page": "/glossary-periodic-table-terms-from-triad/",
+   "text": "Degeneracy is the condition under which Hund's rule applies .",
+   "modality": "statement",
+   "markers": [
+    16
+   ],
+   "refs": []
+  },
+  {
+   "page": "/glossary-periodic-table-terms-from-triad/",
+   "text": "Electron configuration — the occupation of subshells, written in full or in shorthand, e.g. [Ar]3d⁶4s² for iron .",
+   "modality": "statement",
+   "markers": [
+    16
+   ],
+   "refs": []
+  },
+  {
+   "page": "/glossary-periodic-table-terms-from-triad/",
+   "text": "Aufbau principle — the rule that in the ground state electrons occupy the lowest-energy available orbitals .",
+   "modality": "statement",
+   "markers": [
+    16
+   ],
+   "refs": []
+  },
+  {
+   "page": "/glossary-periodic-table-terms-from-triad/",
+   "text": "It is empirical and fails for about twenty elements, including chromium and copper .",
+   "modality": "inference",
+   "markers": [
+    17
+   ],
+   "refs": []
+  },
+  {
+   "page": "/glossary-periodic-table-terms-from-triad/",
+   "text": "Each orbital therefore holds at most two electrons, with opposite spins .",
+   "modality": "inference",
+   "markers": [
+    13
+   ],
+   "refs": []
+  },
+  {
+   "page": "/glossary-periodic-table-terms-from-triad/",
+   "text": "Carbon's 2p² has two unpaired electrons .",
+   "modality": "statement",
+   "markers": [
+    16
+   ],
+   "refs": []
+  },
+  {
+   "page": "/glossary-periodic-table-terms-from-triad/",
+   "text": "Iron's [Ar]3d⁶4s² has four unpaired electrons .",
+   "modality": "statement",
+   "markers": [
+    18
+   ],
+   "refs": []
+  },
+  {
+   "page": "/glossary-periodic-table-terms-from-triad/",
+   "text": "The Stern–Gerlach experiment of 1922 showed a silver beam splitting into two components, direct evidence for two spin states .",
+   "modality": "statement",
+   "markers": [
+    18
+   ],
+   "refs": []
+  },
+  {
+   "page": "/glossary-periodic-table-terms-from-triad/",
+   "text": "Emission spectra, such as the sodium D line, arise from transitions between them .",
+   "modality": "statement",
+   "markers": [
+    19
+   ],
+   "refs": []
+  },
+  {
+   "page": "/glossary-periodic-table-terms-from-triad/",
+   "text": "Across a period, effective nuclear charge rises while the added electrons stay in the same shell; down a group, the outer electron moves to a new, better-shielded shell .",
+   "modality": "statement",
+   "markers": [
+    20,
+    21
+   ],
+   "refs": []
+  },
+  {
+   "page": "/glossary-periodic-table-terms-from-triad/",
+   "text": "Shielding (screening) — the reduction in nuclear attraction felt by an outer electron because other electrons lie between it and the nucleus .",
+   "modality": "statement",
+   "markers": [
+    20
+   ],
+   "refs": []
+  },
+  {
+   "page": "/glossary-periodic-table-terms-from-triad/",
+   "text": "By Slater's rules, sodium's 3s electron has Z_eff ≈ 2.20 and magnesium's ≈ 2.85 .",
+   "modality": "statement",
+   "markers": [
+    20
+   ],
+   "refs": []
+  },
+  {
+   "page": "/glossary-periodic-table-terms-from-triad/",
+   "text": "Penetration — the extent to which an orbital reaches close to the nucleus. s-orbital electrons penetrate most and are therefore lowered in energy relative to p and d .",
+   "modality": "inference",
+   "markers": [
+    12
+   ],
+   "refs": []
+  },
+  {
+   "page": "/glossary-periodic-table-terms-from-triad/",
+   "text": "Values depend on the definition used for a few per cent, so quoting more than two decimals is misleading .",
+   "modality": "statement",
+   "markers": [
+    22
+   ],
+   "refs": []
+  },
+  {
+   "page": "/glossary-periodic-table-terms-from-triad/",
+   "text": "Lithium is 152 pm as an atom and smaller as Li⁺; fluorine expands on forming F⁻ .",
+   "modality": "statement",
+   "markers": [
+    22
+   ],
+   "refs": []
+  },
+  {
+   "page": "/glossary-periodic-table-terms-from-triad/",
+   "text": "Lithium is 520 kJ mol⁻¹; helium, with two electrons in the unscreened 1s shell, is 2372 kJ mol⁻¹ .",
+   "modality": "statement",
+   "markers": [
+    23
+   ],
+   "refs": []
+  },
+  {
+   "page": "/glossary-periodic-table-terms-from-triad/",
+   "text": "Large jumps mark the point at which a whole inner shell has been breached: magnesium's third ionisation (7733 kJ mol⁻¹) is far larger than its second (1451) .",
+   "modality": "statement",
+   "markers": [
+    24
+   ],
+   "refs": []
+  },
+  {
+   "page": "/glossary-periodic-table-terms-from-triad/",
+   "text": "Chlorine (349 kJ mol⁻¹) exceeds fluorine (328 kJ mol⁻¹) because fluorine's 2p shell is small and crowded .",
+   "modality": "reported_fact",
+   "markers": [
+    25
+   ],
+   "refs": []
+  },
+  {
+   "page": "/glossary-periodic-table-terms-from-triad/",
+   "text": "Fluorine is highest on the Pauling scale at 3.98; caesium is lowest among the stable elements at about 0.79 .",
+   "modality": "inference",
+   "markers": [
+    26,
+    27
+   ],
+   "refs": []
+  },
+  {
+   "page": "/glossary-periodic-table-terms-from-triad/",
+   "text": "Other scales (Mulliken, Allred–Rochow) exist and give slightly different numbers .",
+   "modality": "statement",
+   "markers": [
+    26
+   ],
+   "refs": []
+  },
+  {
+   "page": "/glossary-periodic-table-terms-from-triad/",
+   "text": "They matter for gold, mercury and the superheavy elements, and they limit how far trends can be extrapolated at the table's edge .",
+   "modality": "statement",
+   "markers": [
+    28
+   ],
+   "refs": []
+  },
+  {
+   "page": "/glossary-periodic-table-terms-from-triad/",
+   "text": "Chlorine has atomic number 17, isotopes with mass numbers 35 and 37, and a standard atomic weight of 35.45 .",
+   "modality": "statement",
+   "markers": [
+    7,
+    8
+   ],
+   "refs": []
+  },
+  {
+   "page": "/glossary-periodic-table-terms-from-triad/",
+   "text": "The name is an unfortunate inheritance of Bohr's picture .",
+   "modality": "statement",
+   "markers": [
+    12
+   ],
+   "refs": []
+  },
+  {
+   "page": "/glossary-periodic-table-terms-from-triad/",
+   "text": "The third shell contains 3s, 3p and 3d — one, three and five orbitals respectively .",
+   "modality": "statement",
+   "markers": [
+    12
+   ],
+   "refs": []
+  },
+  {
+   "page": "/glossary-periodic-table-terms-from-triad/",
+   "text": "A configuration can follow Madelung and still need Hund's rule to be written .",
+   "modality": "statement",
+   "markers": [
+    16
+   ],
+   "refs": []
+  },
+  {
+   "page": "/glossary-periodic-table-terms-from-triad/",
+   "text": "They point in the same direction generally but are not interchangeable: chlorine has the higher electron affinity while fluorine has the higher electronegativity .",
+   "modality": "statement",
+   "markers": [
+    25,
+    26
+   ],
+   "refs": []
+  },
+  {
+   "page": "/glossary-periodic-table-terms-from-triad/",
+   "text": "Both denote an unnamed element, but they come from different procedures .",
+   "modality": "statement",
+   "markers": [
+    5,
+    6
+   ],
+   "refs": []
+  },
+  {
+   "page": "/glossary-periodic-table-terms-from-triad/",
+   "text": "A number in parentheses on a periodic table is the mass number of the longest-lived isotope, not a standard atomic weight, and it appears whenever the element has no stable isotope .",
+   "modality": "statement",
+   "markers": [
+    9
+   ],
+   "refs": []
+  },
+  {
+   "page": "/learning-path-the-periodic-table/",
+   "text": "Döbereiner’s triads and Newlands’s octaves are the classic examples: both noticed that certain properties recurred at regular intervals when elements were arranged by increasing mass .",
+   "modality": "statement",
+   "markers": [
+    13
+   ],
+   "refs": []
+  },
+  {
+   "page": "/learning-path-the-periodic-table/",
+   "text": "The lesson also compares these schemes with Lothar Meyer’s independent work relating atomic volume to atomic weight, because Meyer helps show that the mid-nineteenth-century search for order was wider than a single person’s insight .",
+   "modality": "statement",
+   "markers": [
+    9
+   ],
+   "refs": []
+  },
+  {
+   "page": "/learning-path-the-periodic-table/",
+   "text": "He arranged the 63 elements known at the time mainly by atomic mass, grouped chemically similar elements together and left gaps where the pattern seemed to demand an undiscovered element .",
+   "modality": "statement",
+   "markers": [
+    6,
+    7
+   ],
+   "refs": []
+  },
+  {
+   "page": "/learning-path-the-periodic-table/",
+   "text": "The later discoveries of gallium, scandium and germanium are the classic tests of those predictions, and the lesson examines why their properties matched Mendeleev’s expectations closely enough to persuade chemists that the table encoded a real law .",
+   "modality": "statement",
+   "markers": [
+    6
+   ],
+   "refs": []
+  },
+  {
+   "page": "/learning-path-the-periodic-table/",
+   "text": "Because their abundances vary, an element’s standard atomic weight is an average rather than a simple whole number .",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/learning-path-the-periodic-table/",
+   "text": "For unstable elements with no stable isotope, modern tables often show the mass number of the longest-lived isotope in parentheses instead .",
+   "modality": "statement",
+   "markers": [
+    10
+   ],
+   "refs": []
+  },
+  {
+   "page": "/learning-path-the-periodic-table/",
+   "text": "His work showed that the periodic ordering follows nuclear charge—atomic number—rather than atomic weight .",
+   "modality": "statement",
+   "markers": [
+    3
+   ],
+   "refs": []
+  },
+  {
+   "page": "/learning-path-the-periodic-table/",
+   "text": "The modern table is therefore arranged by increasing atomic number, which is why isotopes share a box even though they have different masses .",
+   "modality": "inference",
+   "markers": [
+    4
+   ],
+   "refs": []
+  },
+  {
+   "page": "/learning-path-the-periodic-table/",
+   "text": "Electrons occupy orbitals—s, p, d and f—described by wavefunctions, and the Pauli exclusion principle allows at most two electrons with opposite spins in each orbital .",
+   "modality": "statement",
+   "markers": [
+    2
+   ],
+   "refs": []
+  },
+  {
+   "page": "/learning-path-the-periodic-table/",
+   "text": "Bohr’s shell model of the early 1920s was an important bridge toward this picture, even though spin and exchange effects were not yet properly understood .",
+   "modality": "statement",
+   "markers": [
+    12
+   ],
+   "refs": []
+  },
+  {
+   "page": "/learning-path-the-periodic-table/",
+   "text": "Electron–electron repulsion and screening mean that orbital energies are not simply those of a hydrogen atom, so the familiar filling order is an approximation rather than an exact law of arithmetic .",
+   "modality": "statement",
+   "markers": [
+    11
+   ],
+   "refs": []
+  },
+  {
+   "page": "/learning-path-the-periodic-table/",
+   "text": "Atomic radius generally decreases across a period and increases down a group; first ionisation energy generally does the opposite; electronegativity generally rises across a period and falls down a group .",
+   "modality": "statement",
+   "markers": [
+    8
+   ],
+   "refs": []
+  },
+  {
+   "page": "/learning-path-the-periodic-table/",
+   "text": "Group 1 reactivity increases down the group because the outer electron is lost more easily as the atom gets larger and the outer shell is better shielded .",
+   "modality": "statement",
+   "markers": [
+    5
+   ],
+   "refs": []
+  },
+  {
+   "page": "/learning-path-the-periodic-table/",
+   "text": "The 1–18 group numbering was adopted internationally in the 1980s, replacing older schemes that used Roman numerals and a confusing “VIII” group for several columns .",
+   "modality": "statement",
+   "markers": [
+    3
+   ],
+   "refs": []
+  },
+  {
+   "page": "/learning-path-the-periodic-table/",
+   "text": "The table now lists 118 elements, and the lanthanides and actinides are usually placed below the main body for compactness .",
+   "modality": "statement",
+   "markers": [
+    3,
+    7
+   ],
+   "refs": []
+  },
+  {
+   "page": "/learning-path-the-periodic-table/",
+   "text": "These are not errors to be swept away but useful stress tests of how the table balances electron configuration, chemical behaviour and visual convention .",
+   "modality": "statement",
+   "markers": [
+    3
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-1-triads-and-octaves/",
+   "text": "Explain what a relative atomic weight is, and why nineteenth-century chemists had to agree on a consistent set of atomic weights before any table could be built .",
+   "modality": "speculation",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-1-triads-and-octaves/",
+   "text": "Describe Döbereiner's triads, Chancourtois's telluric helix, Newlands's octaves and Meyer's atomic volume curve, with their dates and authors .",
+   "modality": "statement",
+   "markers": [
+    5,
+    6
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-1-triads-and-octaves/",
+   "text": "Antoine-Laurent Lavoisier supplied the first in his 1789 Traité élémentaire de chimie, whose table of \"simple substances\" listed 33 entries—including oxygen, nitrogen, hydrogen and the metals, but also light, heat (\"caloric\") and several substances now known to be compounds such as lime and magnesia .",
+   "modality": "statement",
+   "markers": [
+    7
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-1-triads-and-octaves/",
+   "text": "John Dalton supplied the second idea in A New System of Chemical Philosophy (1808), arguing that each element consists of atoms of a single characteristic mass and publishing a table of relative atomic weights on a scale where hydrogen was 1 .",
+   "modality": "statement",
+   "markers": [
+    7
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-1-triads-and-octaves/",
+   "text": "Jöns Jacob Berzelius then did the long laboratory work, publishing his letter symbols for the elements in 1813–1814 and much more accurate weight determinations over the following decade .",
+   "modality": "statement",
+   "markers": [
+    7
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-1-triads-and-octaves/",
+   "text": "Stanislao Cannizzaro's 1858 pamphlet revived Avogadro's hypothesis—equal volumes of gases contain equal numbers of molecules—and showed how vapour densities could fix atomic weights consistently .",
+   "modality": "speculation",
+   "markers": [
+    7
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-1-triads-and-octaves/",
+   "text": "His arguments reached a wide audience at the Karlsruhe Congress of September 1860, the first international chemistry conference, which both Dmitri Mendeleev and Lothar Meyer attended .",
+   "modality": "statement",
+   "markers": [
+    7
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-1-triads-and-octaves/",
+   "text": "Modern IUPAC standard atomic weights are still relative numbers, now measured against carbon-12 and averaged over an element's naturally occurring isotopes ; that averaging is a detail worth remembering, because it later turned out to matter.",
+   "modality": "reported_fact",
+   "markers": [
+    8,
+    9
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-1-triads-and-octaves/",
+   "text": "In 1829 the German chemist Johann Wolfgang Döbereiner published groupings of three chemically similar elements, noting that the middle member's atomic weight lay close to the average of the other two .",
+   "modality": "reported_fact",
+   "markers": [
+    5,
+    6
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-1-triads-and-octaves/",
+   "text": "Döbereiner also noticed that densities followed similar patterns within the sets .",
+   "modality": "statement",
+   "markers": [
+    6
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-1-triads-and-octaves/",
+   "text": "Döbereiner described a dozen or so triads, but the majority of the then-known elements did not belong to any of them, and the scheme had nothing to say about how the families related to one another .",
+   "modality": "inference",
+   "markers": [
+    5
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-1-triads-and-octaves/",
+   "text": "Later chemists found leads in the same direction using valence: Meyer's 1864 book contained a table of 28 elements arranged in families by combining power, showing that within each family the weights increased steadily—but he still had no overall law .",
+   "modality": "reported_fact",
+   "markers": [
+    7
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-1-triads-and-octaves/",
+   "text": "Alexandre-Émile Béguyer de Chancourtois, a French geologist and mineralogist, published his vis tellurique (\"telluric screw\") in 1862 .",
+   "modality": "reported_fact",
+   "markers": [
+    5,
+    6
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-1-triads-and-octaves/",
+   "text": "The helix is generally credited as the first arrangement to display the periodicity of all the elements rather than a handful of families .",
+   "modality": "statement",
+   "markers": [
+    5
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-1-triads-and-octaves/",
+   "text": "The crucial diagram was omitted from the printed paper, Chancourtois was a geologist writing in a geological publication and used the unfamiliar language of crystallography, and he included some compounds alongside elements .",
+   "modality": "statement",
+   "markers": [
+    6
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-1-triads-and-octaves/",
+   "text": "Arranging elements by increasing atomic weight in 1865–1866, he noticed that every eighth element resembled the first—so much so that he called it the \"law of octaves\", by analogy with the octave of a musical scale .",
+   "modality": "statement",
+   "markers": [
+    5,
+    6
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-1-triads-and-octaves/",
+   "text": "When he presented it, some members of the Chemical Society are said to have asked whether he had tried arranging the elements alphabetically; the analogy to music made the idea easy to ridicule .",
+   "modality": "statement",
+   "markers": [
+    6
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-1-triads-and-octaves/",
+   "text": "Newlands was later awarded the Royal Society's Davy Medal in 1887 for his work .",
+   "modality": "statement",
+   "markers": [
+    6
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-1-triads-and-octaves/",
+   "text": "The octave repeats only while each period contains eight elements, as the first two periods do; from scandium onwards the insertion of the ten transition metals stretches the repeat to eighteen positions .",
+   "modality": "statement",
+   "markers": [
+    4
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-1-triads-and-octaves/",
+   "text": "Because Newlands also refused to leave gaps, one mistaken atomic weight or one missing element pushed everything after it into the wrong column .",
+   "modality": "statement",
+   "markers": [
+    6
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-1-triads-and-octaves/",
+   "text": "He plotted each element's atomic volume—its atomic weight divided by its density, giving the volume in cubic centimetres occupied by one mole of atoms—against atomic weight .",
+   "modality": "statement",
+   "markers": [
+    7
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-1-triads-and-octaves/",
+   "text": "The result, published in 1870, was not a scatter but a wave: sharp maxima at the alkali metals lithium, sodium, potassium, rubidium and caesium, falling to minima among the elements in the middle of each row, then rising again .",
+   "modality": "reported_fact",
+   "markers": [
+    7
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-1-triads-and-octaves/",
+   "text": "Two independent kinds of evidence agreeing on the same periodicity is far stronger than either alone, and the curve also showed clearly that the pattern reshapes as the heavier transition metals appear .",
+   "modality": "statement",
+   "markers": [
+    7
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-1-triads-and-octaves/",
+   "text": "Meyer's claim to priority rests mainly on the element table in his 1864 book, since his atomic volume curve appeared after Mendeleev's 1869 table; the Royal Society nonetheless awarded the Davy Medal to Mendeleev and Meyer jointly in 1882, and Meyer acknowledged Mendeleev's priority for the periodic law itself .",
+   "modality": "statement",
+   "markers": [
+    7
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-1-triads-and-octaves/",
+   "text": "His scheme's limitation was that it stopped at description: he did not use the pattern to predict missing elements with specific properties, which is the step that gave Mendeleev's table its authority .",
+   "modality": "statement",
+   "markers": [
+    3
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-1-triads-and-octaves/",
+   "text": "Döbereiner's triads (1829): right about a numerical link between weight and chemical family; failed because most elements fit no triad and families were never connected. Chancourtois's telluric helix (1862): right about periodicity across the whole element list; failed to communicate, because the diagram was omitted and the paper was not addressed to chemists. Newlands's octaves (1865): right about the eightfold repeat for light elements; failed because the period is not always eight and because no gaps were left. Meyer's atomic volume curve (1870): right that a physical property oscillates independently of chemistry; failed to make predictions and appeared after a rival table.",
+   "modality": "inference",
+   "markers": [
+    5,
+    6,
+    7
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-1-triads-and-octaves/",
+   "text": "Mendeleev reversed the accepted masses in such cases on chemical grounds and was judged correct when atomic number replaced atomic weight .",
+   "modality": "statement",
+   "markers": [
+    2
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-1-triads-and-octaves/",
+   "text": "The \"triad rule\" was therefore a real regularity wearing the wrong clothes: it worked because atomic number rises in equal steps along a group, not because masses average by some deeper arithmetic law .",
+   "modality": "inference",
+   "markers": [
+    9
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-1-triads-and-octaves/",
+   "text": "Newlands also left no gaps, so a single missing or misweighted element shifted everything downstream. Explanation: periodicity is real; a fixed eight-element period is not.",
+   "modality": "statement",
+   "markers": [
+    4,
+    6
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-1-triads-and-octaves/",
+   "text": "Second, atomic volume is a physical, density-derived quantity that owes nothing to chemical similarity judgements, so the fact that it peaks and troughs on the same pattern means two independent lines of evidence agree. Explanation: independent measures converging on the same periodicity is far harder to dismiss as coincidence.",
+   "modality": "statement",
+   "markers": [
+    7
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-1-triads-and-octaves/",
+   "text": "The modern resolution is atomic number: tellurium is 52 and iodine is 53, so nuclear charge agrees with chemistry while atomic weight does not, because of differing isotopic compositions. Explanation: mass is a proxy for nuclear charge, and a good one most of the time, but not always.",
+   "modality": "statement",
+   "markers": [
+    2,
+    4
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-1-triads-and-octaves/",
+   "text": "The real rule concerns electron structure and nuclear charge, which is why the arithmetic in atomic number is exact while the arithmetic in mass is only approximate. Explanation: distinguishing a useful correlation from an underlying cause is the central skill this lesson practises.",
+   "modality": "statement",
+   "markers": [
+    6,
+    9
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-1-triads-and-octaves/",
+   "text": "Almost no chemist noticed it. Explanation: scientific priority depends on communication and usefulness, not only on having an idea first.",
+   "modality": "statement",
+   "markers": [
+    5,
+    6
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-2-mendeleevs-periodic-law/",
+   "text": "Name the predicted elements eka-boron, eka-aluminium and eka-silicon, and match each to the element that eventually filled the slot .",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-2-mendeleevs-periodic-law/",
+   "text": "Explain the three main limits of Mendeleev's system—mass ordering, the noble gases and the rare earths—and why each required later revision rather than vindication .",
+   "modality": "reported_fact",
+   "markers": [
+    2
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-2-mendeleevs-periodic-law/",
+   "text": "Mendeleev's paper, usually translated as \"An Attempt at a System of Elements Based on Their Atomic Weight and Chemical Affinity\", was read to the Russian Chemical Society in March 1869 and published in the society's journal .",
+   "modality": "reported_fact",
+   "markers": [
+    3
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-2-mendeleevs-periodic-law/",
+   "text": "He was writing a chemistry textbook and needed an order in which to present the elements; his solution was to arrange them by atomic weight and look for repetition .",
+   "modality": "statement",
+   "markers": [
+    4
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-2-mendeleevs-periodic-law/",
+   "text": "The opening sentence of the paper's summary states the finding plainly: elements arranged in order of their atomic weights show a clear periodicity of properties .",
+   "modality": "statement",
+   "markers": [
+    3
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-2-mendeleevs-periodic-law/",
+   "text": "Second, Mendeleev insisted that the system had to be complete: every slot in the arrangement needed an occupant, whether known or predicted .",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-2-mendeleevs-periodic-law/",
+   "text": "Recent historical analysis argues that this drive to make the system complete was not a stylistic preference but the engine of the predictions themselves, because a blank forced Mendeleev to say precisely which properties the missing element must have .",
+   "modality": "disputed",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-2-mendeleevs-periodic-law/",
+   "text": "In its mature 1871 form, the table tied each group to the formula of the highest oxide an element forms—R₂O, RO, R₂O₃, RO₂, R₂O₅, RO₃, R₂O₇—so that a group number carried chemical meaning .",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-2-mendeleevs-periodic-law/",
+   "text": "Elements run across in order of increasing atomic weight, and elements with analogous chemistry sit one above another in vertical columns; because the known elements were unevenly distributed, several columns were incomplete, and Mendeleev marked the expected occupants with question marks .",
+   "modality": "statement",
+   "markers": [
+    4
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-2-mendeleevs-periodic-law/",
+   "text": "Four such gaps appeared in the 1869 version, and the 1871 paper in Annalen der Chemie und Pharmacie expanded the system, numbered the groups and gave the predicted elements detailed property lists and provisional names .",
+   "modality": "statement",
+   "markers": [
+    3
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-2-mendeleevs-periodic-law/",
+   "text": "Hence eka-boron (one place below boron), eka-aluminium (below aluminium), eka-silicon (below silicon) and eka-manganese (below manganese) .",
+   "modality": "statement",
+   "markers": [
+    3
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-2-mendeleevs-periodic-law/",
+   "text": "Working from its equivalent weight and from its oxide's similarity to alumina, he concluded indium belonged in group III between cadmium and tin and therefore had an atomic weight near 113; he published the revised figure and it was borne out .",
+   "modality": "inference",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-2-mendeleevs-periodic-law/",
+   "text": "Similar corrections were proposed for beryllium, uranium and thorium .",
+   "modality": "statement",
+   "markers": [
+    4
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-2-mendeleevs-periodic-law/",
+   "text": "Predicted figures are Mendeleev's; measured figures are modern values, which differ slightly from the nineteenth-century ones in some cases .",
+   "modality": "reported_fact",
+   "markers": [
+    3,
+    5
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-2-mendeleevs-periodic-law/",
+   "text": "Two further predictions were filled only in the twentieth century: eka-manganese became technetium, the first artificially produced element, made by Carlo Perrier and Emilio Segrè in 1937, and dvi-manganese became rhenium, identified by Walter Noddack, Ida Tacke and Otto Berg in 1925 .",
+   "modality": "statement",
+   "markers": [
+    3
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-2-mendeleevs-periodic-law/",
+   "text": "For eka-silicon, Mendeleev forecast an oxide EsO₂ with a density near 4.7 g cm⁻³ and a volatile liquid chloride EsCl₄ boiling below 100 °C; germanium dioxide comes in a rutile form of density about 4.7 g cm⁻³, and germanium tetrachloride boils at 83 °C .",
+   "modality": "inference",
+   "markers": [
+    3,
+    5
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-2-mendeleevs-periodic-law/",
+   "text": "The gap is therefore in group III, below aluminium and above indium .",
+   "modality": "inference",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-2-mendeleevs-periodic-law/",
+   "text": "Interpolating gives a value in the high sixties; Mendeleev said 68 .",
+   "modality": "reported_fact",
+   "markers": [
+    3
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-2-mendeleevs-periodic-law/",
+   "text": "The first element of group III, boron, is far too light and structurally different to extrapolate from, but aluminium's density of 2.7 g cm⁻³ and indium's of about 7.3 g cm⁻³ set a range; Mendeleev placed the missing member at 5.9–6.0 g cm⁻³ .",
+   "modality": "inference",
+   "markers": [
+    5
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-2-mendeleevs-periodic-law/",
+   "text": "The element would be discovered spectroscopically as a set of lines that did not belong to any known member of the group .",
+   "modality": "statement",
+   "markers": [
+    3
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-2-mendeleevs-periodic-law/",
+   "text": "Its atomic weight was close to 69.7, its oxide was Ga₂O₃, and the melting point of the metal is 29.8 °C—unusually low, as predicted .",
+   "modality": "statement",
+   "markers": [
+    5
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-2-mendeleevs-periodic-law/",
+   "text": "Mendeleev wrote to him pointing out the discrepancy with the prediction and suggesting that the sample was impure; re-measurement on purified gallium gave 5.904 g cm⁻³, matching the predicted 5.9–6.0 .",
+   "modality": "statement",
+   "markers": [
+    3,
+    5
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-2-mendeleevs-periodic-law/",
+   "text": "Mendeleev reversed the accepted order and assumed tellurium's weight was wrong; he was right about the order and wrong about the reason .",
+   "modality": "inference",
+   "markers": [
+    2
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-2-mendeleevs-periodic-law/",
+   "text": "The resolution came from Henry Moseley's X-ray measurements between 1913 and 1914, which showed the ordering quantity is nuclear charge—atomic number—and from isotope chemistry, which explained why averaged masses do not always rise in step with proton count .",
+   "modality": "statement",
+   "markers": [
+    2,
+    4
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-2-mendeleevs-periodic-law/",
+   "text": "Mendeleev initially resisted these results, at one stage suggesting argon might be a triatomic form of nitrogen, and helium appeared to have no place in the system at all .",
+   "modality": "speculation",
+   "markers": [
+    4
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-2-mendeleevs-periodic-law/",
+   "text": "He eventually accepted the evidence and added a group 0 in a 1902 revision, but the episode shows that the 1869 system was built around chemical reactivity and could not anticipate chemistry's absence .",
+   "modality": "statement",
+   "markers": [
+    4
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-2-mendeleevs-periodic-law/",
+   "text": "They were only placed properly after Moseley's atomic numbers and Niels Bohr's shell interpretation gave criteria independent of mass and chemistry .",
+   "modality": "statement",
+   "markers": [
+    2
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-2-mendeleevs-periodic-law/",
+   "text": "Mendeleev predicted elements lighter than hydrogen to fill the supposed ether, including one he called newtonium, and a \"coronium\" in the solar corona, alongside his fruitful predictions of eka-caesium (francium, 1939) and eka-tantalum (protactinium) .",
+   "modality": "statement",
+   "markers": [
+    4
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-2-mendeleevs-periodic-law/",
+   "text": "He also never accepted that atoms were divisible: radioactivity, understood from about 1896 and recognised by the 1903 Nobel Prize in Physics to Becquerel and the Curies, implied elements could transform into other elements, which he resisted .",
+   "modality": "inference",
+   "markers": [
+    6
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-2-mendeleevs-periodic-law/",
+   "text": "Explanation: the law's logical form—a periodic function of a single numerical variable—survived; only the variable changed .",
+   "modality": "statement",
+   "markers": [
+    2,
+    3
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-2-mendeleevs-periodic-law/",
+   "text": "Explanation: completeness forced Mendeleev to state what the missing element ought to be, which is precisely what makes a prediction testable .",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-2-mendeleevs-periodic-law/",
+   "text": "Which restraint on the prediction came from the element above it in the group, and which from the elements beside it? Predicted: weight 72; oxide EsO₂; oxide density 4.7 g cm⁻³; chloride EsCl₄ boiling below 100 °C.",
+   "modality": "statement",
+   "markers": [
+    3
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-2-mendeleevs-periodic-law/",
+   "text": "What the statement understates is the significance: the prediction did not merely precede the measurement, it was used to diagnose the measurement as faulty .",
+   "modality": "statement",
+   "markers": [
+    5
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-2-mendeleevs-periodic-law/",
+   "text": "The crisis was resolved by adding an entire new group for elements whose characteristic chemistry is that they have none .",
+   "modality": "statement",
+   "markers": [
+    4
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-2-mendeleevs-periodic-law/",
+   "text": "Mendeleev's table kept the correct order by trusting chemistry over mass; Moseley then supplied the variable that agreed with both .",
+   "modality": "statement",
+   "markers": [
+    2
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-3-atomic-number-and-moseley/",
+   "text": "Distinguish atomic number (proton count), mass number (protons plus neutrons) and standard atomic weight (an abundance-weighted average), and say what each is used for .",
+   "modality": "statement",
+   "markers": [
+    2,
+    5
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-3-atomic-number-and-moseley/",
+   "text": "Explain how Moseley's X-ray measurements established atomic number as the ordering principle, and why his plot of the square root of frequency against an integer produced straight lines .",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-3-atomic-number-and-moseley/",
+   "text": "Describe how isotopes were discovered and how mass spectrometry determines atomic weights .",
+   "modality": "statement",
+   "markers": [
+    6,
+    7
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-3-atomic-number-and-moseley/",
+   "text": "It is an integer, it is unique to an element, and it defines the element: any nucleus with 26 protons is iron, whatever its mass .",
+   "modality": "reported_fact",
+   "markers": [
+    5
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-3-atomic-number-and-moseley/",
+   "text": "Standard atomic weight is a decimal number: the abundance-weighted average of the masses of the naturally occurring isotopes of an element, expressed relative to one-twelfth the mass of a carbon-12 atom .",
+   "modality": "statement",
+   "markers": [
+    7
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-3-atomic-number-and-moseley/",
+   "text": "Their atomic numbers are 18 and 19, which gets both the order and the chemistry right .",
+   "modality": "statement",
+   "markers": [
+    4
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-3-atomic-number-and-moseley/",
+   "text": "In 1912 Max von Laue and colleagues showed that X-rays diffract from crystals, which established both that X-rays are waves and that crystal lattices have regularly spaced planes .",
+   "modality": "statement",
+   "markers": [
+    3
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-3-atomic-number-and-moseley/",
+   "text": "Bragg developed the crystal spectrometer and the relation now called Bragg's law, nλ = 2d sin θ, turning diffraction into a measurement technique .",
+   "modality": "statement",
+   "markers": [
+    4
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-3-atomic-number-and-moseley/",
+   "text": "Henry Gwyn Jeffreys Moseley, working at Manchester under Rutherford and then at Oxford, used both .",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-3-atomic-number-and-moseley/",
+   "text": "Plotting the square root of the frequency against each element's ordinal position in the ordered list, he got a straight line — not a scatter, not a curve with exceptions, but a line passing through the data for aluminium, copper, silver, gold and everything in between .",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-3-atomic-number-and-moseley/",
+   "text": "where R is the Rydberg constant (1.09737 × 10⁷ m⁻¹) and the factor 3/4 comes from 1/1² − 1/2² .",
+   "modality": "statement",
+   "markers": [
+    2
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-3-atomic-number-and-moseley/",
+   "text": "First, the ordering quantity became unambiguous: argon must precede potassium and tellurium must precede iodine because 18 .",
+   "modality": "statement",
+   "markers": [
+    5
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-3-atomic-number-and-moseley/",
+   "text": "Moseley was killed at Gallipoli on 10 August 1915, aged 27, and never received a Nobel Prize .",
+   "modality": "statement",
+   "markers": [
+    5
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-3-atomic-number-and-moseley/",
+   "text": "The measured copper Kα wavelength is 0.15406 nm, so the identification is confirmed .",
+   "modality": "reported_fact",
+   "markers": [
+    2
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-3-atomic-number-and-moseley/",
+   "text": "Modern tabulations of X-ray transition energies are computed and measured to many more digits, and the same atomic-number signature underlies energy-dispersive X-ray microanalysis, in which a beam of electrons excites a sample and the emitted X-rays are sorted by element .",
+   "modality": "reported_fact",
+   "markers": [
+    7
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-3-atomic-number-and-moseley/",
+   "text": "Frederick Soddy proposed in 1913 that these chemically identical but radioactively different species were different forms of the same element, and adopted the word isotope — \"same place\" — on the suggestion of the physician Margaret Todd .",
+   "modality": "statement",
+   "markers": [
+    8
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-3-atomic-number-and-moseley/",
+   "text": "Soddy received the 1921 Nobel Prize in Chemistry for this work .",
+   "modality": "statement",
+   "markers": [
+    8
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-3-atomic-number-and-moseley/",
+   "text": "Thomson had shown in 1913 that neon gas contained positive rays of two masses, 20 and 22; Francis Aston built the first mass spectrograph and by 1919 had confirmed that ordinary neon is a mixture, refining the instrument so that individual isotopic masses could be measured to about one part in a thousand .",
+   "modality": "speculation",
+   "markers": [
+    6
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-3-atomic-number-and-moseley/",
+   "text": "Aston's \"whole-number rule\" — that isotopic masses are close to integers — pointed at the structure of the nucleus, and Aston received the 1922 Nobel Prize in Chemistry .",
+   "modality": "statement",
+   "markers": [
+    6
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-3-atomic-number-and-moseley/",
+   "text": "The modern instrument of record is the mass spectrometer plus the internationally agreed reference materials that make isotope ratios comparable between laboratories .",
+   "modality": "statement",
+   "markers": [
+    9
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-3-atomic-number-and-moseley/",
+   "text": "Because natural isotope abundance varies with source — hydrogen in water, for example, has a measurably different deuterium fraction depending on geography — IUPAC now publishes a range for some elements rather than a single number: hydrogen is given as 1.007 84 to 1.008 11, carbon as 12.0096 to 12.0116, and chlorine as 35.446 to 35.457 .",
+   "modality": "statement",
+   "markers": [
+    10
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-3-atomic-number-and-moseley/",
+   "text": "Nuclear physicists routinely infer the element from its atomic number while still reporting that the mass number of a new species is not yet determined — an isotope is pinned down by its mass number, an element by its proton count .",
+   "modality": "statement",
+   "markers": [
+    11
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-3-atomic-number-and-moseley/",
+   "text": "A mass spectrum of chlorine shows two peaks, at 34.9689 u and 36.9659 u, with relative abundances of 75.76% and 24.24% .",
+   "modality": "statement",
+   "markers": [
+    12
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-3-atomic-number-and-moseley/",
+   "text": "The IUPAC conventional standard atomic weight of chlorine is 35.45 , so the calculation reproduces it.",
+   "modality": "statement",
+   "markers": [
+    10
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-3-atomic-number-and-moseley/",
+   "text": "Mendeleev resisted at first — he suggested argon might be a triatomic form of nitrogen — but by 1902 he had accepted a group 0 .",
+   "modality": "speculation",
+   "markers": [
+    4
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-3-atomic-number-and-moseley/",
+   "text": "Becquerel's discovery of 1896 and the Curies' isolation of polonium and radium in 1898 showed that elements could change into one another ; Rutherford and Soddy's disintegration theory explained the transformation, and Rutherford's 1908 Nobel Prize in Chemistry recognised the work .",
+   "modality": "statement",
+   "markers": [
+    13,
+    14
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-3-atomic-number-and-moseley/",
+   "text": "Their masses differ, which is why atomic weight is an average rather than a fixed property .",
+   "modality": "statement",
+   "markers": [
+    8
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-3-atomic-number-and-moseley/",
+   "text": "The element is iron, whose measured Kα wavelength is 0.1936 nm .",
+   "modality": "reported_fact",
+   "markers": [
+    2
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-3-atomic-number-and-moseley/",
+   "text": "The individual masses are also slightly below whole numbers because of nuclear binding energy .",
+   "modality": "statement",
+   "markers": [
+    10,
+    12
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-3-atomic-number-and-moseley/",
+   "text": "Coster and Hevesy searched zirconium ores in 1923 and found hafnium, confirming the prediction .",
+   "modality": "reported_fact",
+   "markers": [
+    5
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-3-atomic-number-and-moseley/",
+   "text": "Discovery of the concept and demonstration of its central role are different achievements, and he accomplished the second .",
+   "modality": "statement",
+   "markers": [
+    1,
+    5
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-4-quantum-mechanics/",
+   "text": "State the four quantum numbers, their allowed values and what each describes, and calculate the number of orbitals and maximum electron count for any given subshell .",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-4-quantum-mechanics/",
+   "text": "Explain the Pauli exclusion principle and electron spin, and derive the 2n² shell capacity from them .",
+   "modality": "statement",
+   "markers": [
+    6
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-4-quantum-mechanics/",
+   "text": "Apply the aufbau principle, Hund's rule and the Madelung ordering rule to write ground-state electron configurations for first-row transition metals .",
+   "modality": "statement",
+   "markers": [
+    2
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-4-quantum-mechanics/",
+   "text": "Map the s-, p-, d- and f-blocks onto the subshells being filled, and explain why the periods have the lengths they do .",
+   "modality": "statement",
+   "markers": [
+    9
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-4-quantum-mechanics/",
+   "text": "Niels Bohr's 1913 model quantised angular momentum and explained the hydrogen spectrum, work recognised by the 1922 Nobel Prize in Physics .",
+   "modality": "statement",
+   "markers": [
+    3
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-4-quantum-mechanics/",
+   "text": "Louis de Broglie proposed in 1924 that particles have wave properties, with wavelength λ = h/p, winning the 1929 prize .",
+   "modality": "statement",
+   "markers": [
+    4
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-4-quantum-mechanics/",
+   "text": "Werner Heisenberg's matrix mechanics and Erwin Schrödinger's wave equation arrived in 1925–1926 as two mathematically equivalent frameworks, sharing the 1932 and 1933 prizes .",
+   "modality": "statement",
+   "markers": [
+    5,
+    7
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-4-quantum-mechanics/",
+   "text": "Each orbital accepts two electrons, so the maximum occupancies are 2, 6, 10 and 14 respectively .",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-4-quantum-mechanics/",
+   "text": "This splitting of subshell energies by penetration and screening is the physical mechanism behind the entire block structure, and it is why the ordering of levels is a property of multi-electron atoms rather than of the quantum numbers alone .",
+   "modality": "statement",
+   "markers": [
+    8
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-4-quantum-mechanics/",
+   "text": "In 1922 Otto Stern and Walther Gerlach passed a beam of silver atoms through an inhomogeneous magnetic field and found it split into two discrete components rather than smearing out continuously, as classical physics predicted; Stern received the 1943 Nobel Prize in Physics for the measurement .",
+   "modality": "reported_fact",
+   "markers": [
+    10
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-4-quantum-mechanics/",
+   "text": "Samuel Goudsmit and George Uhlenbeck proposed in 1925 that the electron carries an intrinsic angular momentum of magnitude √(3)/2 ħ and a magnetic quantum number of ±½, and Paul Dirac's 1928 relativistic wave equation derived spin as a natural consequence of relativistic quantum mechanics, rather than an add-on .",
+   "modality": "statement",
+   "markers": [
+    7
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-4-quantum-mechanics/",
+   "text": "Wolfgang Pauli had already formulated the exclusion principle in 1925, the year before the Schrödinger equation appeared: no two electrons in an atom can have the same values of all four quantum numbers .",
+   "modality": "statement",
+   "markers": [
+    6
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-4-quantum-mechanics/",
+   "text": "That is the mechanism behind Mendeleev's periodicity, and it was the explanation he did not have .",
+   "modality": "statement",
+   "markers": [
+    9
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-4-quantum-mechanics/",
+   "text": "In self-consistent calculations of atoms such as chromium, the 3d orbitals are actually occupied first, and the 4s orbital lies above them; the standard configuration labels reproduce the observed energies but the assignment rests partly on convention .",
+   "modality": "statement",
+   "markers": [
+    8
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-4-quantum-mechanics/",
+   "text": "What is not convention is the measured configuration itself, which comes from the atomic spectra tabulated in the NIST Atomic Spectra Database .",
+   "modality": "reported_fact",
+   "markers": [
+    11
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-4-quantum-mechanics/",
+   "text": "Copper's ground state is [Ar]3d¹⁰4s¹, not 3d⁹4s² .",
+   "modality": "statement",
+   "markers": [
+    11
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-4-quantum-mechanics/",
+   "text": "The f-block comprises the lanthanides and actinides, filling (n − 2)f; fourteen columns for fourteen electrons, usually printed below the main body for compactness .",
+   "modality": "statement",
+   "markers": [
+    9
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-4-quantum-mechanics/",
+   "text": "The famous sequence 2, 8, 8, 18, 18, 32, 32 is nothing more than the sum of the subshell capacities in the filling order .",
+   "modality": "statement",
+   "markers": [
+    9
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-4-quantum-mechanics/",
+   "text": "Chemists have argued for shifting helium, lutetium and lawrencium to make the block assignments more orbital-consistent, but official tables keep the familiar layout for chemical and practical reasons .",
+   "modality": "statement",
+   "markers": [
+    12
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-4-quantum-mechanics/",
+   "text": "The observed ground state is therefore 3d⁵4s¹ .",
+   "modality": "inference",
+   "markers": [
+    11
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-4-quantum-mechanics/",
+   "text": "Explanation: in a free transition-metal atom or ion the 4s orbitals lie above 3d, so the outer s-electrons are the first to be removed .",
+   "modality": "statement",
+   "markers": [
+    8
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-4-quantum-mechanics/",
+   "text": "The transition metals appear at exactly this point because the d subshell of the n = 3 shell is filled after the 4s orbital has been populated .",
+   "modality": "statement",
+   "markers": [
+    9
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-5-periodic-trends-with-worked/",
+   "text": "Calculate an approximate effective nuclear charge using Slater's rules and explain why it rises across a period and barely changes down a group .",
+   "modality": "statement",
+   "markers": [
+    3
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-5-periodic-trends-with-worked/",
+   "text": "Describe and explain the variation of atomic (and ionic) radius across periods and down groups, including the change from cations to anions in an isoelectronic series .",
+   "modality": "statement",
+   "markers": [
+    2,
+    5
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-5-periodic-trends-with-worked/",
+   "text": "Describe the trend in first ionisation energy, and explain the four main anomalies using subshell filling, electron pairing and penetration .",
+   "modality": "statement",
+   "markers": [
+    6
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-5-periodic-trends-with-worked/",
+   "text": "Distinguish electron affinity from electronegativity, explain the two best-known electron-affinity anomalies, and say why electronegativity has no single definition .",
+   "modality": "statement",
+   "markers": [
+    7,
+    8
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-5-periodic-trends-with-worked/",
+   "text": "Slater's rules (1930) give a workable recipe .",
+   "modality": "statement",
+   "markers": [
+    3
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-5-periodic-trends-with-worked/",
+   "text": "Slater's rules are a 1930 approximation and modern calculations differ in detail, but the qualitative conclusion is right and it is what the trends are built on .",
+   "modality": "statement",
+   "markers": [
+    2,
+    4
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-5-periodic-trends-with-worked/",
+   "text": "That is worth stating plainly before quoting figures, because it is the main reason textbook tables disagree at the level of a few per cent .",
+   "modality": "statement",
+   "markers": [
+    5
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-5-periodic-trends-with-worked/",
+   "text": "The cause is the rising Z_eff on electrons that all belong to the n = 2 shell; fewer than half a shell of charge separates lithium and fluorine, yet the added protons pull that shell inward steadily .",
+   "modality": "statement",
+   "markers": [
+    5
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-5-periodic-trends-with-worked/",
+   "text": "With the same electron count, the stronger nuclear charge simply pulls the same cloud in tighter, so radii fall monotonically from about 146 pm at N³⁻ to about 53 pm at Al³⁺ .",
+   "modality": "inference",
+   "markers": [
+    5
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-5-periodic-trends-with-worked/",
+   "text": "It is measured by electron impact or photoionisation, and the reference values for every element are tabulated by NIST .",
+   "modality": "reported_fact",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-5-periodic-trends-with-worked/",
+   "text": "Two values break the upward climb, and both have structural explanations .",
+   "modality": "statement",
+   "markers": [
+    6
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-5-periodic-trends-with-worked/",
+   "text": "The first jump marks the removal of the two 3s electrons; the second marks the removal of the last 2s electron — the bare core reveals how many electrons the element can lose relatively cheaply, and therefore its common oxidation state .",
+   "modality": "inference",
+   "markers": [
+    6
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-5-periodic-trends-with-worked/",
+   "text": "It is a few electronvolts at most, far smaller than ionisation energies, and the values show the same general pattern — largest for nonmetals in the upper right — with two revealing exceptions .",
+   "modality": "statement",
+   "markers": [
+    8
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-5-periodic-trends-with-worked/",
+   "text": "Noble gases have no appreciable electron affinity, and beryllium and magnesium are also essentially zero .",
+   "modality": "statement",
+   "markers": [
+    8
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-5-periodic-trends-with-worked/",
+   "text": "It is not a property of an isolated atom and there is no unique way to define it, which is why several scales exist — Pauling's from bond energies, Mulliken's from average of ionisation energy and electron affinity, Allred and Rochow's from electrostatic force on a valence electron .",
+   "modality": "statement",
+   "markers": [
+    7
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-5-periodic-trends-with-worked/",
+   "text": "Linus Pauling's scale is the one in general use, and his work on the chemical bond was recognised in the 1954 Nobel Prize in Chemistry .",
+   "modality": "statement",
+   "markers": [
+    9
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-5-periodic-trends-with-worked/",
+   "text": "Observed values: Mg 738, Al 578 kJ mol⁻¹ .",
+   "modality": "statement",
+   "markers": [
+    6
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-5-periodic-trends-with-worked/",
+   "text": "With the same effective pull but a larger radius, the electron is held less strongly .",
+   "modality": "statement",
+   "markers": [
+    2,
+    3
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-5-periodic-trends-with-worked/",
+   "text": "Increasing radius, smallest first: Mg²⁺ .",
+   "modality": "statement",
+   "markers": [
+    5
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-5-periodic-trends-with-worked/",
+   "text": "Electron affinity is the energy change on adding an electron to an isolated gas-phase atom, and fluorine's 2p shell is small enough that the added electron suffers strong repulsion; chlorine's 3p shell is more spacious, so chlorine's EA is about 349 versus fluorine's 328 kJ mol⁻¹ .",
+   "modality": "inference",
+   "markers": [
+    8
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-5-periodic-trends-with-worked/",
+   "text": "Electronegativity is the tendency of an atom in a bond to attract shared electrons towards itself, and there fluorine's combination of high nuclear charge at small radius gives it the highest Pauling value, 3.98, versus chlorine's 3.16 .",
+   "modality": "reported_fact",
+   "markers": [
+    7
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-5-periodic-trends-with-worked/",
+   "text": "Sodium's first two jumps are also revealing: the removal of the single 3s electron is relatively cheap (496), the second removes the first electron from an already positive ion in the inner n = 2 shell (4562), and its charge +2 makes every later step more expensive still .",
+   "modality": "statement",
+   "markers": [
+    6
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-5-periodic-trends-with-worked/",
+   "text": "Because it is measured indirectly — from bond energies (Pauling), from ionisation energy and electron affinity (Mulliken), from electrostatic force on a valence electron (Allred and Rochow) — and different scales assign slightly different numbers .",
+   "modality": "reported_fact",
+   "markers": [
+    7
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-6-timeline-of-discovery/",
+   "text": "Place at least twenty dated milestones on a timeline running from Lavoisier's 1789 list of elements to the IUPAC approval of oganesson in 2016 .",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-6-timeline-of-discovery/",
+   "text": "Explain why some discoveries preceded the theory that explained them, and why others had to wait for theory to make them visible .",
+   "modality": "statement",
+   "markers": [
+    2
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-6-timeline-of-discovery/",
+   "text": "Describe the roles of international bodies — the Karlsruhe Congress of 1860, and IUPAC from 1919 onwards — in fixing atomic weights and element names .",
+   "modality": "statement",
+   "markers": [
+    9,
+    10
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-6-timeline-of-discovery/",
+   "text": "Mendeleev predicted gallium in 1869; Lecoq de Boisbaudran observed it in 1875; Moseley supplied the underlying ordering variable in 1913; quantum mechanics supplied the electron-shell explanation from 1925 onwards .",
+   "modality": "statement",
+   "markers": [
+    1,
+    3
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-6-timeline-of-discovery/",
+   "text": "Significance: an operational definition of the element, and a first list to be revised .",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-6-timeline-of-discovery/",
+   "text": "Significance: the numerical variable that makes a table possible, even though Dalton's values were wrong for several elements because his formulae were wrong .",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-6-timeline-of-discovery/",
+   "text": "Significance: notation and reliable numbers; also the recognition that a letter-based symbolism makes a table readable .",
+   "modality": "statement",
+   "markers": [
+    4
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-6-timeline-of-discovery/",
+   "text": "Significance: the first numerical link between weight and chemical family, though most elements fitted no triad .",
+   "modality": "statement",
+   "markers": [
+    4
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-6-timeline-of-discovery/",
+   "text": "Significance: the confusion between equivalent and atomic weight is resolved; from this point on, tables are built on consistent data .",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-6-timeline-of-discovery/",
+   "text": "Significance: generally credited as the first arrangement showing periodicity across the elements, and the first reminder that publication and presentation decide whether an idea enters the record .",
+   "modality": "statement",
+   "markers": [
+    4
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-6-timeline-of-discovery/",
+   "text": "Significance: two independent lines of evidence for periodicity, one chemical and one based on repeating positions eight apart .",
+   "modality": "statement",
+   "markers": [
+    4
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-6-timeline-of-discovery/",
+   "text": "Significance: the table becomes predictive rather than descriptive .",
+   "modality": "statement",
+   "markers": [
+    3
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-6-timeline-of-discovery/",
+   "text": "Significance: a physically measured property oscillating on the same beat as chemical families, independent evidence that the pattern is real .",
+   "modality": "reported_fact",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-6-timeline-of-discovery/",
+   "text": "Significance: a prediction that corrects an expert's measurement .",
+   "modality": "statement",
+   "markers": [
+    3
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-6-timeline-of-discovery/",
+   "text": "Significance: three successful predictions within seventeen years established the periodic law as an instrument of discovery .",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-6-timeline-of-discovery/",
+   "text": "Mendeleev initially resisted argon, and only admitted a group 0 in a 1902 revision .",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-6-timeline-of-discovery/",
+   "text": "Significance: elements that transform into other elements, plus a flood of new \"radioelements\" that threatened to outnumber the available slots .",
+   "modality": "statement",
+   "markers": [
+    5
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-6-timeline-of-discovery/",
+   "text": "Significance: the first indication that atoms are divisible, the precondition for understanding periodicity as electron behaviour .",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-6-timeline-of-discovery/",
+   "text": "Rutherford's interpretation of the Geiger–Marsden gold-foil results establishes a dense positive nucleus .",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-6-timeline-of-discovery/",
+   "text": "Significance: a hypothesis awaiting a measurement .",
+   "modality": "speculation",
+   "markers": [
+    4
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-6-timeline-of-discovery/",
+   "text": "Significance: the ordering variable changes from atomic weight to nuclear charge, three anomalies are fixed (tellurium/iodine, cobalt/nickel, argon/potassium), and four missing elements become visible as gaps at Z = 43, 61, 72 and 75 .",
+   "modality": "statement",
+   "markers": [
+    3
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-6-timeline-of-discovery/",
+   "text": "Significance: the excess radioelements turn out to be the same elements at different atomic numbers, and mass is separated from identity .",
+   "modality": "statement",
+   "markers": [
+    5
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-6-timeline-of-discovery/",
+   "text": "Significance: the first attempt to derive the periodic table from electron shells, though it could not yet explain spin or exchange .",
+   "modality": "statement",
+   "markers": [
+    7
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-6-timeline-of-discovery/",
+   "text": "Significance: element change becomes a laboratory technique, and isotopic masses become precisely measurable .",
+   "modality": "statement",
+   "markers": [
+    6
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-6-timeline-of-discovery/",
+   "text": "Significance: direct evidence for two spin states of the electron .",
+   "modality": "statement",
+   "markers": [
+    8
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-6-timeline-of-discovery/",
+   "text": "Significance: four quantum numbers, orbitals and the 2n² shell capacity — the period lengths of 2, 8, 8, 18, 18 and 32 finally explained .",
+   "modality": "statement",
+   "markers": [
+    2
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-6-timeline-of-discovery/",
+   "text": "Significance: the quantum picture becomes a complete framework rather than a set of rules .",
+   "modality": "statement",
+   "markers": [
+    2
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-6-timeline-of-discovery/",
+   "text": "Significance: nuclei can be built and altered, opening the transuranium programme .",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-6-timeline-of-discovery/",
+   "text": "Significance: the last three gaps below uranium are closed .",
+   "modality": "statement",
+   "markers": [
+    3
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-6-timeline-of-discovery/",
+   "text": "Significance: the table is extended beyond uranium and reorganised into the modern f-block layout .",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-6-timeline-of-discovery/",
+   "text": "Significance: elements beyond a hundred protons become detectable only by their decay properties and position in column 3 .",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-6-timeline-of-discovery/",
+   "text": "Significance: priority disputes were resolved only through joint IUPAP/IUPAC working groups, and the episode made an agreed naming procedure necessary .",
+   "modality": "statement",
+   "markers": [
+    9
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-6-timeline-of-discovery/",
+   "text": "Significance: element 118 completes the seventh period; each discovery must be independently confirmed before it counts .",
+   "modality": "reported_fact",
+   "markers": [
+    10
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-6-timeline-of-discovery/",
+   "text": "Significance: the modern table reaches 118 elements under a formal international naming procedure .",
+   "modality": "statement",
+   "markers": [
+    9
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-6-timeline-of-discovery/",
+   "text": "Significance: the table is recognised as one of science's most significant achievements .",
+   "modality": "statement",
+   "markers": [
+    11
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-6-timeline-of-discovery/",
+   "text": "Significance: the table's layout is still a matter of reasoned convention, and its upper edge remains an open research area .",
+   "modality": "statement",
+   "markers": [
+    9
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-6-timeline-of-discovery/",
+   "text": "Mendeleev leaves a gap below manganese and calls the missing member eka-manganese, predicting an oxide M₂O₇ and a weight between molybdenum and ruthenium .",
+   "modality": "statement",
+   "markers": [
+    3
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-6-timeline-of-discovery/",
+   "text": "Moseley's plot identifies a missing element at Z = 43 .",
+   "modality": "statement",
+   "markers": [
+    3
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-6-timeline-of-discovery/",
+   "text": "Perrier and Segrè examine a molybdenum foil that had been bombarded with deuterons in the Berkeley cyclotron and identify element 43 by its radioactivity .",
+   "modality": "statement",
+   "markers": [
+    3
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-6-timeline-of-discovery/",
+   "text": "Moseley (1913) replaces the ordering variable with atomic number and fixes the anomalies argon exposed .",
+   "modality": "statement",
+   "markers": [
+    1,
+    3
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-6-timeline-of-discovery/",
+   "text": "Because the table had several independent precursors — Chancourtois's 1862 helix, Newlands's octaves from 1864–1865 and Meyer's 1864 family table and 1870 atomic volume curve were all showing periodicity .",
+   "modality": "statement",
+   "markers": [
+    4
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-6-timeline-of-discovery/",
+   "text": "Mendeleev's distinctive contribution was not first detection of the pattern but the use of it to predict missing elements with specific properties, and the willingness to override accepted measurements when chemistry disagreed with them .",
+   "modality": "statement",
+   "markers": [
+    3
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-6-timeline-of-discovery/",
+   "text": "That framework was assembled between 1924 and 1928 — de Broglie, Pauli, Heisenberg, Schrödinger, Uhlenbeck and Goudsmit, and Dirac .",
+   "modality": "statement",
+   "markers": [
+    2,
+    7
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-6-timeline-of-discovery/",
+   "text": "Meyer plotted a physically measured quantity — volume per mole, derived from atomic weight and density — and it oscillated with maxima at the alkali metals, agreeing with the pattern Döbereiner had found by chemical similarity alone .",
+   "modality": "reported_fact",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-6-timeline-of-discovery/",
+   "text": "Without that agreement, the tables of the 1860s would have had different numbers in different countries, and neither Mendeleev's gaps nor Meyer's curve would have been reproducible .",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-6-timeline-of-discovery/",
+   "text": "It explained why elements 57–71 and 89–103 share such similar chemistry, and it made predictions about transuranium elements possible .",
+   "modality": "inference",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-6-timeline-of-discovery/",
+   "text": "Discovery requires independent confirmation of decay chains and sufficient production of the nuclide, assessed by a joint IUPAC/IUPAP working party; naming requires the discoverers' proposal and IUPAC's formal approval, here given in 2016 for nihonium, moscovium, tennessine and oganesson .",
+   "modality": "reported_fact",
+   "markers": [
+    9,
+    10
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-7-mendeleev-vs-the-quantum-table/",
+   "text": "State the ordering principle of Mendeleev's 1869 table and of the modern IUPAC table, and explain why the change from atomic weight to atomic number was necessary rather than cosmetic .",
+   "modality": "statement",
+   "markers": [
+    2,
+    5
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-7-mendeleev-vs-the-quantum-table/",
+   "text": "Compare the two tables' structures: rows and columns, the presence or absence of gaps, the origin of the s-, p-, d- and f-blocks, and the treatment of the lanthanides and actinides .",
+   "modality": "statement",
+   "markers": [
+    4
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-7-mendeleev-vs-the-quantum-table/",
+   "text": "Explain why the modern table is better at explaining anomalies, but why Mendeleev's predictions were a stronger form of evidence than anything the quantum table could produce retrospectively .",
+   "modality": "statement",
+   "markers": [
+    3,
+    13
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-7-mendeleev-vs-the-quantum-table/",
+   "text": "Describe how groups, periods and blocks are defined today, and how a new element is confirmed and named under IUPAC procedures .",
+   "modality": "reported_fact",
+   "markers": [
+    5,
+    6
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-7-mendeleev-vs-the-quantum-table/",
+   "text": "Identify which features of the table remain genuinely open — placement conventions, relativistic effects at high Z, and the question of where the table ends — and distinguish those from settled science .",
+   "modality": "statement",
+   "markers": [
+    4
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-7-mendeleev-vs-the-quantum-table/",
+   "text": "Mendeleev arranged elements by atomic weight and grouped them by what their chemistry had in common — specifically, by the formula of the highest oxide each element forms, so that a group's members all give M₂O, or RO₂, or R₂O₅ .",
+   "modality": "statement",
+   "markers": [
+    1,
+    3
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-7-mendeleev-vs-the-quantum-table/",
+   "text": "Electrons occupy orbitals described by four quantum numbers, the Pauli exclusion principle limits each orbital to two electrons, and the subshell capacities that follow — 2, 6, 10 and 14 — generate the block structure and the period lengths .",
+   "modality": "reported_fact",
+   "markers": [
+    11,
+    12
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-7-mendeleev-vs-the-quantum-table/",
+   "text": "That shift from describing a pattern to deriving it is the single biggest difference between the two tables, and it is why the modern table can explain why the pattern exists .",
+   "modality": "statement",
+   "markers": [
+    11
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-7-mendeleev-vs-the-quantum-table/",
+   "text": "Because atomic number is the ordering variable, tellurium (52) precedes iodine (53) even though its standard atomic weight (127.60) is greater than iodine's (126.90), and argon (18) precedes potassium (19) despite argon's 39.948 outweighing potassium's 39.098 .",
+   "modality": "statement",
+   "markers": [
+    7,
+    8
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-7-mendeleev-vs-the-quantum-table/",
+   "text": "Because the electron count determines position, isotopes share a box — ³⁵Cl and ³⁷Cl belong to the same element — while their masses differ .",
+   "modality": "statement",
+   "markers": [
+    7
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-7-mendeleev-vs-the-quantum-table/",
+   "text": "Mendeleev could neither justify these outcomes nor fully generalise from them; he resolved the tellurium case by assuming the measured weight was wrong, which was the right conclusion for the wrong reason .",
+   "modality": "reported_fact",
+   "markers": [
+    2
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-7-mendeleev-vs-the-quantum-table/",
+   "text": "Mendeleev's table of 1869 listed 63 elements in order of increasing atomic mass, with elements of similar properties placed in vertical columns and deliberate gaps left where the sequence demanded a missing element .",
+   "modality": "statement",
+   "markers": [
+    3,
+    13
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-7-mendeleev-vs-the-quantum-table/",
+   "text": "The ordering quantity was corrected in 1913–1914 when Henry Moseley showed that the square root of the frequency of an element's Kα X-ray line is linear in an integer, and that integer is the nuclear charge .",
+   "modality": "statement",
+   "markers": [
+    2
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-7-mendeleev-vs-the-quantum-table/",
+   "text": "The modern IUPAC table therefore orders elements by atomic number: 11 for sodium, 26 for iron, 82 for lead, 118 for oganesson .",
+   "modality": "inference",
+   "markers": [
+    5
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-7-mendeleev-vs-the-quantum-table/",
+   "text": "The 1869 arrangement was a short grid of rows and columns whose shape was forced by the chemistry known at the time; a later revision of 1871 numbered the groups and gave the eight-column form usually reproduced alongside Meyer's atomic volume curve .",
+   "modality": "statement",
+   "markers": [
+    1,
+    3
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-7-mendeleev-vs-the-quantum-table/",
+   "text": "It had no d-block of ten transition-metal columns, no separate f-block, and no noble-gas column — argon was not isolated until 1894, and Mendeleev only admitted a group 0 in 1902 .",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-7-mendeleev-vs-the-quantum-table/",
+   "text": "The modern table has seven periods and eighteen groups, using the 1–18 numbering that IUPAC proposed in 1985 to replace the older Roman-numeral and \"VIII\" conventions .",
+   "modality": "statement",
+   "markers": [
+    4
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-7-mendeleev-vs-the-quantum-table/",
+   "text": "Its four blocks correspond to the subshell being filled: the s-block of groups 1–2, the p-block of groups 13–18, the d-block of groups 3–12, and the f-block comprising the lanthanides and actinides, usually printed separately below the main body for compactness .",
+   "modality": "statement",
+   "markers": [
+    4,
+    11
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-7-mendeleev-vs-the-quantum-table/",
+   "text": "The separation of the f-block is a twentieth-century development: Glenn Seaborg's actinide concept of 1944 placed the actinides beneath the lanthanides and reorganised the heavy end of the table, work recognised by the 1951 Nobel Prize in Chemistry awarded jointly to Seaborg and Edwin McMillan .",
+   "modality": "statement",
+   "markers": [
+    9
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-7-mendeleev-vs-the-quantum-table/",
+   "text": "Mendeleev's gaps were predictions; the modern table has none below 118 because every box has been filled .",
+   "modality": "statement",
+   "markers": [
+    5
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-7-mendeleev-vs-the-quantum-table/",
+   "text": "The last three gaps below uranium — technetium (43), promethium (61) and astatine (85) — were closed between 1937 and 1945, and elements beyond uranium were synthesised from 1940 onwards .",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-7-mendeleev-vs-the-quantum-table/",
+   "text": "He forecast elements that did not yet exist in any laboratory, with properties specified in advance: eka-aluminium (gallium, found 1875, density 5.9–6.0 g cm⁻³ predicted against 5.904 measured), eka-boron (scandium, 1879) and eka-silicon (germanium, 1886) .",
+   "modality": "reported_fact",
+   "markers": [
+    3,
+    13
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-7-mendeleev-vs-the-quantum-table/",
+   "text": "When gallium's first measured density of about 4.7 g cm⁻³ disagreed with the prediction, Mendeleev told Lecoq de Boisbaudran that his sample must be impure, and re-measurement confirmed it .",
+   "modality": "inference",
+   "markers": [
+    3
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-7-mendeleev-vs-the-quantum-table/",
+   "text": "It derives properties from configuration: ionisation energy rises across a period because effective nuclear charge rises; radius falls for the same reason and rises down a group as new shells appear; paramagnetism follows from unpaired electrons .",
+   "modality": "statement",
+   "markers": [
+    16,
+    17
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-7-mendeleev-vs-the-quantum-table/",
+   "text": "Tellurium's weight exceeding iodine's, cobalt (58.933) exceeding nickel (58.693), argon exceeding potassium: each forced an arbitrary decision in favour of chemistry over mass .",
+   "modality": "statement",
+   "markers": [
+    2
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-7-mendeleev-vs-the-quantum-table/",
+   "text": "Similarly, the drop in first ionisation energy from beryllium to boron, or from nitrogen to oxygen, is not a puzzle in the modern framework: the boron electron occupies the higher-energy 2p subshell, and oxygen's fourth 2p electron is forced to pair, incurring repulsion .",
+   "modality": "statement",
+   "markers": [
+    17
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-7-mendeleev-vs-the-quantum-table/",
+   "text": "Its predictive credibility rests on explaining anomalies consistently and on the successful design of the f-block, not on a record of wholesale successful forecasts .",
+   "modality": "statement",
+   "markers": [
+    1,
+    9
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-7-mendeleev-vs-the-quantum-table/",
+   "text": "The Mendeleev table also remains an active research topic in its own right, which is a reminder that its conceptual influence has not been superseded as a historical object .",
+   "modality": "statement",
+   "markers": [
+    14,
+    15
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-7-mendeleev-vs-the-quantum-table/",
+   "text": "IUPAC — the International Union of Pure and Applied Chemistry — issues the periodic table and the accompanying atomic-weight tables, and its Commission on Isotopic Abundances and Atomic Weights publishes the standard atomic weights that appear under each element's symbol .",
+   "modality": "statement",
+   "markers": [
+    5,
+    8
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-7-mendeleev-vs-the-quantum-table/",
+   "text": "Groups are the vertical columns, numbered 1 to 18 from left to right .",
+   "modality": "statement",
+   "markers": [
+    4
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-7-mendeleev-vs-the-quantum-table/",
+   "text": "Members of a group share an outer-shell configuration, so group 1 (ns¹) forms +1 ions, group 17 (ns²np⁵) forms −1 ions and acts as oxidising agents, and group 18 (ns²np⁶) is largely unreactive .",
+   "modality": "statement",
+   "markers": [
+    12
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-7-mendeleev-vs-the-quantum-table/",
+   "text": "Periods are the horizontal rows, and their lengths of 2, 8, 8, 18, 18, 32 and 32 follow directly from subshell capacities .",
+   "modality": "statement",
+   "markers": [
+    11
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-7-mendeleev-vs-the-quantum-table/",
+   "text": "Blocks classify by the subshell being filled, and the block widths — 2, 6, 10, 14 — are just the orbital multiplicities of s, p, d and f .",
+   "modality": "statement",
+   "markers": [
+    11
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-7-mendeleev-vs-the-quantum-table/",
+   "text": "In 2016 IUPAC approved the names nihonium (113), moscovium (115), tennessine (117) and oganesson (118) .",
+   "modality": "statement",
+   "markers": [
+    6
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-7-mendeleev-vs-the-quantum-table/",
+   "text": "Some chemists have argued that adjusting these would make the table more consistent with quantum mechanics — the claim that the IUPAC table is \"96% to 100% in accord with quantum mechanics\", with helium, lutetium and lawrencium the three proposed exceptions .",
+   "modality": "inference",
+   "markers": [
+    4
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-7-mendeleev-vs-the-quantum-table/",
+   "text": "A parallel IUPAC discussion concerns whether group 3 begins with scandium, yttrium, lanthanum and actinium or with scandium, yttrium, lutetium and lawrencium; textbooks differ, and the dispute is about convention rather than facts .",
+   "modality": "inference",
+   "markers": [
+    4
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-7-mendeleev-vs-the-quantum-table/",
+   "text": "These effects are well established in the chemistry of gold and mercury and increasingly important across the actinides and superheavy elements, which is why properties predicted for element 119 and beyond cannot simply be read off from the trends of the lighter congeners .",
+   "modality": "statement",
+   "markers": [
+    4
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-7-mendeleev-vs-the-quantum-table/",
+   "text": "The seventh period is now complete: element 118, oganesson, fills the last box of the p-block of period 7, and its naming in 2016 closed the row .",
+   "modality": "statement",
+   "markers": [
+    6
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-7-mendeleev-vs-the-quantum-table/",
+   "text": "The honest position for a student is that the table's boundaries are settled up to 118 and undetermined beyond it, and that no element beyond 118 has been confirmed .",
+   "modality": "reported_fact",
+   "markers": [
+    5
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-7-mendeleev-vs-the-quantum-table/",
+   "text": "Working only from mass and oxide chemistry, there is a real ambiguity: the rare earths (lanthanides) have nearly identical chemistry, so a mass-ordered scheme cannot reliably decide whether element 72 belongs among them or with the transition metals .",
+   "modality": "statement",
+   "markers": [
+    2,
+    3
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-7-mendeleev-vs-the-quantum-table/",
+   "text": "Moseley's law puts Z = 72 as a definite integer, and his plots showed it as one of four gaps below bismuth (43, 61, 72 and 75) .",
+   "modality": "statement",
+   "markers": [
+    2
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-7-mendeleev-vs-the-quantum-table/",
+   "text": "Niels Bohr's shell reasoning made exactly this prediction before the element was found .",
+   "modality": "reported_fact",
+   "markers": [
+    10
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-7-mendeleev-vs-the-quantum-table/",
+   "text": "That is the difference in explanatory power, stated in one element .",
+   "modality": "reported_fact",
+   "markers": [
+    11
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-7-mendeleev-vs-the-quantum-table/",
+   "text": "Mendeleev ordered by atomic weight; the modern table orders by atomic number, the proton count .",
+   "modality": "statement",
+   "markers": [
+    2,
+    5
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-7-mendeleev-vs-the-quantum-table/",
+   "text": "Because isotopes share a proton count but differ in mass, ordering by mass could assign them different positions; ordering by atomic number forces them into one box, which is what their chemistry requires .",
+   "modality": "reported_fact",
+   "markers": [
+    7
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-7-mendeleev-vs-the-quantum-table/",
+   "text": "The gaps were predictions, and the modern table has none because the predictions were acted on: technetium (43) and promethium (61) were filled in 1937 and 1945, the transuranium elements were synthesised from 1940, and the seventh period was completed with oganesson in 2002 and named in 2016 .",
+   "modality": "statement",
+   "markers": [
+    1,
+    6
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-7-mendeleev-vs-the-quantum-table/",
+   "text": "Tellurium/iodine, cobalt/nickel and argon/potassium are resolved by atomic number, and the reason mass misordered them — differing isotopic composition — is a separate, explainable fact .",
+   "modality": "statement",
+   "markers": [
+    2,
+    8
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-7-mendeleev-vs-the-quantum-table/",
+   "text": "The ionisation-energy dips at boron and oxygen follow from 2p subshell energy and electron pairing rather than being recorded as exceptions .",
+   "modality": "reported_fact",
+   "markers": [
+    17
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-7-mendeleev-vs-the-quantum-table/",
+   "text": "Mendeleev's table made successful predictions about elements that had not been found, including a density prediction that corrected an expert's measurement — a form of evidence the quantum table has never had to provide in the same outward-facing way .",
+   "modality": "inference",
+   "markers": [
+    3,
+    13
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-7-mendeleev-vs-the-quantum-table/",
+   "text": "Placing the actinides in a separate f-block under the lanthanides explained why elements 89–103 share similar chemistry and made predictions about new transuranium elements possible .",
+   "modality": "inference",
+   "markers": [
+    1,
+    9
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-7-mendeleev-vs-the-quantum-table/",
+   "text": "Discovery is assessed by a joint IUPAC/IUPAP working party on the strength of synthesis evidence; the discoverers then propose a name and symbol meeting the accepted criteria (mythology, mineral, place, property or scientist, with the appropriate suffix), and IUPAC approves it .",
+   "modality": "statement",
+   "markers": [
+    5,
+    6
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-7-mendeleev-vs-the-quantum-table/",
+   "text": "For very heavy elements, fast inner electrons experience relativistic effects that contract s and p orbitals, alter orbital energies and complicate the chemistry relative to expectations from lighter congeners .",
+   "modality": "statement",
+   "markers": [
+    4
+   ],
+   "refs": []
+  },
+  {
+   "page": "/lesson-7-mendeleev-vs-the-quantum-table/",
+   "text": "The same kind of tension applies to lutetium and lawrencium, and some chemists have argued for adjusting the layout to be more orbital-consistent .",
+   "modality": "statement",
+   "markers": [
+    4
+   ],
+   "refs": []
+  },
+  {
+   "page": "/check-your-understanding/",
+   "text": "Chemistry demands tellurium before iodine, and only atomic number delivers that .",
+   "modality": "statement",
+   "markers": [
+    1,
+    2
+   ],
+   "refs": []
+  },
+  {
+   "page": "/check-your-understanding/",
+   "text": "Ordering by mass agreed with ordering by proton number most of the time, which is why Mendeleev's table worked; where it disagreed, mass was wrong and chemistry was right .",
+   "modality": "statement",
+   "markers": [
+    2,
+    3
+   ],
+   "refs": []
+  },
+  {
+   "page": "/check-your-understanding/",
+   "text": "The triad works because the members of a chemical family are equally spaced in proton count, eight or eighteen apart, while the mass added per period varies with the neutron composition of the naturally occurring isotopes .",
+   "modality": "statement",
+   "markers": [
+    4,
+    5
+   ],
+   "refs": []
+  },
+  {
+   "page": "/check-your-understanding/",
+   "text": "From scandium onwards the ten transition metals occupy positions in the sequence, and the repeat distance becomes eighteen .",
+   "modality": "statement",
+   "markers": [
+    4,
+    6
+   ],
+   "refs": []
+  },
+  {
+   "page": "/check-your-understanding/",
+   "text": "Answer: Eka-aluminium became gallium, discovered by Paul-Émile Lecoq de Boisbaudran in 1875; eka-boron became scandium, found by Lars Fredrik Nilson in 1879; eka-silicon became germanium, isolated by Clemens Winkler in 1886 .",
+   "modality": "reported_fact",
+   "markers": [
+    4,
+    7
+   ],
+   "refs": []
+  },
+  {
+   "page": "/check-your-understanding/",
+   "text": "Lecoq's first report of about 4.7 g cm⁻³ was corrected after Mendeleev's intervention, which is the clearest sign that a table had begun to function as an instrument rather than a catalogue .",
+   "modality": "inference",
+   "markers": [
+    4
+   ],
+   "refs": []
+  },
+  {
+   "page": "/check-your-understanding/",
+   "text": "He eventually admitted a new group 0 in a 1902 revision .",
+   "modality": "statement",
+   "markers": [
+    6,
+    7
+   ],
+   "refs": []
+  },
+  {
+   "page": "/check-your-understanding/",
+   "text": "Answer: Z = 72 was hafnium, found by Dirk Coster and Georg von Hevesy in 1923; Z = 75 was rhenium, identified by Walter Noddack, Ida Tacke and Otto Berg in 1925; Z = 43 was technetium, identified by Carlo Perrier and Emilio Segrè in 1937; Z = 61 was promethium, separated from fission products in 1945 .",
+   "modality": "reported_fact",
+   "markers": [
+    6,
+    7
+   ],
+   "refs": []
+  },
+  {
+   "page": "/check-your-understanding/",
+   "text": "For elements with no stable isotope, tables show the mass number of the longest-lived isotope in parentheses instead .",
+   "modality": "statement",
+   "markers": [
+    9,
+    10
+   ],
+   "refs": []
+  },
+  {
+   "page": "/check-your-understanding/",
+   "text": "Sets (a) and (c) are allowed, describing a 2p electron and a 3d electron respectively .",
+   "modality": "statement",
+   "markers": [
+    11
+   ],
+   "refs": []
+  },
+  {
+   "page": "/check-your-understanding/",
+   "text": "Answer: Iron is [Ar]3d⁶4s², with four unpaired electrons .",
+   "modality": "statement",
+   "markers": [
+    11,
+    12
+   ],
+   "refs": []
+  },
+  {
+   "page": "/check-your-understanding/",
+   "text": "Removing the two 4s electrons gives Fe²⁺, [Ar]3d⁶; removing three gives Fe³⁺, [Ar]3d⁵, with five unpaired electrons and the extra stability of a half-filled subshell .",
+   "modality": "reported_fact",
+   "markers": [
+    12
+   ],
+   "refs": []
+  },
+  {
+   "page": "/check-your-understanding/",
+   "text": "Placing one electron in 3d rather than 4s produces a half-filled d subshell, which gains exchange stabilisation from five parallel-spin electrons in degenerate orbitals; the energy difference between the two candidate configurations is small enough for that gain to win .",
+   "modality": "statement",
+   "markers": [
+    11,
+    12
+   ],
+   "refs": []
+  },
+  {
+   "page": "/check-your-understanding/",
+   "text": "What is not convention is the measured ground state, which comes from atomic spectra .",
+   "modality": "reported_fact",
+   "markers": [
+    13,
+    14
+   ],
+   "refs": []
+  },
+  {
+   "page": "/check-your-understanding/",
+   "text": "Smaller n + l fills first, so 4s fills before 3d .",
+   "modality": "statement",
+   "markers": [
+    11,
+    15
+   ],
+   "refs": []
+  },
+  {
+   "page": "/check-your-understanding/",
+   "text": "That splitting of subshell energies in multi-electron atoms is what creates the block structure of the table .",
+   "modality": "statement",
+   "markers": [
+    15
+   ],
+   "refs": []
+  },
+  {
+   "page": "/check-your-understanding/",
+   "text": "Since n, l and mₗ fix the orbital and the spin quantum number mₛ has only two values, ±½, each orbital accommodates two electrons with opposite spins .",
+   "modality": "statement",
+   "markers": [
+    11,
+    16
+   ],
+   "refs": []
+  },
+  {
+   "page": "/check-your-understanding/",
+   "text": "The exclusion principle is the single assumption from which the whole block structure of the table follows .",
+   "modality": "statement",
+   "markers": [
+    16
+   ],
+   "refs": []
+  },
+  {
+   "page": "/check-your-understanding/",
+   "text": "Magnesium's 3s² electrons sit at the bottom of the available subshells in a period where effective nuclear charge has risen to about 2.85, making it the hardest of the four to remove .",
+   "modality": "inference",
+   "markers": [
+    17,
+    18,
+    19
+   ],
+   "refs": []
+  },
+  {
+   "page": "/check-your-understanding/",
+   "text": "The 2p level is higher in energy and more shielded from the nucleus than 2s, so the added proton's pull does not compensate and boron's electron is removed more easily .",
+   "modality": "statement",
+   "markers": [
+    17,
+    20
+   ],
+   "refs": []
+  },
+  {
+   "page": "/check-your-understanding/",
+   "text": "Recognizing these two distinct mechanisms — subshell change and half-filled stability — is the point of the question .",
+   "modality": "statement",
+   "markers": [
+    20
+   ],
+   "refs": []
+  },
+  {
+   "page": "/check-your-understanding/",
+   "text": "The extra protons are cancelled by the extra screening from the additional inner electrons — Slater's rules give an effective nuclear charge of about 2.20 for both the sodium 3s and the potassium 4s electron — and the electron sits further from the nucleus, so it is held less tightly .",
+   "modality": "inference",
+   "markers": [
+    18,
+    19
+   ],
+   "refs": []
+  },
+  {
+   "page": "/check-your-understanding/",
+   "text": "Reactivity follows: potassium reacts more violently with water than sodium because it loses its outer electron more readily .",
+   "modality": "statement",
+   "markers": [
+    21
+   ],
+   "refs": []
+  },
+  {
+   "page": "/check-your-understanding/",
+   "text": "Note the comparison with neutral atoms: sodium is 186 pm as an atom and about 102 pm as Na⁺, while fluorine is 64 pm as an atom and larger as F⁻, because cations lose an electron and anions gain one .",
+   "modality": "inference",
+   "markers": [
+    22
+   ],
+   "refs": []
+  },
+  {
+   "page": "/check-your-understanding/",
+   "text": "Chlorine's electron affinity is about 349 kJ mol⁻¹ against fluorine's 328 kJ mol⁻¹, but fluorine's Pauling electronegativity is 3.98 against chlorine's 3.16 .",
+   "modality": "inference",
+   "markers": [
+    23,
+    24
+   ],
+   "refs": []
+  },
+  {
+   "page": "/check-your-understanding/",
+   "text": "The two measures also use different definitions and scales, so one should never be substituted for the other .",
+   "modality": "statement",
+   "markers": [
+    23,
+    24
+   ],
+   "refs": []
+  },
+  {
+   "page": "/check-your-understanding/",
+   "text": "Magnesium has two electrons it can lose relatively cheaply, which is why its characteristic oxidation state is +2 .",
+   "modality": "statement",
+   "markers": [
+    17,
+    25
+   ],
+   "refs": []
+  },
+  {
+   "page": "/check-your-understanding/",
+   "text": "The positions of the jumps tell you the element's core and hence its common ionic charge .",
+   "modality": "statement",
+   "markers": [
+    25
+   ],
+   "refs": []
+  }
+ ]
+}

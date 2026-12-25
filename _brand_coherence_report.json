@@ -1,0 +1,20 @@
+{
+ "brand_config_error": "",
+ "brand_name": "Periodic Table: Triads to Quantum",
+ "brand_tokens_searched": [
+  "periodic",
+  "table:",
+  "triads",
+  "quantum"
+ ],
+ "full_phrase_match_count": 1,
+ "generated_at": "2026-12-25T05:10:36",
+ "message": "Configured brand appears verbatim in page sources. evidence=index.md: \"...from-triads/' | relative_url }}\" title=\"periodic table: triads to quantum\"> <div class=\"ct-node-thumb\">...\"",
+ "page_sources_scanned": 14,
+ "page_sources_unread": 0,
+ "page_sources_unread_paths": [],
+ "schema_version": 2,
+ "token_match_count": 13,
+ "verdict": "coherent",
+ "warning": false
+}

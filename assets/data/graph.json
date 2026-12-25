@@ -1,0 +1,598 @@
+{
+ "nodes": [
+  {
+   "id": "/the-periodic-table-from-triads/",
+   "label": "The periodic table: from triads to quantum mechanics",
+   "kind": "page",
+   "words": 2343
+  },
+  {
+   "id": "/further-reading-periodic-table-books/",
+   "label": "Further reading: periodic table books, papers and primary sources",
+   "kind": "page",
+   "words": 2017
+  },
+  {
+   "id": "/glossary-periodic-table-terms-from-triad/",
+   "label": "Glossary: periodic table terms from triad to orbital",
+   "kind": "page",
+   "words": 2540
+  },
+  {
+   "id": "/learning-path-the-periodic-table/",
+   "label": "Learning path: the periodic table from triads to quantum mechanics",
+   "kind": "page",
+   "words": 2043
+  },
+  {
+   "id": "/lesson-1-triads-and-octaves/",
+   "label": "Lesson 1: Triads, octaves and the first periodic patterns",
+   "kind": "page",
+   "words": 2880
+  },
+  {
+   "id": "/lesson-2-mendeleevs-periodic-law/",
+   "label": "Lesson 2: Mendeleev's 1869 periodic law and its predictions",
+   "kind": "page",
+   "words": 2726
+  },
+  {
+   "id": "/lesson-3-atomic-number-and-moseley/",
+   "label": "Lesson 3: Atomic number, isotopes and Moseley's reordering",
+   "kind": "page",
+   "words": 2973
+  },
+  {
+   "id": "/lesson-4-quantum-mechanics/",
+   "label": "Lesson 4: Quantum mechanics and electron configuration",
+   "kind": "page",
+   "words": 3396
+  },
+  {
+   "id": "/lesson-5-periodic-trends-with-worked/",
+   "label": "Lesson 5: Periodic trends with worked examples",
+   "kind": "page",
+   "words": 3182
+  },
+  {
+   "id": "/lesson-6-timeline-of-discovery/",
+   "label": "Lesson 6: Timeline of discovery — from triads to quantum mechanics",
+   "kind": "page",
+   "words": 3040
+  },
+  {
+   "id": "/lesson-7-mendeleev-vs-the-quantum-table/",
+   "label": "Lesson 7: Mendeleev's table versus the modern quantum table",
+   "kind": "page",
+   "words": 3320
+  },
+  {
+   "id": "/check-your-understanding/",
+   "label": "Check your understanding: periodic table self test with explained answers",
+   "kind": "page",
+   "words": 3310
+  }
+ ],
+ "edges": [
+  {
+   "source": "/the-periodic-table-from-triads/",
+   "target": "/check-your-understanding/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/the-periodic-table-from-triads/",
+   "target": "/further-reading-periodic-table-books/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/the-periodic-table-from-triads/",
+   "target": "/glossary-periodic-table-terms-from-triad/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/the-periodic-table-from-triads/",
+   "target": "/learning-path-the-periodic-table/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/the-periodic-table-from-triads/",
+   "target": "/lesson-1-triads-and-octaves/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/the-periodic-table-from-triads/",
+   "target": "/lesson-2-mendeleevs-periodic-law/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/the-periodic-table-from-triads/",
+   "target": "/lesson-3-atomic-number-and-moseley/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/the-periodic-table-from-triads/",
+   "target": "/lesson-4-quantum-mechanics/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/the-periodic-table-from-triads/",
+   "target": "/lesson-5-periodic-trends-with-worked/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/the-periodic-table-from-triads/",
+   "target": "/lesson-6-timeline-of-discovery/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/the-periodic-table-from-triads/",
+   "target": "/lesson-7-mendeleev-vs-the-quantum-table/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/further-reading-periodic-table-books/",
+   "target": "/check-your-understanding/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/further-reading-periodic-table-books/",
+   "target": "/glossary-periodic-table-terms-from-triad/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/further-reading-periodic-table-books/",
+   "target": "/learning-path-the-periodic-table/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/further-reading-periodic-table-books/",
+   "target": "/lesson-2-mendeleevs-periodic-law/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/further-reading-periodic-table-books/",
+   "target": "/lesson-6-timeline-of-discovery/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/further-reading-periodic-table-books/",
+   "target": "/lesson-7-mendeleev-vs-the-quantum-table/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/further-reading-periodic-table-books/",
+   "target": "/the-periodic-table-from-triads/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/glossary-periodic-table-terms-from-triad/",
+   "target": "/check-your-understanding/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/glossary-periodic-table-terms-from-triad/",
+   "target": "/further-reading-periodic-table-books/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/glossary-periodic-table-terms-from-triad/",
+   "target": "/learning-path-the-periodic-table/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/glossary-periodic-table-terms-from-triad/",
+   "target": "/lesson-2-mendeleevs-periodic-law/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/glossary-periodic-table-terms-from-triad/",
+   "target": "/lesson-6-timeline-of-discovery/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/glossary-periodic-table-terms-from-triad/",
+   "target": "/lesson-7-mendeleev-vs-the-quantum-table/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/glossary-periodic-table-terms-from-triad/",
+   "target": "/the-periodic-table-from-triads/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/learning-path-the-periodic-table/",
+   "target": "/check-your-understanding/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/learning-path-the-periodic-table/",
+   "target": "/further-reading-periodic-table-books/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/learning-path-the-periodic-table/",
+   "target": "/glossary-periodic-table-terms-from-triad/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/learning-path-the-periodic-table/",
+   "target": "/lesson-1-triads-and-octaves/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/learning-path-the-periodic-table/",
+   "target": "/lesson-2-mendeleevs-periodic-law/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/learning-path-the-periodic-table/",
+   "target": "/lesson-3-atomic-number-and-moseley/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/learning-path-the-periodic-table/",
+   "target": "/lesson-4-quantum-mechanics/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/learning-path-the-periodic-table/",
+   "target": "/lesson-5-periodic-trends-with-worked/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/learning-path-the-periodic-table/",
+   "target": "/lesson-6-timeline-of-discovery/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/learning-path-the-periodic-table/",
+   "target": "/lesson-7-mendeleev-vs-the-quantum-table/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/learning-path-the-periodic-table/",
+   "target": "/the-periodic-table-from-triads/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/lesson-1-triads-and-octaves/",
+   "target": "/check-your-understanding/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/lesson-1-triads-and-octaves/",
+   "target": "/further-reading-periodic-table-books/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/lesson-1-triads-and-octaves/",
+   "target": "/glossary-periodic-table-terms-from-triad/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/lesson-1-triads-and-octaves/",
+   "target": "/learning-path-the-periodic-table/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/lesson-1-triads-and-octaves/",
+   "target": "/lesson-2-mendeleevs-periodic-law/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/lesson-1-triads-and-octaves/",
+   "target": "/lesson-3-atomic-number-and-moseley/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/lesson-1-triads-and-octaves/",
+   "target": "/lesson-4-quantum-mechanics/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/lesson-1-triads-and-octaves/",
+   "target": "/lesson-6-timeline-of-discovery/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/lesson-1-triads-and-octaves/",
+   "target": "/lesson-7-mendeleev-vs-the-quantum-table/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/lesson-1-triads-and-octaves/",
+   "target": "/the-periodic-table-from-triads/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/lesson-2-mendeleevs-periodic-law/",
+   "target": "/check-your-understanding/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/lesson-2-mendeleevs-periodic-law/",
+   "target": "/further-reading-periodic-table-books/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/lesson-2-mendeleevs-periodic-law/",
+   "target": "/glossary-periodic-table-terms-from-triad/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/lesson-2-mendeleevs-periodic-law/",
+   "target": "/learning-path-the-periodic-table/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/lesson-2-mendeleevs-periodic-law/",
+   "target": "/lesson-1-triads-and-octaves/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/lesson-2-mendeleevs-periodic-law/",
+   "target": "/lesson-5-periodic-trends-with-worked/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/lesson-2-mendeleevs-periodic-law/",
+   "target": "/lesson-6-timeline-of-discovery/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/lesson-2-mendeleevs-periodic-law/",
+   "target": "/lesson-7-mendeleev-vs-the-quantum-table/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/lesson-2-mendeleevs-periodic-law/",
+   "target": "/the-periodic-table-from-triads/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/lesson-3-atomic-number-and-moseley/",
+   "target": "/check-your-understanding/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/lesson-3-atomic-number-and-moseley/",
+   "target": "/glossary-periodic-table-terms-from-triad/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/lesson-3-atomic-number-and-moseley/",
+   "target": "/lesson-1-triads-and-octaves/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/lesson-3-atomic-number-and-moseley/",
+   "target": "/lesson-2-mendeleevs-periodic-law/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/lesson-3-atomic-number-and-moseley/",
+   "target": "/lesson-4-quantum-mechanics/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/lesson-3-atomic-number-and-moseley/",
+   "target": "/lesson-6-timeline-of-discovery/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/lesson-3-atomic-number-and-moseley/",
+   "target": "/lesson-7-mendeleev-vs-the-quantum-table/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/lesson-3-atomic-number-and-moseley/",
+   "target": "/the-periodic-table-from-triads/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/lesson-4-quantum-mechanics/",
+   "target": "/check-your-understanding/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/lesson-4-quantum-mechanics/",
+   "target": "/glossary-periodic-table-terms-from-triad/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/lesson-4-quantum-mechanics/",
+   "target": "/learning-path-the-periodic-table/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/lesson-4-quantum-mechanics/",
+   "target": "/lesson-2-mendeleevs-periodic-law/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/lesson-4-quantum-mechanics/",
+   "target": "/lesson-3-atomic-number-and-moseley/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/lesson-4-quantum-mechanics/",
+   "target": "/lesson-5-periodic-trends-with-worked/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/lesson-4-quantum-mechanics/",
+   "target": "/lesson-7-mendeleev-vs-the-quantum-table/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/lesson-4-quantum-mechanics/",
+   "target": "/the-periodic-table-from-triads/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/lesson-5-periodic-trends-with-worked/",
+   "target": "/check-your-understanding/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/lesson-5-periodic-trends-with-worked/",
+   "target": "/further-reading-periodic-table-books/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/lesson-5-periodic-trends-with-worked/",
+   "target": "/glossary-periodic-table-terms-from-triad/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/lesson-5-periodic-trends-with-worked/",
+   "target": "/learning-path-the-periodic-table/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/lesson-5-periodic-trends-with-worked/",
+   "target": "/lesson-1-triads-and-octaves/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/lesson-5-periodic-trends-with-worked/",
+   "target": "/lesson-2-mendeleevs-periodic-law/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/lesson-5-periodic-trends-with-worked/",
+   "target": "/lesson-4-quantum-mechanics/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/lesson-5-periodic-trends-with-worked/",
+   "target": "/lesson-7-mendeleev-vs-the-quantum-table/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/lesson-6-timeline-of-discovery/",
+   "target": "/check-your-understanding/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/lesson-6-timeline-of-discovery/",
+   "target": "/glossary-periodic-table-terms-from-triad/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/lesson-6-timeline-of-discovery/",
+   "target": "/learning-path-the-periodic-table/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/lesson-6-timeline-of-discovery/",
+   "target": "/lesson-1-triads-and-octaves/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/lesson-6-timeline-of-discovery/",
+   "target": "/lesson-2-mendeleevs-periodic-law/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/lesson-6-timeline-of-discovery/",
+   "target": "/lesson-3-atomic-number-and-moseley/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/lesson-6-timeline-of-discovery/",
+   "target": "/lesson-4-quantum-mechanics/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/lesson-6-timeline-of-discovery/",
+   "target": "/lesson-7-mendeleev-vs-the-quantum-table/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/lesson-6-timeline-of-discovery/",
+   "target": "/the-periodic-table-from-triads/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/lesson-7-mendeleev-vs-the-quantum-table/",
+   "target": "/check-your-understanding/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/lesson-7-mendeleev-vs-the-quantum-table/",
+   "target": "/further-reading-periodic-table-books/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/lesson-7-mendeleev-vs-the-quantum-table/",
+   "target": "/glossary-periodic-table-terms-from-triad/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/lesson-7-mendeleev-vs-the-quantum-table/",
+   "target": "/lesson-2-mendeleevs-periodic-law/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/lesson-7-mendeleev-vs-the-quantum-table/",
+   "target": "/lesson-3-atomic-number-and-moseley/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/lesson-7-mendeleev-vs-the-quantum-table/",
+   "target": "/lesson-4-quantum-mechanics/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/lesson-7-mendeleev-vs-the-quantum-table/",
+   "target": "/lesson-6-timeline-of-discovery/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/lesson-7-mendeleev-vs-the-quantum-table/",
+   "target": "/the-periodic-table-from-triads/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/check-your-understanding/",
+   "target": "/further-reading-periodic-table-books/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/check-your-understanding/",
+   "target": "/glossary-periodic-table-terms-from-triad/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/check-your-understanding/",
+   "target": "/learning-path-the-periodic-table/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/check-your-understanding/",
+   "target": "/lesson-3-atomic-number-and-moseley/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/check-your-understanding/",
+   "target": "/lesson-4-quantum-mechanics/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/check-your-understanding/",
+   "target": "/lesson-6-timeline-of-discovery/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/check-your-understanding/",
+   "target": "/lesson-7-mendeleev-vs-the-quantum-table/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/check-your-understanding/",
+   "target": "/the-periodic-table-from-triads/",
+   "kind": "links_to"
+  }
+ ]
+}

@@ -1,0 +1,638 @@
+{
+  "version": 1,
+  "page_count": 12,
+  "total_page_seconds": 153.5525,
+  "average_page_seconds": 12.796,
+  "phase_totals_seconds": {
+    "media_svg": 137.8525,
+    "monetization": 6.5289,
+    "content_assembly": 2.8264,
+    "internal_links": 2.5528,
+    "quality_write": 2.4736,
+    "content_cleanup_final": 0.7771,
+    "youtube": 0.5317,
+    "content_cleanup_initial": 0.0083,
+    "preparation": 0.0013
+  },
+  "slowest_pages": [
+    {
+      "base_name": "The_periodic_table_from_triads_to_b6199b",
+      "level": 1,
+      "outcome": "rebuilt",
+      "total_seconds": 13.9081,
+      "phases": {
+        "preparation": 0.0002,
+        "content_cleanup_initial": 0.0008,
+        "internal_links": 0.2002,
+        "content_cleanup_final": 0.0526,
+        "media_svg": 10.8679,
+        "youtube": 0.0587,
+        "content_assembly": 0.2507,
+        "monetization": 2.2928,
+        "quality_write": 0.1843
+      }
+    },
+    {
+      "base_name": "The_periodic_table_from_triads_to_b6199b_lesson_5_periodic_trends_worked_ex_73c087",
+      "level": 2,
+      "outcome": "rebuilt",
+      "total_seconds": 13.6975,
+      "phases": {
+        "preparation": 0.0001,
+        "content_cleanup_initial": 0.0008,
+        "internal_links": 0.2633,
+        "content_cleanup_final": 0.097,
+        "media_svg": 12.0605,
+        "youtube": 0.0392,
+        "content_assembly": 0.2075,
+        "monetization": 0.8446,
+        "quality_write": 0.1846
+      }
+    },
+    {
+      "base_name": "The_periodic_table_from_triads_to_b6199b_glossary_407257",
+      "level": 2,
+      "outcome": "rebuilt",
+      "total_seconds": 13.3379,
+      "phases": {
+        "preparation": 0.0001,
+        "content_cleanup_initial": 0.0007,
+        "internal_links": 0.1947,
+        "content_cleanup_final": 0.0552,
+        "media_svg": 11.0099,
+        "youtube": 0.0399,
+        "content_assembly": 0.3479,
+        "monetization": 1.4637,
+        "quality_write": 0.2258
+      }
+    },
+    {
+      "base_name": "The_periodic_table_from_triads_to_b6199b_lesson_3_atomic_number_moseley_iso_4dcb53",
+      "level": 2,
+      "outcome": "rebuilt",
+      "total_seconds": 13.1945,
+      "phases": {
+        "preparation": 0.0001,
+        "content_cleanup_initial": 0.0005,
+        "internal_links": 0.219,
+        "content_cleanup_final": 0.0637,
+        "media_svg": 12.3057,
+        "youtube": 0.0284,
+        "content_assembly": 0.2593,
+        "monetization": 0.1045,
+        "quality_write": 0.2131
+      }
+    },
+    {
+      "base_name": "The_periodic_table_from_triads_to_b6199b_self_test_e87b9e",
+      "level": 2,
+      "outcome": "rebuilt",
+      "total_seconds": 13.0962,
+      "phases": {
+        "preparation": 0.0001,
+        "content_cleanup_initial": 0.0007,
+        "internal_links": 0.2304,
+        "content_cleanup_final": 0.0974,
+        "media_svg": 10.9773,
+        "youtube": 0.0421,
+        "content_assembly": 0.2804,
+        "monetization": 1.2425,
+        "quality_write": 0.2253
+      }
+    },
+    {
+      "base_name": "The_periodic_table_from_triads_to_b6199b_lesson_4_quantum_mechanics_electro_db907f",
+      "level": 2,
+      "outcome": "rebuilt",
+      "total_seconds": 12.9236,
+      "phases": {
+        "preparation": 0.0001,
+        "content_cleanup_initial": 0.0006,
+        "internal_links": 0.233,
+        "content_cleanup_final": 0.0633,
+        "media_svg": 12.1234,
+        "youtube": 0.0555,
+        "content_assembly": 0.199,
+        "monetization": 0.0726,
+        "quality_write": 0.1761
+      }
+    },
+    {
+      "base_name": "The_periodic_table_from_triads_to_b6199b_lesson_1_triads_octaves_early_patt_29a07a",
+      "level": 2,
+      "outcome": "rebuilt",
+      "total_seconds": 12.8767,
+      "phases": {
+        "preparation": 0.0001,
+        "content_cleanup_initial": 0.0005,
+        "internal_links": 0.2008,
+        "content_cleanup_final": 0.0548,
+        "media_svg": 12.0986,
+        "youtube": 0.038,
+        "content_assembly": 0.2124,
+        "monetization": 0.0898,
+        "quality_write": 0.1816
+      }
+    },
+    {
+      "base_name": "The_periodic_table_from_triads_to_b6199b_lesson_7_mendeleev_versus_modern_q_af56c8",
+      "level": 2,
+      "outcome": "rebuilt",
+      "total_seconds": 12.8245,
+      "phases": {
+        "preparation": 0.0001,
+        "content_cleanup_initial": 0.0011,
+        "internal_links": 0.2539,
+        "content_cleanup_final": 0.0666,
+        "media_svg": 11.8293,
+        "youtube": 0.0421,
+        "content_assembly": 0.2889,
+        "monetization": 0.0859,
+        "quality_write": 0.2566
+      }
+    },
+    {
+      "base_name": "The_periodic_table_from_triads_to_b6199b_lesson_2_mendeleev_periodic_law_ce2dad",
+      "level": 2,
+      "outcome": "rebuilt",
+      "total_seconds": 12.5698,
+      "phases": {
+        "preparation": 0.0001,
+        "content_cleanup_initial": 0.0005,
+        "internal_links": 0.188,
+        "content_cleanup_final": 0.0524,
+        "media_svg": 11.7606,
+        "youtube": 0.0423,
+        "content_assembly": 0.1991,
+        "monetization": 0.0954,
+        "quality_write": 0.2315
+      }
+    },
+    {
+      "base_name": "The_periodic_table_from_triads_to_b6199b_lesson_6_timeline_of_discovery_2fb10e",
+      "level": 2,
+      "outcome": "rebuilt",
+      "total_seconds": 12.2817,
+      "phases": {
+        "preparation": 0.0001,
+        "content_cleanup_initial": 0.0007,
+        "internal_links": 0.1834,
+        "content_cleanup_final": 0.0659,
+        "media_svg": 11.3379,
+        "youtube": 0.056,
+        "content_assembly": 0.2478,
+        "monetization": 0.0893,
+        "quality_write": 0.3006
+      }
+    },
+    {
+      "base_name": "The_periodic_table_from_triads_to_b6199b_learning_path_6bbdd8",
+      "level": 2,
+      "outcome": "rebuilt",
+      "total_seconds": 11.5377,
+      "phases": {
+        "preparation": 0.0001,
+        "content_cleanup_initial": 0.0009,
+        "internal_links": 0.187,
+        "content_cleanup_final": 0.0429,
+        "media_svg": 10.9188,
+        "youtube": 0.0359,
+        "content_assembly": 0.1358,
+        "monetization": 0.071,
+        "quality_write": 0.1453
+      }
+    },
+    {
+      "base_name": "The_periodic_table_from_triads_to_b6199b_further_reading_e99a0a",
+      "level": 2,
+      "outcome": "rebuilt",
+      "total_seconds": 11.3043,
+      "phases": {
+        "preparation": 0.0001,
+        "content_cleanup_initial": 0.0005,
+        "internal_links": 0.1991,
+        "content_cleanup_final": 0.0653,
+        "media_svg": 10.5626,
+        "youtube": 0.0536,
+        "content_assembly": 0.1976,
+        "monetization": 0.0768,
+        "quality_write": 0.1488
+      }
+    }
+  ],
+  "pages": [
+    {
+      "base_name": "The_periodic_table_from_triads_to_b6199b",
+      "level": 1,
+      "outcome": "rebuilt",
+      "total_seconds": 13.9081,
+      "phases": {
+        "preparation": 0.0002,
+        "content_cleanup_initial": 0.0008,
+        "internal_links": 0.2002,
+        "content_cleanup_final": 0.0526,
+        "media_svg": 10.8679,
+        "youtube": 0.0587,
+        "content_assembly": 0.2507,
+        "monetization": 2.2928,
+        "quality_write": 0.1843
+      }
+    },
+    {
+      "base_name": "The_periodic_table_from_triads_to_b6199b_glossary_407257",
+      "level": 2,
+      "outcome": "rebuilt",
+      "total_seconds": 13.3379,
+      "phases": {
+        "preparation": 0.0001,
+        "content_cleanup_initial": 0.0007,
+        "internal_links": 0.1947,
+        "content_cleanup_final": 0.0552,
+        "media_svg": 11.0099,
+        "youtube": 0.0399,
+        "content_assembly": 0.3479,
+        "monetization": 1.4637,
+        "quality_write": 0.2258
+      }
+    },
+    {
+      "base_name": "The_periodic_table_from_triads_to_b6199b_self_test_e87b9e",
+      "level": 2,
+      "outcome": "rebuilt",
+      "total_seconds": 13.0962,
+      "phases": {
+        "preparation": 0.0001,
+        "content_cleanup_initial": 0.0007,
+        "internal_links": 0.2304,
+        "content_cleanup_final": 0.0974,
+        "media_svg": 10.9773,
+        "youtube": 0.0421,
+        "content_assembly": 0.2804,
+        "monetization": 1.2425,
+        "quality_write": 0.2253
+      }
+    },
+    {
+      "base_name": "The_periodic_table_from_triads_to_b6199b_learning_path_6bbdd8",
+      "level": 2,
+      "outcome": "rebuilt",
+      "total_seconds": 11.5377,
+      "phases": {
+        "preparation": 0.0001,
+        "content_cleanup_initial": 0.0009,
+        "internal_links": 0.187,
+        "content_cleanup_final": 0.0429,
+        "media_svg": 10.9188,
+        "youtube": 0.0359,
+        "content_assembly": 0.1358,
+        "monetization": 0.071,
+        "quality_write": 0.1453
+      }
+    },
+    {
+      "base_name": "The_periodic_table_from_triads_to_b6199b_further_reading_e99a0a",
+      "level": 2,
+      "outcome": "rebuilt",
+      "total_seconds": 11.3043,
+      "phases": {
+        "preparation": 0.0001,
+        "content_cleanup_initial": 0.0005,
+        "internal_links": 0.1991,
+        "content_cleanup_final": 0.0653,
+        "media_svg": 10.5626,
+        "youtube": 0.0536,
+        "content_assembly": 0.1976,
+        "monetization": 0.0768,
+        "quality_write": 0.1488
+      }
+    },
+    {
+      "base_name": "The_periodic_table_from_triads_to_b6199b_lesson_6_timeline_of_discovery_2fb10e",
+      "level": 2,
+      "outcome": "rebuilt",
+      "total_seconds": 12.2817,
+      "phases": {
+        "preparation": 0.0001,
+        "content_cleanup_initial": 0.0007,
+        "internal_links": 0.1834,
+        "content_cleanup_final": 0.0659,
+        "media_svg": 11.3379,
+        "youtube": 0.056,
+        "content_assembly": 0.2478,
+        "monetization": 0.0893,
+        "quality_write": 0.3006
+      }
+    },
+    {
+      "base_name": "The_periodic_table_from_triads_to_b6199b_lesson_2_mendeleev_periodic_law_ce2dad",
+      "level": 2,
+      "outcome": "rebuilt",
+      "total_seconds": 12.5698,
+      "phases": {
+        "preparation": 0.0001,
+        "content_cleanup_initial": 0.0005,
+        "internal_links": 0.188,
+        "content_cleanup_final": 0.0524,
+        "media_svg": 11.7606,
+        "youtube": 0.0423,
+        "content_assembly": 0.1991,
+        "monetization": 0.0954,
+        "quality_write": 0.2315
+      }
+    },
+    {
+      "base_name": "The_periodic_table_from_triads_to_b6199b_lesson_1_triads_octaves_early_patt_29a07a",
+      "level": 2,
+      "outcome": "rebuilt",
+      "total_seconds": 12.8767,
+      "phases": {
+        "preparation": 0.0001,
+        "content_cleanup_initial": 0.0005,
+        "internal_links": 0.2008,
+        "content_cleanup_final": 0.0548,
+        "media_svg": 12.0986,
+        "youtube": 0.038,
+        "content_assembly": 0.2124,
+        "monetization": 0.0898,
+        "quality_write": 0.1816
+      }
+    },
+    {
+      "base_name": "The_periodic_table_from_triads_to_b6199b_lesson_3_atomic_number_moseley_iso_4dcb53",
+      "level": 2,
+      "outcome": "rebuilt",
+      "total_seconds": 13.1945,
+      "phases": {
+        "preparation": 0.0001,
+        "content_cleanup_initial": 0.0005,
+        "internal_links": 0.219,
+        "content_cleanup_final": 0.0637,
+        "media_svg": 12.3057,
+        "youtube": 0.0284,
+        "content_assembly": 0.2593,
+        "monetization": 0.1045,
+        "quality_write": 0.2131
+      }
+    },
+    {
+      "base_name": "The_periodic_table_from_triads_to_b6199b_lesson_4_quantum_mechanics_electro_db907f",
+      "level": 2,
+      "outcome": "rebuilt",
+      "total_seconds": 12.9236,
+      "phases": {
+        "preparation": 0.0001,
+        "content_cleanup_initial": 0.0006,
+        "internal_links": 0.233,
+        "content_cleanup_final": 0.0633,
+        "media_svg": 12.1234,
+        "youtube": 0.0555,
+        "content_assembly": 0.199,
+        "monetization": 0.0726,
+        "quality_write": 0.1761
+      }
+    },
+    {
+      "base_name": "The_periodic_table_from_triads_to_b6199b_lesson_5_periodic_trends_worked_ex_73c087",
+      "level": 2,
+      "outcome": "rebuilt",
+      "total_seconds": 13.6975,
+      "phases": {
+        "preparation": 0.0001,
+        "content_cleanup_initial": 0.0008,
+        "internal_links": 0.2633,
+        "content_cleanup_final": 0.097,
+        "media_svg": 12.0605,
+        "youtube": 0.0392,
+        "content_assembly": 0.2075,
+        "monetization": 0.8446,
+        "quality_write": 0.1846
+      }
+    },
+    {
+      "base_name": "The_periodic_table_from_triads_to_b6199b_lesson_7_mendeleev_versus_modern_q_af56c8",
+      "level": 2,
+      "outcome": "rebuilt",
+      "total_seconds": 12.8245,
+      "phases": {
+        "preparation": 0.0001,
+        "content_cleanup_initial": 0.0011,
+        "internal_links": 0.2539,
+        "content_cleanup_final": 0.0666,
+        "media_svg": 11.8293,
+        "youtube": 0.0421,
+        "content_assembly": 0.2889,
+        "monetization": 0.0859,
+        "quality_write": 0.2566
+      }
+    }
+  ],
+  "timed_pages": 12,
+  "denominator_scope": "timed_pages_only",
+  "parallel": {
+    "enabled": true,
+    "mode": "process",
+    "worker_count": 3,
+    "workers_raw": "auto",
+    "max_workers": 3,
+    "progress_interval_seconds": 60.0,
+    "queued_rebuild_pages": 12,
+    "reused_pages": 0,
+    "rebuilt_pages": 12,
+    "error_pages": 0,
+    "page_work_wall_seconds": 66.3057,
+    "rebuilt_pages_per_minute": 10.8588,
+    "queued_rebuild_pages_per_minute": 10.8588,
+    "apparent_page_work_speedup": 2.3158,
+    "worker_cpu_clock": "process",
+    "worker_cpu_seconds": 137.672,
+    "worker_process_cpu_seconds": 137.672,
+    "worker_thread_cpu_seconds": 137.672,
+    "worker_cpu_to_wall_ratio": 2.0763,
+    "page_work_parallel_efficiency": 0.7719,
+    "worker_cpu_per_slot": 0.6921,
+    "youtube_cache_prepare": {
+      "entries": 34,
+      "updated": false,
+      "elapsed_seconds": 0.0017
+    },
+    "process_worker_diagnostics": {
+      "completed_pages": 12,
+      "successful_pages": 12,
+      "failed_pages": 0,
+      "worker_summary": {
+        "29492": {
+          "pages": 4,
+          "successes": 4,
+          "failures": 0,
+          "total_worker_seconds": 50.9722,
+          "max_worker_seconds": 13.9183,
+          "total_worker_process_cpu_seconds": 45.4063,
+          "total_worker_thread_cpu_seconds": 45.4063,
+          "total_worker_cpu_seconds": 45.4063,
+          "last_base_name": "The_periodic_table_from_triads_to_b6199b_lesson_4_quantum_mechanics_electro_db907f"
+        },
+        "22492": {
+          "pages": 4,
+          "successes": 4,
+          "failures": 0,
+          "total_worker_seconds": 51.2541,
+          "max_worker_seconds": 13.7087,
+          "total_worker_process_cpu_seconds": 45.4219,
+          "total_worker_thread_cpu_seconds": 45.4219,
+          "total_worker_cpu_seconds": 45.4219,
+          "last_base_name": "The_periodic_table_from_triads_to_b6199b_lesson_5_periodic_trends_worked_ex_73c087"
+        },
+        "46696": {
+          "pages": 4,
+          "successes": 4,
+          "failures": 0,
+          "total_worker_seconds": 51.4361,
+          "max_worker_seconds": 13.2046,
+          "total_worker_process_cpu_seconds": 46.8438,
+          "total_worker_thread_cpu_seconds": 46.8438,
+          "total_worker_cpu_seconds": 46.8438,
+          "last_base_name": "The_periodic_table_from_triads_to_b6199b_lesson_7_mendeleev_versus_modern_q_af56c8"
+        }
+      },
+      "slowest_worker_pages": [
+        {
+          "base_name": "The_periodic_table_from_triads_to_b6199b",
+          "level": 1,
+          "success": true,
+          "worker_pid": 29492,
+          "worker_duration_seconds": 13.9183,
+          "worker_process_cpu_seconds": 11.375,
+          "worker_thread_cpu_seconds": 11.375,
+          "total_seconds": 13.9081,
+          "worker_started_at_utc": "2026-12-25T05:08:22.074026Z",
+          "worker_finished_at_utc": "2026-12-25T05:08:35.982226Z",
+          "result_merge_seconds": 0.0
+        },
+        {
+          "base_name": "The_periodic_table_from_triads_to_b6199b_lesson_5_periodic_trends_worked_ex_73c087",
+          "level": 2,
+          "success": true,
+          "worker_pid": 22492,
+          "worker_duration_seconds": 13.7087,
+          "worker_process_cpu_seconds": 11.6719,
+          "worker_thread_cpu_seconds": 11.6719,
+          "total_seconds": 13.6975,
+          "worker_started_at_utc": "2026-12-25T05:09:04.512591Z",
+          "worker_finished_at_utc": "2026-12-25T05:09:18.210154Z",
+          "result_merge_seconds": 0.0
+        },
+        {
+          "base_name": "The_periodic_table_from_triads_to_b6199b_glossary_407257",
+          "level": 2,
+          "success": true,
+          "worker_pid": 22492,
+          "worker_duration_seconds": 13.3485,
+          "worker_process_cpu_seconds": 11.625,
+          "worker_thread_cpu_seconds": 11.625,
+          "total_seconds": 13.3379,
+          "worker_started_at_utc": "2026-12-25T05:08:26.965588Z",
+          "worker_finished_at_utc": "2026-12-25T05:08:40.303513Z",
+          "result_merge_seconds": 0.0
+        },
+        {
+          "base_name": "The_periodic_table_from_triads_to_b6199b_lesson_3_atomic_number_moseley_iso_4dcb53",
+          "level": 2,
+          "success": true,
+          "worker_pid": 46696,
+          "worker_duration_seconds": 13.2046,
+          "worker_process_cpu_seconds": 11.7969,
+          "worker_thread_cpu_seconds": 11.7969,
+          "total_seconds": 13.1945,
+          "worker_started_at_utc": "2026-12-25T05:08:57.124513Z",
+          "worker_finished_at_utc": "2026-12-25T05:09:10.318998Z",
+          "result_merge_seconds": 0.0
+        },
+        {
+          "base_name": "The_periodic_table_from_triads_to_b6199b_self_test_e87b9e",
+          "level": 2,
+          "success": true,
+          "worker_pid": 46696,
+          "worker_duration_seconds": 13.1056,
+          "worker_process_cpu_seconds": 11.4531,
+          "worker_thread_cpu_seconds": 11.4531,
+          "total_seconds": 13.0962,
+          "worker_started_at_utc": "2026-12-25T05:08:31.727025Z",
+          "worker_finished_at_utc": "2026-12-25T05:08:44.823227Z",
+          "result_merge_seconds": 0.0
+        },
+        {
+          "base_name": "The_periodic_table_from_triads_to_b6199b_lesson_4_quantum_mechanics_electro_db907f",
+          "level": 2,
+          "success": true,
+          "worker_pid": 29492,
+          "worker_duration_seconds": 12.9311,
+          "worker_process_cpu_seconds": 11.4844,
+          "worker_thread_cpu_seconds": 11.4844,
+          "total_seconds": 12.9236,
+          "worker_started_at_utc": "2026-12-25T05:09:00.117933Z",
+          "worker_finished_at_utc": "2026-12-25T05:09:13.041566Z",
+          "result_merge_seconds": 0.0
+        },
+        {
+          "base_name": "The_periodic_table_from_triads_to_b6199b_lesson_1_triads_octaves_early_patt_29a07a",
+          "level": 2,
+          "success": true,
+          "worker_pid": 22492,
+          "worker_duration_seconds": 12.8846,
+          "worker_process_cpu_seconds": 11.0312,
+          "worker_thread_cpu_seconds": 11.0312,
+          "total_seconds": 12.8767,
+          "worker_started_at_utc": "2026-12-25T05:08:51.627504Z",
+          "worker_finished_at_utc": "2026-12-25T05:09:04.504246Z",
+          "result_merge_seconds": 0.0
+        },
+        {
+          "base_name": "The_periodic_table_from_triads_to_b6199b_lesson_7_mendeleev_versus_modern_q_af56c8",
+          "level": 2,
+          "success": true,
+          "worker_pid": 46696,
+          "worker_duration_seconds": 12.835,
+          "worker_process_cpu_seconds": 11.9844,
+          "worker_thread_cpu_seconds": 11.9844,
+          "total_seconds": 12.8245,
+          "worker_started_at_utc": "2026-12-25T05:09:10.329572Z",
+          "worker_finished_at_utc": "2026-12-25T05:09:23.154146Z",
+          "result_merge_seconds": 0.0
+        },
+        {
+          "base_name": "The_periodic_table_from_triads_to_b6199b_lesson_2_mendeleev_periodic_law_ce2dad",
+          "level": 2,
+          "success": true,
+          "worker_pid": 29492,
+          "worker_duration_seconds": 12.5782,
+          "worker_process_cpu_seconds": 11.3438,
+          "worker_thread_cpu_seconds": 11.3438,
+          "total_seconds": 12.5698,
+          "worker_started_at_utc": "2026-12-25T05:08:47.537865Z",
+          "worker_finished_at_utc": "2026-12-25T05:09:00.107718Z",
+          "result_merge_seconds": 0.0
+        },
+        {
+          "base_name": "The_periodic_table_from_triads_to_b6199b_lesson_6_timeline_of_discovery_2fb10e",
+          "level": 2,
+          "success": true,
+          "worker_pid": 46696,
+          "worker_duration_seconds": 12.2909,
+          "worker_process_cpu_seconds": 11.6094,
+          "worker_thread_cpu_seconds": 11.6094,
+          "total_seconds": 12.2817,
+          "worker_started_at_utc": "2026-12-25T05:08:44.833085Z",
+          "worker_finished_at_utc": "2026-12-25T05:08:57.114883Z",
+          "result_merge_seconds": 0.0
+        }
+      ],
+      "cpu_clock": "process",
+      "worker_cpu_seconds": 137.672,
+      "total_worker_cpu_seconds": 137.672,
+      "worker_process_cpu_seconds": 137.672,
+      "worker_thread_cpu_seconds": 137.672,
+      "total_worker_process_cpu_seconds": 137.672,
+      "total_worker_thread_cpu_seconds": 137.672
+    }
+  }
+}

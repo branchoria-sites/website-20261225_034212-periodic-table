@@ -1,0 +1,1536 @@
+{
+  "site_id": "captain-20261225-periodic-table",
+  "status": "measured",
+  "pages_read": 13,
+  "pages_with_violations": 0,
+  "total_violations": 0,
+  "pages": [
+    {
+      "path": "The_periodic_table_from_triads_to_b6199b.md",
+      "audit": {
+        "schema_version": 1,
+        "headings": [
+          {
+            "level": 1,
+            "text": "The periodic table: from triads to quantum mechanics",
+            "position": 0,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Introduction",
+            "position": 847,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Follow this branch",
+            "position": 1639,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "More in this section",
+            "position": 1784,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "The short answer",
+            "position": 3224,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Why this matters: a map that predicts",
+            "position": 5560,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "From triads and octaves to Mendeleev's gaps",
+            "position": 10296,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Döbereiner, Newlands and the first repeating patterns",
+            "position": 10349,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Mendeleev's predictions and how the gaps were filled",
+            "position": 14047,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Atomic number, isotopes and Moseley's correction",
+            "position": 20612,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Quantum mechanics explains the table's shape",
+            "position": 24077,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Periodic trends are electron bookkeeping in action",
+            "position": 31494,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Groups, periods, blocks and naming new elements",
+            "position": 36522,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "What this guide covers and what it deliberately leaves out",
+            "position": 43550,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "How to use this guide",
+            "position": 46777,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Marketplace Samples",
+            "position": 52449,
+            "id": "merchant-block-title"
+          },
+          {
+            "level": 3,
+            "text": "Laminated A4 Multicoloured Periodic Table Poster, Horizontal Science & Education",
+            "position": 57893,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "EXTRA LARGE PERIODIC TABLE ELEMENT EDUCTIONAL WALL ART POSTER A1 A2 A3 A4",
+            "position": 62524,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Periodic Table Real Elements A3 Chemistry Science Educational Poster Chart",
+            "position": 67892,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Periodic Table of Elements Poster For Kids, LAMINATED, Science & Chemistry Chart",
+            "position": 73292,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Endnotes",
+            "position": 77534,
+            "id": null
+          }
+        ],
+        "measured_zero": false,
+        "skipped_levels": [],
+        "multiple_h1": [],
+        "no_initial_h1": false,
+        "empty_headings": [],
+        "advisories": {
+          "no_subsection_after_h1": []
+        },
+        "summary": {
+          "total_headings": 21,
+          "violation_count": 0,
+          "h1_count": 1
+        }
+      }
+    },
+    {
+      "path": "The_periodic_table_from_triads_to_b6199b_further_reading_e99a0a.md",
+      "audit": {
+        "schema_version": 1,
+        "headings": [
+          {
+            "level": 1,
+            "text": "Further reading: periodic table books, papers and primary sources",
+            "position": 0,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Introduction",
+            "position": 1139,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Follow this branch",
+            "position": 4027,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "More in this section",
+            "position": 4172,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Further reading: start with these books",
+            "position": 6539,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Further reading: primary sources and papers",
+            "position": 11562,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Further reading: courses, museums and online resources",
+            "position": 20894,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "How to judge what you are reading",
+            "position": 31401,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Marketplace Samples",
+            "position": 39832,
+            "id": "merchant-block-title"
+          },
+          {
+            "level": 3,
+            "text": "Periodic Table of Elements Poster For Kids, LAMINATED, Science & Chemistry Chart",
+            "position": 45648,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Periodic Table Real Elements A3 Chemistry Science Educational Poster Chart",
+            "position": 51028,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Laminated A4 Multicoloured Periodic Table Poster, Horizontal Science & Education",
+            "position": 56056,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "EXTRA LARGE PERIODIC TABLE ELEMENT EDUCTIONAL WALL ART POSTER A1 A2 A3 A4",
+            "position": 60687,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Endnotes",
+            "position": 64917,
+            "id": null
+          }
+        ],
+        "measured_zero": false,
+        "skipped_levels": [],
+        "multiple_h1": [],
+        "no_initial_h1": false,
+        "empty_headings": [],
+        "advisories": {
+          "no_subsection_after_h1": []
+        },
+        "summary": {
+          "total_headings": 14,
+          "violation_count": 0,
+          "h1_count": 1
+        }
+      }
+    },
+    {
+      "path": "The_periodic_table_from_triads_to_b6199b_glossary_407257.md",
+      "audit": {
+        "schema_version": 1,
+        "headings": [
+          {
+            "level": 1,
+            "text": "Glossary: periodic table terms from triad to orbital",
+            "position": 0,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Introduction",
+            "position": 1137,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Follow this branch",
+            "position": 4781,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "More in this section",
+            "position": 4926,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "History and classification: from triads to systematic placeholder names",
+            "position": 6465,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Atomic structure: what the number under the symbol means",
+            "position": 18885,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Quantum mechanics: shells, subshells and orbitals",
+            "position": 28271,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Periodic trends: charge, shielding and their consequences",
+            "position": 40696,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Terms that get confused with each other",
+            "position": 53473,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Marketplace Samples",
+            "position": 63963,
+            "id": "merchant-block-title"
+          },
+          {
+            "level": 3,
+            "text": "EXTRA LARGE PERIODIC TABLE ELEMENT EDUCTIONAL WALL ART POSTER A1 A2 A3 A4",
+            "position": 69753,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Laminated A4 Multicoloured Periodic Table Poster, Horizontal Science & Education",
+            "position": 74769,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Periodic Table of Elements Poster For Kids, LAMINATED, Science & Chemistry Chart",
+            "position": 79426,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Periodic Table Real Elements A3 Chemistry Science Educational Poster Chart",
+            "position": 84806,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Endnotes",
+            "position": 89048,
+            "id": null
+          }
+        ],
+        "measured_zero": false,
+        "skipped_levels": [],
+        "multiple_h1": [],
+        "no_initial_h1": false,
+        "empty_headings": [],
+        "advisories": {
+          "no_subsection_after_h1": []
+        },
+        "summary": {
+          "total_headings": 15,
+          "violation_count": 0,
+          "h1_count": 1
+        }
+      }
+    },
+    {
+      "path": "The_periodic_table_from_triads_to_b6199b_index.md",
+      "audit": {
+        "schema_version": 1,
+        "headings": [
+          {
+            "level": 1,
+            "text": "The periodic table from triads to quantum mechanic: All Topics",
+            "position": 0,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Explore Topics in The periodic table from triads to quantum mechanic",
+            "position": 72,
+            "id": null
+          }
+        ],
+        "measured_zero": false,
+        "skipped_levels": [],
+        "multiple_h1": [],
+        "no_initial_h1": false,
+        "empty_headings": [],
+        "advisories": {
+          "no_subsection_after_h1": []
+        },
+        "summary": {
+          "total_headings": 2,
+          "violation_count": 0,
+          "h1_count": 1
+        }
+      }
+    },
+    {
+      "path": "The_periodic_table_from_triads_to_b6199b_learning_path_6bbdd8.md",
+      "audit": {
+        "schema_version": 1,
+        "headings": [
+          {
+            "level": 1,
+            "text": "Learning path: the periodic table from triads to quantum mechanics",
+            "position": 0,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Introduction",
+            "position": 986,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Learning path overview",
+            "position": 1804,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Follow this branch",
+            "position": 2467,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "More in this section",
+            "position": 2612,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Stage 1 — Triads, octaves and the first periodic patterns",
+            "position": 6477,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Stage 2 — Mendeleev's periodic law and its predictions",
+            "position": 10493,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Stage 3 — Atomic number, isotopes and Moseley's reordering",
+            "position": 14651,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Stage 4 — Quantum mechanics and electron configuration",
+            "position": 19192,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Stage 5 — Periodic trends and worked examples",
+            "position": 23520,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Stage 6 — The modern table, superheavy elements and open questions",
+            "position": 27420,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Prerequisites and study time",
+            "position": 30908,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Marketplace Samples",
+            "position": 32513,
+            "id": "merchant-block-title"
+          },
+          {
+            "level": 3,
+            "text": "EXTRA LARGE PERIODIC TABLE ELEMENT EDUCTIONAL WALL ART POSTER A1 A2 A3 A4",
+            "position": 38303,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Periodic Table of Elements Poster For Kids, LAMINATED, Science & Chemistry Chart",
+            "position": 43691,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Periodic Table Real Elements A3 Chemistry Science Educational Poster Chart",
+            "position": 49071,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Laminated A4 Multicoloured Periodic Table Poster, Horizontal Science & Education",
+            "position": 54099,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Endnotes",
+            "position": 57598,
+            "id": null
+          }
+        ],
+        "measured_zero": false,
+        "skipped_levels": [],
+        "multiple_h1": [],
+        "no_initial_h1": false,
+        "empty_headings": [],
+        "advisories": {
+          "no_subsection_after_h1": []
+        },
+        "summary": {
+          "total_headings": 18,
+          "violation_count": 0,
+          "h1_count": 1
+        }
+      }
+    },
+    {
+      "path": "The_periodic_table_from_triads_to_b6199b_lesson_1_triads_octaves_early_patt_29a07a.md",
+      "audit": {
+        "schema_version": 1,
+        "headings": [
+          {
+            "level": 1,
+            "text": "Lesson 1: Triads, octaves and the first periodic patterns",
+            "position": 0,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Introduction",
+            "position": 1027,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Learning objectives",
+            "position": 1881,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Follow this branch",
+            "position": 2030,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "More in this section",
+            "position": 2175,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Key ideas: from elements to atomic weights",
+            "position": 7184,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Triads: Döbereiner's early groups",
+            "position": 12623,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Octaves and telluric screws: Newlands and Chancourtois",
+            "position": 18171,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Meyer's atomic volume curve and periodic patterns",
+            "position": 25267,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "What the early schemes got right—and where each one broke",
+            "position": 30115,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Worked example: testing a triad against atomic weights",
+            "position": 37161,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Practice questions with explained answers",
+            "position": 40928,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Marketplace Samples",
+            "position": 51424,
+            "id": "merchant-block-title"
+          },
+          {
+            "level": 3,
+            "text": "EXTRA LARGE PERIODIC TABLE ELEMENT EDUCTIONAL WALL ART POSTER A1 A2 A3 A4",
+            "position": 57214,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Periodic Table of Elements Poster For Kids, LAMINATED, Science & Chemistry Chart",
+            "position": 62602,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Periodic Table Real Elements A3 Chemistry Science Educational Poster Chart",
+            "position": 67982,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Laminated A4 Multicoloured Periodic Table Poster, Horizontal Science & Education",
+            "position": 73010,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Endnotes",
+            "position": 76509,
+            "id": null
+          }
+        ],
+        "measured_zero": false,
+        "skipped_levels": [],
+        "multiple_h1": [],
+        "no_initial_h1": false,
+        "empty_headings": [],
+        "advisories": {
+          "no_subsection_after_h1": []
+        },
+        "summary": {
+          "total_headings": 18,
+          "violation_count": 0,
+          "h1_count": 1
+        }
+      }
+    },
+    {
+      "path": "The_periodic_table_from_triads_to_b6199b_lesson_2_mendeleev_periodic_law_ce2dad.md",
+      "audit": {
+        "schema_version": 1,
+        "headings": [
+          {
+            "level": 1,
+            "text": "Lesson 2: Mendeleev's 1869 periodic law and its predictions",
+            "position": 0,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Introduction",
+            "position": 1216,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Follow this branch",
+            "position": 2051,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "More in this section",
+            "position": 2196,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Learning objectives",
+            "position": 3707,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Key ideas: the periodic law of 1869",
+            "position": 6633,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Mendeleev's 1869 table: rows, groups and gaps",
+            "position": 12365,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Predictions: eka-boron, eka-aluminium and eka-silicon",
+            "position": 18633,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Worked example: predicting gallium from eka-aluminium",
+            "position": 23109,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Limits and revisions of Mendeleev's table",
+            "position": 30764,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Practice questions with explained answers",
+            "position": 38432,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Marketplace Samples",
+            "position": 48776,
+            "id": "merchant-block-title"
+          },
+          {
+            "level": 3,
+            "text": "Laminated A4 Multicoloured Periodic Table Poster, Horizontal Science & Education",
+            "position": 54220,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "EXTRA LARGE PERIODIC TABLE ELEMENT EDUCTIONAL WALL ART POSTER A1 A2 A3 A4",
+            "position": 58851,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Periodic Table of Elements Poster For Kids, LAMINATED, Science & Chemistry Chart",
+            "position": 64239,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Periodic Table Real Elements A3 Chemistry Science Educational Poster Chart",
+            "position": 69619,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Endnotes",
+            "position": 73861,
+            "id": null
+          }
+        ],
+        "measured_zero": false,
+        "skipped_levels": [],
+        "multiple_h1": [],
+        "no_initial_h1": false,
+        "empty_headings": [],
+        "advisories": {
+          "no_subsection_after_h1": []
+        },
+        "summary": {
+          "total_headings": 17,
+          "violation_count": 0,
+          "h1_count": 1
+        }
+      }
+    },
+    {
+      "path": "The_periodic_table_from_triads_to_b6199b_lesson_3_atomic_number_moseley_iso_4dcb53.md",
+      "audit": {
+        "schema_version": 1,
+        "headings": [
+          {
+            "level": 1,
+            "text": "Lesson 3: Atomic number, isotopes and Moseley's reordering",
+            "position": 0,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Introduction",
+            "position": 1016,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Learning objectives",
+            "position": 2036,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Follow this branch",
+            "position": 2185,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "More in this section",
+            "position": 2330,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Key ideas: atomic number versus atomic weight",
+            "position": 8112,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Moseley's X-ray spectra and the reordering of the table",
+            "position": 11721,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Worked example: finding the element from its X-ray wavelength",
+            "position": 19141,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Isotopes, mass spectrometry and what the number under the symbol means",
+            "position": 22657,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Worked example: computing a standard atomic weight from isotope abundances",
+            "position": 28614,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "How the noble gases and radioactive elements reshaped the table",
+            "position": 31678,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Practice questions with explained answers",
+            "position": 36399,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Marketplace Samples",
+            "position": 45047,
+            "id": "merchant-block-title"
+          },
+          {
+            "level": 3,
+            "text": "EXTRA LARGE PERIODIC TABLE ELEMENT EDUCTIONAL WALL ART POSTER A1 A2 A3 A4",
+            "position": 50837,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Periodic Table of Elements Poster For Kids, LAMINATED, Science & Chemistry Chart",
+            "position": 56225,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Laminated A4 Multicoloured Periodic Table Poster, Horizontal Science & Education",
+            "position": 61253,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Periodic Table Real Elements A3 Chemistry Science Educational Poster Chart",
+            "position": 65890,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Endnotes",
+            "position": 70132,
+            "id": null
+          }
+        ],
+        "measured_zero": false,
+        "skipped_levels": [],
+        "multiple_h1": [],
+        "no_initial_h1": false,
+        "empty_headings": [],
+        "advisories": {
+          "no_subsection_after_h1": []
+        },
+        "summary": {
+          "total_headings": 18,
+          "violation_count": 0,
+          "h1_count": 1
+        }
+      }
+    },
+    {
+      "path": "The_periodic_table_from_triads_to_b6199b_lesson_4_quantum_mechanics_electro_db907f.md",
+      "audit": {
+        "schema_version": 1,
+        "headings": [
+          {
+            "level": 1,
+            "text": "Lesson 4: Quantum mechanics and electron configuration",
+            "position": 0,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Introduction",
+            "position": 1155,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Learning objectives",
+            "position": 2040,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Follow this branch",
+            "position": 2189,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "More in this section",
+            "position": 2334,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Quantum numbers and the shapes of orbitals",
+            "position": 7685,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "The Pauli exclusion principle and electron spin",
+            "position": 15124,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Aufbau, Hund and the Madelung ordering rule",
+            "position": 19614,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Worked example: iron, copper and why the exceptions matter",
+            "position": 24496,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "From electron configuration to the blocks of the table",
+            "position": 28592,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Practice questions with explained answers",
+            "position": 34092,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Marketplace Samples",
+            "position": 42077,
+            "id": "merchant-block-title"
+          },
+          {
+            "level": 3,
+            "text": "Periodic Table of Elements Poster For Kids, LAMINATED, Science & Chemistry Chart",
+            "position": 47893,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Periodic Table Real Elements A3 Chemistry Science Educational Poster Chart",
+            "position": 53273,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "EXTRA LARGE PERIODIC TABLE ELEMENT EDUCTIONAL WALL ART POSTER A1 A2 A3 A4",
+            "position": 58647,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Laminated A4 Multicoloured Periodic Table Poster, Horizontal Science & Education",
+            "position": 63663,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Endnotes",
+            "position": 67162,
+            "id": null
+          }
+        ],
+        "measured_zero": false,
+        "skipped_levels": [],
+        "multiple_h1": [],
+        "no_initial_h1": false,
+        "empty_headings": [],
+        "advisories": {
+          "no_subsection_after_h1": []
+        },
+        "summary": {
+          "total_headings": 17,
+          "violation_count": 0,
+          "h1_count": 1
+        }
+      }
+    },
+    {
+      "path": "The_periodic_table_from_triads_to_b6199b_lesson_5_periodic_trends_worked_ex_73c087.md",
+      "audit": {
+        "schema_version": 1,
+        "headings": [
+          {
+            "level": 1,
+            "text": "Lesson 5: Periodic trends with worked examples",
+            "position": 0,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Introduction",
+            "position": 1109,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Learning objectives",
+            "position": 2057,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Follow this branch",
+            "position": 2206,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "More in this section",
+            "position": 2351,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Key ideas: effective nuclear charge and shielding",
+            "position": 9647,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Atomic radius across periods and down groups",
+            "position": 15120,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Ionisation energy and its anomalies",
+            "position": 19357,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Electronegativity and electron affinity",
+            "position": 25516,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Worked example: ranking Na, Mg, Al and K by first ionisation energy",
+            "position": 31763,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Practice questions with explained answers",
+            "position": 35510,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Marketplace Samples",
+            "position": 47870,
+            "id": "merchant-block-title"
+          },
+          {
+            "level": 3,
+            "text": "Vintage Science Poster Scientific Illustration Print Classroom & Home Gift 1850",
+            "position": 53712,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Periodic Table of the Elements - POSTER Antique Style - Science Chemistry 2026",
+            "position": 58763,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Periodic Table Poster Wall Sticker With Chemistry Elements Educational School",
+            "position": 63471,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Large Science Posters for Classrooms - Science Classroom 10pcs - 11x14in",
+            "position": 68982,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Endnotes",
+            "position": 73284,
+            "id": null
+          }
+        ],
+        "measured_zero": false,
+        "skipped_levels": [],
+        "multiple_h1": [],
+        "no_initial_h1": false,
+        "empty_headings": [],
+        "advisories": {
+          "no_subsection_after_h1": []
+        },
+        "summary": {
+          "total_headings": 17,
+          "violation_count": 0,
+          "h1_count": 1
+        }
+      }
+    },
+    {
+      "path": "The_periodic_table_from_triads_to_b6199b_lesson_6_timeline_of_discovery_2fb10e.md",
+      "audit": {
+        "schema_version": 1,
+        "headings": [
+          {
+            "level": 1,
+            "text": "Lesson 6: Timeline of discovery — from triads to quantum mechanics",
+            "position": 0,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Introduction",
+            "position": 1295,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Learning objectives",
+            "position": 2149,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Follow this branch",
+            "position": 2298,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "More in this section",
+            "position": 2443,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Key ideas: reading a history of science timeline",
+            "position": 8061,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Timeline: 1789–1869 — from Lavoisier to Mendeleev",
+            "position": 10745,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Timeline: 1869–1913 — Mendeleev, the noble gases and Moseley",
+            "position": 21167,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Timeline: 1913–1945 — quantum mechanics and the transuranium elements",
+            "position": 30609,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Timeline: 1945–today — Seaborg, IUPAC naming and the superheavy elements",
+            "position": 37775,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Worked example: tracing element 43 from prediction to name",
+            "position": 44308,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Practice questions with explained answers",
+            "position": 48807,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Marketplace Samples",
+            "position": 61437,
+            "id": "merchant-block-title"
+          },
+          {
+            "level": 3,
+            "text": "Periodic Table of Elements Poster For Kids, LAMINATED, Science & Chemistry Chart",
+            "position": 67253,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Periodic Table Real Elements A3 Chemistry Science Educational Poster Chart",
+            "position": 72633,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Laminated A4 Multicoloured Periodic Table Poster, Horizontal Science & Education",
+            "position": 77661,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "EXTRA LARGE PERIODIC TABLE ELEMENT EDUCTIONAL WALL ART POSTER A1 A2 A3 A4",
+            "position": 82292,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Endnotes",
+            "position": 86522,
+            "id": null
+          }
+        ],
+        "measured_zero": false,
+        "skipped_levels": [],
+        "multiple_h1": [],
+        "no_initial_h1": false,
+        "empty_headings": [],
+        "advisories": {
+          "no_subsection_after_h1": []
+        },
+        "summary": {
+          "total_headings": 18,
+          "violation_count": 0,
+          "h1_count": 1
+        }
+      }
+    },
+    {
+      "path": "The_periodic_table_from_triads_to_b6199b_lesson_7_mendeleev_versus_modern_q_af56c8.md",
+      "audit": {
+        "schema_version": 1,
+        "headings": [
+          {
+            "level": 1,
+            "text": "Lesson 7: Mendeleev's table versus the modern quantum table",
+            "position": 0,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Introduction",
+            "position": 1203,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Learning objectives",
+            "position": 1998,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Follow this branch",
+            "position": 2147,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "More in this section",
+            "position": 2292,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "The verdict in one comparison",
+            "position": 9972,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Key ideas: two tables, two logics",
+            "position": 12627,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Comparison: ordering principle and structure",
+            "position": 19767,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Comparison: predictive power and anomalies",
+            "position": 29652,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "The modern IUPAC table: groups, periods, blocks and naming",
+            "position": 39812,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Open questions: relativistic effects, superheavy elements and where the table ends",
+            "position": 45514,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Worked example: placing hafnium in both tables",
+            "position": 51605,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Practice questions with explained answers",
+            "position": 57530,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Marketplace Samples",
+            "position": 72861,
+            "id": "merchant-block-title"
+          },
+          {
+            "level": 3,
+            "text": "Periodic Table of Elements Poster For Kids, LAMINATED, Science & Chemistry Chart",
+            "position": 78677,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "EXTRA LARGE PERIODIC TABLE ELEMENT EDUCTIONAL WALL ART POSTER A1 A2 A3 A4",
+            "position": 84051,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Periodic Table Real Elements A3 Chemistry Science Educational Poster Chart",
+            "position": 89419,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Laminated A4 Multicoloured Periodic Table Poster, Horizontal Science & Education",
+            "position": 94447,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Endnotes",
+            "position": 97946,
+            "id": null
+          }
+        ],
+        "measured_zero": false,
+        "skipped_levels": [],
+        "multiple_h1": [],
+        "no_initial_h1": false,
+        "empty_headings": [],
+        "advisories": {
+          "no_subsection_after_h1": []
+        },
+        "summary": {
+          "total_headings": 19,
+          "violation_count": 0,
+          "h1_count": 1
+        }
+      }
+    },
+    {
+      "path": "The_periodic_table_from_triads_to_b6199b_self_test_e87b9e.md",
+      "audit": {
+        "schema_version": 1,
+        "headings": [
+          {
+            "level": 1,
+            "text": "Check your understanding: periodic table self test with explained answers",
+            "position": 0,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Introduction",
+            "position": 1889,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "How to use this self-test",
+            "position": 3175,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Follow this branch",
+            "position": 3993,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "More in this section",
+            "position": 4138,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "History and classification: six questions",
+            "position": 7021,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Atomic structure and quantum mechanics: six questions",
+            "position": 21539,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Periodic trends and worked problems: six questions",
+            "position": 37212,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "What your mistakes are telling you",
+            "position": 55155,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Marketplace Samples",
+            "position": 58967,
+            "id": "merchant-block-title"
+          },
+          {
+            "level": 3,
+            "text": "Laminated A4 Multicoloured Periodic Table Poster, Horizontal Science & Education",
+            "position": 64411,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "EXTRA LARGE PERIODIC TABLE ELEMENT EDUCTIONAL WALL ART POSTER A1 A2 A3 A4",
+            "position": 69042,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Periodic Table of Elements Poster For Kids, LAMINATED, Science & Chemistry Chart",
+            "position": 74430,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Periodic Table Real Elements A3 Chemistry Science Educational Poster Chart",
+            "position": 79810,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Endnotes",
+            "position": 84052,
+            "id": null
+          }
+        ],
+        "measured_zero": false,
+        "skipped_levels": [],
+        "multiple_h1": [],
+        "no_initial_h1": false,
+        "empty_headings": [],
+        "advisories": {
+          "no_subsection_after_h1": []
+        },
+        "summary": {
+          "total_headings": 15,
+          "violation_count": 0,
+          "h1_count": 1
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "selection_strategy": "legacy-resolvers",
+  "ui_priority": "home-first",
+  "site_shape": {
+    "report_count": 12,
+    "max_level": 2,
+    "deep_report_count": 0,
+    "level_1_count": 1,
+    "level_counts": {
+      "1": 1,
+      "2": 11
+    },
+    "max_children_any_node": 11,
+    "p90_children": 11,
+    "p90_topic_children": 11,
+    "avg_children": 11.0,
+    "primary_branch_count": 11,
+    "visible_nodes_depth_2": 12,
+    "visible_nodes_depth_3": 12,
+    "max_depth": 1,
+    "max_breadth": 11,
+    "breadth_by_depth": {
+      "0": 1,
+      "1": 11
+    },
+    "p90_card_title_length": 48,
+    "p90_page_title_length": 52,
+    "root_density_tier": "balanced",
+    "top_branch_density_counts": {
+      "sparse": 0,
+      "balanced": 0,
+      "dense": 1,
+      "very-dense": 0
+    },
+    "long_card_title_branch_count": 0,
+    "p90_title_length": 48,
+    "long_title_branch_count": 0,
+    "single_root_tree": true,
+    "topic_labels": [
+      "The periodic table: from triads to quantum mechanics"
+    ]
+  },
+  "selected": {
+    "site_visual_identity": "heritage-amber",
+    "site_visual_identity_source": "remote_model",
+    "site_visual_identity_confidence": "high",
+    "visual_profile": "editorial",
+    "layout_archetype": "magazine",
+    "home_layout_mode": "vertical",
+    "auto_home_layout_mode": "catalog",
+    "hierarchy_viz_mode": "cluster-diagram",
+    "palette": "heritage-amber",
+    "motif": "horizon"
+  },
+  "candidates": []
+}

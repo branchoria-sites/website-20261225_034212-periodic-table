@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "site_id": "captain-20261225-periodic-table",
+  "within_scope_groups": {
+    "captain-20261225-periodic-table::the": [
+      {
+        "path": "/the-periodic-table-from-triads/",
+        "title": "The periodic table: from triads to quantum mechanics",
+        "property_id": "captain-20261225-periodic-table"
+      },
+      {
+        "path": "/the-periodic-table-from-triads-to-quantum-mechanic/contents/",
+        "title": "The periodic table from triads to quantum mechanic: All Topics",
+        "property_id": "captain-20261225-periodic-table"
+      }
+    ]
+  },
+  "across_scope_groups": {},
+  "summary": {
+    "total_records": 13,
+    "records_parsed": 13,
+    "skipped_records": 0,
+    "present_titles": 13,
+    "absent_titles": 0,
+    "short_titles": 0,
+    "absent_or_short_titles": 0,
+    "within_scope_duplicate_groups": 1,
+    "across_scope_duplicate_groups": 0
+  }
+}

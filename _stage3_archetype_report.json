@@ -1,0 +1,105 @@
+{
+  "pages": [
+    {
+      "archetype": "educational",
+      "item_count": 0,
+      "page_role": "overview",
+      "source": "front_matter",
+      "title": "The periodic table: from triads to quantum mechanics"
+    },
+    {
+      "archetype": "educational",
+      "item_count": 24,
+      "page_role": "further_reading",
+      "source": "front_matter",
+      "title": "Further reading: periodic table books, papers and primary sources"
+    },
+    {
+      "archetype": "educational",
+      "item_count": 48,
+      "page_role": "glossary",
+      "source": "front_matter",
+      "title": "Glossary: periodic table terms from triad to orbital"
+    },
+    {
+      "archetype": "educational",
+      "item_count": 7,
+      "page_role": "learning_path",
+      "source": "front_matter",
+      "title": "Learning path: the periodic table from triads to quantum mechanics"
+    },
+    {
+      "archetype": "educational",
+      "item_count": 5,
+      "page_role": "lesson",
+      "source": "front_matter",
+      "title": "Lesson 1: Triads, octaves and the first periodic patterns"
+    },
+    {
+      "archetype": "educational",
+      "item_count": 5,
+      "page_role": "lesson",
+      "source": "front_matter",
+      "title": "Lesson 2: Mendeleev's 1869 periodic law and its predictions"
+    },
+    {
+      "archetype": "educational",
+      "item_count": 5,
+      "page_role": "lesson",
+      "source": "front_matter",
+      "title": "Lesson 3: Atomic number, isotopes and Moseley's reordering"
+    },
+    {
+      "archetype": "educational",
+      "item_count": 5,
+      "page_role": "lesson",
+      "source": "front_matter",
+      "title": "Lesson 4: Quantum mechanics and electron configuration"
+    },
+    {
+      "archetype": "educational",
+      "item_count": 7,
+      "page_role": "check_understanding",
+      "source": "front_matter",
+      "title": "Lesson 5: Periodic trends with worked examples"
+    },
+    {
+      "archetype": "educational",
+      "item_count": 5,
+      "page_role": "lesson",
+      "source": "front_matter",
+      "title": "Lesson 6: Timeline of discovery — from triads to quantum mechanics"
+    },
+    {
+      "archetype": "educational",
+      "item_count": 5,
+      "page_role": "lesson",
+      "source": "front_matter",
+      "title": "Lesson 7: Mendeleev's table versus the modern quantum table"
+    },
+    {
+      "archetype": "educational",
+      "item_count": 16,
+      "page_role": "check_understanding",
+      "source": "front_matter",
+      "title": "Check your understanding: periodic table self test with explained answers"
+    }
+  ],
+  "role_counts": {
+    "check_understanding": 2,
+    "further_reading": 1,
+    "glossary": 1,
+    "learning_path": 1,
+    "lesson": 6,
+    "overview": 1
+  },
+  "schema_version": 1,
+  "site": {
+    "archetype": "educational",
+    "brief_chars": 1318,
+    "confidence": "high",
+    "scores": {},
+    "source": "config",
+    "workflow_config_found": true
+  }
+}
