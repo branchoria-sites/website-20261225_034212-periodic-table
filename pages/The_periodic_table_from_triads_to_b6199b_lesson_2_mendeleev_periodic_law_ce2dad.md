@@ -476,9 +476,9 @@ sibling_links:
 branch_preview_limit: 99
 up_link:
   basename: The_periodic_table_from_triads_to_b6199b
-  title: 'The periodic table: from triads to quantum mechanics'
+  title: The periodic table from triads to quantum mechanic
   permalink: /the-periodic-table-from-triads/
-  short_title: 'The periodic table: from triads to quantum mechanics'
+  short_title: The periodic table from triads to quantum mechanic
   heading_title: 'The periodic table: from triads to quantum mechanics'
 toc_items:
 - level: 2
@@ -522,8 +522,8 @@ next_link:
   permalink: /lesson-3-atomic-number-and-moseley/
   short_title: 'Lesson 3: Atomic number and Moseley'
   heading_title: 'Lesson 3: Atomic number, isotopes and Moseley''s reordering'
-date: '2026-12-25 09:04:59'
-last_modified_at: '2026-12-25 09:04:59'
+date: '2026-12-25 12:27:35'
+last_modified_at: '2026-12-25 12:27:35'
 header:
   og_image: /assets/images/The_periodic_table_from_triads_to_b6199b_lesson_2_mendeleev_periodic_law_ce2dad-overview-social-1aba86fc8d.jpg
   preview_image: /assets/images/The_periodic_table_from_triads_to_b6199b_lesson_2_mendeleev_periodic_law_ce2dad-overview.webp
@@ -534,6 +534,16 @@ image: /assets/images/The_periodic_table_from_triads_to_b6199b_lesson_2_mendelee
 share_hook: 'Mendeleev''s 1869 table: rows, groups and gaps'
 social_card_layout: image
 social_image_alt: 'Preview card for "Lesson 2: Mendeleev''s 1869 periodic law and its predictions", with the selected article image beside the title.'
+overview_data:
+  key_facts:
+  - State Mendeleev's periodic law as it appeared in 1869–1871, and identify the quantity he used to order the elements.
+  - Describe the layout of his table, explain why specific gaps appeared in it, and say what made leaving a gap methodologically different from merely leaving an error uncorrected.
+  - Name the predicted elements eka-boron, eka-aluminium and eka-silicon, and match each to the element that eventually filled the slot.
+  - Use the eka-aluminium prediction as a worked example of chemical interpolation, including the role of a neighbouring oxide formula and a self-correcting density prediction.
+  - Explain the three main limits of Mendeleev's system—mass ordering, the noble gases and the rare earths—and why each required later revision rather than vindication.
+  summary: In March 1869 Dmitri Mendeleev published a table of the 63 known elements arranged by increasing atomic weight, in which elements of similar chemistry fell into vertical groups—and which contained deliberate blanks marked with question marks. Those blanks were the radical step. Instead of treating an odd gap as a defect in the data, Mendeleev treated it as a claim about an element that had not yet been found, and…
+  intro: In March 1869 Dmitri Mendeleev published a table of the 63 known elements arranged by increasing atomic weight, in which elements of similar chemistry fell into vertical groups—and which contained deliberate blanks marked with question marks. Those blanks were the radical step. Instead of treating an odd gap as a defect in the data, Mendeleev treated it as a claim about an element that had not yet been found, and…
+  heading: 'Lesson 2: Mendeleev''s 1869 periodic law and its predictions'
 archetype: educational
 page_role: lesson
 role_data:
@@ -588,7 +598,7 @@ In March 1869 Dmitri Mendeleev published a table of the 63 known elements arrang
 <section class="related-reports-section related-reports-section-closest">
 <h3>More in this section</h3>
 <ul>
-<li><a href="{{ '/the-periodic-table-from-triads/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">The periodic table from triads to quantum mechanic</span><span class="article-branch-link-heading">The periodic table: from triads to quantum mechanics</span></a></li>
+<li><a href="{{ '/glossary-periodic-table-terms-from-triad/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Glossary: periodic table terms from triad to orbital</span></a></li>
 <li><a href="{{ '/learning-path-the-periodic-table/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Learning path: the periodic table from triads to quantum mechanics</span></a></li>
 <li><a href="{{ '/lesson-7-mendeleev-vs-the-quantum-table/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Lesson 7: Mendeleev vs the quantum table</span><span class="article-branch-link-heading">Lesson 7: Mendeleev&#x27;s table versus the modern quantum table</span></a></li>
 <li><a href="{{ '/lesson-5-periodic-trends-with-worked/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Lesson 5: Periodic trends</span><span class="article-branch-link-heading">Lesson 5: Periodic trends with worked examples</span></a></li>
@@ -700,7 +710,6 @@ For definitions of any unfamiliar terms here—*eka-*, valence, oxide formula, g
 
 
 
-<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame"><iframe src="https://www.youtube-nocookie.com/embed/y5yY5x0l7X0" title="Modern Periodic Table | Chemistry" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe><span class="youtube-embed-duration" aria-label="Video length 7:00">7:00</span></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=y5yY5x0l7X0" target="_blank" rel="noopener noreferrer">Modern Periodic Table | Chemistry</a></p><p class="youtube-embed-meta">Channel: Najam Academy &middot; Views: 300.0K &middot; Uploaded: February 2021 &middot; Length: 7 minutes</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=y5yY5x0l7X0" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=y5yY5x0l7X0">Open on YouTube</a></p></div></div></div>
 
 ## Endnotes {#endnotes}
 

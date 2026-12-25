@@ -478,9 +478,9 @@ sibling_links:
 branch_preview_limit: 99
 up_link:
   basename: The_periodic_table_from_triads_to_b6199b
-  title: The periodic table from triads to quantum mechanic
+  title: 'The periodic table: from triads to quantum mechanics'
   permalink: /the-periodic-table-from-triads/
-  short_title: The periodic table from triads to quantum mechanic
+  short_title: 'The periodic table: from triads to quantum mechanics'
   heading_title: 'The periodic table: from triads to quantum mechanics'
 toc_items:
 - level: 2
@@ -515,8 +515,8 @@ next_link:
   permalink: /glossary-periodic-table-terms-from-triad/
   short_title: 'Glossary: periodic table terms from triad to orbital'
   heading_title: 'Glossary: periodic table terms from triad to orbital'
-date: '2026-12-25 09:04:51'
-last_modified_at: '2026-12-25 09:04:51'
+date: '2026-12-25 12:27:23'
+last_modified_at: '2026-12-25 12:27:23'
 header:
   og_image: /assets/images/The_periodic_table_from_triads_to_b6199b_further_reading_e99a0a-overview-social-87ce5b2a67.jpg
   preview_image: /assets/images/The_periodic_table_from_triads_to_b6199b_further_reading_e99a0a-overview.webp
@@ -527,6 +527,17 @@ image: /assets/images/The_periodic_table_from_triads_to_b6199b_further_reading_e
 share_hook: 'Further reading page: curated books, papers, courses and primary sources with author, year and a one-line why-read note, at least 10 resources.'
 social_card_layout: image
 social_image_alt: 'Preview card for "Further reading: periodic table books, papers and primary sources", with the selected article image beside the title.'
+overview_data:
+  key_facts:
+  - The Disappearing Spoon by Sam Kean (2010) — element-by-element stories of discovery, rivalry and misuse. Suits school students who want motivation before the harder material.
+  - The Periodic Kingdom by P. W. Atkins (1995) — a short conceptual tour that treats the table as a landscape with geography and trends. A good bridge from the trends lesson to the quantum chapter for sixth-formers.
+  - 'A Tale of Seven Elements by Eric Scerri (2013) — the sequel to Lesson 2: how elements 43, 61, 72, 75, 85, 87 and 91 were finally found, and why each one resisted discovery. Suits readers who enjoyed the story of technetium.'
+  - 'The Elements: A Visual Exploration of Every Known Atom in the Universe by Theodore Gray (2009) — photographs, physical data and readable commentary for every element; useful for teachers assembling visual material and for curious adults.'
+  - Mendeleev, "An Attempt at a System of Elements Based on Their Atomic Weight and Chemical Affinity" (1869), in English translation — the founding paper; short, and less polished than the later version.
+  - Mendeleev's 1871 revision — the paper that numbered the groups, gave the missing elements provisional names and listed their predicted properties. Read alongside the 1869 paper to see how the system matured in two years.
+  summary: 'What you read next depends on what you want from it. If you want the narrative of how the table was built, start with a scholarly history; if you want the evidence behind a specific claim, go to the primary paper; if you want a number you can quote, go to the official database. The three tiers do different jobs and are not interchangeable: popular accounts get the story right but often blur dates and simplify the…'
+  intro: 'What you read next depends on what you want from it. If you want the narrative of how the table was built, start with a scholarly history; if you want the evidence behind a specific claim, go to the primary paper; if you want a number you can quote, go to the official database. The three tiers do different jobs and are not interchangeable: popular accounts get the story right but often blur dates and simplify the…'
+  heading: 'Further reading: periodic table books, papers and primary sources'
 archetype: educational
 page_role: further_reading
 role_data:
@@ -703,9 +714,9 @@ What you read next depends on what you want from it. If you want the narrative o
 <section class="related-reports-section related-reports-section-closest">
 <h3>More in this section</h3>
 <ul>
-<li><a href="{{ '/glossary-periodic-table-terms-from-triad/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Glossary: periodic table terms from triad to orbital</span></a></li>
-<li><a href="{{ '/lesson-7-mendeleev-vs-the-quantum-table/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Lesson 7: Mendeleev vs the quantum table</span><span class="article-branch-link-heading">Lesson 7: Mendeleev&#x27;s table versus the modern quantum table</span></a></li>
 <li><a href="{{ '/the-periodic-table-from-triads/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">The periodic table from triads to quantum mechanic</span><span class="article-branch-link-heading">The periodic table: from triads to quantum mechanics</span></a></li>
+<li><a href="{{ '/lesson-7-mendeleev-vs-the-quantum-table/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Lesson 7: Mendeleev vs the quantum table</span><span class="article-branch-link-heading">Lesson 7: Mendeleev&#x27;s table versus the modern quantum table</span></a></li>
+<li><a href="{{ '/glossary-periodic-table-terms-from-triad/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Glossary: periodic table terms from triad to orbital</span></a></li>
 <li><a href="{{ '/learning-path-the-periodic-table/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Learning path: the periodic table from triads to quantum mechanics</span></a></li>
 <li><a href="{{ '/lesson-2-mendeleevs-periodic-law/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Lesson 2: Mendeleev&#x27;s periodic law</span><span class="article-branch-link-heading">Lesson 2: Mendeleev&#x27;s 1869 periodic law and its predictions</span></a></li>
 </ul>
@@ -762,7 +773,6 @@ Primary sources are worth reading even when they are difficult because they show
 
 
 
-<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame"><iframe src="https://www.youtube-nocookie.com/embed/fPnwBITSmgU" title="The genius of Mendeleev&#x27;s periodic table - Lou Serico" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe><span class="youtube-embed-duration" aria-label="Video length 4:25">4:25</span></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=fPnwBITSmgU" target="_blank" rel="noopener noreferrer">The genius of Mendeleev&#x27;s periodic table - Lou Serico</a></p><p class="youtube-embed-meta">Channel: TED-Ed &middot; Views: 3.8M &middot; Uploaded: November 2012 &middot; Length: 4 minutes 25 seconds</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=fPnwBITSmgU" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=fPnwBITSmgU">Open on YouTube</a></p></div></div></div>
 
 ## Further reading: courses, museums and online resources {#further-reading-courses-museums-and-online-resources}
 
@@ -782,7 +792,6 @@ Free online material is uneven, but a small number of sources are consistently r
 
 
 
-<div class="youtube-embed-container youtube-embed-fallback youtube-embed-link-only"><div class="youtube-embed-card"><div class="youtube-embed-link-panel"><span class="youtube-embed-link-kicker">YouTube</span><a href="https://www.youtube.com/watch?v=Oa2PTIuHC7I" target="_blank" rel="noopener noreferrer">The Periodic Table Of Elements Is Nature&#x27;s Complete Masterpiece</a></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=Oa2PTIuHC7I" target="_blank" rel="noopener noreferrer">The Periodic Table Of Elements Is Nature&#x27;s Complete Masterpiece</a></p><p class="youtube-embed-meta">Channel: Steve-O&#x27;s Wild Ride! - Podcast</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=Oa2PTIuHC7I" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=Oa2PTIuHC7I">Open on YouTube</a></p></div></div></div>
 
 
 
@@ -804,7 +813,7 @@ For version-matched study within this course, pair this list with the [learning 
 
 
 
-<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame"><iframe src="https://www.youtube-nocookie.com/embed/bKKJkxqIg94" title="Modern Periodic Table" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe><span class="youtube-embed-duration" aria-label="Video length 18:53">18:53</span></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=bKKJkxqIg94" target="_blank" rel="noopener noreferrer">Modern Periodic Table</a></p><p class="youtube-embed-meta">Channel: Manocha Academy &middot; Views: 5.1M &middot; Uploaded: February 2020 &middot; Length: 18 minutes</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=bKKJkxqIg94" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=bKKJkxqIg94">Open on YouTube</a></p></div></div></div>
+<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame"><iframe src="https://www.youtube-nocookie.com/embed/TOXF8LXEFJw" title="Class 11 chap 3 | Periodic Table 01 | Historical Development | Periodic Classification Of Elements |" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=TOXF8LXEFJw" target="_blank" rel="noopener noreferrer">Class 11 chap 3 | Periodic Table 01 | Historical Development | Periodic Classification Of Elements |</a></p><p class="youtube-embed-meta">Channel: Physics Wallah - Alakh Pandey</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=TOXF8LXEFJw" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=TOXF8LXEFJw">Open on YouTube</a></p></div></div></div>
 
 ## Endnotes {#endnotes}
 

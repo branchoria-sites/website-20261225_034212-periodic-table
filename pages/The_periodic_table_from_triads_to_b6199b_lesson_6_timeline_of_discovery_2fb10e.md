@@ -525,8 +525,8 @@ next_link:
   permalink: /lesson-7-mendeleev-vs-the-quantum-table/
   short_title: 'Lesson 7: Mendeleev vs the quantum table'
   heading_title: 'Lesson 7: Mendeleev''s table versus the modern quantum table'
-date: '2026-12-25 09:04:57'
-last_modified_at: '2026-12-25 09:04:57'
+date: '2026-12-25 12:27:25'
+last_modified_at: '2026-12-25 12:27:25'
 header:
   og_image: /assets/images/The_periodic_table_from_triads_to_b6199b_lesson_6_timeline_of_discovery_2fb10e-overview-social-a4ddbf2bc0.jpg
   preview_image: /assets/images/The_periodic_table_from_triads_to_b6199b_lesson_6_timeline_of_discovery_2fb10e-overview.webp
@@ -537,6 +537,17 @@ image: /assets/images/The_periodic_table_from_triads_to_b6199b_lesson_6_timeline
 share_hook: 'Timeline: 1789–1869 — from Lavoisier to Mendeleev'
 social_card_layout: image
 social_image_alt: 'Preview card for "Lesson 6: Timeline of discovery — from triads to quantum mechanics", with the selected article image beside the title.'
+overview_data:
+  key_facts:
+  - Place at least twenty dated milestones on a timeline running from Lavoisier's 1789 list of elements to the IUPAC approval of oganesson in 2016.
+  - State, for each milestone, what changed in the periodic table as a result — not just who did what, but what the table gained or lost.
+  - Explain why some discoveries preceded the theory that explained them, and why others had to wait for theory to make them visible.
+  - Describe the roles of international bodies — the Karlsruhe Congress of 1860, and IUPAC from 1919 onwards — in fixing atomic weights and element names.
+  - Trace a single element through the timeline as a worked example, distinguishing prediction, discovery, identification and naming as separate events.
+  - '1897. J. J. Thomson identifies the electron. Significance: the first indication that atoms are divisible, the precondition for understanding periodicity as electron behaviour.'
+  summary: The periodic table was not discovered on one day. It was assembled over roughly 130 years, and the order in which things happened explains why the table looks as it does. Chemists found repeating families before they had reliable atomic weights. Mendeleev built a predictive system before anyone knew about protons, and Moseley found the ordering integer before quantum mechanics explained the shells. The heaviest…
+  intro: The periodic table was not discovered on one day. It was assembled over roughly 130 years, and the order in which things happened explains why the table looks as it does. Chemists found repeating families before they had reliable atomic weights. Mendeleev built a predictive system before anyone knew about protons, and Moseley found the ordering integer before quantum mechanics explained the shells. The heaviest…
+  heading: 'Lesson 6: Timeline of discovery — from triads to quantum mechanics'
 archetype: educational
 page_role: lesson
 role_data:
@@ -693,7 +704,6 @@ The final stage is industrial and bureaucratic as much as chemical: heavy-elemen
 
 
 
-<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame"><iframe src="https://www.youtube-nocookie.com/embed/_rAI2tWku0o" title="Periodic Classification of Elements Class 10 Science SSC - Newland’s Octaves" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe><span class="youtube-embed-duration" aria-label="Video length 3:42">3:42</span></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=_rAI2tWku0o" target="_blank" rel="noopener noreferrer">Periodic Classification of Elements Class 10 Science SSC - Newland’s Octaves</a></p><p class="youtube-embed-meta">Channel: LearnFatafat &middot; Views: 1.9K &middot; Uploaded: May 2017 &middot; Length: 3 minutes 42 seconds</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=_rAI2tWku0o" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=_rAI2tWku0o">Open on YouTube</a></p></div></div></div>
 
 ## Worked example: tracing element 43 from prediction to name {#worked-example-tracing-element-43-from-prediction-to-name}
 

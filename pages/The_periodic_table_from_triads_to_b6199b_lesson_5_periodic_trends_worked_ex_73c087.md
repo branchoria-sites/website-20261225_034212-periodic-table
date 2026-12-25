@@ -476,9 +476,9 @@ sibling_links:
 branch_preview_limit: 99
 up_link:
   basename: The_periodic_table_from_triads_to_b6199b
-  title: The periodic table from triads to quantum mechanic
+  title: 'The periodic table: from triads to quantum mechanics'
   permalink: /the-periodic-table-from-triads/
-  short_title: The periodic table from triads to quantum mechanic
+  short_title: 'The periodic table: from triads to quantum mechanics'
   heading_title: 'The periodic table: from triads to quantum mechanics'
 toc_items:
 - level: 2
@@ -522,8 +522,8 @@ next_link:
   permalink: /lesson-6-timeline-of-discovery/
   short_title: 'Lesson 6: Timeline of discovery'
   heading_title: 'Lesson 6: Timeline of discovery — from triads to quantum mechanics'
-date: '2026-12-25 09:05:16'
-last_modified_at: '2026-12-25 09:05:16'
+date: '2026-12-25 12:27:50'
+last_modified_at: '2026-12-25 12:27:50'
 header:
   og_image: /assets/images/The_periodic_table_from_triads_to_b6199b_lesson_5_periodic_trends_worked_ex_73c087-overview-social-4203bb5221.jpg
   preview_image: /assets/images/The_periodic_table_from_triads_to_b6199b_lesson_5_periodic_trends_worked_ex_73c087-overview.webp
@@ -534,6 +534,17 @@ image: /assets/images/The_periodic_table_from_triads_to_b6199b_lesson_5_periodic
 share_hook: 'Key ideas: effective nuclear charge and shielding'
 social_card_layout: image
 social_image_alt: 'Preview card for "Lesson 5: Periodic trends with worked examples", with the selected article image beside the title.'
+overview_data:
+  key_facts:
+  - Calculate an approximate effective nuclear charge using Slater's rules and explain why it rises across a period and barely changes down a group.
+  - Describe and explain the variation of atomic (and ionic) radius across periods and down groups, including the change from cations to anions in an isoelectronic series.
+  - Describe the trend in first ionisation energy, and explain the four main anomalies using subshell filling, electron pairing and penetration.
+  - Distinguish electron affinity from electronegativity, explain the two best-known electron-affinity anomalies, and say why electronegativity has no single definition.
+  - Rank a set of elements by first ionisation energy using configuration arguments alone, and justify each ordering step.
+  - Electrons in shells with principal number n + 1 or higher contribute nothing to σ.
+  summary: 'Periodic trends are the pay-off of the whole course. Once you know an element''s electron configuration, you can predict how big its atoms are, how easily it loses an electron and how strongly it pulls electrons towards itself — often without looking up a single number. The engine is effective nuclear charge: the net positive charge an outer electron actually feels after the other electrons have screened the nucleus.…'
+  intro: 'Periodic trends are the pay-off of the whole course. Once you know an element''s electron configuration, you can predict how big its atoms are, how easily it loses an electron and how strongly it pulls electrons towards itself — often without looking up a single number. The engine is effective nuclear charge: the net positive charge an outer electron actually feels after the other electrons have screened the nucleus.…'
+  heading: 'Lesson 5: Periodic trends with worked examples'
 archetype: educational
 page_role: check_understanding
 role_data:
@@ -599,8 +610,8 @@ By the end of this lesson you should be able to:
 <h3>More in this section</h3>
 <ul>
 <li><a href="{{ '/further-reading-periodic-table-books/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Further reading: periodic table books, papers and primary sources</span></a></li>
-<li><a href="{{ '/glossary-periodic-table-terms-from-triad/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Glossary: periodic table terms from triad to orbital</span></a></li>
 <li><a href="{{ '/lesson-1-triads-and-octaves/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Lesson 1: Triads and octaves</span><span class="article-branch-link-heading">Lesson 1: Triads, octaves and the first periodic patterns</span></a></li>
+<li><a href="{{ '/the-periodic-table-from-triads/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">The periodic table from triads to quantum mechanic</span><span class="article-branch-link-heading">The periodic table: from triads to quantum mechanics</span></a></li>
 <li><a href="{{ '/lesson-7-mendeleev-vs-the-quantum-table/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Lesson 7: Mendeleev vs the quantum table</span><span class="article-branch-link-heading">Lesson 7: Mendeleev&#x27;s table versus the modern quantum table</span></a></li>
 <li><a href="{{ '/lesson-2-mendeleevs-periodic-law/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Lesson 2: Mendeleev&#x27;s periodic law</span><span class="article-branch-link-heading">Lesson 2: Mendeleev&#x27;s 1869 periodic law and its predictions</span></a></li>
 </ul>

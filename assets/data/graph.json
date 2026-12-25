@@ -4,7 +4,7 @@
    "id": "/the-periodic-table-from-triads/",
    "label": "The periodic table: from triads to quantum mechanics",
    "kind": "page",
-   "words": 2206
+   "words": 2201
   },
   {
    "id": "/further-reading-periodic-table-books/",
@@ -56,7 +56,7 @@
   },
   {
    "id": "/lesson-6-timeline-of-discovery/",
-   "label": "Lesson 6: Timeline of discovery — from triads to quantum mechanics",
+   "label": "Lesson 6: Timeline of discovery \u2014 from triads to quantum mechanics",
    "kind": "page",
    "words": 2897
   },
@@ -2227,6 +2227,11 @@
   {
    "source": "/lesson-5-periodic-trends-with-worked/",
    "target": "/lesson-7-mendeleev-vs-the-quantum-table/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/lesson-5-periodic-trends-with-worked/",
+   "target": "/the-periodic-table-from-triads/",
    "kind": "links_to"
   },
   {

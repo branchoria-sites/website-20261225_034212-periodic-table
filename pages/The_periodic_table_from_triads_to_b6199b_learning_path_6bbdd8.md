@@ -478,9 +478,9 @@ sibling_links:
 branch_preview_limit: 99
 up_link:
   basename: The_periodic_table_from_triads_to_b6199b
-  title: 'The periodic table: from triads to quantum mechanics'
+  title: The periodic table from triads to quantum mechanic
   permalink: /the-periodic-table-from-triads/
-  short_title: 'The periodic table: from triads to quantum mechanics'
+  short_title: The periodic table from triads to quantum mechanic
   heading_title: 'The periodic table: from triads to quantum mechanics'
 toc_items:
 - level: 2
@@ -527,8 +527,8 @@ next_link:
   permalink: /lesson-1-triads-and-octaves/
   short_title: 'Lesson 1: Triads and octaves'
   heading_title: 'Lesson 1: Triads, octaves and the first periodic patterns'
-date: '2026-12-25 09:04:46'
-last_modified_at: '2026-12-25 09:04:46'
+date: '2026-12-25 12:27:21'
+last_modified_at: '2026-12-25 12:27:21'
 header:
   og_image: /assets/images/The_periodic_table_from_triads_to_b6199b_learning_path_6bbdd8-overview-social-0d7a9335c0.jpg
   preview_image: /assets/images/The_periodic_table_from_triads_to_b6199b_learning_path_6bbdd8-overview.webp
@@ -539,6 +539,10 @@ image: /assets/images/The_periodic_table_from_triads_to_b6199b_learning_path_6bb
 share_hook: Stage 1 — Triads, octaves and the first periodic patterns
 social_card_layout: image
 social_image_alt: 'Preview card for "Learning path: the periodic table from triads to quantum mechanics", with the selected article image beside the title.'
+overview_data:
+  summary: 'The most efficient way to learn this material is not to memorise the table and then bolt on quantum mechanics. Follow the problem historically instead: chemists found a repeating pattern, Mendeleev turned it into predictions, Moseley identified the ordering quantity, and quantum mechanics explained why. This learning path sequences that argument into six stages, totalling roughly 5.5–7 hours of study plus a short…'
+  intro: 'The most efficient way to learn this material is not to memorise the table and then bolt on quantum mechanics. Follow the problem historically instead: chemists found a repeating pattern, Mendeleev turned it into predictions, Moseley identified the ordering quantity, and quantum mechanics explained why. This learning path sequences that argument into six stages, totalling roughly 5.5–7 hours of study plus a short…'
+  heading: 'Learning path: the periodic table from triads to quantum mechanics'
 archetype: educational
 page_role: learning_path
 role_data:
@@ -611,11 +615,11 @@ Each stage has one main job. Stage 1 establishes that periodicity was discovered
 <section class="related-reports-section related-reports-section-closest">
 <h3>More in this section</h3>
 <ul>
-<li><a href="{{ '/the-periodic-table-from-triads/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">The periodic table from triads to quantum mechanic</span><span class="article-branch-link-heading">The periodic table: from triads to quantum mechanics</span></a></li>
-<li><a href="{{ '/further-reading-periodic-table-books/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Further reading: periodic table books, papers and primary sources</span></a></li>
 <li><a href="{{ '/glossary-periodic-table-terms-from-triad/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Glossary: periodic table terms from triad to orbital</span></a></li>
+<li><a href="{{ '/further-reading-periodic-table-books/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Further reading: periodic table books, papers and primary sources</span></a></li>
 <li><a href="{{ '/lesson-4-quantum-mechanics/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Lesson 4: Quantum mechanics and configuration</span><span class="article-branch-link-heading">Lesson 4: Quantum mechanics and electron configuration</span></a></li>
 <li><a href="{{ '/lesson-7-mendeleev-vs-the-quantum-table/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Lesson 7: Mendeleev vs the quantum table</span><span class="article-branch-link-heading">Lesson 7: Mendeleev&#x27;s table versus the modern quantum table</span></a></li>
+<li><a href="{{ '/the-periodic-table-from-triads/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">The periodic table from triads to quantum mechanic</span><span class="article-branch-link-heading">The periodic table: from triads to quantum mechanics</span></a></li>
 </ul>
 </section>
 </div>
@@ -651,7 +655,6 @@ The key lesson is not that early chemists were almost right. It is that a patter
 
 
 
-<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame"><iframe src="https://www.youtube-nocookie.com/embed/fPnwBITSmgU" title="The genius of Mendeleev&#x27;s periodic table - Lou Serico" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe><span class="youtube-embed-duration" aria-label="Video length 4:25">4:25</span></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=fPnwBITSmgU" target="_blank" rel="noopener noreferrer">The genius of Mendeleev&#x27;s periodic table - Lou Serico</a></p><p class="youtube-embed-meta">Channel: TED-Ed &middot; Views: 3.8M &middot; Uploaded: November 2012 &middot; Length: 4 minutes 25 seconds</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=fPnwBITSmgU" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=fPnwBITSmgU">Open on YouTube</a></p></div></div></div>
 
 ## Stage 2 — Mendeleev's periodic law and its predictions {#stage-2--mendeleevs-periodic-law-and-its-predictions}
 
@@ -683,7 +686,6 @@ Henry Moseley’s X-ray measurements provided the decisive correction. His work 
 
 
 
-<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame"><iframe src="https://www.youtube-nocookie.com/embed/Gy9HR65DpYQ" title="Ionization Energy, Electron Affinity, Atomic Radius, Ionic Radii, Electronegativity, Metal Character" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe><span class="youtube-embed-duration" aria-label="Video length 1:10:27">1:10:27</span></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=Gy9HR65DpYQ" target="_blank" rel="noopener noreferrer">Ionization Energy, Electron Affinity, Atomic Radius, Ionic Radii, Electronegativity, Metal Character</a></p><p class="youtube-embed-meta">Channel: The Organic Chemistry Tutor &middot; Views: 1.1M &middot; Uploaded: October 2016 &middot; Length: 1 hour 10 minutes</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=Gy9HR65DpYQ" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=Gy9HR65DpYQ">Open on YouTube</a></p></div></div></div>
 
 ## Stage 4 — Quantum mechanics and electron configuration {#stage-4--quantum-mechanics-and-electron-configuration}
 
@@ -715,7 +717,6 @@ The lesson works through comparisons that force the reasoning into the open: sod
 
 
 
-<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame"><iframe src="https://www.youtube-nocookie.com/embed/bKKJkxqIg94" title="Modern Periodic Table" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe><span class="youtube-embed-duration" aria-label="Video length 18:53">18:53</span></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=bKKJkxqIg94" target="_blank" rel="noopener noreferrer">Modern Periodic Table</a></p><p class="youtube-embed-meta">Channel: Manocha Academy &middot; Views: 5.1M &middot; Uploaded: February 2020 &middot; Length: 18 minutes</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=bKKJkxqIg94" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=bKKJkxqIg94">Open on YouTube</a></p></div></div></div>
 
 ## Stage 6 — The modern table, superheavy elements and open questions {#stage-6--the-modern-table-superheavy-elements-and-open-questions}
 

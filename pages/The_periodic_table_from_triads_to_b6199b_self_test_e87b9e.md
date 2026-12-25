@@ -512,8 +512,8 @@ next_link:
   permalink: /further-reading-periodic-table-books/
   short_title: 'Further reading: periodic table books, papers and primary sources'
   heading_title: 'Further reading: periodic table books, papers and primary sources'
-date: '2026-12-25 09:04:44'
-last_modified_at: '2026-12-25 09:04:44'
+date: '2026-12-25 12:27:13'
+last_modified_at: '2026-12-25 12:27:13'
 header:
   og_image: /assets/images/The_periodic_table_from_triads_to_b6199b_self_test_e87b9e-overview-social-6cbfe82473.jpg
   preview_image: /assets/images/The_periodic_table_from_triads_to_b6199b_self_test_e87b9e-overview.webp
@@ -524,6 +524,10 @@ image: /assets/images/The_periodic_table_from_triads_to_b6199b_self_test_e87b9e-
 share_hook: 'Check your understanding: history and classification questions'
 social_card_layout: image
 social_image_alt: 'Preview card for "Check your understanding: periodic table self test with explained answers", with the selected article image beside the title.'
+overview_data:
+  summary: 'Tests that let you look up the answer teach you almost nothing; tests that make you retrieve it from memory and then check your reasoning are what make knowledge durable. This page is a self-test covering the whole course: the history of the table from triads to Mendeleev, the shift from atomic weight to atomic number, the quantum-mechanical account of electron configuration, and the periodic trends that follow from…'
+  intro: 'Tests that let you look up the answer teach you almost nothing; tests that make you retrieve it from memory and then check your reasoning are what make knowledge durable. This page is a self-test covering the whole course: the history of the table from triads to Mendeleev, the shift from atomic weight to atomic number, the quantum-mechanical account of electron configuration, and the periodic trends that follow from…'
+  heading: 'Check your understanding: periodic table self test with explained answers'
 archetype: educational
 page_role: check_understanding
 role_data:
@@ -604,7 +608,6 @@ Related pages in this guide: [Lesson 7: Mendeleev vs the quantum table]({{ 'less
 
 
 
-<div class="youtube-embed-container youtube-embed-fallback youtube-embed-link-only"><div class="youtube-embed-card"><div class="youtube-embed-link-panel"><span class="youtube-embed-link-kicker">YouTube</span><a href="https://www.youtube.com/watch?v=bl87gZba2zs" target="_blank" rel="noopener noreferrer">Periodic table with real elements</a></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=bl87gZba2zs" target="_blank" rel="noopener noreferrer">Periodic table with real elements</a></p><p class="youtube-embed-meta">Channel: Mohit Home Appliances</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=bl87gZba2zs" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=bl87gZba2zs">Open on YouTube</a></p></div></div></div>
 
 ## Introduction {#introduction}
 

@@ -522,8 +522,8 @@ prev_link:
   permalink: /lesson-6-timeline-of-discovery/
   short_title: 'Lesson 6: Timeline of discovery'
   heading_title: 'Lesson 6: Timeline of discovery — from triads to quantum mechanics'
-date: '2026-12-25 09:05:21'
-last_modified_at: '2026-12-25 09:05:21'
+date: '2026-12-25 12:27:52'
+last_modified_at: '2026-12-25 12:27:52'
 header:
   og_image: /assets/images/The_periodic_table_from_triads_to_b6199b_lesson_7_mendeleev_versus_modern_q_af56c8-overview-social-646524e4dc.jpg
   preview_image: /assets/images/The_periodic_table_from_triads_to_b6199b_lesson_7_mendeleev_versus_modern_q_af56c8-overview.webp
@@ -534,6 +534,16 @@ image: /assets/images/The_periodic_table_from_triads_to_b6199b_lesson_7_mendelee
 share_hook: 'Lesson page with a comparison: Mendeleev''s 1869 table versus the modern quantum-mechanical periodic table, covering ordering, structure, predictive...'
 social_card_layout: image
 social_image_alt: 'Preview card for "Lesson 7: Mendeleev''s table versus the modern quantum table", with the selected article image beside the title.'
+overview_data:
+  key_facts:
+  - State the ordering principle of Mendeleev's 1869 table and of the modern IUPAC table, and explain why the change from atomic weight to atomic number was necessary rather than cosmetic.
+  - 'Compare the two tables'' structures: rows and columns, the presence or absence of gaps, the origin of the s-, p-, d- and f-blocks, and the treatment of the lanthanides and actinides.'
+  - Explain why the modern table is better at explaining anomalies, but why Mendeleev's predictions were a stronger form of evidence than anything the quantum table could produce retrospectively.
+  - Describe how groups, periods and blocks are defined today, and how a new element is confirmed and named under IUPAC procedures.
+  - Identify which features of the table remain genuinely open — placement conventions, relativistic effects at high Z, and the question of where the table ends — and distinguish those from settled science.
+  summary: 'The modern quantum table is strictly better than Mendeleev''s, and not merely because it has more elements. It orders by the quantity that actually determines chemical behaviour — the proton count — and it explains why the pattern repeats instead of merely recording that it does. But Mendeleev''s 1869 table has one advantage that is hard to replicate: it was built before the underlying theory existed, so its success…'
+  intro: 'The modern quantum table is strictly better than Mendeleev''s, and not merely because it has more elements. It orders by the quantity that actually determines chemical behaviour — the proton count — and it explains why the pattern repeats instead of merely recording that it does. But Mendeleev''s 1869 table has one advantage that is hard to replicate: it was built before the underlying theory existed, so its success…'
+  heading: 'Lesson 7: Mendeleev''s table versus the modern quantum table'
 archetype: educational
 page_role: lesson
 role_data:

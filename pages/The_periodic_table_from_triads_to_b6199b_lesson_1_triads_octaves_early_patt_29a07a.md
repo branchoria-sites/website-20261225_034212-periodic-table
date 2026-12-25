@@ -476,9 +476,9 @@ sibling_links:
 branch_preview_limit: 99
 up_link:
   basename: The_periodic_table_from_triads_to_b6199b
-  title: The periodic table from triads to quantum mechanic
+  title: 'The periodic table: from triads to quantum mechanics'
   permalink: /the-periodic-table-from-triads/
-  short_title: The periodic table from triads to quantum mechanic
+  short_title: 'The periodic table: from triads to quantum mechanics'
   heading_title: 'The periodic table: from triads to quantum mechanics'
 toc_items:
 - level: 2
@@ -525,8 +525,8 @@ next_link:
   permalink: /lesson-2-mendeleevs-periodic-law/
   short_title: 'Lesson 2: Mendeleev''s periodic law'
   heading_title: 'Lesson 2: Mendeleev''s 1869 periodic law and its predictions'
-date: '2026-12-25 09:05:04'
-last_modified_at: '2026-12-25 09:05:04'
+date: '2026-12-25 12:27:37'
+last_modified_at: '2026-12-25 12:27:37'
 header:
   og_image: /assets/images/The_periodic_table_from_triads_to_b6199b_lesson_1_triads_octaves_early_patt_29a07a-overview-social-f5fef8c5e3.jpg
   preview_image: /assets/images/The_periodic_table_from_triads_to_b6199b_lesson_1_triads_octaves_early_patt_29a07a-overview.webp
@@ -537,6 +537,16 @@ image: /assets/images/The_periodic_table_from_triads_to_b6199b_lesson_1_triads_o
 share_hook: 'Key ideas: from elements to atomic weights'
 social_card_layout: image
 social_image_alt: 'Preview card for "Lesson 1: Triads, octaves and the first periodic patterns", with the selected article image beside the title.'
+overview_data:
+  key_facts:
+  - Explain what a relative atomic weight is, and why nineteenth-century chemists had to agree on a consistent set of atomic weights before any table could be built.
+  - Describe Döbereiner's triads, Chancourtois's telluric helix, Newlands's octaves and Meyer's atomic volume curve, with their dates and authors.
+  - Test a proposed triad arithmetically using modern atomic weights, and say how much agreement should count as meaningful.
+  - Explain why each early scheme failed, using the size of the periods, the reaction of contemporary chemists and the problem of ordering by mass as your evidence.
+  - 'State what the early schemes did establish: that periodicity is a property of whole rows of elements, not of isolated families.'
+  summary: 'The first people to spot order in the elements did not have the periodic table in mind, and none of their schemes worked for long. Döbereiner''s triads (1829), Chancourtois''s telluric helix (1862), Newlands''s law of octaves (1865) and Meyer''s atomic volume curve (1870) all caught part of the same repeating pattern. Each failed for a diagnosable reason: they ordered elements by mass, they could not leave systematic…'
+  intro: 'The first people to spot order in the elements did not have the periodic table in mind, and none of their schemes worked for long. Döbereiner''s triads (1829), Chancourtois''s telluric helix (1862), Newlands''s law of octaves (1865) and Meyer''s atomic volume curve (1870) all caught part of the same repeating pattern. Each failed for a diagnosable reason: they ordered elements by mass, they could not leave systematic…'
+  heading: 'Lesson 1: Triads, octaves and the first periodic patterns'
 archetype: educational
 page_role: lesson
 role_data:
@@ -592,8 +602,8 @@ By the end of this lesson you should be able to:
 <section class="related-reports-section related-reports-section-closest">
 <h3>More in this section</h3>
 <ul>
+<li><a href="{{ '/the-periodic-table-from-triads/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">The periodic table from triads to quantum mechanic</span><span class="article-branch-link-heading">The periodic table: from triads to quantum mechanics</span></a></li>
 <li><a href="{{ '/further-reading-periodic-table-books/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Further reading: periodic table books, papers and primary sources</span></a></li>
-<li><a href="{{ '/glossary-periodic-table-terms-from-triad/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Glossary: periodic table terms from triad to orbital</span></a></li>
 <li><a href="{{ '/lesson-7-mendeleev-vs-the-quantum-table/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Lesson 7: Mendeleev vs the quantum table</span><span class="article-branch-link-heading">Lesson 7: Mendeleev&#x27;s table versus the modern quantum table</span></a></li>
 <li><a href="{{ '/lesson-4-quantum-mechanics/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Lesson 4: Quantum mechanics and configuration</span><span class="article-branch-link-heading">Lesson 4: Quantum mechanics and electron configuration</span></a></li>
 <li><a href="{{ '/lesson-3-atomic-number-and-moseley/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Lesson 3: Atomic number and Moseley</span><span class="article-branch-link-heading">Lesson 3: Atomic number, isotopes and Moseley&#x27;s reordering</span></a></li>
@@ -679,7 +689,6 @@ One further difficulty affected all mass-ordered schemes. Two pairs of elements 
 
 
 
-<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame"><iframe src="https://www.youtube-nocookie.com/embed/bKKJkxqIg94" title="Modern Periodic Table" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe><span class="youtube-embed-duration" aria-label="Video length 18:53">18:53</span></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=bKKJkxqIg94" target="_blank" rel="noopener noreferrer">Modern Periodic Table</a></p><p class="youtube-embed-meta">Channel: Manocha Academy &middot; Views: 5.1M &middot; Uploaded: February 2020 &middot; Length: 18 minutes</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=bKKJkxqIg94" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=bKKJkxqIg94">Open on YouTube</a></p></div></div></div>
 
 ## Worked example: testing a triad against atomic weights {#worked-example-testing-a-triad-against-atomic-weights}
 
@@ -699,7 +708,6 @@ Suppose you are given three chemically similar elements and asked whether they f
 
 
 
-<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame"><iframe src="https://www.youtube-nocookie.com/embed/Gy9HR65DpYQ" title="Ionization Energy, Electron Affinity, Atomic Radius, Ionic Radii, Electronegativity, Metal Character" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe><span class="youtube-embed-duration" aria-label="Video length 1:10:27">1:10:27</span></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=Gy9HR65DpYQ" target="_blank" rel="noopener noreferrer">Ionization Energy, Electron Affinity, Atomic Radius, Ionic Radii, Electronegativity, Metal Character</a></p><p class="youtube-embed-meta">Channel: The Organic Chemistry Tutor &middot; Views: 1.1M &middot; Uploaded: October 2016 &middot; Length: 1 hour 10 minutes</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=Gy9HR65DpYQ" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=Gy9HR65DpYQ">Open on YouTube</a></p></div></div></div>
 
 ## Practice questions with explained answers {#practice-questions-with-explained-answers}
 

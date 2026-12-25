@@ -2059,6 +2059,10 @@ body.left-sidebar-collapsed.right-sidebar-collapsed {
   min-width: 0;
 }
 
+.article-content > * {
+  min-width: 0;
+}
+
 .article-breadcrumbs {
   display: flex;
   flex-wrap: wrap;

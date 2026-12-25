@@ -505,8 +505,8 @@ toc_items:
   id: endnotes
 has_inline_related_reports_panel: true
 branch_nav_suppressed: false
-date: '2026-12-25 09:04:32'
-last_modified_at: '2026-12-25 09:04:32'
+date: '2026-12-25 12:27:11'
+last_modified_at: '2026-12-25 12:27:11'
 header:
   og_image: /assets/images/The_periodic_table_from_triads_to_b6199b-overview-social-29b5c3f57d.jpg
   preview_image: /assets/images/The_periodic_table_from_triads_to_b6199b-overview.webp
@@ -521,6 +521,7 @@ archetype: educational
 page_role: overview
 role_data:
   summary: The periodic table is a predictive map of how electrons arrange themselves around nuclei. That is the single most important idea to hold onto. Chemical behaviour repeats because, at regular intervals, atoms begin filling a new outer shell of electrons; the table’s rows and columns are a visual summary of that quantum-mechanical rhythm. The story of how chemists discovered the rhythm—and then explained it—runs from…
+  intro: The periodic table is a predictive map of how electrons arrange themselves around nuclei. That is the single most important idea to hold onto. Chemical behaviour repeats because, at regular intervals, atoms begin filling a new outer shell of electrons; the table’s rows and columns are a visual summary of that quantum-mechanical rhythm. The story of how chemists discovered the rhythm—and then explained it—runs from…
   heading: 'The periodic table: from triads to quantum mechanics'
 source_count: 19
 ---
@@ -589,7 +590,7 @@ The predictions became famous when they were tested. Gallium was discovered in 1
 
 
 
-<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame"><iframe src="https://www.youtube-nocookie.com/embed/fPnwBITSmgU" title="The genius of Mendeleev&#x27;s periodic table - Lou Serico" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe><span class="youtube-embed-duration" aria-label="Video length 4:25">4:25</span></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=fPnwBITSmgU" target="_blank" rel="noopener noreferrer">The genius of Mendeleev&#x27;s periodic table - Lou Serico</a></p><p class="youtube-embed-meta">Channel: TED-Ed &middot; Views: 3.8M &middot; Uploaded: November 2012 &middot; Length: 4 minutes 25 seconds</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=fPnwBITSmgU" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=fPnwBITSmgU">Open on YouTube</a></p></div></div></div>
+<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame"><iframe src="https://www.youtube-nocookie.com/embed/r4xGVk_2eT8" title="The Periodic Table in a 2D World" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=r4xGVk_2eT8" target="_blank" rel="noopener noreferrer">The Periodic Table in a 2D World</a></p><p class="youtube-embed-meta">Channel: minutephysics</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=r4xGVk_2eT8" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=r4xGVk_2eT8">Open on YouTube</a></p></div></div></div>
 
 ## Atomic number, isotopes and Moseley's correction {#atomic-number-isotopes-and-moseleys-correction}
 
@@ -627,7 +628,7 @@ At the heavy end, the table’s edge remains an active research area. Relativist
 
 
 
-<div class="youtube-embed-container youtube-embed-fallback youtube-embed-link-only"><div class="youtube-embed-card"><div class="youtube-embed-link-panel"><span class="youtube-embed-link-kicker">YouTube</span><a href="https://www.youtube.com/watch?v=ZFYWRAh5Bjc" target="_blank" rel="noopener noreferrer">How Scientists Cracked the Periodic Table (And Why Mendeleev Left Blank Spaces) | Periodic table ep2</a></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=ZFYWRAh5Bjc" target="_blank" rel="noopener noreferrer">How Scientists Cracked the Periodic Table (And Why Mendeleev Left Blank Spaces) | Periodic table ep2</a></p><p class="youtube-embed-meta">Channel: SciSpark</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=ZFYWRAh5Bjc" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=ZFYWRAh5Bjc">Open on YouTube</a></p></div></div></div>
+<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame"><iframe src="https://www.youtube-nocookie.com/embed/0p6cpV1GN7s" title="How the Periodic Table Predicted the Future" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=0p6cpV1GN7s" target="_blank" rel="noopener noreferrer">How the Periodic Table Predicted the Future</a></p><p class="youtube-embed-meta">Channel: Chemistorian</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=0p6cpV1GN7s" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=0p6cpV1GN7s">Open on YouTube</a></p></div></div></div>
 
 ## What this guide covers and what it deliberately leaves out {#what-this-guide-covers-and-what-it-deliberately-leaves-out}
 
@@ -636,7 +637,6 @@ This page is the hub for a staged course. It covers the historical route from tr
 It deliberately does **not** attempt a full course in quantum chemistry, molecular-orbital theory, spectroscopy or nuclear physics. Nor does it catalogue the discovery of every element or the industrial chemistry of each group. Those topics are valuable, but they would bury the central question: how did a pattern found in atomic weights become an explanation grounded in electron structure? The companion pages go deeper where the learning sequence needs them:
 
 - [Learning path: the periodic table from triads to quantum mechanics]({{ 'learning-path-the-periodic-table/' | relative_url }})
-
 - [Lesson 1: Triads, octaves and the first periodic patterns]({{ 'lesson-1-triads-and-octaves/' | relative_url }})
 - [Lesson 2: Mendeleev's 1869 periodic law and its predictions]({{ 'lesson-2-mendeleevs-periodic-law/' | relative_url }})
 - [Lesson 3: Atomic number, isotopes and Moseley's reordering]({{ 'lesson-3-atomic-number-and-moseley/' | relative_url }})
@@ -664,7 +664,7 @@ The [Learning path]({{ 'learning-path-the-periodic-table/' | relative_url }}) is
 
 
 
-<div class="youtube-embed-container youtube-embed-fallback youtube-embed-link-only"><div class="youtube-embed-card"><div class="youtube-embed-link-panel"><span class="youtube-embed-link-kicker">YouTube</span><a href="https://www.youtube.com/watch?v=Oa2PTIuHC7I" target="_blank" rel="noopener noreferrer">The Periodic Table Of Elements Is Nature&#x27;s Complete Masterpiece</a></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=Oa2PTIuHC7I" target="_blank" rel="noopener noreferrer">The Periodic Table Of Elements Is Nature&#x27;s Complete Masterpiece</a></p><p class="youtube-embed-meta">Channel: Steve-O&#x27;s Wild Ride! - Podcast</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=Oa2PTIuHC7I" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=Oa2PTIuHC7I">Open on YouTube</a></p></div></div></div>
+<div class="youtube-embed-container youtube-embed-fallback youtube-embed-link-only"><div class="youtube-embed-card"><div class="youtube-embed-link-panel"><span class="youtube-embed-link-kicker">YouTube</span><a href="https://www.youtube.com/watch?v=hIUD2ZFMXZo" target="_blank" rel="noopener noreferrer">History of the Periodic Table: Döbereiner, Newlands, Mendeleev &amp; Moseley</a></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=hIUD2ZFMXZo" target="_blank" rel="noopener noreferrer">History of the Periodic Table: Döbereiner, Newlands, Mendeleev &amp; Moseley</a></p><p class="youtube-embed-meta">Channel: Meyers Teaching Institute</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=hIUD2ZFMXZo" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=hIUD2ZFMXZo">Open on YouTube</a></p></div></div></div>
 
 ## Endnotes {#endnotes}
 

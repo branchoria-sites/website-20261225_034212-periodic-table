@@ -525,8 +525,8 @@ next_link:
   permalink: /lesson-4-quantum-mechanics/
   short_title: 'Lesson 4: Quantum mechanics and configuration'
   heading_title: 'Lesson 4: Quantum mechanics and electron configuration'
-date: '2026-12-25 09:05:10'
-last_modified_at: '2026-12-25 09:05:10'
+date: '2026-12-25 12:27:39'
+last_modified_at: '2026-12-25 12:27:39'
 header:
   og_image: /assets/images/The_periodic_table_from_triads_to_b6199b_lesson_3_atomic_number_moseley_iso_4dcb53-overview-social-b6d19c478b.jpg
   preview_image: /assets/images/The_periodic_table_from_triads_to_b6199b_lesson_3_atomic_number_moseley_iso_4dcb53-overview.webp
@@ -537,6 +537,16 @@ image: /assets/images/The_periodic_table_from_triads_to_b6199b_lesson_3_atomic_n
 share_hook: Moseley's X ray spectra and the reordering of the table
 social_card_layout: image
 social_image_alt: 'Preview card for "Lesson 3: Atomic number, isotopes and Moseley''s reordering", with the selected article image beside the title.'
+overview_data:
+  key_facts:
+  - Distinguish atomic number (proton count), mass number (protons plus neutrons) and standard atomic weight (an abundance-weighted average), and say what each is used for.
+  - Explain how Moseley's X-ray measurements established atomic number as the ordering principle, and why his plot of the square root of frequency against an integer produced straight lines.
+  - Use Moseley's law to assign an element from a measured X-ray wavelength, and state the accuracy you should expect.
+  - Describe how isotopes were discovered and how mass spectrometry determines atomic weights.
+  - Explain how the noble gases and the radioactive elements reshaped the table between 1894 and 1923.
+  summary: Mendeleev's table worked brilliantly and was still built on the wrong number. Between 1913 and 1914, Henry Moseley measured the X-ray emission lines of about forty elements and showed that their frequencies depend on a single integer — the charge on the nucleus — with a precision that made the ordering unambiguous. That integer, the atomic number, replaced atomic weight as the periodic table's organising principle…
+  intro: Mendeleev's table worked brilliantly and was still built on the wrong number. Between 1913 and 1914, Henry Moseley measured the X-ray emission lines of about forty elements and showed that their frequencies depend on a single integer — the charge on the nucleus — with a precision that made the ordering unambiguous. That integer, the atomic number, replaced atomic weight as the periodic table's organising principle…
+  heading: 'Lesson 3: Atomic number, isotopes and Moseley''s reordering'
 archetype: educational
 page_role: lesson
 role_data:
@@ -642,7 +652,6 @@ The Dutch physicist Antonius van den Broek had suggested in 1911 that an element
 
 
 
-<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame"><iframe src="https://www.youtube-nocookie.com/embed/XiJXoC14r7g" title="Chapter 1 solved Exercise | Class 11 Chemistry New Book | Sir Umair Khan Lecture 11" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe><span class="youtube-embed-duration" aria-label="Video length 17:40">17:40</span></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=XiJXoC14r7g" target="_blank" rel="noopener noreferrer">Chapter 1 solved Exercise | Class 11 Chemistry New Book | Sir Umair Khan Lecture 11</a></p><p class="youtube-embed-meta">Channel: Umair Khan &middot; Views: 5.7K &middot; Uploaded: June 2025 &middot; Length: 17 minutes</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=XiJXoC14r7g" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=XiJXoC14r7g">Open on YouTube</a></p></div></div></div>
 
 ## Worked example: finding the element from its X-ray wavelength {#worked-example-finding-the-element-from-its-x-ray-wavelength}
 
@@ -694,7 +703,6 @@ A mass spectrum of chlorine shows two peaks, at 34.9689 u and 36.9659 u, with re
 
 
 
-<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame"><iframe src="https://www.youtube-nocookie.com/embed/in_yY5Y1UoY" title="Nomenclature of Elements with Atomic Number Greater than 100 | in Tamil - 11th Chemistry" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe><span class="youtube-embed-duration" aria-label="Video length 6:15">6:15</span></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=in_yY5Y1UoY" target="_blank" rel="noopener noreferrer">Nomenclature of Elements with Atomic Number Greater than 100 | in Tamil - 11th Chemistry</a></p><p class="youtube-embed-meta">Channel: SREE HARIRAJ &middot; Views: 10.6K &middot; Uploaded: September 2020 &middot; Length: 6 minutes</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=in_yY5Y1UoY" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=in_yY5Y1UoY">Open on YouTube</a></p></div></div></div>
 
 ## How the noble gases and radioactive elements reshaped the table {#how-the-noble-gases-and-radioactive-elements-reshaped-the-table}
 
@@ -706,7 +714,6 @@ What followed was systematic completion rather than discovery. Technetium (Z = 4
 
 
 
-<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame"><iframe src="https://www.youtube-nocookie.com/embed/lTJA_KtYUas" title="Periodic Trends in Atomic Radius - Variation in Periods / Effective nuclear charge| in Tamil - 11th" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe><span class="youtube-embed-duration" aria-label="Video length 6:15">6:15</span></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=lTJA_KtYUas" target="_blank" rel="noopener noreferrer">Periodic Trends in Atomic Radius - Variation in Periods / Effective nuclear charge| in Tamil - 11th</a></p><p class="youtube-embed-meta">Channel: SREE HARIRAJ &middot; Views: 10.2K &middot; Uploaded: September 2020 &middot; Length: 6 minutes</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=lTJA_KtYUas" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=lTJA_KtYUas">Open on YouTube</a></p></div></div></div>
 
 ## Practice questions with explained answers {#practice-questions-with-explained-answers}
 

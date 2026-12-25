@@ -518,8 +518,8 @@ next_link:
   permalink: /learning-path-the-periodic-table/
   short_title: 'Learning path: the periodic table from triads to quantum mechanics'
   heading_title: 'Learning path: the periodic table from triads to quantum mechanics'
-date: '2026-12-25 09:04:38'
-last_modified_at: '2026-12-25 09:04:38'
+date: '2026-12-25 12:27:10'
+last_modified_at: '2026-12-25 12:27:10'
 header:
   og_image: /assets/images/The_periodic_table_from_triads_to_b6199b_glossary_407257-overview-social-346bb91924.jpg
   preview_image: /assets/images/The_periodic_table_from_triads_to_b6199b_glossary_407257-overview.webp
@@ -530,6 +530,17 @@ image: /assets/images/The_periodic_table_from_triads_to_b6199b_glossary_407257-o
 share_hook: 'Glossary: quantum mechanics and electron configuration'
 social_card_layout: image
 social_image_alt: 'Preview card for "Glossary: periodic table terms from triad to orbital", with the selected article image beside the title.'
+overview_data:
+  key_facts:
+  - Law of octaves — John Newlands's 1865 observation that when elements are listed by increasing atomic weight, every eighth element resembles the first. It holds for the first two periods and fails once the ten transition metals are inserted.
+  - Atomic volume curve — Lothar Meyer's 1870 plot of atomic weight divided by density against atomic weight. It is a wave, with maxima at the alkali metals, and it demonstrated periodicity using a purely physical measurement.
+  - Periodic law — Mendeleev's 1869 statement that the properties of the elements are periodic functions of their atomic weights; the modern form substitutes atomic number for atomic weight.
+  - Eka-element — Mendeleev's provisional name for a missing element one place below a known one, from the Sanskrit for "one". Eka-boron became scandium, eka-aluminium became gallium and eka-silicon became germanium.
+  - Group — a vertical column of the table, numbered 1 to 18 from left to right. Members share an outer-shell configuration, so group 1 elements all have ns¹ and group 17 all have ns²np⁵.
+  - Period — a horizontal row. The lengths 2, 8, 8, 18, 18, 32 and 32 follow from the subshell capacities filled in each cycle.
+  summary: This glossary collects the vocabulary a learner needs to follow the periodic table from Döbereiner's triads to the orbital model. It covers about 40 terms across four themes, each defined in plain language with a concrete example, followed by a section on the words that are most often confused with one another. Terms are grouped so that the historical terms come first, then atomic structure, then quantum mechanics…
+  intro: This glossary collects the vocabulary a learner needs to follow the periodic table from Döbereiner's triads to the orbital model. It covers about 40 terms across four themes, each defined in plain language with a concrete example, followed by a section on the words that are most often confused with one another. Terms are grouped so that the historical terms come first, then atomic structure, then quantum mechanics…
+  heading: 'Glossary: periodic table terms from triad to orbital'
 archetype: educational
 page_role: glossary
 role_data:
@@ -698,7 +709,6 @@ This glossary collects the vocabulary a learner needs to follow [the periodic ta
 
 
 
-<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame"><iframe src="https://www.youtube-nocookie.com/embed/srqxDLY_RAE" title="Eric Scerri lecture. Mar 1, 2022. A brief history of the periodic table, Univ. of New Hampshire" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe><span class="youtube-embed-duration" aria-label="Video length 1:04:01">1:04:01</span></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=srqxDLY_RAE" target="_blank" rel="noopener noreferrer">Eric Scerri lecture. Mar 1, 2022. A brief history of the periodic table, Univ. of New Hampshire</a></p><p class="youtube-embed-meta">Channel: Eric Scerri &middot; Views: 1.1K &middot; Uploaded: March 2022 &middot; Length: 1 hour 4 minutes</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=srqxDLY_RAE" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=srqxDLY_RAE">Open on YouTube</a></p></div></div></div>
 
 
 
@@ -768,7 +778,6 @@ The three numbers associated with an element are frequently conflated: atomic nu
 
 
 
-<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame"><iframe src="https://www.youtube-nocookie.com/embed/Gy9HR65DpYQ" title="Ionization Energy, Electron Affinity, Atomic Radius, Ionic Radii, Electronegativity, Metal Character" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe><span class="youtube-embed-duration" aria-label="Video length 1:10:27">1:10:27</span></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=Gy9HR65DpYQ" target="_blank" rel="noopener noreferrer">Ionization Energy, Electron Affinity, Atomic Radius, Ionic Radii, Electronegativity, Metal Character</a></p><p class="youtube-embed-meta">Channel: The Organic Chemistry Tutor &middot; Views: 1.1M &middot; Uploaded: October 2016 &middot; Length: 1 hour 10 minutes</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=Gy9HR65DpYQ" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=Gy9HR65DpYQ">Open on YouTube</a></p></div></div></div>
 
 ## Quantum mechanics: shells, subshells and orbitals {#quantum-mechanics-shells-subshells-and-orbitals}
 
@@ -814,7 +823,7 @@ The trends are consequences of the same electron bookkeeping. Across a period, e
 
 
 
-<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame"><iframe src="https://www.youtube-nocookie.com/embed/y5yY5x0l7X0" title="Modern Periodic Table | Chemistry" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe><span class="youtube-embed-duration" aria-label="Video length 7:00">7:00</span></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=y5yY5x0l7X0" target="_blank" rel="noopener noreferrer">Modern Periodic Table | Chemistry</a></p><p class="youtube-embed-meta">Channel: Najam Academy &middot; Views: 300.0K &middot; Uploaded: February 2021 &middot; Length: 7 minutes</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=y5yY5x0l7X0" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=y5yY5x0l7X0">Open on YouTube</a></p></div></div></div>
+<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame"><iframe src="https://www.youtube-nocookie.com/embed/tq_y1qOmUBE" title="How Quantum Mechanics Predicts All The Elements" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=tq_y1qOmUBE" target="_blank" rel="noopener noreferrer">How Quantum Mechanics Predicts All The Elements</a></p><p class="youtube-embed-meta">Channel: Arvin Ash</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=tq_y1qOmUBE" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=tq_y1qOmUBE">Open on YouTube</a></p></div></div></div>
 
 ## Terms that get confused with each other {#terms-that-get-confused-with-each-other}
 

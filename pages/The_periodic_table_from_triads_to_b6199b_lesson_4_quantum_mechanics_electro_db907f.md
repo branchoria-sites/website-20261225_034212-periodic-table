@@ -476,9 +476,9 @@ sibling_links:
 branch_preview_limit: 99
 up_link:
   basename: The_periodic_table_from_triads_to_b6199b
-  title: 'The periodic table: from triads to quantum mechanics'
+  title: The periodic table from triads to quantum mechanic
   permalink: /the-periodic-table-from-triads/
-  short_title: 'The periodic table: from triads to quantum mechanics'
+  short_title: The periodic table from triads to quantum mechanic
   heading_title: 'The periodic table: from triads to quantum mechanics'
 toc_items:
 - level: 2
@@ -522,8 +522,8 @@ next_link:
   permalink: /lesson-5-periodic-trends-with-worked/
   short_title: 'Lesson 5: Periodic trends'
   heading_title: 'Lesson 5: Periodic trends with worked examples'
-date: '2026-12-25 09:05:11'
-last_modified_at: '2026-12-25 09:05:11'
+date: '2026-12-25 12:27:48'
+last_modified_at: '2026-12-25 12:27:48'
 header:
   og_image: /assets/images/The_periodic_table_from_triads_to_b6199b_lesson_4_quantum_mechanics_electro_db907f-overview-social-011b902e5a.jpg
   preview_image: /assets/images/The_periodic_table_from_triads_to_b6199b_lesson_4_quantum_mechanics_electro_db907f-overview.webp
@@ -534,6 +534,16 @@ image: /assets/images/The_periodic_table_from_triads_to_b6199b_lesson_4_quantum_
 share_hook: 'Key ideas: quantum numbers and orbitals'
 social_card_layout: image
 social_image_alt: 'Preview card for "Lesson 4: Quantum mechanics and electron configuration", with the selected article image beside the title.'
+overview_data:
+  key_facts:
+  - State the four quantum numbers, their allowed values and what each describes, and calculate the number of orbitals and maximum electron count for any given subshell.
+  - Explain the Pauli exclusion principle and electron spin, and derive the 2n² shell capacity from them.
+  - Apply the aufbau principle, Hund's rule and the Madelung ordering rule to write ground-state electron configurations for first-row transition metals.
+  - Write configurations for iron, copper and chromium, explain why the second and third depart from the simple rule, and count unpaired electrons from an orbital box diagram.
+  - Map the s-, p-, d- and f-blocks onto the subshells being filled, and explain why the periods have the lengths they do.
+  summary: Quantum mechanics explains the periodic table by telling you how many electrons of each kind an atom can hold. Electrons occupy orbitals described by four quantum numbers, and the Pauli exclusion principle caps each orbital at two electrons with opposite spin. That single restriction produces subshell capacities of 2, 6, 10 and 14, and therefore period lengths of 2, 8, 8, 18, 18 and 32 — precisely the repetitive…
+  intro: Quantum mechanics explains the periodic table by telling you how many electrons of each kind an atom can hold. Electrons occupy orbitals described by four quantum numbers, and the Pauli exclusion principle caps each orbital at two electrons with opposite spin. That single restriction produces subshell capacities of 2, 6, 10 and 14, and therefore period lengths of 2, 8, 8, 18, 18 and 32 — precisely the repetitive…
+  heading: 'Lesson 4: Quantum mechanics and electron configuration'
 archetype: educational
 page_role: lesson
 role_data:
@@ -591,7 +601,7 @@ By the end of this lesson you should be able to:
 <ul>
 <li><a href="{{ '/learning-path-the-periodic-table/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Learning path: the periodic table from triads to quantum mechanics</span></a></li>
 <li><a href="{{ '/lesson-2-mendeleevs-periodic-law/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Lesson 2: Mendeleev&#x27;s periodic law</span><span class="article-branch-link-heading">Lesson 2: Mendeleev&#x27;s 1869 periodic law and its predictions</span></a></li>
-<li><a href="{{ '/the-periodic-table-from-triads/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">The periodic table from triads to quantum mechanic</span><span class="article-branch-link-heading">The periodic table: from triads to quantum mechanics</span></a></li>
+<li><a href="{{ '/glossary-periodic-table-terms-from-triad/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Glossary: periodic table terms from triad to orbital</span></a></li>
 <li><a href="{{ '/lesson-7-mendeleev-vs-the-quantum-table/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Lesson 7: Mendeleev vs the quantum table</span><span class="article-branch-link-heading">Lesson 7: Mendeleev&#x27;s table versus the modern quantum table</span></a></li>
 <li><a href="{{ '/lesson-3-atomic-number-and-moseley/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Lesson 3: Atomic number and Moseley</span><span class="article-branch-link-heading">Lesson 3: Atomic number, isotopes and Moseley&#x27;s reordering</span></a></li>
 </ul>
@@ -695,7 +705,6 @@ Step 4 — Read off the consequences. Copper has one unpaired electron in the 4s
 
 
 
-<div class="youtube-embed-container youtube-embed-fallback youtube-embed-link-only"><div class="youtube-embed-card"><div class="youtube-embed-link-panel"><span class="youtube-embed-link-kicker">YouTube</span><a href="https://www.youtube.com/watch?v=Oa2PTIuHC7I" target="_blank" rel="noopener noreferrer">The Periodic Table Of Elements Is Nature&#x27;s Complete Masterpiece</a></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=Oa2PTIuHC7I" target="_blank" rel="noopener noreferrer">The Periodic Table Of Elements Is Nature&#x27;s Complete Masterpiece</a></p><p class="youtube-embed-meta">Channel: Steve-O&#x27;s Wild Ride! - Podcast</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=Oa2PTIuHC7I" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=Oa2PTIuHC7I">Open on YouTube</a></p></div></div></div>
 
 ## From electron configuration to the blocks of the table {#from-electron-configuration-to-the-blocks-of-the-table}
 
@@ -711,7 +720,6 @@ Two caveats keep the map honest. Helium is 1s², so it belongs to the s-block by
 
 
 
-<div class="youtube-embed-container youtube-embed-fallback youtube-embed-link-only"><div class="youtube-embed-card"><div class="youtube-embed-link-panel"><span class="youtube-embed-link-kicker">YouTube</span><a href="https://www.youtube.com/watch?v=kTZOWuV8kns" target="_blank" rel="noopener noreferrer">Electronic configuration using the periodic table CIE 9701 Topic 2</a></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=kTZOWuV8kns" target="_blank" rel="noopener noreferrer">Electronic configuration using the periodic table CIE 9701 Topic 2</a></p><p class="youtube-embed-meta">Channel: simply chemistry</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=kTZOWuV8kns" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=kTZOWuV8kns">Open on YouTube</a></p></div></div></div>
 
 ## Practice questions with explained answers {#practice-questions-with-explained-answers}
 
