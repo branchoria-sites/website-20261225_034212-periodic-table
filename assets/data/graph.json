@@ -1546,11 +1546,6 @@
   },
   {
    "source": "/lesson-2-mendeleevs-periodic-law/",
-   "target": "/learning-path-the-periodic-table/",
-   "kind": "links_to"
-  },
-  {
-   "source": "/lesson-2-mendeleevs-periodic-law/",
    "target": "/lesson-1-triads-and-octaves/",
    "kind": "links_to"
   },
@@ -1792,6 +1787,11 @@
   {
    "source": "/lesson-3-atomic-number-and-moseley/",
    "target": "/glossary-periodic-table-terms-from-triad/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/lesson-3-atomic-number-and-moseley/",
+   "target": "/learning-path-the-periodic-table/",
    "kind": "links_to"
   },
   {
@@ -2391,11 +2391,6 @@
   },
   {
    "source": "/lesson-6-timeline-of-discovery/",
-   "target": "/lesson-2-mendeleevs-periodic-law/",
-   "kind": "links_to"
-  },
-  {
-   "source": "/lesson-6-timeline-of-discovery/",
    "target": "/lesson-3-atomic-number-and-moseley/",
    "kind": "links_to"
   },
@@ -2722,6 +2717,11 @@
   {
    "source": "/lesson-7-mendeleev-vs-the-quantum-table/",
    "target": "/lesson-2-mendeleevs-periodic-law/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/lesson-7-mendeleev-vs-the-quantum-table/",
+   "target": "/lesson-3-atomic-number-and-moseley/",
    "kind": "links_to"
   },
   {

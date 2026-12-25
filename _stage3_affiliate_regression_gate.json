@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T06:32:42",
+  "generated_at": "2026-12-25T07:07:56",
   "passed": true,
   "baseline": {
     "article_pages": 13,
@@ -179,5 +179,7 @@
   "regressions": [],
   "commerce_intent": false,
   "commerce_intent_reason": "brief_excludes_commerce: Commercial product recommendations or affiliate sales pitches",
-  "waived_commerce_findings": []
+  "waived_commerce_findings": [
+    "configured commerce lane(s) rendered 0 commerce units (amazon_further_reading) across 13 article page(s)"
+  ]
 }

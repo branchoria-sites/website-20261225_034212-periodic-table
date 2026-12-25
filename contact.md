@@ -3,7 +3,7 @@ layout: default
 title: "Contact"
 permalink: /contact/
 description: "How to contact the publishers of Periodic Table: Triads to Quantum."
-last_modified_at: "2026-12-25 06:31:33"
+last_modified_at: "2026-12-25 07:06:56"
 structured_data_article: false
 ---
 Periodic Table: Triads to Quantum is an independent editorial project. The most reliable way to reach the people behind it is through the contact route below.
