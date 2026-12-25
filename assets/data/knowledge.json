@@ -75,7 +75,7 @@
    "url": "/further-reading-periodic-table-books/",
    "title": "Further reading: periodic table books, papers and primary sources",
    "description": "Further reading page: curated books, papers, courses and primary sources with author, year and a one-line why-read note, at least 10 resources.",
-   "word_count": 2129,
+   "word_count": 2130,
    "section_count": 6,
    "sections": [
     {
@@ -106,7 +106,7 @@
    "citation_count": 43,
    "unique_sources": 29,
    "modality_counts": {
-    "statement": 73,
+    "statement": 74,
     "inference": 3,
     "reported_fact": 10,
     "disputed": 1
@@ -264,7 +264,7 @@
    "citation_count": 50,
    "unique_sources": 11,
    "modality_counts": {
-    "statement": 85,
+    "statement": 86,
     "speculation": 2,
     "reported_fact": 11,
     "inference": 10
@@ -328,7 +328,7 @@
    "url": "/lesson-3-atomic-number-and-moseley/",
    "title": "Lesson 3: Atomic number, isotopes and Moseley's reordering",
    "description": "Lesson page: atomic number, isotopes and Moseley's reordering of the periodic table, with learning objectives, key ideas, a worked example and practice...",
-   "word_count": 2810,
+   "word_count": 2809,
    "section_count": 10,
    "sections": [
     {
@@ -375,7 +375,7 @@
    "citation_count": 39,
    "unique_sources": 17,
    "modality_counts": {
-    "statement": 102,
+    "statement": 103,
     "inference": 10,
     "reported_fact": 13,
     "speculation": 2
@@ -428,7 +428,7 @@
    "citation_count": 26,
    "unique_sources": 15,
    "modality_counts": {
-    "statement": 125,
+    "statement": 126,
     "inference": 10,
     "reported_fact": 10,
     "speculation": 1
@@ -438,7 +438,7 @@
    "url": "/lesson-5-periodic-trends-with-worked/",
    "title": "Lesson 5: Periodic trends with worked examples",
    "description": "Lesson page: periodic trends (atomic radius, ionisation energy, electron affinity and electronegativity) explained from electron configuration, with learning...",
-   "word_count": 3042,
+   "word_count": 3041,
    "section_count": 9,
    "sections": [
     {
@@ -481,7 +481,7 @@
    "citation_count": 28,
    "unique_sources": 9,
    "modality_counts": {
-    "statement": 117,
+    "statement": 118,
     "reported_fact": 6,
     "inference": 9
    }
@@ -608,7 +608,7 @@
    "url": "/check-your-understanding/",
    "title": "Check your understanding: periodic table self test with explained answers",
    "description": "Check your understanding page: a retrieval-practice self-test with at least 12 questions, each with a clear answer and explanation, covering history,...",
-   "word_count": 3170,
+   "word_count": 3171,
    "section_count": 7,
    "sections": [
     {
@@ -643,7 +643,7 @@
    "citation_count": 56,
    "unique_sources": 29,
    "modality_counts": {
-    "statement": 109,
+    "statement": 110,
     "reported_fact": 11,
     "inference": 18,
     "speculation": 1
@@ -4217,7 +4217,7 @@
   },
   {
    "page": "/lesson-1-triads-and-octaves/",
-   "text": "Meyer's claim to priority rests mainly on the element table in his 1864 book, since his atomic volume curve appeared after Mendeleev's 1869 table; the Royal Society nonetheless awarded the Davy Medal to Mendeleev and Meyer jointly in 1882, and Meyer acknowledged Mendeleev's priority for the periodic law itself .",
+   "text": "The Royal Society nonetheless awarded the Davy Medal to Mendeleev and Meyer jointly in 1882, and Meyer acknowledged Mendeleev's priority for the periodic law itself .",
    "modality": "statement",
    "markers": [
     7
@@ -5770,8 +5770,8 @@
   },
   {
    "page": "/lesson-4-quantum-mechanics/",
-   "text": "In 1922 Otto Stern and Walther Gerlach passed a beam of silver atoms through an inhomogeneous magnetic field and found it split into two discrete components rather than smearing out continuously, as classical physics predicted; Stern received the 1943 Nobel Prize in Physics for the measurement .",
-   "modality": "reported_fact",
+   "text": "Stern received the 1943 Nobel Prize in Physics for the measurement .",
+   "modality": "statement",
    "markers": [
     10
    ],
@@ -8473,7 +8473,7 @@
   },
   {
    "page": "/check-your-understanding/",
-   "text": "Explanation: The gaps were located by a nuclear quantity rather than by mass interpolation, and the fillings depended on different sciences: hafnium on Bohr's electron-structure prediction that element 72 would resemble zirconium rather than the rare earths; rhenium on X-ray spectroscopy; technetium on cyclotron bombardment; promethium on reactor chemistry .",
+   "text": "Hafnium came from Bohr's electron-structure prediction that element 72 would resemble zirconium rather than the rare earths; rhenium from X-ray spectroscopy; technetium from cyclotron bombardment; promethium from reactor chemistry .",
    "modality": "statement",
    "markers": [
     28

@@ -208,10 +208,8 @@
  {
   "year": 1864,
   "date": "1864",
-  "text": "Meyer's claim to priority rests mainly on the element table in his 1864 book, since his atomic volume curve appeared after Mendeleev's 1869 table; the Royal Society nonetheless awarded the Davy Medal to Mendeleev and Meyer jointly in 1882, and Meyer acknowledged Mendeleev's priority for the periodic law itself .",
-  "markers": [
-   7
-  ],
+  "text": "Meyer's claim to priority rests mainly on the element table in his 1864 book, since his atomic volume curve appeared after Mendeleev's 1869 table.",
+  "markers": [],
   "page": "/lesson-1-triads-and-octaves/",
   "page_title": "Lesson 1: Triads, octaves and the first periodic patterns"
  },
@@ -648,6 +646,16 @@
   "page_title": "Lesson 2: Mendeleev's 1869 periodic law and its predictions"
  },
  {
+  "year": 1882,
+  "date": "1882",
+  "text": "The Royal Society nonetheless awarded the Davy Medal to Mendeleev and Meyer jointly in 1882, and Meyer acknowledged Mendeleev's priority for the periodic law itself .",
+  "markers": [
+   7
+  ],
+  "page": "/lesson-1-triads-and-octaves/",
+  "page_title": "Lesson 1: Triads, octaves and the first periodic patterns"
+ },
+ {
   "year": 1887,
   "date": "1887",
   "text": "Moseley: The Life and Letters of an English Physicist, 1887–1915 by J.",
@@ -1073,10 +1081,8 @@
  {
   "year": 1922,
   "date": "1922",
-  "text": "In 1922 Otto Stern and Walther Gerlach passed a beam of silver atoms through an inhomogeneous magnetic field and found it split into two discrete components rather than smearing out continuously, as classical physics predicted; Stern received the 1943 Nobel Prize in Physics for the measurement .",
-  "markers": [
-   10
-  ],
+  "text": "In 1922 Otto Stern and Walther Gerlach passed a beam of silver atoms through an inhomogeneous magnetic field and found it split into two discrete components rather than smearing out continuously, as classical physics predicted.",
+  "markers": [],
   "page": "/lesson-4-quantum-mechanics/",
   "page_title": "Lesson 4: Quantum mechanics and electron configuration"
  },
@@ -1348,6 +1354,16 @@
   "markers": [],
   "page": "/lesson-6-timeline-of-discovery/",
   "page_title": "Lesson 6: Timeline of discovery — from triads to quantum mechanics"
+ },
+ {
+  "year": 1943,
+  "date": "1943",
+  "text": "Stern received the 1943 Nobel Prize in Physics for the measurement .",
+  "markers": [
+   10
+  ],
+  "page": "/lesson-4-quantum-mechanics/",
+  "page_title": "Lesson 4: Quantum mechanics and electron configuration"
  },
  {
   "year": 1944,

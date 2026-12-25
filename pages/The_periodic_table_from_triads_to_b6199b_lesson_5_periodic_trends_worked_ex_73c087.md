@@ -522,8 +522,8 @@ next_link:
   permalink: /lesson-6-timeline-of-discovery/
   short_title: 'Lesson 6: Timeline of discovery'
   heading_title: 'Lesson 6: Timeline of discovery — from triads to quantum mechanics'
-date: '2026-12-25 07:59:22'
-last_modified_at: '2026-12-25 07:59:22'
+date: '2026-12-25 08:28:35'
+last_modified_at: '2026-12-25 08:28:35'
 header:
   og_image: /assets/images/The_periodic_table_from_triads_to_b6199b_lesson_5_periodic_trends_worked_ex_73c087-overview-social-4203bb5221.jpg
   preview_image: /assets/images/The_periodic_table_from_triads_to_b6199b_lesson_5_periodic_trends_worked_ex_73c087-overview.webp
@@ -626,7 +626,7 @@ By the end of this lesson you should be able to:
 
 ## Key ideas: effective nuclear charge and shielding {#key-ideas-effective-nuclear-charge-and-shielding}
 
-An outer electron does not feel the full charge Z of the nucleus. The inner electrons lie between it and the nucleus, and they screen most of that charge. The quantity it actually experiences is the **effective nuclear charge**, Z_eff = Z − σ, where σ is a screening (shielding) constant that is not simply the number of inner electrons — electrons in the same shell shield each other less effectively than inner electrons do, because they occupy the same region of space.
+An outer electron does not feel the full charge Z of the nucleus. The inner electrons lie between it and the nucleus, and they screen most of that charge. The quantity it actually experiences is the **effective nuclear charge**, Z_eff = Z − σ, where σ is a screening (shielding) constant that is not simply the number of inner electrons. Electrons in the same shell shield each other less effectively than inner electrons do, because they occupy the same region of space.
 
 Slater's rules (1930) give a workable recipe<span class="citation-chip-wrap"><a class="citation-chip" href="https://doi.org/10.1103/PhysRev.36.57" target="_blank" rel="noopener noreferrer nofollow" aria-label="[3] View source: doi.org">[3]</a><span class="citation-popover" role="note"><span class="citation-popover-source">doi.org</span><span class="citation-popover-title">Slater, J. C. — Atomic Shielding Constants, Physical Review 36 (1930), 57–64</span></span></span>. For the electron of interest:
 

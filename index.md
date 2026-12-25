@@ -5,7 +5,7 @@ page_heading_title: "The periodic table: from triads to quantum mechanics"
 heading_title: "The periodic table: from triads to quantum mechanics"
 permalink: /
 home: true
-last_modified_at: "2026-12-25 07:59:37"
+last_modified_at: "2026-12-25 08:28:46"
 structured_data_article: false
 homepage_audience_mode: production
 homepage_copy_policy: polished
