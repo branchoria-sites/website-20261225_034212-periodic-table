@@ -3,7 +3,7 @@ layout: default
 title: "Privacy Policy"
 permalink: /privacy-policy/
 description: "How this site handles privacy, analytics, cookies and affiliate links."
-last_modified_at: "2026-12-25 05:09:26"
+last_modified_at: "2026-12-25 05:36:14"
 structured_data_article: false
 toc_items:
   - level: 2

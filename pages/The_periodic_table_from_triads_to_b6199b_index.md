@@ -14,8 +14,8 @@ description: 'Guide to sub-topic pages of The periodic table from triads to quan
   Glossary: periodic table terms from triad to orbital and Learning path: the periodic
   table from triads to quantum mechanics and more.'
 breadcrumb_title: 'The periodic table from triads to quantum mechanic: All Topics'
-date: '2026-12-25 05:08:16'
-last_modified_at: '2026-12-25 05:08:16'
+date: '2026-12-25 05:34:53'
+last_modified_at: '2026-12-25 05:34:53'
 media_optional: true
 layout: default
 is_topic_index: true

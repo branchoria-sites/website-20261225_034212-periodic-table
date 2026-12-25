@@ -525,8 +525,8 @@ next_link:
   permalink: /lesson-2-mendeleevs-periodic-law/
   short_title: 'Lesson 2: Mendeleev''s periodic law'
   heading_title: 'Lesson 2: Mendeleev''s 1869 periodic law and its predictions'
-date: '2026-12-25 05:09:04'
-last_modified_at: '2026-12-25 05:09:04'
+date: '2026-12-25 05:35:52'
+last_modified_at: '2026-12-25 05:35:52'
 header:
   og_image: /assets/images/The_periodic_table_from_triads_to_b6199b_lesson_1_triads_octaves_early_patt_29a07a-overview-social-f5fef8c5e3.jpg
   preview_image: /assets/images/The_periodic_table_from_triads_to_b6199b_lesson_1_triads_octaves_early_patt_29a07a-overview.webp
@@ -593,7 +593,7 @@ By the end of this lesson you should be able to:
 <h3>More in this section</h3>
 <ul>
 <li><a href="{{ '/further-reading-periodic-table-books/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Further reading: periodic table books, papers and primary sources</span></a></li>
-<li><a href="{{ '/glossary-periodic-table-terms-from-triad/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Glossary: periodic table terms from triad to orbital</span></a></li>
+<li><a href="{{ '/check-your-understanding/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Check your understanding</span><span class="article-branch-link-heading">Check your understanding: periodic table self test with explained answers</span></a></li>
 <li><a href="{{ '/lesson-7-mendeleev-vs-the-quantum-table/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Lesson 7: Mendeleev vs the quantum table</span><span class="article-branch-link-heading">Lesson 7: Mendeleev&#x27;s table versus the modern quantum table</span></a></li>
 <li><a href="{{ '/lesson-4-quantum-mechanics/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Lesson 4: Quantum mechanics and configuration</span><span class="article-branch-link-heading">Lesson 4: Quantum mechanics and electron configuration</span></a></li>
 <li><a href="{{ '/lesson-3-atomic-number-and-moseley/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Lesson 3: Atomic number and Moseley</span><span class="article-branch-link-heading">Lesson 3: Atomic number, isotopes and Moseley&#x27;s reordering</span></a></li>

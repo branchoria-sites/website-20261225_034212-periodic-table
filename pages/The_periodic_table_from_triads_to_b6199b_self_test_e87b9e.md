@@ -512,8 +512,8 @@ next_link:
   permalink: /further-reading-periodic-table-books/
   short_title: 'Further reading: periodic table books, papers and primary sources'
   heading_title: 'Further reading: periodic table books, papers and primary sources'
-date: '2026-12-25 05:08:43'
-last_modified_at: '2026-12-25 05:08:43'
+date: '2026-12-25 05:35:25'
+last_modified_at: '2026-12-25 05:35:25'
 header:
   og_image: /assets/images/The_periodic_table_from_triads_to_b6199b_self_test_e87b9e-overview-social-6cbfe82473.jpg
   preview_image: /assets/images/The_periodic_table_from_triads_to_b6199b_self_test_e87b9e-overview.webp

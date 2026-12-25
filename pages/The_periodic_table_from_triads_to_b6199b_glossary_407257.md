@@ -518,8 +518,8 @@ next_link:
   permalink: /learning-path-the-periodic-table/
   short_title: 'Learning path: the periodic table from triads to quantum mechanics'
   heading_title: 'Learning path: the periodic table from triads to quantum mechanics'
-date: '2026-12-25 05:08:38'
-last_modified_at: '2026-12-25 05:08:38'
+date: '2026-12-25 05:35:19'
+last_modified_at: '2026-12-25 05:35:19'
 header:
   og_image: /assets/images/The_periodic_table_from_triads_to_b6199b_glossary_407257-overview-social-346bb91924.jpg
   preview_image: /assets/images/The_periodic_table_from_triads_to_b6199b_glossary_407257-overview.webp
