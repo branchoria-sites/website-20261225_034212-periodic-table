@@ -525,8 +525,8 @@ next_link:
   permalink: /lesson-4-quantum-mechanics/
   short_title: 'Lesson 4: Quantum mechanics and configuration'
   heading_title: 'Lesson 4: Quantum mechanics and electron configuration'
-date: '2026-12-25 05:35:55'
-last_modified_at: '2026-12-25 05:35:55'
+date: '2026-12-25 05:58:28'
+last_modified_at: '2026-12-25 05:58:28'
 header:
   og_image: /assets/images/The_periodic_table_from_triads_to_b6199b_lesson_3_atomic_number_moseley_iso_4dcb53-overview-social-b6d19c478b.jpg
   preview_image: /assets/images/The_periodic_table_from_triads_to_b6199b_lesson_3_atomic_number_moseley_iso_4dcb53-overview.webp
@@ -591,11 +591,11 @@ By the end of this lesson you should be able to:
 <section class="related-reports-section related-reports-section-closest">
 <h3>More in this section</h3>
 <ul>
-<li><a href="{{ '/lesson-2-mendeleevs-periodic-law/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Lesson 2: Mendeleev&#x27;s periodic law</span><span class="article-branch-link-heading">Lesson 2: Mendeleev&#x27;s 1869 periodic law and its predictions</span></a></li>
-<li><a href="{{ '/glossary-periodic-table-terms-from-triad/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Glossary: periodic table terms from triad to orbital</span></a></li>
+<li><a href="{{ '/lesson-6-timeline-of-discovery/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Lesson 6: Timeline of discovery</span><span class="article-branch-link-heading">Lesson 6: Timeline of discovery — from triads to quantum mechanics</span></a></li>
+<li><a href="{{ '/check-your-understanding/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Check your understanding</span><span class="article-branch-link-heading">Check your understanding: periodic table self test with explained answers</span></a></li>
 <li><a href="{{ '/lesson-7-mendeleev-vs-the-quantum-table/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Lesson 7: Mendeleev vs the quantum table</span><span class="article-branch-link-heading">Lesson 7: Mendeleev&#x27;s table versus the modern quantum table</span></a></li>
 <li><a href="{{ '/lesson-4-quantum-mechanics/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Lesson 4: Quantum mechanics and configuration</span><span class="article-branch-link-heading">Lesson 4: Quantum mechanics and electron configuration</span></a></li>
-<li><a href="{{ '/lesson-6-timeline-of-discovery/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Lesson 6: Timeline of discovery</span><span class="article-branch-link-heading">Lesson 6: Timeline of discovery — from triads to quantum mechanics</span></a></li>
+<li><a href="{{ '/lesson-2-mendeleevs-periodic-law/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Lesson 2: Mendeleev&#x27;s periodic law</span><span class="article-branch-link-heading">Lesson 2: Mendeleev&#x27;s 1869 periodic law and its predictions</span></a></li>
 </ul>
 </section>
 </div>

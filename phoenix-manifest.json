@@ -14,7 +14,7 @@
   },
   "release_id": "release-0783cb35d238ce5650c3",
   "previous_release_id": "",
-  "generated_at": "2026-12-25T05:36:12Z",
+  "generated_at": "2026-12-25T05:58:41Z",
   "entity_entrypoints": [],
   "pages": [
     {
@@ -39,7 +39,7 @@
       "geography_ids": [],
       "content_fingerprint": "sha256:65bc7c237296f5b051b214131671a64b03e9ce1992f781dc3247e1592c17d5f0",
       "reconciliation_fingerprint": "sha256:de58033df472da3730745b06fdd63bae004d66a02ddec03a404f212f1a2086c3",
-      "updated_at": "2026-12-25T05:35:12Z"
+      "updated_at": "2026-12-25T05:57:52Z"
     },
     {
       "id": "page:further-reading",
@@ -64,7 +64,7 @@
       "geography_ids": [],
       "content_fingerprint": "sha256:d4612716f2bc2d0948eef6f9c0ad1ae450974860cf9b5189d3066021f62fff22",
       "reconciliation_fingerprint": "sha256:9d8c7bc52dfd7630230cd0e5ed7adba2c3b37ca8792483ac9c36991325dcafa2",
-      "updated_at": "2026-12-25T05:35:39Z"
+      "updated_at": "2026-12-25T05:58:12Z"
     },
     {
       "id": "page:glossary",
@@ -89,7 +89,7 @@
       "geography_ids": [],
       "content_fingerprint": "sha256:9d665aad1ff495c5d27d2adcea59044d729a4940feb0e02c909a0e8d86497dba",
       "reconciliation_fingerprint": "sha256:2356fa932112ba49714d7bb4f5ec013ab600cfe2c34aada0dd1b6f789b951f4b",
-      "updated_at": "2026-12-25T05:35:19Z"
+      "updated_at": "2026-12-25T05:57:58Z"
     },
     {
       "id": "captain-20261225-periodic-table:page:73d96512e0b6b9782c450163",
@@ -111,7 +111,7 @@
       "geography_ids": [],
       "content_fingerprint": "sha256:c1eee8ca57a2167e16b9a3c862d4812b2bbd29aa3fe776c79b72f726fc1b0b83",
       "reconciliation_fingerprint": "sha256:b1df4fa134fd3d9b9b86d01e3cd7ad639cdd9db239a3dbe6759442056e54a4d1",
-      "updated_at": "2026-12-25T05:34:53Z"
+      "updated_at": "2026-12-25T05:57:35Z"
     },
     {
       "id": "page:learning-path",
@@ -136,7 +136,7 @@
       "geography_ids": [],
       "content_fingerprint": "sha256:25f3b7463497fe98173472436034184deb1463c73c73c5f9540d67545b5f5131",
       "reconciliation_fingerprint": "sha256:10cd565e664c3aa71df5b3b325c5125a5bccef21c1a217678fee06b10e3eca38",
-      "updated_at": "2026-12-25T05:35:28Z"
+      "updated_at": "2026-12-25T05:58:07Z"
     },
     {
       "id": "page:lesson-1-triads-octaves-early-patterns",
@@ -160,7 +160,7 @@
       "geography_ids": [],
       "content_fingerprint": "sha256:6c654a467026c47af6533c16c9f7af2432e7d3b32993283c258cc7d8ebb029b3",
       "reconciliation_fingerprint": "sha256:cdb43379495f5a186d35a97e832c5c72b45fb4e6714d78accf23203d99fb072a",
-      "updated_at": "2026-12-25T05:35:52Z"
+      "updated_at": "2026-12-25T05:58:24Z"
     },
     {
       "id": "page:lesson-2-mendeleev-periodic-law",
@@ -184,7 +184,7 @@
       "geography_ids": [],
       "content_fingerprint": "sha256:6aa7874f1fdb0736c5b9245ac40ea714a565536b56ac84386095cae3d52489ed",
       "reconciliation_fingerprint": "sha256:dbcaacb077de393e02a9ca8c7ab68f84553bdfa3b1051504682c5ac8f1b839ec",
-      "updated_at": "2026-12-25T05:35:41Z"
+      "updated_at": "2026-12-25T05:58:19Z"
     },
     {
       "id": "page:lesson-3-atomic-number-moseley-isotopes",
@@ -208,7 +208,7 @@
       "geography_ids": [],
       "content_fingerprint": "sha256:4e922f251f577a5c8d604427161a582a65b1cc6bb28ec9a78c69730e62d4e071",
       "reconciliation_fingerprint": "sha256:4de53469d297934732e0e247c6aaf64ad24d3f8e21bcbe8c064481a66f525f94",
-      "updated_at": "2026-12-25T05:35:55Z"
+      "updated_at": "2026-12-25T05:58:28Z"
     },
     {
       "id": "page:lesson-4-quantum-mechanics-electron-configuration",
@@ -232,7 +232,7 @@
       "geography_ids": [],
       "content_fingerprint": "sha256:e8dec3d14735459f81989c680cb388fe12100207f44664512f3435619eeee606",
       "reconciliation_fingerprint": "sha256:4cb93c35eb8d7e68a5ed63bc8765bcdff107112274036332650f697928c4d429",
-      "updated_at": "2026-12-25T05:35:56Z"
+      "updated_at": "2026-12-25T05:58:30Z"
     },
     {
       "id": "page:lesson-5-periodic-trends-worked-examples",
@@ -256,7 +256,7 @@
       "geography_ids": [],
       "content_fingerprint": "sha256:75e212a0bc9930baf5d39c8e5eb738a65ffb47733d13b2cb99a8f17547670f72",
       "reconciliation_fingerprint": "sha256:24eb5a4ddd5fb53eb299a0cda2e1b0e020e3e0054606836df44ebb9c3a1178e9",
-      "updated_at": "2026-12-25T05:36:06Z"
+      "updated_at": "2026-12-25T05:58:35Z"
     },
     {
       "id": "page:lesson-6-timeline-of-discovery",
@@ -280,7 +280,7 @@
       "geography_ids": [],
       "content_fingerprint": "sha256:ed2adaa96b02ed25800e76ca29349893b95f813a0b5b6a9a0e542506cc5a3409",
       "reconciliation_fingerprint": "sha256:671ed80e1054defa78ef1d6dbbc45b3e6e6a037ef63487a369af690e65c1a133",
-      "updated_at": "2026-12-25T05:35:42Z"
+      "updated_at": "2026-12-25T05:58:17Z"
     },
     {
       "id": "page:lesson-7-mendeleev-versus-modern-quantum-table",
@@ -304,7 +304,7 @@
       "geography_ids": [],
       "content_fingerprint": "sha256:0d9eef702d641891206cf9b796eda7c725bf7051e7b557f163eff1c418c8313f",
       "reconciliation_fingerprint": "sha256:aa6988800783f958994133c984a4570801c29495b072bbcd4c493be3bf60fe79",
-      "updated_at": "2026-12-25T05:36:09Z"
+      "updated_at": "2026-12-25T05:58:39Z"
     },
     {
       "id": "page:self-test",
@@ -329,7 +329,7 @@
       "geography_ids": [],
       "content_fingerprint": "sha256:73f8b319ec8d1118923a8ce8c9593a425be3fe908123a54f32c73879be1e3b30",
       "reconciliation_fingerprint": "sha256:1fde6b1d2bece077a268467c4a8bee2fe5c7745bd021cd9ade2c88bd1ac8ca3a",
-      "updated_at": "2026-12-25T05:35:25Z"
+      "updated_at": "2026-12-25T05:58:03Z"
     }
   ]
 }
