@@ -67,10 +67,8 @@
  {
   "year": 1829,
   "date": "1829",
-  "text": "Döbereiner's triads (1829), Chancourtois's telluric helix (1862), Newlands's law of octaves (1865) and Meyer's atomic volume curve (1870) all caught part of the same repeating pattern, and each failed for a diagnosable reason: they ordered elements by mass, they could not leave systematic gaps, or they could not explain how long the repeat should be .",
-  "markers": [
-   10
-  ],
+  "text": "Döbereiner's triads (1829), Chancourtois's telluric helix (1862), Newlands's law of octaves (1865) and Meyer's atomic volume curve (1870) all caught part of the same repeating pattern.",
+  "markers": [],
   "page": "/lesson-1-triads-and-octaves/",
   "page_title": "Lesson 1: Triads, octaves and the first periodic patterns"
  },
@@ -948,10 +946,8 @@
  {
   "year": 1913,
   "date": "1913",
-  "text": "Thomson had shown in 1913 that neon gas contained positive rays of two masses, 20 and 22; Francis Aston built the first mass spectrograph and by 1919 had confirmed that ordinary neon is a mixture, refining the instrument so that individual isotopic masses could be measured to about one part in a thousand .",
-  "markers": [
-   6
-  ],
+  "text": "Thomson had shown in 1913 that neon gas contained positive rays of two masses, 20 and 22.",
+  "markers": [],
   "page": "/lesson-3-atomic-number-and-moseley/",
   "page_title": "Lesson 3: Atomic number, isotopes and Moseley's reordering"
  },
@@ -1035,6 +1031,14 @@
   ],
   "page": "/glossary-periodic-table-terms-from-triad/",
   "page_title": "Glossary: periodic table terms from triad to orbital"
+ },
+ {
+  "year": 1919,
+  "date": "1919",
+  "text": "Francis Aston built the first mass spectrograph and by 1919 had confirmed that ordinary neon is a mixture.",
+  "markers": [],
+  "page": "/lesson-3-atomic-number-and-moseley/",
+  "page_title": "Lesson 3: Atomic number, isotopes and Moseley's reordering"
  },
  {
   "year": 1921,
@@ -1167,10 +1171,8 @@
  {
   "year": 1925,
   "date": "1925",
-  "text": "Samuel Goudsmit and George Uhlenbeck proposed in 1925 that the electron carries an intrinsic angular momentum of magnitude √(3)/2 ħ and a magnetic quantum number of ±½, and Paul Dirac's 1928 relativistic wave equation derived spin as a natural consequence of relativistic quantum mechanics, rather than an add-on .",
-  "markers": [
-   7
-  ],
+  "text": "Samuel Goudsmit and George Uhlenbeck proposed in 1925 that the electron carries an intrinsic angular momentum of magnitude √(3)/2 ħ and a magnetic quantum number of ±½.",
+  "markers": [],
   "page": "/lesson-4-quantum-mechanics/",
   "page_title": "Lesson 4: Quantum mechanics and electron configuration"
  },
@@ -1209,6 +1211,16 @@
   ],
   "page": "/further-reading-periodic-table-books/",
   "page_title": "Further reading: periodic table books, papers and primary sources"
+ },
+ {
+  "year": 1928,
+  "date": "1928",
+  "text": "Paul Dirac's 1928 relativistic wave equation derived spin as a natural consequence of relativistic quantum mechanics, rather than an add-on .",
+  "markers": [
+   7
+  ],
+  "page": "/lesson-4-quantum-mechanics/",
+  "page_title": "Lesson 4: Quantum mechanics and electron configuration"
  },
  {
   "year": 1930,
@@ -1648,10 +1660,8 @@
  {
   "year": 2021,
   "date": "2021",
-  "text": "IUPAC, \"Standard atomic weights of the elements 2021 (IUPAC Technical Report)\", Pure and Applied Chemistry 94(5) (2022), 573–600 — the current official table of standard atomic weights, including the intervals used where natural isotopic composition varies; the authoritative source for every atomic weight quoted on this site .",
-  "markers": [
-   23
-  ],
+  "text": "IUPAC, \"Standard atomic weights of the elements 2021 (IUPAC Technical Report)\", Pure and Applied Chemistry 94(5) (2022), 573–600 — the current official table of standard atomic weights, including the intervals used where natural isotopic composition varies.",
+  "markers": [],
   "page": "/further-reading-periodic-table-books/",
   "page_title": "Further reading: periodic table books, papers and primary sources"
  }

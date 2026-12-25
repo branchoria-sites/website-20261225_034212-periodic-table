@@ -439,9 +439,9 @@ sibling_links:
   short_title: 'Glossary: periodic table terms from triad to orbital'
   heading_title: 'Glossary: periodic table terms from triad to orbital'
 - basename: The_periodic_table_from_triads_to_b6199b_learning_path_6bbdd8
-  title: 'Learning path: the periodic table from triads... | The periodic table: from triads to quantum mechanics'
+  title: 'Learning path: the periodic table from triads to quantum mechanics | The periodic table: from triads to quantum mechanics'
   permalink: /learning-path-the-periodic-table/
-  short_title: 'Learning path: the periodic table from triads...'
+  short_title: 'Learning path: the periodic table from triads to quantum mechanics'
   heading_title: 'Learning path: the periodic table from triads to quantum mechanics'
 - basename: The_periodic_table_from_triads_to_b6199b_lesson_1_triads_octaves_early_patt_29a07a
   title: 'Lesson 1: Triads and octaves | The periodic table: from triads to quantum mechanics'
@@ -476,9 +476,9 @@ sibling_links:
 branch_preview_limit: 99
 up_link:
   basename: The_periodic_table_from_triads_to_b6199b
-  title: 'The periodic table: from triads to quantum mechanics'
+  title: The periodic table from triads to quantum mechanic
   permalink: /the-periodic-table-from-triads/
-  short_title: 'The periodic table: from triads to quantum mechanics'
+  short_title: The periodic table from triads to quantum mechanic
   heading_title: 'The periodic table: from triads to quantum mechanics'
 toc_items:
 - level: 2
@@ -525,8 +525,8 @@ next_link:
   permalink: /lesson-4-quantum-mechanics/
   short_title: 'Lesson 4: Quantum mechanics and configuration'
   heading_title: 'Lesson 4: Quantum mechanics and electron configuration'
-date: '2026-12-25 07:06:38'
-last_modified_at: '2026-12-25 07:06:38'
+date: '2026-12-25 07:59:14'
+last_modified_at: '2026-12-25 07:59:14'
 header:
   og_image: /assets/images/The_periodic_table_from_triads_to_b6199b_lesson_3_atomic_number_moseley_iso_4dcb53-overview-social-b6d19c478b.jpg
   preview_image: /assets/images/The_periodic_table_from_triads_to_b6199b_lesson_3_atomic_number_moseley_iso_4dcb53-overview.webp
@@ -592,10 +592,10 @@ By the end of this lesson you should be able to:
 <h3>More in this section</h3>
 <ul>
 <li><a href="{{ '/lesson-6-timeline-of-discovery/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Lesson 6: Timeline of discovery</span><span class="article-branch-link-heading">Lesson 6: Timeline of discovery — from triads to quantum mechanics</span></a></li>
-<li><a href="{{ '/the-periodic-table-from-triads/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">The periodic table from triads to quantum mechanic</span><span class="article-branch-link-heading">The periodic table: from triads to quantum mechanics</span></a></li>
-<li><a href="{{ '/learning-path-the-periodic-table/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Learning path: the periodic table from triads to quantum mechanics</span></a></li>
+<li><a href="{{ '/check-your-understanding/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Check your understanding</span><span class="article-branch-link-heading">Check your understanding: periodic table self test with explained answers</span></a></li>
 <li><a href="{{ '/lesson-7-mendeleev-vs-the-quantum-table/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Lesson 7: Mendeleev vs the quantum table</span><span class="article-branch-link-heading">Lesson 7: Mendeleev&#x27;s table versus the modern quantum table</span></a></li>
 <li><a href="{{ '/lesson-4-quantum-mechanics/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Lesson 4: Quantum mechanics and configuration</span><span class="article-branch-link-heading">Lesson 4: Quantum mechanics and electron configuration</span></a></li>
+<li><a href="{{ '/lesson-2-mendeleevs-periodic-law/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Lesson 2: Mendeleev&#x27;s periodic law</span><span class="article-branch-link-heading">Lesson 2: Mendeleev&#x27;s 1869 periodic law and its predictions</span></a></li>
 </ul>
 </section>
 </div>
@@ -672,7 +672,7 @@ While Moseley was working on X-rays, the radioactivity community was working on 
 
 The mechanism was supplied by Soddy and Kazimierz Fajans in the same year. Alpha emission removes two protons and two neutrons, shifting the product two places down the table; beta emission converts a neutron into a proton, shifting it one place up. A chain of decays therefore produces several nuclides that land on the same square. Soddy received the 1921 Nobel Prize in Chemistry for this work<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.nobelprize.org/prizes/chemistry/1921/summary/" target="_blank" rel="noopener noreferrer nofollow" aria-label="[8] View source: nobelprize.org">[8]</a><span class="citation-popover" role="note"><span class="citation-popover-source">nobelprize.org</span><span class="citation-popover-title">The Nobel Prize in Chemistry 1921 — Frederick Soddy</span></span></span>.
 
-The direct measurement came from mass spectrometry. J. J. Thomson had shown in 1913 that neon gas contained positive rays of two masses, 20 and 22; Francis Aston built the first mass spectrograph and by 1919 had confirmed that ordinary neon is a mixture, refining the instrument so that individual isotopic masses could be measured to about one part in a thousand<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.nobelprize.org/prizes/chemistry/1922/summary/" target="_blank" rel="noopener noreferrer nofollow" aria-label="[6] View source: nobelprize.org">[6]</a><span class="citation-popover" role="note"><span class="citation-popover-source">nobelprize.org</span><span class="citation-popover-title">The Nobel Prize in Chemistry 1922 — Francis William Aston</span></span></span>. Aston's "whole-number rule" — that isotopic masses are close to integers — pointed at the structure of the nucleus, and Aston received the 1922 Nobel Prize in Chemistry<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.nobelprize.org/prizes/chemistry/1922/summary/" target="_blank" rel="noopener noreferrer nofollow" aria-label="[6] View source: nobelprize.org">[6]</a><span class="citation-popover" role="note"><span class="citation-popover-source">nobelprize.org</span><span class="citation-popover-title">The Nobel Prize in Chemistry 1922 — Francis William Aston</span></span></span>. The small deviations from whole numbers are the mass defect: mass equivalent to the nuclear binding energy, via E = mc², which is why ³⁵Cl is 34.9689 u and not 35.
+The direct measurement came from mass spectrometry. J. J. Thomson had shown in 1913 that neon gas contained positive rays of two masses, 20 and 22. Francis Aston built the first mass spectrograph and by 1919 had confirmed that ordinary neon is a mixture. He refined the instrument so that individual isotopic masses could be measured to about one part in a thousand<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.nobelprize.org/prizes/chemistry/1922/summary/" target="_blank" rel="noopener noreferrer nofollow" aria-label="[6] View source: nobelprize.org">[6]</a><span class="citation-popover" role="note"><span class="citation-popover-source">nobelprize.org</span><span class="citation-popover-title">The Nobel Prize in Chemistry 1922 — Francis William Aston</span></span></span>. Aston's "whole-number rule" — that isotopic masses are close to integers — pointed at the structure of the nucleus, and Aston received the 1922 Nobel Prize in Chemistry<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.nobelprize.org/prizes/chemistry/1922/summary/" target="_blank" rel="noopener noreferrer nofollow" aria-label="[6] View source: nobelprize.org">[6]</a><span class="citation-popover" role="note"><span class="citation-popover-source">nobelprize.org</span><span class="citation-popover-title">The Nobel Prize in Chemistry 1922 — Francis William Aston</span></span></span>. The small deviations from whole numbers are the mass defect: mass equivalent to the nuclear binding energy, via E = mc², which is why ³⁵Cl is 34.9689 u and not 35.
 
 The modern instrument of record is the mass spectrometer plus the internationally agreed reference materials that make isotope ratios comparable between laboratories<span class="citation-chip-wrap"><a class="citation-chip" href="https://pubs.usgs.gov/publication/wri844136" target="_blank" rel="noopener noreferrer nofollow" aria-label="[9] View source: pubs.usgs.gov">[9]</a><span class="citation-popover" role="note"><span class="citation-popover-source">pubs.usgs.gov</span><span class="citation-popover-title">Coplen, T., Friedman, I. and O&#x27;Neil, J. R. (1984) — Comment on the IAEA report on stable isotope reference samples, USGS Water-Resources Investigations...</span></span></span>. Natural isotope abundance varies with source: hydrogen in water, for example, has a measurably different deuterium fraction depending on geography. For that reason IUPAC now publishes a range for some elements rather than a single number: hydrogen is given as 1.007 84 to 1.008 11, carbon as 12.0096 to 12.0116, and chlorine as 35.446 to 35.457<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.ciaaw.org/atomic-weights.htm" target="_blank" rel="noopener noreferrer nofollow" aria-label="[10] View source: ciaaw.org">[10]</a><span class="citation-popover" role="note"><span class="citation-popover-source">ciaaw.org</span><span class="citation-popover-title">CIAAW / IUPAC — Standard Atomic Weights</span></span></span><span class="citation-chip-wrap"><a class="citation-chip" href="https://doi.org/10.1515/pac" target="_blank" rel="noopener noreferrer nofollow" aria-label="[16] View source: doi.org">[16]</a><span class="citation-popover" role="note"><span class="citation-popover-source">doi.org</span><span class="citation-popover-title">Prohaska, T. et al. (2022) — Standard atomic weights of the elements 2021 (IUPAC Technical Report), Pure and Applied Chemistry 94(5), 573–600</span></span></span>. The single values taught in school (1.008, 12.011, 35.45) are conventional values within those intervals.
 

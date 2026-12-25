@@ -75,7 +75,7 @@
    "url": "/further-reading-periodic-table-books/",
    "title": "Further reading: periodic table books, papers and primary sources",
    "description": "Further reading page: curated books, papers, courses and primary sources with author, year and a one-line why-read note, at least 10 resources.",
-   "word_count": 2127,
+   "word_count": 2129,
    "section_count": 6,
    "sections": [
     {
@@ -106,7 +106,7 @@
    "citation_count": 43,
    "unique_sources": 29,
    "modality_counts": {
-    "statement": 72,
+    "statement": 73,
     "inference": 3,
     "reported_fact": 10,
     "disputed": 1
@@ -160,7 +160,7 @@
    "url": "/learning-path-the-periodic-table/",
    "title": "Learning path: the periodic table from triads to quantum mechanics",
    "description": "Learning path page: a staged curriculum that sequences the lessons from Döbereiner's triads to quantum mechanics, with study time, prerequisites, checkpoints...",
-   "word_count": 1908,
+   "word_count": 1907,
    "section_count": 10,
    "sections": [
     {
@@ -207,7 +207,7 @@
    "citation_count": 21,
    "unique_sources": 16,
    "modality_counts": {
-    "statement": 76,
+    "statement": 77,
     "reported_fact": 3,
     "inference": 5,
     "disputed": 1
@@ -217,7 +217,7 @@
    "url": "/lesson-1-triads-and-octaves/",
    "title": "Lesson 1: Triads, octaves and the first periodic patterns",
    "description": "Lesson page: a teachable lesson on the early periodic patterns (Döbereiner's triads, Newlands's octaves, Meyer's atomic volume curves) with learning...",
-   "word_count": 2745,
+   "word_count": 2744,
    "section_count": 10,
    "sections": [
     {
@@ -264,7 +264,7 @@
    "citation_count": 50,
    "unique_sources": 11,
    "modality_counts": {
-    "statement": 84,
+    "statement": 85,
     "speculation": 2,
     "reported_fact": 11,
     "inference": 10
@@ -317,7 +317,7 @@
    "citation_count": 42,
    "unique_sources": 8,
    "modality_counts": {
-    "statement": 83,
+    "statement": 84,
     "reported_fact": 12,
     "inference": 16,
     "disputed": 1,
@@ -328,7 +328,7 @@
    "url": "/lesson-3-atomic-number-and-moseley/",
    "title": "Lesson 3: Atomic number, isotopes and Moseley's reordering",
    "description": "Lesson page: atomic number, isotopes and Moseley's reordering of the periodic table, with learning objectives, key ideas, a worked example and practice...",
-   "word_count": 2809,
+   "word_count": 2810,
    "section_count": 10,
    "sections": [
     {
@@ -375,9 +375,9 @@
    "citation_count": 39,
    "unique_sources": 17,
    "modality_counts": {
-    "statement": 101,
+    "statement": 102,
     "inference": 10,
-    "reported_fact": 12,
+    "reported_fact": 13,
     "speculation": 2
    }
   },
@@ -385,7 +385,7 @@
    "url": "/lesson-4-quantum-mechanics/",
    "title": "Lesson 4: Quantum mechanics and electron configuration",
    "description": "Lesson page: quantum mechanics and electron configuration, explaining quantum numbers, orbitals, the Pauli exclusion principle, the aufbau principle...",
-   "word_count": 3253,
+   "word_count": 3252,
    "section_count": 9,
    "sections": [
     {
@@ -428,7 +428,7 @@
    "citation_count": 26,
    "unique_sources": 15,
    "modality_counts": {
-    "statement": 124,
+    "statement": 125,
     "inference": 10,
     "reported_fact": 10,
     "speculation": 1
@@ -438,7 +438,7 @@
    "url": "/lesson-5-periodic-trends-with-worked/",
    "title": "Lesson 5: Periodic trends with worked examples",
    "description": "Lesson page: periodic trends (atomic radius, ionisation energy, electron affinity and electronegativity) explained from electron configuration, with learning...",
-   "word_count": 3043,
+   "word_count": 3042,
    "section_count": 9,
    "sections": [
     {
@@ -481,7 +481,7 @@
    "citation_count": 28,
    "unique_sources": 9,
    "modality_counts": {
-    "statement": 115,
+    "statement": 117,
     "reported_fact": 6,
     "inference": 9
    }
@@ -608,7 +608,7 @@
    "url": "/check-your-understanding/",
    "title": "Check your understanding: periodic table self test with explained answers",
    "description": "Check your understanding page: a retrieval-practice self-test with at least 12 questions, each with a clear answer and explanation, covering history,...",
-   "word_count": 3171,
+   "word_count": 3170,
    "section_count": 7,
    "sections": [
     {
@@ -643,7 +643,7 @@
    "citation_count": 56,
    "unique_sources": 29,
    "modality_counts": {
-    "statement": 108,
+    "statement": 109,
     "reported_fact": 11,
     "inference": 18,
     "speculation": 1
@@ -2069,7 +2069,7 @@
   },
   {
    "page": "/further-reading-periodic-table-books/",
-   "text": "IUPAC, \"Standard atomic weights of the elements 2021 (IUPAC Technical Report)\", Pure and Applied Chemistry 94(5) (2022), 573–600 — the current official table of standard atomic weights, including the intervals used where natural isotopic composition varies; the authoritative source for every atomic weight quoted on this site .",
+   "text": "It is the authoritative source for every atomic weight quoted on this site .",
    "modality": "statement",
    "markers": [
     23
@@ -3791,7 +3791,7 @@
   },
   {
    "page": "/lesson-1-triads-and-octaves/",
-   "text": "Döbereiner's triads (1829), Chancourtois's telluric helix (1862), Newlands's law of octaves (1865) and Meyer's atomic volume curve (1870) all caught part of the same repeating pattern, and each failed for a diagnosable reason: they ordered elements by mass, they could not leave systematic gaps, or they could not explain how long the repeat should be .",
+   "text": "Each failed for a diagnosable reason: they ordered elements by mass, they could not leave systematic gaps, or they could not explain how long the repeat should be .",
    "modality": "statement",
    "markers": [
     10
@@ -4666,7 +4666,7 @@
   },
   {
    "page": "/lesson-2-mendeleevs-periodic-law/",
-   "text": "For eka-silicon, Mendeleev forecast an oxide EsO₂ with a density near 4.7 g cm⁻³ and a volatile liquid chloride EsCl₄ boiling below 100 °C; germanium dioxide comes in a rutile form of density about 4.7 g cm⁻³, and germanium tetrachloride boils at 83 °C .",
+   "text": "Germanium dioxide comes in a rutile form of density about 4.7 g cm⁻³, and germanium tetrachloride boils at 83 °C .",
    "modality": "inference",
    "markers": [
     3,
@@ -5346,7 +5346,7 @@
   },
   {
    "page": "/lesson-3-atomic-number-and-moseley/",
-   "text": "Thomson had shown in 1913 that neon gas contained positive rays of two masses, 20 and 22; Francis Aston built the first mass spectrograph and by 1919 had confirmed that ordinary neon is a mixture, refining the instrument so that individual isotopic masses could be measured to about one part in a thousand .",
+   "text": "He refined the instrument so that individual isotopic masses could be measured to about one part in a thousand .",
    "modality": "speculation",
    "markers": [
     6
@@ -5786,7 +5786,7 @@
   },
   {
    "page": "/lesson-4-quantum-mechanics/",
-   "text": "Samuel Goudsmit and George Uhlenbeck proposed in 1925 that the electron carries an intrinsic angular momentum of magnitude √(3)/2 ħ and a magnetic quantum number of ±½, and Paul Dirac's 1928 relativistic wave equation derived spin as a natural consequence of relativistic quantum mechanics, rather than an add-on .",
+   "text": "Paul Dirac's 1928 relativistic wave equation derived spin as a natural consequence of relativistic quantum mechanics, rather than an add-on .",
    "modality": "statement",
    "markers": [
     7

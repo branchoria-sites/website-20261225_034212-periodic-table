@@ -10,7 +10,7 @@
    "id": "/further-reading-periodic-table-books/",
    "label": "Further reading: periodic table books, papers and primary sources",
    "kind": "page",
-   "words": 2127
+   "words": 2129
   },
   {
    "id": "/glossary-periodic-table-terms-from-triad/",
@@ -22,13 +22,13 @@
    "id": "/learning-path-the-periodic-table/",
    "label": "Learning path: the periodic table from triads to quantum mechanics",
    "kind": "page",
-   "words": 1908
+   "words": 1907
   },
   {
    "id": "/lesson-1-triads-and-octaves/",
    "label": "Lesson 1: Triads, octaves and the first periodic patterns",
    "kind": "page",
-   "words": 2745
+   "words": 2744
   },
   {
    "id": "/lesson-2-mendeleevs-periodic-law/",
@@ -40,19 +40,19 @@
    "id": "/lesson-3-atomic-number-and-moseley/",
    "label": "Lesson 3: Atomic number, isotopes and Moseley's reordering",
    "kind": "page",
-   "words": 2809
+   "words": 2810
   },
   {
    "id": "/lesson-4-quantum-mechanics/",
    "label": "Lesson 4: Quantum mechanics and electron configuration",
    "kind": "page",
-   "words": 3253
+   "words": 3252
   },
   {
    "id": "/lesson-5-periodic-trends-with-worked/",
    "label": "Lesson 5: Periodic trends with worked examples",
    "kind": "page",
-   "words": 3043
+   "words": 3042
   },
   {
    "id": "/lesson-6-timeline-of-discovery/",
@@ -70,7 +70,7 @@
    "id": "/check-your-understanding/",
    "label": "Check your understanding: periodic table self test with explained answers",
    "kind": "page",
-   "words": 3171
+   "words": 3170
   }
  ],
  "edges": [
@@ -1546,6 +1546,11 @@
   },
   {
    "source": "/lesson-2-mendeleevs-periodic-law/",
+   "target": "/learning-path-the-periodic-table/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/lesson-2-mendeleevs-periodic-law/",
    "target": "/lesson-1-triads-and-octaves/",
    "kind": "links_to"
   },
@@ -1787,11 +1792,6 @@
   {
    "source": "/lesson-3-atomic-number-and-moseley/",
    "target": "/glossary-periodic-table-terms-from-triad/",
-   "kind": "links_to"
-  },
-  {
-   "source": "/lesson-3-atomic-number-and-moseley/",
-   "target": "/learning-path-the-periodic-table/",
    "kind": "links_to"
   },
   {
@@ -2391,6 +2391,11 @@
   },
   {
    "source": "/lesson-6-timeline-of-discovery/",
+   "target": "/lesson-2-mendeleevs-periodic-law/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/lesson-6-timeline-of-discovery/",
    "target": "/lesson-3-atomic-number-and-moseley/",
    "kind": "links_to"
   },
@@ -2707,11 +2712,6 @@
   {
    "source": "/lesson-7-mendeleev-vs-the-quantum-table/",
    "target": "/glossary-periodic-table-terms-from-triad/",
-   "kind": "links_to"
-  },
-  {
-   "source": "/lesson-7-mendeleev-vs-the-quantum-table/",
-   "target": "/learning-path-the-periodic-table/",
    "kind": "links_to"
   },
   {

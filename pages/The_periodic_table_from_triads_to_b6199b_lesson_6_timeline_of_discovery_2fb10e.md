@@ -439,9 +439,9 @@ sibling_links:
   short_title: 'Glossary: periodic table terms from triad to orbital'
   heading_title: 'Glossary: periodic table terms from triad to orbital'
 - basename: The_periodic_table_from_triads_to_b6199b_learning_path_6bbdd8
-  title: 'Learning path: the periodic table from triads... | The periodic table: from triads to quantum mechanics'
+  title: 'Learning path: the periodic table from triads to quantum mechanics | The periodic table: from triads to quantum mechanics'
   permalink: /learning-path-the-periodic-table/
-  short_title: 'Learning path: the periodic table from triads...'
+  short_title: 'Learning path: the periodic table from triads to quantum mechanics'
   heading_title: 'Learning path: the periodic table from triads to quantum mechanics'
 - basename: The_periodic_table_from_triads_to_b6199b_lesson_1_triads_octaves_early_patt_29a07a
   title: 'Lesson 1: Triads and octaves | The periodic table: from triads to quantum mechanics'
@@ -476,9 +476,9 @@ sibling_links:
 branch_preview_limit: 99
 up_link:
   basename: The_periodic_table_from_triads_to_b6199b
-  title: 'The periodic table: from triads to quantum mechanics'
+  title: The periodic table from triads to quantum mechanic
   permalink: /the-periodic-table-from-triads/
-  short_title: 'The periodic table: from triads to quantum mechanics'
+  short_title: The periodic table from triads to quantum mechanic
   heading_title: 'The periodic table: from triads to quantum mechanics'
 toc_items:
 - level: 2
@@ -525,8 +525,8 @@ next_link:
   permalink: /lesson-7-mendeleev-vs-the-quantum-table/
   short_title: 'Lesson 7: Mendeleev vs the quantum table'
   heading_title: 'Lesson 7: Mendeleev''s table versus the modern quantum table'
-date: '2026-12-25 07:06:26'
-last_modified_at: '2026-12-25 07:06:26'
+date: '2026-12-25 07:59:01'
+last_modified_at: '2026-12-25 07:59:01'
 header:
   og_image: /assets/images/The_periodic_table_from_triads_to_b6199b_lesson_6_timeline_of_discovery_2fb10e-overview-social-a4ddbf2bc0.jpg
   preview_image: /assets/images/The_periodic_table_from_triads_to_b6199b_lesson_6_timeline_of_discovery_2fb10e-overview.webp
@@ -596,11 +596,11 @@ By the end of this lesson you should be able to:
 <section class="related-reports-section related-reports-section-closest">
 <h3>More in this section</h3>
 <ul>
-<li><a href="{{ '/the-periodic-table-from-triads/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">The periodic table from triads to quantum mechanic</span><span class="article-branch-link-heading">The periodic table: from triads to quantum mechanics</span></a></li>
-<li><a href="{{ '/learning-path-the-periodic-table/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Learning path: the periodic table from triads to quantum mechanics</span></a></li>
+<li><a href="{{ '/check-your-understanding/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Check your understanding</span><span class="article-branch-link-heading">Check your understanding: periodic table self test with explained answers</span></a></li>
 <li><a href="{{ '/lesson-7-mendeleev-vs-the-quantum-table/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Lesson 7: Mendeleev vs the quantum table</span><span class="article-branch-link-heading">Lesson 7: Mendeleev&#x27;s table versus the modern quantum table</span></a></li>
 <li><a href="{{ '/lesson-4-quantum-mechanics/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Lesson 4: Quantum mechanics and configuration</span><span class="article-branch-link-heading">Lesson 4: Quantum mechanics and electron configuration</span></a></li>
 <li><a href="{{ '/lesson-3-atomic-number-and-moseley/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Lesson 3: Atomic number and Moseley</span><span class="article-branch-link-heading">Lesson 3: Atomic number, isotopes and Moseley&#x27;s reordering</span></a></li>
+<li><a href="{{ '/lesson-2-mendeleevs-periodic-law/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Lesson 2: Mendeleev&#x27;s periodic law</span><span class="article-branch-link-heading">Lesson 2: Mendeleev&#x27;s 1869 periodic law and its predictions</span></a></li>
 </ul>
 </section>
 </div>

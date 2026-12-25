@@ -525,8 +525,8 @@ next_link:
   permalink: /lesson-2-mendeleevs-periodic-law/
   short_title: 'Lesson 2: Mendeleev''s periodic law'
   heading_title: 'Lesson 2: Mendeleev''s 1869 periodic law and its predictions'
-date: '2026-12-25 07:06:32'
-last_modified_at: '2026-12-25 07:06:32'
+date: '2026-12-25 07:59:08'
+last_modified_at: '2026-12-25 07:59:08'
 header:
   og_image: /assets/images/The_periodic_table_from_triads_to_b6199b_lesson_1_triads_octaves_early_patt_29a07a-overview-social-f5fef8c5e3.jpg
   preview_image: /assets/images/The_periodic_table_from_triads_to_b6199b_lesson_1_triads_octaves_early_patt_29a07a-overview.webp
@@ -576,7 +576,7 @@ Related pages in this guide: [Lesson 7: Mendeleev vs the quantum table]({{ 'less
 
 ## Introduction {#introduction}
 
-The first people to spot order in the elements did not have [the periodic table]({{ 'the-periodic-table-from-triads/' | relative_url }}) in mind, and none of their schemes worked for long. Döbereiner's triads (1829), Chancourtois's telluric helix (1862), Newlands's law of octaves (1865) and Meyer's atomic volume curve (1870) all caught part of the same repeating pattern, and each failed for a diagnosable reason: they ordered elements by mass, they could not leave systematic gaps, or they could not explain how long the repeat should be<span class="citation-chip-wrap"><a class="citation-chip" href="https://doi.org/10.1002/andp.18290910217" target="_blank" rel="noopener noreferrer nofollow" aria-label="[10] View source: doi.org">[10]</a><span class="citation-popover" role="note"><span class="citation-popover-source">doi.org</span><span class="citation-popover-title">Döbereiner, J. W. (1829) — Versuch zu einer Gruppirung der elementaren Stoffe nach ihrer Analogie, Annalen der Physik und Chemie 91, 301–307</span></span></span>. That is why this lesson matters. Knowing precisely how the early schemes broke is what makes Mendeleev's 1869 table look like a solution rather than a lucky guess. Estimated study time: 45–60 minutes, with no prerequisite beyond basic familiarity with elements and atoms.
+The first people to spot order in the elements did not have [the periodic table]({{ 'the-periodic-table-from-triads/' | relative_url }}) in mind, and none of their schemes worked for long. Döbereiner's triads (1829), Chancourtois's telluric helix (1862), Newlands's law of octaves (1865) and Meyer's atomic volume curve (1870) all caught part of the same repeating pattern. Each failed for a diagnosable reason: they ordered elements by mass, they could not leave systematic gaps, or they could not explain how long the repeat should be<span class="citation-chip-wrap"><a class="citation-chip" href="https://doi.org/10.1002/andp.18290910217" target="_blank" rel="noopener noreferrer nofollow" aria-label="[10] View source: doi.org">[10]</a><span class="citation-popover" role="note"><span class="citation-popover-source">doi.org</span><span class="citation-popover-title">Döbereiner, J. W. (1829) — Versuch zu einer Gruppirung der elementaren Stoffe nach ihrer Analogie, Annalen der Physik und Chemie 91, 301–307</span></span></span>. That is why this lesson matters. Knowing precisely how the early schemes broke is what makes Mendeleev's 1869 table look like a solution rather than a lucky guess. Estimated study time: 45–60 minutes, with no prerequisite beyond basic familiarity with elements and atoms.
 
 ## Learning objectives {#learning-objectives}
 

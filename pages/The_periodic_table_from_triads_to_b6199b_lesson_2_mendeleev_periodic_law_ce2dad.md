@@ -439,9 +439,9 @@ sibling_links:
   short_title: 'Glossary: periodic table terms from triad to orbital'
   heading_title: 'Glossary: periodic table terms from triad to orbital'
 - basename: The_periodic_table_from_triads_to_b6199b_learning_path_6bbdd8
-  title: 'Learning path: the periodic table from triads to quantum mechanics | The periodic table: from triads to quantum mechanics'
+  title: 'Learning path: the periodic table from triads... | The periodic table: from triads to quantum mechanics'
   permalink: /learning-path-the-periodic-table/
-  short_title: 'Learning path: the periodic table from triads to quantum mechanics'
+  short_title: 'Learning path: the periodic table from triads...'
   heading_title: 'Learning path: the periodic table from triads to quantum mechanics'
 - basename: The_periodic_table_from_triads_to_b6199b_lesson_1_triads_octaves_early_patt_29a07a
   title: 'Lesson 1: Triads and octaves | The periodic table: from triads to quantum mechanics'
@@ -476,9 +476,9 @@ sibling_links:
 branch_preview_limit: 99
 up_link:
   basename: The_periodic_table_from_triads_to_b6199b
-  title: The periodic table from triads to quantum mechanic
+  title: 'The periodic table: from triads to quantum mechanics'
   permalink: /the-periodic-table-from-triads/
-  short_title: The periodic table from triads to quantum mechanic
+  short_title: 'The periodic table: from triads to quantum mechanics'
   heading_title: 'The periodic table: from triads to quantum mechanics'
 toc_items:
 - level: 2
@@ -522,8 +522,8 @@ next_link:
   permalink: /lesson-3-atomic-number-and-moseley/
   short_title: 'Lesson 3: Atomic number and Moseley'
   heading_title: 'Lesson 3: Atomic number, isotopes and Moseley''s reordering'
-date: '2026-12-25 07:06:27'
-last_modified_at: '2026-12-25 07:06:27'
+date: '2026-12-25 07:59:03'
+last_modified_at: '2026-12-25 07:59:03'
 header:
   og_image: /assets/images/The_periodic_table_from_triads_to_b6199b_lesson_2_mendeleev_periodic_law_ce2dad-overview-social-1aba86fc8d.jpg
   preview_image: /assets/images/The_periodic_table_from_triads_to_b6199b_lesson_2_mendeleev_periodic_law_ce2dad-overview.webp
@@ -588,11 +588,11 @@ In March 1869 Dmitri Mendeleev published a table of the 63 known elements arrang
 <section class="related-reports-section related-reports-section-closest">
 <h3>More in this section</h3>
 <ul>
-<li><a href="{{ '/check-your-understanding/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Check your understanding</span><span class="article-branch-link-heading">Check your understanding: periodic table self test with explained answers</span></a></li>
+<li><a href="{{ '/the-periodic-table-from-triads/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">The periodic table from triads to quantum mechanic</span><span class="article-branch-link-heading">The periodic table: from triads to quantum mechanics</span></a></li>
+<li><a href="{{ '/learning-path-the-periodic-table/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Learning path: the periodic table from triads to quantum mechanics</span></a></li>
 <li><a href="{{ '/lesson-7-mendeleev-vs-the-quantum-table/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Lesson 7: Mendeleev vs the quantum table</span><span class="article-branch-link-heading">Lesson 7: Mendeleev&#x27;s table versus the modern quantum table</span></a></li>
 <li><a href="{{ '/lesson-5-periodic-trends-with-worked/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Lesson 5: Periodic trends</span><span class="article-branch-link-heading">Lesson 5: Periodic trends with worked examples</span></a></li>
 <li><a href="{{ '/further-reading-periodic-table-books/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Further reading: periodic table books, papers and primary sources</span></a></li>
-<li><a href="{{ '/glossary-periodic-table-terms-from-triad/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Glossary: periodic table terms from triad to orbital</span></a></li>
 </ul>
 </section>
 </div>
@@ -642,7 +642,7 @@ The three confirmed predictions are summarised below. Predicted figures are Mend
 | Eka-aluminium (below aluminium) | 68 | Gallium, 1875, Paul-Émile Lecoq de Boisbaudran | 69.72 | 5.9–6.0 | 5.91 |
 | Eka-silicon (below silicon) | 72 | Germanium, 1886, Clemens Winkler | 72.63 | 5.5 | 5.34 |
 
-Two further predictions were filled only in the twentieth century: eka-manganese became technetium, the first artificially produced element, made by Carlo Perrier and Emilio Segrè in 1937, and dvi-manganese became rhenium, identified by Walter Noddack, Ida Tacke and Otto Berg in 1925<span class="citation-chip-wrap"><a class="citation-chip" href="https://chem.libretexts.org/Bookshelves/Introductory_Chemistry/Chemistry_for_Changing_Times_(Hill_and_McCreary)/02%3A_Atoms/2.05%3A_Mendeleev_and_Periodic_Table" target="_blank" rel="noopener noreferrer nofollow" aria-label="[3] View source: chem.libretexts.org">[3]</a><span class="citation-popover" role="note"><span class="citation-popover-source">chem.libretexts.org</span><span class="citation-popover-title">Chemistry LibreTexts — 2.5: Mendeleev and Periodic Table</span></span></span>. The prediction therefore had a record extending well beyond the nineteenth century. The oxide and chloride predictions were often sharper than the density predictions. For eka-silicon, Mendeleev forecast an oxide EsO₂ with a density near 4.7 g cm⁻³ and a volatile liquid chloride EsCl₄ boiling below 100 °C; germanium dioxide comes in a rutile form of density about 4.7 g cm⁻³, and germanium tetrachloride boils at 83 °C<span class="citation-chip-wrap"><a class="citation-chip" href="https://chem.libretexts.org/Bookshelves/Introductory_Chemistry/Chemistry_for_Changing_Times_(Hill_and_McCreary)/02%3A_Atoms/2.05%3A_Mendeleev_and_Periodic_Table" target="_blank" rel="noopener noreferrer nofollow" aria-label="[3] View source: chem.libretexts.org">[3]</a><span class="citation-popover" role="note"><span class="citation-popover-source">chem.libretexts.org</span><span class="citation-popover-title">Chemistry LibreTexts — 2.5: Mendeleev and Periodic Table</span></span></span><span class="citation-chip-wrap"><a class="citation-chip" href="https://periodic-table.rsc.org/" target="_blank" rel="noopener noreferrer nofollow" aria-label="[5] View source: periodic-table.rsc.org">[5]</a><span class="citation-popover" role="note"><span class="citation-popover-source">periodic-table.rsc.org</span><span class="citation-popover-title">Royal Society of Chemistry — Periodic Table (element data for gallium, scandium, germanium</span></span></span>.
+Two further predictions were filled only in the twentieth century: eka-manganese became technetium, the first artificially produced element, made by Carlo Perrier and Emilio Segrè in 1937, and dvi-manganese became rhenium, identified by Walter Noddack, Ida Tacke and Otto Berg in 1925<span class="citation-chip-wrap"><a class="citation-chip" href="https://chem.libretexts.org/Bookshelves/Introductory_Chemistry/Chemistry_for_Changing_Times_(Hill_and_McCreary)/02%3A_Atoms/2.05%3A_Mendeleev_and_Periodic_Table" target="_blank" rel="noopener noreferrer nofollow" aria-label="[3] View source: chem.libretexts.org">[3]</a><span class="citation-popover" role="note"><span class="citation-popover-source">chem.libretexts.org</span><span class="citation-popover-title">Chemistry LibreTexts — 2.5: Mendeleev and Periodic Table</span></span></span>. The prediction therefore had a record extending well beyond the nineteenth century. The oxide and chloride predictions were often sharper than the density predictions. For eka-silicon, Mendeleev forecast an oxide EsO₂ with a density near 4.7 g cm⁻³ and a volatile liquid chloride EsCl₄ boiling below 100 °C. Germanium dioxide comes in a rutile form of density about 4.7 g cm⁻³, and germanium tetrachloride boils at 83 °C<span class="citation-chip-wrap"><a class="citation-chip" href="https://chem.libretexts.org/Bookshelves/Introductory_Chemistry/Chemistry_for_Changing_Times_(Hill_and_McCreary)/02%3A_Atoms/2.05%3A_Mendeleev_and_Periodic_Table" target="_blank" rel="noopener noreferrer nofollow" aria-label="[3] View source: chem.libretexts.org">[3]</a><span class="citation-popover" role="note"><span class="citation-popover-source">chem.libretexts.org</span><span class="citation-popover-title">Chemistry LibreTexts — 2.5: Mendeleev and Periodic Table</span></span></span><span class="citation-chip-wrap"><a class="citation-chip" href="https://periodic-table.rsc.org/" target="_blank" rel="noopener noreferrer nofollow" aria-label="[5] View source: periodic-table.rsc.org">[5]</a><span class="citation-popover" role="note"><span class="citation-popover-source">periodic-table.rsc.org</span><span class="citation-popover-title">Royal Society of Chemistry — Periodic Table (element data for gallium, scandium, germanium</span></span></span>.
 
 ## Worked example: predicting gallium from eka-aluminium {#worked-example-predicting-gallium-from-eka-aluminium}
 

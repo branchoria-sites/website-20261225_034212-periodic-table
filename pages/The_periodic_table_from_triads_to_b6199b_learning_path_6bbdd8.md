@@ -527,8 +527,8 @@ next_link:
   permalink: /lesson-1-triads-and-octaves/
   short_title: 'Lesson 1: Triads and octaves'
   heading_title: 'Lesson 1: Triads, octaves and the first periodic patterns'
-date: '2026-12-25 07:06:13'
-last_modified_at: '2026-12-25 07:06:13'
+date: '2026-12-25 07:58:48'
+last_modified_at: '2026-12-25 07:58:48'
 header:
   og_image: /assets/images/The_periodic_table_from_triads_to_b6199b_learning_path_6bbdd8-overview-social-0d7a9335c0.jpg
   preview_image: /assets/images/The_periodic_table_from_triads_to_b6199b_learning_path_6bbdd8-overview.webp
@@ -595,7 +595,7 @@ Related pages in this guide: [Lesson 7: Mendeleev vs the quantum table]({{ 'less
 
 ## Introduction {#introduction}
 
-The most efficient way to learn this material is not to memorise the table and then bolt on quantum mechanics, but to follow the problem historically: chemists found a repeating pattern, Mendeleev turned it into predictions, Moseley identified the ordering quantity, and quantum mechanics explained why. This learning path sequences that argument into six stages, totalling roughly 5.5–7 hours of study plus a short [self-test]({{ 'check-your-understanding/' | relative_url }}). It assumes you can read an element symbol and understand that atoms contain protons, neutrons and electrons; it does not assume calculus or prior quantum mechanics. Each stage names its lesson, states a checkpoint and ends with a concrete outcome you should be able to demonstrate before moving on.
+The most efficient way to learn this material is not to memorise the table and then bolt on quantum mechanics. Follow the problem historically instead: chemists found a repeating pattern, Mendeleev turned it into predictions, Moseley identified the ordering quantity, and quantum mechanics explained why. This learning path sequences that argument into six stages, totalling roughly 5.5–7 hours of study plus a short [self-test]({{ 'check-your-understanding/' | relative_url }}). It assumes you can read an element symbol and understand that atoms contain protons, neutrons and electrons; it does not assume calculus or prior quantum mechanics. Each stage names its lesson, states a checkpoint and ends with a concrete outcome you should be able to demonstrate before moving on.
 
 ## Learning path overview {#learning-path-overview}
 

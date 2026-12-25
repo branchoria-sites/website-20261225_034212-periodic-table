@@ -512,8 +512,8 @@ next_link:
   permalink: /further-reading-periodic-table-books/
   short_title: 'Further reading: periodic table books, papers and primary sources'
   heading_title: 'Further reading: periodic table books, papers and primary sources'
-date: '2026-12-25 07:06:14'
-last_modified_at: '2026-12-25 07:06:14'
+date: '2026-12-25 07:58:46'
+last_modified_at: '2026-12-25 07:58:46'
 header:
   og_image: /assets/images/The_periodic_table_from_triads_to_b6199b_self_test_e87b9e-overview-social-6cbfe82473.jpg
   preview_image: /assets/images/The_periodic_table_from_triads_to_b6199b_self_test_e87b9e-overview.webp
@@ -774,7 +774,7 @@ Explanation: Successive ionisation energies rise with each step because removing
 
 ## What your mistakes are telling you {#what-your-mistakes-are-telling-you}
 
-Errors in this self-test are more informative than a score. A wrong answer on question 1 or 6 usually points to a gap in the Moseley material rather than in arithmetic: if you cannot explain why atomic number rather than atomic weight governs the order, return to [Lesson 3]({{ 'lesson-3-atomic-number-and-moseley/' | relative_url }}) and the discussion of isotopes. Mistakes on questions 9 to 12 suggest that the quantum rules are being treated as memorised rules of thumb rather than as consequences of the quantum numbers; [Lesson 4]({{ 'lesson-4-quantum-mechanics/' | relative_url }}) unpacks the derivation, and knowing why the Pauli principle produces 2, 6, 10 and 14 will make the block widths obvious.
+Errors in this self-test are more informative than a score. A wrong answer on question 1 or 6 usually points to a gap in the Moseley material rather than in arithmetic: if you cannot explain why atomic number rather than atomic weight governs the order, return to [Lesson 3]({{ 'lesson-3-atomic-number-and-moseley/' | relative_url }}) and the discussion of isotopes. Mistakes on questions 9 to 12 suggest that the quantum rules are being treated as memorised rules of thumb rather than as consequences of the quantum numbers. [Lesson 4]({{ 'lesson-4-quantum-mechanics/' | relative_url }}) unpacks the derivation. Knowing why the Pauli principle produces 2, 6, 10 and 14 will make the block widths obvious.
 
 Errors on the trend questions usually fall into two groups. Reversing magnesium and aluminium, or nitrogen and oxygen, means the subshell and pairing anomalies have not been internalised — practise by writing the configuration before predicting the trend, never the other way round. Reversing potassium and sodium means you are counting protons rather than comparing shells; the effective nuclear charge calculation for both species gives the same answer, about 2.20, which is the point. Errors on question 16 usually trace to comparing electron counts rather than nuclear charges in an isoelectronic series.
 

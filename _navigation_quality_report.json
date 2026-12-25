@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-25T07:07:54.070950Z",
+  "generated_at_utc": "2026-12-25T08:00:53.510276Z",
   "report_schema_version": 1,
   "summary": {
     "total_pages_with_permalink": 13,
@@ -139,15 +139,9 @@
         "related_panel_inbound_count": 7
       },
       {
-        "basename": "The_periodic_table_from_triads_to_b6199b_glossary_407257",
-        "title": "Glossary: periodic table terms from triad to orbital",
-        "permalink": "/glossary-periodic-table-terms-from-triad/",
-        "related_panel_inbound_count": 7
-      },
-      {
-        "basename": "The_periodic_table_from_triads_to_b6199b_learning_path_6bbdd8",
-        "title": "Learning path: the periodic table from triads to quantum mechanics",
-        "permalink": "/learning-path-the-periodic-table/",
+        "basename": "The_periodic_table_from_triads_to_b6199b_lesson_2_mendeleev_periodic_law_ce2dad",
+        "title": "Lesson 2: Mendeleev's periodic law",
+        "permalink": "/lesson-2-mendeleevs-periodic-law/",
         "related_panel_inbound_count": 7
       },
       {
@@ -157,10 +151,22 @@
         "related_panel_inbound_count": 7
       },
       {
+        "basename": "The_periodic_table_from_triads_to_b6199b_glossary_407257",
+        "title": "Glossary: periodic table terms from triad to orbital",
+        "permalink": "/glossary-periodic-table-terms-from-triad/",
+        "related_panel_inbound_count": 6
+      },
+      {
         "basename": "The_periodic_table_from_triads_to_b6199b",
         "title": "The periodic table: from triads to quantum mechanics",
         "permalink": "/the-periodic-table-from-triads/",
-        "related_panel_inbound_count": 6
+        "related_panel_inbound_count": 5
+      },
+      {
+        "basename": "The_periodic_table_from_triads_to_b6199b_learning_path_6bbdd8",
+        "title": "Learning path: the periodic table from triads to quantum mechanics",
+        "permalink": "/learning-path-the-periodic-table/",
+        "related_panel_inbound_count": 5
       },
       {
         "basename": "The_periodic_table_from_triads_to_b6199b_lesson_3_atomic_number_moseley_iso_4dcb53",
@@ -169,21 +175,15 @@
         "related_panel_inbound_count": 5
       },
       {
-        "basename": "The_periodic_table_from_triads_to_b6199b_lesson_2_mendeleev_periodic_law_ce2dad",
-        "title": "Lesson 2: Mendeleev's periodic law",
-        "permalink": "/lesson-2-mendeleevs-periodic-law/",
-        "related_panel_inbound_count": 4
+        "basename": "The_periodic_table_from_triads_to_b6199b_self_test_e87b9e",
+        "title": "Check your understanding: periodic table self test with explained answers",
+        "permalink": "/check-your-understanding/",
+        "related_panel_inbound_count": 3
       },
       {
         "basename": "The_periodic_table_from_triads_to_b6199b_lesson_6_timeline_of_discovery_2fb10e",
         "title": "Lesson 6: Timeline of discovery — from triads to quantum mechanics",
         "permalink": "/lesson-6-timeline-of-discovery/",
-        "related_panel_inbound_count": 2
-      },
-      {
-        "basename": "The_periodic_table_from_triads_to_b6199b_self_test_e87b9e",
-        "title": "Check your understanding: periodic table self test with explained answers",
-        "permalink": "/check-your-understanding/",
         "related_panel_inbound_count": 2
       },
       {
@@ -1863,13 +1863,7 @@
       },
       {
         "from": "The_periodic_table_from_triads_to_b6199b_lesson_6_timeline_of_discovery_2fb10e",
-        "to": "The_periodic_table_from_triads_to_b6199b",
-        "type": "related_report",
-        "cross_root": false
-      },
-      {
-        "from": "The_periodic_table_from_triads_to_b6199b_lesson_6_timeline_of_discovery_2fb10e",
-        "to": "The_periodic_table_from_triads_to_b6199b_learning_path_6bbdd8",
+        "to": "The_periodic_table_from_triads_to_b6199b_self_test_e87b9e",
         "type": "related_report",
         "cross_root": false
       },
@@ -1892,8 +1886,20 @@
         "cross_root": false
       },
       {
+        "from": "The_periodic_table_from_triads_to_b6199b_lesson_6_timeline_of_discovery_2fb10e",
+        "to": "The_periodic_table_from_triads_to_b6199b_lesson_2_mendeleev_periodic_law_ce2dad",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
         "from": "The_periodic_table_from_triads_to_b6199b_lesson_2_mendeleev_periodic_law_ce2dad",
-        "to": "The_periodic_table_from_triads_to_b6199b_self_test_e87b9e",
+        "to": "The_periodic_table_from_triads_to_b6199b",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "The_periodic_table_from_triads_to_b6199b_lesson_2_mendeleev_periodic_law_ce2dad",
+        "to": "The_periodic_table_from_triads_to_b6199b_learning_path_6bbdd8",
         "type": "related_report",
         "cross_root": false
       },
@@ -1912,12 +1918,6 @@
       {
         "from": "The_periodic_table_from_triads_to_b6199b_lesson_2_mendeleev_periodic_law_ce2dad",
         "to": "The_periodic_table_from_triads_to_b6199b_further_reading_e99a0a",
-        "type": "related_report",
-        "cross_root": false
-      },
-      {
-        "from": "The_periodic_table_from_triads_to_b6199b_lesson_2_mendeleev_periodic_law_ce2dad",
-        "to": "The_periodic_table_from_triads_to_b6199b_glossary_407257",
         "type": "related_report",
         "cross_root": false
       },
@@ -1959,13 +1959,7 @@
       },
       {
         "from": "The_periodic_table_from_triads_to_b6199b_lesson_3_atomic_number_moseley_iso_4dcb53",
-        "to": "The_periodic_table_from_triads_to_b6199b",
-        "type": "related_report",
-        "cross_root": false
-      },
-      {
-        "from": "The_periodic_table_from_triads_to_b6199b_lesson_3_atomic_number_moseley_iso_4dcb53",
-        "to": "The_periodic_table_from_triads_to_b6199b_learning_path_6bbdd8",
+        "to": "The_periodic_table_from_triads_to_b6199b_self_test_e87b9e",
         "type": "related_report",
         "cross_root": false
       },
@@ -1982,6 +1976,18 @@
         "cross_root": false
       },
       {
+        "from": "The_periodic_table_from_triads_to_b6199b_lesson_3_atomic_number_moseley_iso_4dcb53",
+        "to": "The_periodic_table_from_triads_to_b6199b_lesson_2_mendeleev_periodic_law_ce2dad",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "The_periodic_table_from_triads_to_b6199b_lesson_4_quantum_mechanics_electro_db907f",
+        "to": "The_periodic_table_from_triads_to_b6199b_learning_path_6bbdd8",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
         "from": "The_periodic_table_from_triads_to_b6199b_lesson_4_quantum_mechanics_electro_db907f",
         "to": "The_periodic_table_from_triads_to_b6199b_lesson_2_mendeleev_periodic_law_ce2dad",
         "type": "related_report",
@@ -1989,19 +1995,13 @@
       },
       {
         "from": "The_periodic_table_from_triads_to_b6199b_lesson_4_quantum_mechanics_electro_db907f",
-        "to": "The_periodic_table_from_triads_to_b6199b_self_test_e87b9e",
+        "to": "The_periodic_table_from_triads_to_b6199b",
         "type": "related_report",
         "cross_root": false
       },
       {
         "from": "The_periodic_table_from_triads_to_b6199b_lesson_4_quantum_mechanics_electro_db907f",
         "to": "The_periodic_table_from_triads_to_b6199b_lesson_7_mendeleev_versus_modern_q_af56c8",
-        "type": "related_report",
-        "cross_root": false
-      },
-      {
-        "from": "The_periodic_table_from_triads_to_b6199b_lesson_4_quantum_mechanics_electro_db907f",
-        "to": "The_periodic_table_from_triads_to_b6199b_learning_path_6bbdd8",
         "type": "related_report",
         "cross_root": false
       },
@@ -2055,19 +2055,19 @@
       },
       {
         "from": "The_periodic_table_from_triads_to_b6199b_lesson_7_mendeleev_versus_modern_q_af56c8",
-        "to": "The_periodic_table_from_triads_to_b6199b",
-        "type": "related_report",
-        "cross_root": false
-      },
-      {
-        "from": "The_periodic_table_from_triads_to_b6199b_lesson_7_mendeleev_versus_modern_q_af56c8",
-        "to": "The_periodic_table_from_triads_to_b6199b_learning_path_6bbdd8",
+        "to": "The_periodic_table_from_triads_to_b6199b_self_test_e87b9e",
         "type": "related_report",
         "cross_root": false
       },
       {
         "from": "The_periodic_table_from_triads_to_b6199b_lesson_7_mendeleev_versus_modern_q_af56c8",
         "to": "The_periodic_table_from_triads_to_b6199b_lesson_4_quantum_mechanics_electro_db907f",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "The_periodic_table_from_triads_to_b6199b_lesson_7_mendeleev_versus_modern_q_af56c8",
+        "to": "The_periodic_table_from_triads_to_b6199b_lesson_2_mendeleev_periodic_law_ce2dad",
         "type": "related_report",
         "cross_root": false
       }
