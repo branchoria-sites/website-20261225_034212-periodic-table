@@ -64,7 +64,7 @@ ui_strings:
   citation_meta_published: 'Published: {text}'
   citation_meta_accessed: 'Accessed: {text}'
   citation_view_source: 'View source: {text}'
-  citation_snippet_endnote_fallback: Source details in endnotes.
+  citation_snippet_endnote_fallback: See endnote {number}.
   citation_open_source_on: Open source on {text}.
   show_appearance_settings: Show appearance settings
   appearance_menu_moved_here: The appearance menu has moved here.
@@ -476,9 +476,9 @@ sibling_links:
 branch_preview_limit: 99
 up_link:
   basename: The_periodic_table_from_triads_to_b6199b
-  title: The periodic table from triads to quantum mechanic
+  title: 'The periodic table: from triads to quantum mechanics'
   permalink: /the-periodic-table-from-triads/
-  short_title: The periodic table from triads to quantum mechanic
+  short_title: 'The periodic table: from triads to quantum mechanics'
   heading_title: 'The periodic table: from triads to quantum mechanics'
 toc_items:
 - level: 2
@@ -522,8 +522,8 @@ prev_link:
   permalink: /lesson-6-timeline-of-discovery/
   short_title: 'Lesson 6: Timeline of discovery'
   heading_title: 'Lesson 6: Timeline of discovery'
-date: '2026-12-25 15:23:21'
-last_modified_at: '2026-12-25 15:23:21'
+date: '2026-12-25 20:41:03'
+last_modified_at: '2026-12-25 20:41:03'
 header:
   og_image: /assets/images/The_periodic_table_from_triads_to_b6199b_lesson_7_mendeleev_versus_modern_q_af56c8-overview-social-0d41b04488.jpg
   preview_image: /assets/images/The_periodic_table_from_triads_to_b6199b_lesson_7_mendeleev_versus_modern_q_af56c8-overview.webp
@@ -541,8 +541,8 @@ overview_data:
   - Explain why the modern table is better at explaining anomalies, but why Mendeleev's predictions were a stronger form of evidence than anything the quantum table could produce retrospectively.
   - Describe how groups, periods and blocks are defined today, and how a new element is confirmed and named under IUPAC procedures.
   - Identify which features of the table remain genuinely open — placement conventions, relativistic effects at high Z, and the question of where the table ends — and distinguish those from settled science.
-  summary: 'The modern quantum table is strictly better than Mendeleev''s, and not merely because it has more elements. It orders by the quantity that actually determines chemical behaviour — the proton count — and it explains why the pattern repeats instead of merely recording that it does. But Mendeleev''s 1869 table has one advantage that is hard to replicate: it was built before the underlying theory existed, so its success…'
-  intro: 'The modern quantum table is strictly better than Mendeleev''s, and not merely because it has more elements. It orders by the quantity that actually determines chemical behaviour — the proton count — and it explains why the pattern repeats instead of merely recording that it does. But Mendeleev''s 1869 table has one advantage that is hard to replicate: it was built before the underlying theory existed, so its success…'
+  summary: The modern quantum table is strictly better than Mendeleev's, and not merely because it has more elements. It orders by the quantity that actually determines chemical behaviour — the proton count — and it explains why the pattern repeats instead of merely recording that it does.
+  intro: The modern quantum table is strictly better than Mendeleev's, and not merely because it has more elements. It orders by the quantity that actually determines chemical behaviour — the proton count — and it explains why the pattern repeats instead of merely recording that it does.
   heading: 'Lesson 7: Mendeleev''s table vs the quantum table'
 archetype: educational
 page_role: lesson
@@ -578,7 +578,7 @@ role_data:
   heading: 'Lesson 7: Mendeleev''s table vs the quantum table'
 source_count: 20
 ---
-<p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated 2026-12-25</span></p>
+<p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated 25 December 2026</span></p>
 
 <!-- phoenix-provider: api model=deepseek-v4.1-flash-free mode=thinking+web_search requested_mode=thinking+web_search retrieval=enabled sources=2 grounding=retrieved citations=from-retrieved-sources -->
 
@@ -588,7 +588,7 @@ Related pages in this guide: [Lesson 2: Mendeleev's periodic law]({{ 'lesson-2-m
 
 
 
-<figure class="article-media-figure article-media-figure-overview"><img src="{{ "/assets/images/The_periodic_table_from_triads_to_b6199b_lesson_7_mendeleev_versus_modern_q_af56c8-overview.webp" | relative_url }}" alt="Overview image for Lesson 7: Mendeleev vs the quantum table" width="1344" height="768" loading="lazy" decoding="async" fetchpriority="low"><figcaption class="article-media-caption"><span class="article-media-caption-label">Illustrative overview</span></figcaption></figure>
+<figure class="article-media-figure article-media-figure-overview"><img src="{{ "/assets/images/The_periodic_table_from_triads_to_b6199b_lesson_7_mendeleev_versus_modern_q_af56c8-overview.webp" | relative_url }}" alt="Lesson page with a comparison: Mendeleev&#x27;s 1869 table versus the modern quantum-mechanical periodic table, covering ordering, structure, predictive power,..." width="1344" height="768" loading="lazy" decoding="async" fetchpriority="low"><figcaption class="article-media-caption"><span class="article-media-caption-label">Overview illustration</span><span class="article-media-caption-text">Lesson page with a comparison: Mendeleev&#x27;s 1869 table versus the modern quantum-mechanical periodic table, covering ordering, structure, predictive power,...</span></figcaption></figure>
 
 ## Introduction {#introduction}
 
@@ -608,9 +608,9 @@ By the end of this lesson you should be able to:
 <section class="related-reports-section related-reports-section-closest">
 <h3>More in this section</h3>
 <ul>
-<li><a href="{{ '/check-your-understanding-periodic-table/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Check your understanding: periodic table self test</span></a></li>
+<li><a href="{{ '/lesson-2-mendeleevs-periodic-law/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Lesson 2: Mendeleev&#x27;s periodic law</span><span class="article-branch-link-heading">Lesson 2: Mendeleev&#x27;s 1869 periodic law</span></a></li>
 <li><a href="{{ '/lesson-3-atomic-number-and-moseley/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Lesson 3: Atomic number and Moseley</span><span class="article-branch-link-heading">Lesson 3: Atomic number and Moseley&#x27;s reordering</span></a></li>
-<li><a href="{{ '/lesson-6-timeline-of-discovery/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Lesson 6: Timeline of discovery</span></a></li>
+<li><a href="{{ '/the-periodic-table-from-triads/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">The periodic table from triads to quantum mechanic</span><span class="article-branch-link-heading">The periodic table: from triads to quantum mechanics</span></a></li>
 <li><a href="{{ '/learning-path-the-periodic-table/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Learning path: the periodic table from triads</span></a></li>
 <li><a href="{{ '/lesson-4-quantum-mechanics/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Lesson 4: Quantum mechanics and configuration</span><span class="article-branch-link-heading">Lesson 4: Quantum mechanics and electron configuration</span></a></li>
 </ul>

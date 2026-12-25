@@ -64,7 +64,7 @@ ui_strings:
   citation_meta_published: 'Published: {text}'
   citation_meta_accessed: 'Accessed: {text}'
   citation_view_source: 'View source: {text}'
-  citation_snippet_endnote_fallback: Source details in endnotes.
+  citation_snippet_endnote_fallback: See endnote {number}.
   citation_open_source_on: Open source on {text}.
   show_appearance_settings: Show appearance settings
   appearance_menu_moved_here: The appearance menu has moved here.
@@ -476,9 +476,9 @@ sibling_links:
 branch_preview_limit: 99
 up_link:
   basename: The_periodic_table_from_triads_to_b6199b
-  title: The periodic table from triads to quantum mechanic
+  title: 'The periodic table: from triads to quantum mechanics'
   permalink: /the-periodic-table-from-triads/
-  short_title: The periodic table from triads to quantum mechanic
+  short_title: 'The periodic table: from triads to quantum mechanics'
   heading_title: 'The periodic table: from triads to quantum mechanics'
 toc_items:
 - level: 2
@@ -528,8 +528,8 @@ next_link:
   permalink: /lesson-4-quantum-mechanics/
   short_title: 'Lesson 4: Quantum mechanics and configuration'
   heading_title: 'Lesson 4: Quantum mechanics and electron configuration'
-date: '2026-12-25 15:22:57'
-last_modified_at: '2026-12-25 15:22:57'
+date: '2026-12-25 20:40:49'
+last_modified_at: '2026-12-25 20:40:49'
 header:
   og_image: /assets/images/The_periodic_table_from_triads_to_b6199b_lesson_3_atomic_number_moseley_iso_4dcb53-overview-social-347e25b817.jpg
   preview_image: /assets/images/The_periodic_table_from_triads_to_b6199b_lesson_3_atomic_number_moseley_iso_4dcb53-overview.webp
@@ -547,8 +547,8 @@ overview_data:
   - Use Moseley's law to assign an element from a measured X-ray wavelength, and state the accuracy you should expect.
   - Describe how isotopes were discovered and how mass spectrometry determines atomic weights.
   - Explain how the noble gases and the radioactive elements reshaped the table between 1894 and 1923.
-  summary: Mendeleev's table worked brilliantly and was still built on the wrong number. Between 1913 and 1914, Henry Moseley measured the X-ray emission lines of about forty elements and showed that their frequencies depend on a single integer — the charge on the nucleus — with a precision that made the ordering unambiguous. That integer, the atomic number, replaced atomic weight as the periodic table's organising principle…
-  intro: Mendeleev's table worked brilliantly and was still built on the wrong number. Between 1913 and 1914, Henry Moseley measured the X-ray emission lines of about forty elements and showed that their frequencies depend on a single integer — the charge on the nucleus — with a precision that made the ordering unambiguous. That integer, the atomic number, replaced atomic weight as the periodic table's organising principle…
+  summary: Mendeleev's table worked brilliantly and was still built on the wrong number. Between 1913 and 1914, Henry Moseley measured the X-ray emission lines of about forty elements and showed that their frequencies depend on a single integer — the charge on the nucleus — with a precision that made the ordering unambiguous.
+  intro: Mendeleev's table worked brilliantly and was still built on the wrong number. Between 1913 and 1914, Henry Moseley measured the X-ray emission lines of about forty elements and showed that their frequencies depend on a single integer — the charge on the nucleus — with a precision that made the ordering unambiguous.
   heading: 'Lesson 3: Atomic number and Moseley''s reordering'
 archetype: educational
 page_role: lesson
@@ -582,7 +582,7 @@ role_data:
   heading: 'Lesson 3: Atomic number and Moseley''s reordering'
 source_count: 17
 ---
-<p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated 2026-12-25</span></p>
+<p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated 25 December 2026</span></p>
 
 <!-- phoenix-provider: api model=deepseek-v4.1-flash-free mode=thinking+web_search requested_mode=thinking+web_search retrieval=enabled sources=7 grounding=retrieved citations=from-retrieved-sources -->
 
@@ -590,7 +590,7 @@ Related pages in this guide: [Lesson 1: Triads and octaves]({{ 'lesson-1-triads-
 
 
 
-<figure class="article-media-figure article-media-figure-overview"><img src="{{ "/assets/images/The_periodic_table_from_triads_to_b6199b_lesson_3_atomic_number_moseley_iso_4dcb53-overview.webp" | relative_url }}" alt="Overview image for Lesson 3: Atomic number and Moseley" width="1344" height="768" loading="lazy" decoding="async" fetchpriority="low"><figcaption class="article-media-caption"><span class="article-media-caption-label">Illustrative overview</span></figcaption></figure>
+<figure class="article-media-figure article-media-figure-overview"><img src="{{ "/assets/images/The_periodic_table_from_triads_to_b6199b_lesson_3_atomic_number_moseley_iso_4dcb53-overview.webp" | relative_url }}" alt="Lesson page: atomic number, isotopes and Moseley&#x27;s reordering of the periodic table, with learning objectives, key ideas, a worked example and practice..." width="1344" height="768" loading="lazy" decoding="async" fetchpriority="low"><figcaption class="article-media-caption"><span class="article-media-caption-label">Overview illustration</span><span class="article-media-caption-text">Lesson page: atomic number, isotopes and Moseley&#x27;s reordering of the periodic table, with learning objectives, key ideas, a worked example and practice...</span></figcaption></figure>
 
 ## Introduction {#introduction}
 
@@ -610,8 +610,8 @@ By the end of this lesson you should be able to:
 <section class="related-reports-section related-reports-section-closest">
 <h3>More in this section</h3>
 <ul>
-<li><a href="{{ '/lesson-6-timeline-of-discovery/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Lesson 6: Timeline of discovery</span></a></li>
-<li><a href="{{ '/check-your-understanding-periodic-table/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Check your understanding: periodic table self test</span></a></li>
+<li><a href="{{ '/lesson-2-mendeleevs-periodic-law/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Lesson 2: Mendeleev&#x27;s periodic law</span><span class="article-branch-link-heading">Lesson 2: Mendeleev&#x27;s 1869 periodic law</span></a></li>
+<li><a href="{{ '/the-periodic-table-from-triads/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">The periodic table from triads to quantum mechanic</span><span class="article-branch-link-heading">The periodic table: from triads to quantum mechanics</span></a></li>
 <li><a href="{{ '/learning-path-the-periodic-table/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Learning path: the periodic table from triads</span></a></li>
 <li><a href="{{ '/lesson-7-mendeleev-vs-the-quantum-table/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Lesson 7: Mendeleev vs the quantum table</span><span class="article-branch-link-heading">Lesson 7: Mendeleev&#x27;s table vs the quantum table</span></a></li>
 <li><a href="{{ '/lesson-4-quantum-mechanics/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Lesson 4: Quantum mechanics and configuration</span><span class="article-branch-link-heading">Lesson 4: Quantum mechanics and electron configuration</span></a></li>

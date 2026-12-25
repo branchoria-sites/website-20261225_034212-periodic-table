@@ -3,7 +3,7 @@ layout: default
 title: "Privacy Policy"
 permalink: /privacy-policy/
 description: "How this site handles privacy, analytics, cookies and affiliate links."
-last_modified_at: "2026-12-25 15:23:33"
+last_modified_at: "2026-12-25 20:41:07"
 structured_data_article: false
 toc_items:
   - level: 2
@@ -27,6 +27,16 @@ toc_items:
   - level: 2
     text: "Questions"
     id: "questions"
+overview_data:
+  heading: "Privacy Policy"
+  intro: "The site is served as static files by GitHub Pages. GitHub's own privacy policy governs the hosting service; this site does not run a server of its own and does not store visitor data."
+  summary: "The site is served as static files by GitHub Pages. GitHub's own privacy policy governs the hosting service; this site does not run a server of its own and does not store visitor data."
+  key_facts:
+    - "The site is served as static files by GitHub Pages."
+    - "GitHub's own privacy policy governs the hosting service; this site does not run a server of its own and does not store visitor data."
+    - "This site does not currently use analytics tracking services."
+    - "Pages may embed YouTube video players."
+    - "When a page with an embedded player loads, YouTube (Google) receives request data from your browser and may set its own cookies under its own privacy policy."
 ---
 Periodic Table: Triads to Quantum is a static, informational reference site. It has no accounts, no registration, no comments and no newsletter, and it does not ask visitors for personal information.
 

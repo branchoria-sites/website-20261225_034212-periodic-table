@@ -66,7 +66,7 @@ ui_strings:
   citation_meta_published: 'Published: {text}'
   citation_meta_accessed: 'Accessed: {text}'
   citation_view_source: 'View source: {text}'
-  citation_snippet_endnote_fallback: Source details in endnotes.
+  citation_snippet_endnote_fallback: See endnote {number}.
   citation_open_source_on: Open source on {text}.
   show_appearance_settings: Show appearance settings
   appearance_menu_moved_here: The appearance menu has moved here.
@@ -478,9 +478,9 @@ sibling_links:
 branch_preview_limit: 99
 up_link:
   basename: The_periodic_table_from_triads_to_b6199b
-  title: 'The periodic table: from triads to quantum mechanics'
+  title: The periodic table from triads to quantum mechanic
   permalink: /the-periodic-table-from-triads/
-  short_title: 'The periodic table: from triads to quantum mechanics'
+  short_title: The periodic table from triads to quantum mechanic
   heading_title: 'The periodic table: from triads to quantum mechanics'
 toc_items:
 - level: 2
@@ -515,8 +515,8 @@ next_link:
   permalink: /glossary-periodic-table-terms-from-triad/
   short_title: 'Glossary: periodic table terms from triad to orbital'
   heading_title: 'Glossary: periodic table terms from triad to orbital'
-date: '2026-12-25 15:22:37'
-last_modified_at: '2026-12-25 15:22:37'
+date: '2026-12-25 20:40:29'
+last_modified_at: '2026-12-25 20:40:29'
 header:
   og_image: /assets/images/The_periodic_table_from_triads_to_b6199b_further_reading_e99a0a-overview-social-dd07ed2044.jpg
   preview_image: /assets/images/The_periodic_table_from_triads_to_b6199b_further_reading_e99a0a-overview.webp
@@ -529,14 +529,13 @@ social_card_layout: image
 social_image_alt: 'Preview card for "Further reading: periodic table books and papers", with the selected article image beside the title.'
 overview_data:
   key_facts:
-  - 'The Periodic Table: Its Story and Its Significance by Eric R. Scerri (2007; second edition 2020) — the standard scholarly history of the table, from Lavoisier through Mendeleev to the transfermium disputes, with full references. The best…'
-  - 'The Periodic System of Chemical Elements: A History of the First Hundred Years by J. W. van Spronsen (1969) — older and more encyclopaedic, strongest on the neglected precursors: Döbereiner''s triads, Chancourtois''s helix, Newlands''s…'
-  - 'A Well-Ordered Thing: Dmitrii Mendeleev and the Shadow of the Periodic Table by Michael D. Gordin (2004; revised edition 2019) — puts the table back into Russian science and Mendeleev''s wider obsessions, including the claims he got badly…'
-  - 'Mendeleev on the Periodic Law: Selected Writings, 1869–1905, edited by William B. Jensen (2005) — translations of the primary papers and correspondence with commentary, including the eka-element predictions. The volume to consult when you…'
-  - 'H. G. J. Moseley: The Life and Letters of an English Physicist, 1887–1915 by J. L. Heilbron (1974) — the standard account of Moseley''s short life and of the X-ray work that established atomic number. Suits readers who want the science and…'
-  - The Periodic Table by Primo Levi (1975) — short essays named after elements, written by a chemist and survivor of Auschwitz; not a chemistry text, but the book that makes most students care about the subject. Suits general readers and…
-  summary: 'What you read next depends on what you want from it. If you want the narrative of how the table was built, start with a scholarly history; if you want the evidence behind a specific claim, go to the primary paper; if you want a number you can quote, go to the official database. The three tiers do different jobs and are not interchangeable: popular accounts get the story right but often blur dates and simplify the…'
-  intro: 'What you read next depends on what you want from it. If you want the narrative of how the table was built, start with a scholarly history; if you want the evidence behind a specific claim, go to the primary paper; if you want a number you can quote, go to the official database. The three tiers do different jobs and are not interchangeable: popular accounts get the story right but often blur dates and simplify the…'
+  - 'The Periodic Table: Its Story and Its Significance by Eric R. Scerri (2007; second edition 2020) — the standard scholarly history of the table, from Lavoisier through Mendeleev to the transfermium disputes, with full references. The best single next read for trainee teachers and motivated students.'
+  - 'The Periodic System of Chemical Elements: A History of the First Hundred Years by J. W. van Spronsen (1969) — older and more encyclopaedic, strongest on the neglected precursors: Döbereiner''s triads, Chancourtois''s helix, Newlands''s octaves and Meyer''s curves.'
+  - 'A Well-Ordered Thing: Dmitrii Mendeleev and the Shadow of the Periodic Table by Michael D. Gordin (2004; revised edition 2019) — puts the table back into Russian science and Mendeleev''s wider obsessions, including the claims he got badly wrong.'
+  - 'Mendeleev on the Periodic Law: Selected Writings, 1869–1905, edited by William B. Jensen (2005) — translations of the primary papers and correspondence with commentary, including the eka-element predictions. The volume to consult when you are writing an essay and need the original wording.'
+  - 'H. G. J. Moseley: The Life and Letters of an English Physicist, 1887–1915 by J. L. Heilbron (1974) — the standard account of Moseley''s short life and of the X-ray work that established atomic number. Suits readers who want the science and the biography together.'
+  summary: What you read next depends on what you want from it. If you want the narrative of how the table was built, start with a scholarly history; if you want the evidence behind a specific claim, go to the primary paper; if you want a number you can quote, go to the official database.
+  intro: What you read next depends on what you want from it. If you want the narrative of how the table was built, start with a scholarly history; if you want the evidence behind a specific claim, go to the primary paper; if you want a number you can quote, go to the official database.
   heading: 'Further reading: periodic table books and papers'
 archetype: educational
 page_role: further_reading
@@ -688,16 +687,15 @@ role_data:
     url: '#endnote-25'
   count: 24
   key_facts:
-  - 'The Periodic Table: Its Story and Its Significance by Eric R. Scerri (2007; second edition 2020) — the standard scholarly history of the table, from Lavoisier through Mendeleev to the transfermium disputes, with full references. The best…'
-  - 'The Periodic System of Chemical Elements: A History of the First Hundred Years by J. W. van Spronsen (1969) — older and more encyclopaedic, strongest on the neglected precursors: Döbereiner''s triads, Chancourtois''s helix, Newlands''s…'
-  - 'A Well-Ordered Thing: Dmitrii Mendeleev and the Shadow of the Periodic Table by Michael D. Gordin (2004; revised edition 2019) — puts the table back into Russian science and Mendeleev''s wider obsessions, including the claims he got badly…'
-  - 'Mendeleev on the Periodic Law: Selected Writings, 1869–1905, edited by William B. Jensen (2005) — translations of the primary papers and correspondence with commentary, including the eka-element predictions. The volume to consult when you…'
-  - 'H. G. J. Moseley: The Life and Letters of an English Physicist, 1887–1915 by J. L. Heilbron (1974) — the standard account of Moseley''s short life and of the X-ray work that established atomic number. Suits readers who want the science and…'
-  - The Periodic Table by Primo Levi (1975) — short essays named after elements, written by a chemist and survivor of Auschwitz; not a chemistry text, but the book that makes most students care about the subject. Suits general readers and…
+  - 'The Periodic Table: Its Story and Its Significance by Eric R. Scerri (2007; second edition 2020) — the standard scholarly history of the table, from Lavoisier through Mendeleev to the transfermium disputes, with full references. The best single next read for trainee teachers and motivated students.'
+  - 'The Periodic System of Chemical Elements: A History of the First Hundred Years by J. W. van Spronsen (1969) — older and more encyclopaedic, strongest on the neglected precursors: Döbereiner''s triads, Chancourtois''s helix, Newlands''s octaves and Meyer''s curves.'
+  - 'A Well-Ordered Thing: Dmitrii Mendeleev and the Shadow of the Periodic Table by Michael D. Gordin (2004; revised edition 2019) — puts the table back into Russian science and Mendeleev''s wider obsessions, including the claims he got badly wrong.'
+  - 'Mendeleev on the Periodic Law: Selected Writings, 1869–1905, edited by William B. Jensen (2005) — translations of the primary papers and correspondence with commentary, including the eka-element predictions. The volume to consult when you are writing an essay and need the original wording.'
+  - 'H. G. J. Moseley: The Life and Letters of an English Physicist, 1887–1915 by J. L. Heilbron (1974) — the standard account of Moseley''s short life and of the X-ray work that established atomic number. Suits readers who want the science and the biography together.'
   heading: 'Further reading: periodic table books and papers'
 source_count: 29
 ---
-<p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated 2026-12-25</span></p>
+<p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated 25 December 2026</span></p>
 
 <!-- phoenix-provider: api model=deepseek-v4.1-flash-free mode=thinking+web_search requested_mode=thinking+web_search retrieval=enabled sources=25 grounding=retrieved citations=from-retrieved-sources -->
 
@@ -705,7 +703,7 @@ Related pages in this guide: [Lesson 7: Mendeleev vs the quantum table]({{ 'less
 
 
 
-<figure class="article-media-figure article-media-figure-overview"><img src="{{ "/assets/images/The_periodic_table_from_triads_to_b6199b_further_reading_e99a0a-overview.webp" | relative_url }}" alt="Overview image for Further reading: periodic table books and papers" width="1344" height="768" loading="lazy" decoding="async" fetchpriority="low"><figcaption class="article-media-caption"><span class="article-media-caption-label">Illustrative overview</span></figcaption></figure>
+<figure class="article-media-figure article-media-figure-overview"><img src="{{ "/assets/images/The_periodic_table_from_triads_to_b6199b_further_reading_e99a0a-overview.webp" | relative_url }}" alt="Further reading page: curated books, papers, courses and primary sources with author, year and a one-line why-read note, at least 10 resources." width="1344" height="768" loading="lazy" decoding="async" fetchpriority="low"><figcaption class="article-media-caption"><span class="article-media-caption-label">Overview illustration</span><span class="article-media-caption-text">Further reading page: curated books, papers, courses and primary sources with author, year and a one-line why-read note, at least 10 resources.</span></figcaption></figure>
 
 ## Introduction {#introduction}
 
@@ -722,9 +720,9 @@ What you read next depends on what you want from it. If you want the narrative o
 <h3>More in this section</h3>
 <ul>
 <li><a href="{{ '/glossary-periodic-table-terms-from-triad/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Glossary: periodic table terms from triad to orbital</span></a></li>
-<li><a href="{{ '/the-periodic-table-from-triads/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">The periodic table from triads to quantum mechanic</span><span class="article-branch-link-heading">The periodic table: from triads to quantum mechanics</span></a></li>
 <li><a href="{{ '/lesson-7-mendeleev-vs-the-quantum-table/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Lesson 7: Mendeleev vs the quantum table</span><span class="article-branch-link-heading">Lesson 7: Mendeleev&#x27;s table vs the quantum table</span></a></li>
 <li><a href="{{ '/check-your-understanding-periodic-table/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Check your understanding: periodic table self test</span></a></li>
+<li><a href="{{ '/the-periodic-table-from-triads/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">The periodic table from triads to quantum mechanic</span><span class="article-branch-link-heading">The periodic table: from triads to quantum mechanics</span></a></li>
 <li><a href="{{ '/learning-path-the-periodic-table/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Learning path: the periodic table from triads</span></a></li>
 </ul>
 </section>
@@ -799,6 +797,7 @@ Free online material is uneven, but a small number of sources are consistently r
 
 
 
+<div class="youtube-embed-container youtube-embed-fallback youtube-embed-link-only"><div class="youtube-embed-card"><div class="youtube-embed-link-panel"><span class="youtube-embed-link-kicker">YouTube</span><a href="https://www.youtube.com/watch?v=TOXF8LXEFJw" target="_blank" rel="noopener noreferrer">Class 11 chap 3 | Periodic Table 01 | Historical Development | Periodic Classification Of Elements |</a></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=TOXF8LXEFJw" target="_blank" rel="noopener noreferrer">Class 11 chap 3 | Periodic Table 01 | Historical Development | Periodic Classification Of Elements |</a></p><p class="youtube-embed-meta">Channel: Physics Wallah - Alakh Pandey</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=TOXF8LXEFJw" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=TOXF8LXEFJw">Open on YouTube</a></p></div></div></div>
 
 
 
@@ -820,7 +819,6 @@ For version-matched study within this course, pair this list with the [learning 
 
 
 
-<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame"><iframe src="https://www.youtube-nocookie.com/embed/TOXF8LXEFJw" title="Class 11 chap 3 | Periodic Table 01 | Historical Development | Periodic Classification Of Elements |" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=TOXF8LXEFJw" target="_blank" rel="noopener noreferrer">Class 11 chap 3 | Periodic Table 01 | Historical Development | Periodic Classification Of Elements |</a></p><p class="youtube-embed-meta">Channel: Physics Wallah - Alakh Pandey</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=TOXF8LXEFJw" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=TOXF8LXEFJw">Open on YouTube</a></p></div></div></div>
 
 ## Endnotes {#endnotes}
 

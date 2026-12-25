@@ -66,7 +66,7 @@ ui_strings:
   citation_meta_published: 'Published: {text}'
   citation_meta_accessed: 'Accessed: {text}'
   citation_view_source: 'View source: {text}'
-  citation_snippet_endnote_fallback: Source details in endnotes.
+  citation_snippet_endnote_fallback: See endnote {number}.
   citation_open_source_on: Open source on {text}.
   show_appearance_settings: Show appearance settings
   appearance_menu_moved_here: The appearance menu has moved here.
@@ -515,8 +515,8 @@ next_link:
   permalink: /further-reading-periodic-table-books/
   short_title: 'Further reading: periodic table books and papers'
   heading_title: 'Further reading: periodic table books and papers'
-date: '2026-12-25 15:21:55'
-last_modified_at: '2026-12-25 15:21:55'
+date: '2026-12-25 20:40:21'
+last_modified_at: '2026-12-25 20:40:21'
 header:
   og_image: /assets/images/The_periodic_table_from_triads_to_b6199b_self_test_e87b9e-overview-social-40335db715.jpg
   preview_image: /assets/images/The_periodic_table_from_triads_to_b6199b_self_test_e87b9e-overview.webp
@@ -530,13 +530,12 @@ social_image_alt: 'Preview card for "Check your understanding: periodic table se
 overview_data:
   key_facts:
   - Tests that let you look up the answer teach you almost nothing; tests that make you retrieve it from memory and then check your reasoning are what make knowledge durable.
-  - 'This page is a self-test covering the whole course: the history of the table from triads to Mendeleev, the shift from atomic weight to atomic number, the quantum-mechanical account of electron configuration, and the periodic trends that…'
+  - 'This page is a self-test covering the whole course: the history of the table from triads to Mendeleev, the shift from atomic weight to atomic number, the quantum-mechanical account of electron configuration, and the periodic trends that follow from it.'
   - There are eighteen questions, grouped in three sections, each with a clear answer and an explanation of the reasoning behind it.
   - Most questions ask you to apply an idea rather than recall a fact, because the point is to find out whether you can use the table the way a chemist does.
   - Work through them without notes, then read the explanations even for the questions you got right.
-  - Attempt a whole section without notes before checking anything.
-  summary: 'Tests that let you look up the answer teach you almost nothing; tests that make you retrieve it from memory and then check your reasoning are what make knowledge durable. This page is a self-test covering the whole course: the history of the table from triads to Mendeleev, the shift from atomic weight to atomic number, the quantum-mechanical account of electron configuration, and the periodic trends that follow from…'
-  intro: 'Tests that let you look up the answer teach you almost nothing; tests that make you retrieve it from memory and then check your reasoning are what make knowledge durable. This page is a self-test covering the whole course: the history of the table from triads to Mendeleev, the shift from atomic weight to atomic number, the quantum-mechanical account of electron configuration, and the periodic trends that follow from…'
+  summary: 'Tests that let you look up the answer teach you almost nothing; tests that make you retrieve it from memory and then check your reasoning are what make knowledge durable. This page is a self-test covering the whole course: the history of the table from triads to Mendeleev, the shift from atomic weight to atomic number, the quantum-mechanical account of electron configuration, and the periodic trends that follow from it.'
+  intro: 'Tests that let you look up the answer teach you almost nothing; tests that make you retrieve it from memory and then check your reasoning are what make knowledge durable. This page is a self-test covering the whole course: the history of the table from triads to Mendeleev, the shift from atomic weight to atomic number, the quantum-mechanical account of electron configuration, and the periodic trends that follow from it.'
   heading: 'Check your understanding: periodic table self test'
 archetype: educational
 page_role: check_understanding
@@ -609,15 +608,14 @@ role_data:
   count: 16
   key_facts:
   - Tests that let you look up the answer teach you almost nothing; tests that make you retrieve it from memory and then check your reasoning are what make knowledge durable.
-  - 'This page is a self-test covering the whole course: the history of the table from triads to Mendeleev, the shift from atomic weight to atomic number, the quantum-mechanical account of electron configuration, and the periodic trends that…'
+  - 'This page is a self-test covering the whole course: the history of the table from triads to Mendeleev, the shift from atomic weight to atomic number, the quantum-mechanical account of electron configuration, and the periodic trends that follow from it.'
   - There are eighteen questions, grouped in three sections, each with a clear answer and an explanation of the reasoning behind it.
   - Most questions ask you to apply an idea rather than recall a fact, because the point is to find out whether you can use the table the way a chemist does.
   - Work through them without notes, then read the explanations even for the questions you got right.
-  - Attempt a whole section without notes before checking anything.
   heading: 'Check your understanding: periodic table self test'
 source_count: 29
 ---
-<p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated 2026-12-25</span></p>
+<p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated 25 December 2026</span></p>
 
 <!-- phoenix-provider: api model=deepseek-v4.1-flash-free mode=thinking+web_search requested_mode=thinking+web_search retrieval=enabled sources=11 grounding=retrieved citations=from-retrieved-sources -->
 
@@ -629,7 +627,7 @@ Tests that let you look up the answer teach you almost nothing; tests that make 
 
 
 
-<figure class="article-media-figure article-media-figure-overview"><img src="{{ "/assets/images/The_periodic_table_from_triads_to_b6199b_self_test_e87b9e-overview.webp" | relative_url }}" alt="Overview image for Check your understanding: periodic table self test" width="1344" height="768" loading="lazy" decoding="async" fetchpriority="low"><figcaption class="article-media-caption"><span class="article-media-caption-label">Illustrative overview</span></figcaption></figure>
+<figure class="article-media-figure article-media-figure-overview"><img src="{{ "/assets/images/The_periodic_table_from_triads_to_b6199b_self_test_e87b9e-overview.webp" | relative_url }}" alt="Check your understanding page: a retrieval-practice self-test with at least 12 questions, each with a clear answer and explanation, covering history,..." width="1344" height="768" loading="lazy" decoding="async" fetchpriority="low"><figcaption class="article-media-caption"><span class="article-media-caption-label">Overview illustration</span><span class="article-media-caption-text">Check your understanding page: a retrieval-practice self-test with at least 12 questions, each with a clear answer and explanation, covering history,...</span></figcaption></figure>
 
 ## How to use this self-test {#how-to-use-this-self-test}
 

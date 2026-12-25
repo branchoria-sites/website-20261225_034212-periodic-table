@@ -5,7 +5,7 @@ page_heading_title: "The periodic table: from triads to quantum mechanics"
 heading_title: "The periodic table: from triads to quantum mechanics"
 permalink: /
 home: true
-last_modified_at: "2026-12-25 15:23:40"
+last_modified_at: "2026-12-25 20:41:09"
 structured_data_article: false
 homepage_audience_mode: production
 homepage_copy_policy: polished
@@ -26,7 +26,7 @@ ui_strings:
   citation_meta_published: 'Published: {text}'
   citation_meta_accessed: 'Accessed: {text}'
   citation_view_source: 'View source: {text}'
-  citation_snippet_endnote_fallback: Source details in endnotes.
+  citation_snippet_endnote_fallback: See endnote {number}.
   citation_open_source_on: Open source on {text}.
   show_appearance_settings: Show appearance settings
   appearance_menu_moved_here: The appearance menu has moved here.
@@ -378,7 +378,7 @@ social_card_layout: image
 ---
 <section class="home-structure-intro home-structure-intro--public-compact home-structure-intro--branch-index" data-home-public-intro>
 <div class="home-structure-intro-copy">
-<p class="home-structure-intro-kicker">Topic guide</p>
+<p class="home-structure-intro-kicker">Course</p>
 <h1 class="home-structure-intro-title">The periodic table: from triads to quantum mechanics</h1>
 <p class="home-structure-intro-summary">A free, staged learning path from Döbereiner&#x27;s triads and Mendeleev&#x27;s 1869 table to the quantum-mechanical explanation of...</p>
 <div class="home-structure-actions" aria-label="Homepage starting points">
@@ -395,10 +395,6 @@ social_card_layout: image
 </nav>
 <dl class="home-structure-stats">
 <div class="home-structure-stat">
-<dt>Coverage</dt>
-<dd>1 topic</dd>
-</div>
-<div class="home-structure-stat">
 <dt>Length</dt>
 <dd>12 pages</dd>
 </div>
@@ -413,11 +409,80 @@ social_card_layout: image
 </dl>
 </section>
 
+<section class="ed-home ed-home--educational" data-editorial-home data-editorial-archetype="educational" aria-labelledby="ed-home-title">
+<header class="ed-home-head">
+<h2 class="ed-home-title" id="ed-home-title">A route through the course</h2>
+<p class="ed-home-lede">Follow these steps in order: start with the orientation, work through the lessons, then check your understanding and go further with the reading list.</p>
+</header>
+<ol class="ed-home-route">
+<li class="ed-home-step">
+<article class="ed-home-card">
+<figure class="ed-home-card-media">
+<img src="{{ 'assets/images/The_periodic_table_from_triads_to_b6199b_learning_path_6bbdd8-Illustration-1-dark.svg' | relative_url }}" alt="Learning path page: a staged curriculum that sequences the lessons from Döbereiner&#x27;s triads to quantum mechanics, with…" loading="lazy" decoding="async">
+</figure>
+<div class="ed-home-card-body">
+<p class="ed-home-step-meta"><span class="ed-home-step-role">Learning path</span></p>
+<h3 class="ed-home-card-title"><a href="{{ '/learning-path-the-periodic-table/' | relative_url }}">Learning path: the periodic table from triads</a></h3>
+<p class="ed-home-card-summary">Learning path page: a staged curriculum that sequences the lessons from Döbereiner&#x27;s triads to quantum mechanics, with study time, prerequisites, checkpoints and the outcome of each stage.</p>
+</div>
+</article>
+</li>
+<li class="ed-home-step">
+<article class="ed-home-card">
+<figure class="ed-home-card-media">
+<img src="{{ 'assets/images/The_periodic_table_from_triads_to_b6199b_lesson_6_timeline_of_discovery_2fb10e-Illustration-1-dark.svg' | relative_url }}" alt="Lesson page: a dated timeline of the periodic table&#x27;s discovery from Lavoisier and Döbereiner to Mendeleev, Moseley…" loading="lazy" decoding="async">
+</figure>
+<div class="ed-home-card-body">
+<p class="ed-home-step-meta"><span class="ed-home-step-role">Lesson</span></p>
+<h3 class="ed-home-card-title"><a href="{{ '/lesson-6-timeline-of-discovery/' | relative_url }}">Lesson 6: Timeline of discovery</a></h3>
+<p class="ed-home-card-summary">Lesson page: a dated timeline of the periodic table&#x27;s discovery from Lavoisier and Döbereiner to Mendeleev, Moseley, Seaborg and the superheavy elements, with learning objectives, key ideas, a worked example and practice questions with…</p>
+</div>
+</article>
+</li>
+<li class="ed-home-step">
+<article class="ed-home-card">
+<figure class="ed-home-card-media">
+<img src="{{ 'assets/images/The_periodic_table_from_triads_to_b6199b_lesson_3_atomic_number_moseley_iso_4dcb53-Illustration-1-dark.svg' | relative_url }}" alt="Lesson page: atomic number, isotopes and Moseley&#x27;s reordering of the periodic table, with learning objectives, key ideas, a…" loading="lazy" decoding="async">
+</figure>
+<div class="ed-home-card-body">
+<p class="ed-home-step-meta"><span class="ed-home-step-role">Lesson</span></p>
+<h3 class="ed-home-card-title"><a href="{{ '/lesson-3-atomic-number-and-moseley/' | relative_url }}">Lesson 3: Atomic number and Moseley&#x27;s reordering</a></h3>
+<p class="ed-home-card-summary">Lesson page: atomic number, isotopes and Moseley&#x27;s reordering of the periodic table, with learning objectives, key ideas, a worked example and practice questions with explained answers.</p>
+</div>
+</article>
+</li>
+<li class="ed-home-step">
+<article class="ed-home-card">
+<figure class="ed-home-card-media">
+<img src="{{ 'assets/images/The_periodic_table_from_triads_to_b6199b_self_test_e87b9e-Illustration-1-dark.svg' | relative_url }}" alt="Check your understanding page: a retrieval-practice self-test with at least 12 questions, each with a clear answer and…" loading="lazy" decoding="async">
+</figure>
+<div class="ed-home-card-body">
+<p class="ed-home-step-meta"><span class="ed-home-step-role">Check your understanding</span></p>
+<h3 class="ed-home-card-title"><a href="{{ '/check-your-understanding-periodic-table/' | relative_url }}">Check your understanding: periodic table self test</a></h3>
+<p class="ed-home-card-summary">Check your understanding page: a retrieval-practice self-test with at least 12 questions, each with a clear answer and explanation, covering history, structure, quantum mechanics and periodic trends.</p>
+</div>
+</article>
+</li>
+<li class="ed-home-step">
+<article class="ed-home-card">
+<figure class="ed-home-card-media">
+<img src="{{ 'assets/images/The_periodic_table_from_triads_to_b6199b_lesson_5_periodic_trends_worked_ex_73c087-Illustration-1-dark.svg' | relative_url }}" alt="Lesson page: periodic trends (atomic radius, ionisation energy, electron affinity and electronegativity) explained from…" loading="lazy" decoding="async">
+</figure>
+<div class="ed-home-card-body">
+<p class="ed-home-step-meta"><span class="ed-home-step-role">Check your understanding</span></p>
+<h3 class="ed-home-card-title"><a href="{{ '/lesson-5-periodic-trends-with-worked/' | relative_url }}">Lesson 5: Periodic trends with worked examples</a></h3>
+<p class="ed-home-card-summary">Lesson page: periodic trends (atomic radius, ionisation energy, electron affinity and electronegativity) explained from electron configuration, with learning objectives, key ideas, worked examples and practice questions with explained…</p>
+</div>
+</article>
+</li>
+</ol>
+</section>
+
 <section class="home-adaptive-home home-adaptive-home--branch-index" data-home-archetype="branch-index" data-home-level-1-count="1" data-home-level-1-tier="solo" data-home-top-child-tier="many" data-home-max-breadth="11" data-home-max-depth="1">
 <section id="home-full-index" class="home-mode-panel is-active home-adaptive-secondary" data-home-mode-panel="vertical" data-home-mode-label="Vertical">
 <section id="home-vertical-view" class="home-hierarchy-band home-vertical-shell" data-home-vertical-map aria-labelledby="home-vertical-heading" data-home-vertical-l1-count="11" data-home-vertical-top-count="1">
 <div class="home-hierarchy-band-head">
-<h2 class="home-band-heading" id="home-vertical-heading">Topic Tree</h2>
+<h2 class="home-band-heading" id="home-vertical-heading">Course contents</h2>
 </div>
 <div class="home-vertical-tree" data-home-vertical-tree>
 <div class="home-vertical-node is-expanded is-locked-open" data-depth="1" data-level="1" data-node-id="node-the-periodic-table-from-triads-to-b6199b" data-semantic-level="root" data-home-vertical-locked-open="true" id="topic-vertical-the-periodic-table-from-triads-to-b6199b">
@@ -436,7 +501,7 @@ social_card_layout: image
 </a>
 <span class="ct-node-badge" title="12 pages" aria-label="12 pages">12 pages</span>
 <div class="home-vertical-card-actions">
-<a class="topic-card-link home-vertical-read-more" href="{{ 'the-periodic-table-from-triads/' | relative_url }}" title="Periodic Table: Triads to Quantum" aria-label="Browse the topic hub for Periodic Table: Triads to Quantum">Browse the topic hub for Periodic Table…</a>
+<a class="topic-card-link home-vertical-read-more" href="{{ 'the-periodic-table-from-triads/' | relative_url }}" title="Periodic Table: Triads to Quantum" aria-label="See everything in Periodic Table: Triads to Quantum">See everything in Periodic Table: Triads…</a>
 </div>
 </div>
 </div>
@@ -455,7 +520,7 @@ social_card_layout: image
 </span>
 </a>
 <div class="home-vertical-card-actions">
-<a class="topic-card-link home-vertical-read-more" href="{{ 'check-your-understanding-periodic-table/' | relative_url }}" title="Check your understanding: periodic table self test | Periodic Table: Triads to Quantum" aria-label="Browse the topic hub for Check your understanding: periodic table self test">Browse the topic hub for Check your…</a>
+<a class="topic-card-link home-vertical-read-more" href="{{ 'check-your-understanding-periodic-table/' | relative_url }}" title="Check your understanding: periodic table self test | Periodic Table: Triads to Quantum" aria-label="See everything in Check your understanding: periodic table self test">See everything in Check your understanding…</a>
 </div>
 </div>
 </div>
@@ -474,7 +539,7 @@ social_card_layout: image
 </span>
 </a>
 <div class="home-vertical-card-actions">
-<a class="topic-card-link home-vertical-read-more" href="{{ 'further-reading-periodic-table-books/' | relative_url }}" title="Further reading: periodic table books and papers | Periodic Table: Triads to Quantum" aria-label="Browse the topic hub for Further reading: periodic table books and papers">Browse the topic hub for Further reading…</a>
+<a class="topic-card-link home-vertical-read-more" href="{{ 'further-reading-periodic-table-books/' | relative_url }}" title="Further reading: periodic table books and papers | Periodic Table: Triads to Quantum" aria-label="See everything in Further reading: periodic table books and papers">See everything in Further reading: periodic…</a>
 </div>
 </div>
 </div>
@@ -493,7 +558,7 @@ social_card_layout: image
 </span>
 </a>
 <div class="home-vertical-card-actions">
-<a class="topic-card-link home-vertical-read-more" href="{{ 'glossary-periodic-table-terms-from-triad/' | relative_url }}" title="Glossary: periodic table terms from triad to orbital | Periodic Table: Triads to Quantum" aria-label="Browse the topic hub for Glossary: periodic table terms from triad to orbital">Browse the topic hub for Glossary: periodic…</a>
+<a class="topic-card-link home-vertical-read-more" href="{{ 'glossary-periodic-table-terms-from-triad/' | relative_url }}" title="Glossary: periodic table terms from triad to orbital | Periodic Table: Triads to Quantum" aria-label="See everything in Glossary: periodic table terms from triad to orbital">See everything in Glossary: periodic table…</a>
 </div>
 </div>
 </div>
@@ -512,7 +577,7 @@ social_card_layout: image
 </span>
 </a>
 <div class="home-vertical-card-actions">
-<a class="topic-card-link home-vertical-read-more" href="{{ 'learning-path-the-periodic-table/' | relative_url }}" title="Learning path: the periodic table from triads | Periodic Table: Triads to Quantum" aria-label="Browse the topic hub for Learning path: the periodic table from triads">Browse the topic hub for Learning path…</a>
+<a class="topic-card-link home-vertical-read-more" href="{{ 'learning-path-the-periodic-table/' | relative_url }}" title="Learning path: the periodic table from triads | Periodic Table: Triads to Quantum" aria-label="See everything in Learning path: the periodic table from triads">See everything in Learning path: the periodic…</a>
 </div>
 </div>
 </div>
@@ -532,7 +597,7 @@ social_card_layout: image
 </span>
 </a>
 <div class="home-vertical-card-actions">
-<a class="topic-card-link home-vertical-read-more" href="{{ 'lesson-1-triads-and-octaves/' | relative_url }}" title="Lesson 1: Triads, octaves and periodic patterns | Periodic Table: Triads to Quantum" aria-label="Browse the topic hub for Lesson 1: Triads and octaves">Browse the topic hub for Lesson 1: Triads…</a>
+<a class="topic-card-link home-vertical-read-more" href="{{ 'lesson-1-triads-and-octaves/' | relative_url }}" title="Lesson 1: Triads, octaves and periodic patterns | Periodic Table: Triads to Quantum" aria-label="See everything in Lesson 1: Triads and octaves">See everything in Lesson 1: Triads and octaves</a>
 </div>
 </div>
 </div>
@@ -552,7 +617,7 @@ social_card_layout: image
 </span>
 </a>
 <div class="home-vertical-card-actions">
-<a class="topic-card-link home-vertical-read-more" href="{{ 'lesson-2-mendeleevs-periodic-law/' | relative_url }}" title="Lesson 2: Mendeleev&#x27;s 1869 periodic law | Periodic Table: Triads to Quantum" aria-label="Browse the topic hub for Lesson 2: Mendeleev&#x27;s periodic law">Browse the topic hub for Lesson 2: Mendeleev&#x27;s…</a>
+<a class="topic-card-link home-vertical-read-more" href="{{ 'lesson-2-mendeleevs-periodic-law/' | relative_url }}" title="Lesson 2: Mendeleev&#x27;s 1869 periodic law | Periodic Table: Triads to Quantum" aria-label="See everything in Lesson 2: Mendeleev&#x27;s periodic law">See everything in Lesson 2: Mendeleev&#x27;s…</a>
 </div>
 </div>
 </div>
@@ -572,7 +637,7 @@ social_card_layout: image
 </span>
 </a>
 <div class="home-vertical-card-actions">
-<a class="topic-card-link home-vertical-read-more" href="{{ 'lesson-3-atomic-number-and-moseley/' | relative_url }}" title="Lesson 3: Atomic number and Moseley&#x27;s reordering | Periodic Table: Triads to Quantum" aria-label="Browse the topic hub for Lesson 3: Atomic number and Moseley">Browse the topic hub for Lesson 3: Atomic…</a>
+<a class="topic-card-link home-vertical-read-more" href="{{ 'lesson-3-atomic-number-and-moseley/' | relative_url }}" title="Lesson 3: Atomic number and Moseley&#x27;s reordering | Periodic Table: Triads to Quantum" aria-label="See everything in Lesson 3: Atomic number and Moseley">See everything in Lesson 3: Atomic number…</a>
 </div>
 </div>
 </div>
@@ -592,7 +657,7 @@ social_card_layout: image
 </span>
 </a>
 <div class="home-vertical-card-actions">
-<a class="topic-card-link home-vertical-read-more" href="{{ 'lesson-4-quantum-mechanics/' | relative_url }}" title="Lesson 4: Quantum mechanics and electron configuration | Periodic Table: Triads to Quantum" aria-label="Browse the topic hub for Lesson 4: Quantum mechanics and configuration">Browse the topic hub for Lesson 4: Quantum…</a>
+<a class="topic-card-link home-vertical-read-more" href="{{ 'lesson-4-quantum-mechanics/' | relative_url }}" title="Lesson 4: Quantum mechanics and electron configuration | Periodic Table: Triads to Quantum" aria-label="See everything in Lesson 4: Quantum mechanics and configuration">See everything in Lesson 4: Quantum mechanics…</a>
 </div>
 </div>
 </div>
@@ -612,7 +677,7 @@ social_card_layout: image
 </span>
 </a>
 <div class="home-vertical-card-actions">
-<a class="topic-card-link home-vertical-read-more" href="{{ 'lesson-5-periodic-trends-with-worked/' | relative_url }}" title="Lesson 5: Periodic trends with worked examples | Periodic Table: Triads to Quantum" aria-label="Browse the topic hub for Lesson 5: Periodic trends">Browse the topic hub for Lesson 5: Periodic…</a>
+<a class="topic-card-link home-vertical-read-more" href="{{ 'lesson-5-periodic-trends-with-worked/' | relative_url }}" title="Lesson 5: Periodic trends with worked examples | Periodic Table: Triads to Quantum" aria-label="See everything in Lesson 5: Periodic trends">See everything in Lesson 5: Periodic trends</a>
 </div>
 </div>
 </div>
@@ -631,7 +696,7 @@ social_card_layout: image
 </span>
 </a>
 <div class="home-vertical-card-actions">
-<a class="topic-card-link home-vertical-read-more" href="{{ 'lesson-6-timeline-of-discovery/' | relative_url }}" title="Lesson 6: Timeline of discovery | Periodic Table: Triads to Quantum" aria-label="Browse the topic hub for Lesson 6: Timeline of discovery">Browse the topic hub for Lesson 6: Timeline…</a>
+<a class="topic-card-link home-vertical-read-more" href="{{ 'lesson-6-timeline-of-discovery/' | relative_url }}" title="Lesson 6: Timeline of discovery | Periodic Table: Triads to Quantum" aria-label="See everything in Lesson 6: Timeline of discovery">See everything in Lesson 6: Timeline…</a>
 </div>
 </div>
 </div>
@@ -651,7 +716,7 @@ social_card_layout: image
 </span>
 </a>
 <div class="home-vertical-card-actions">
-<a class="topic-card-link home-vertical-read-more" href="{{ 'lesson-7-mendeleev-vs-the-quantum-table/' | relative_url }}" title="Lesson 7: Mendeleev&#x27;s table vs the quantum table | Periodic Table: Triads to Quantum" aria-label="Browse the topic hub for Lesson 7: Mendeleev vs the quantum table">Browse the topic hub for Lesson 7: Mendeleev…</a>
+<a class="topic-card-link home-vertical-read-more" href="{{ 'lesson-7-mendeleev-vs-the-quantum-table/' | relative_url }}" title="Lesson 7: Mendeleev&#x27;s table vs the quantum table | Periodic Table: Triads to Quantum" aria-label="See everything in Lesson 7: Mendeleev vs the quantum table">See everything in Lesson 7: Mendeleev vs…</a>
 </div>
 </div>
 </div>
@@ -659,7 +724,7 @@ social_card_layout: image
 </div>
 </div>
 </div>
-<script type="application/json" data-home-vertical-data>{"mode": "cluster-diagram", "nodes": [{"id": "node-the-periodic-table-from-triads-to-b6199b", "kind": "root", "depth": 0, "level": 1, "basename": "The_periodic_table_from_triads_to_b6199b", "label": "Periodic Table: Triads to Quantum", "display_label": "Periodic Table: Triads to Quantum", "full_label": "Periodic Table: Triads to Quantum", "catchy_title": "The periodic table: from triads to quantum mechanics", "url": "{{ 'the-periodic-table-from-triads/' | relative_url }}", "parent_id": "", "count": 12, "semantic_level": "root", "child_total": 11, "level_label": "Overview", "summary": "The periodic table is a predictive map of how electrons arrange themselves around nuclei. That is the single most important idea to hold onto. Chemical behaviour repeats because, at regular intervals, atoms begin filling a new outer shell", "image": "{{ 'assets/images/The_periodic_table_from_triads_to_b6199b-Illustration-1-dark.svg' | relative_url }}", "cta_text": "Browse the topic hub for Periodic Table…", "cta_aria": "Browse the topic hub for Periodic Table: Triads to Quantum"}, {"id": "node-the-periodic-table-from-triads-to-b6199b-self-test-e87b9e", "kind": "branch", "depth": 1, "level": 2, "basename": "The_periodic_table_from_triads_to_b6199b_self_test_e87b9e", "label": "Check your understanding: periodic table self test", "display_label": "Check your understanding: periodic table self test", "full_label": "Check your understanding: periodic table self test | Periodic Table: Triads to Quantum", "catchy_title": "Check your understanding: periodic table self test", "url": "{{ 'check-your-understanding-periodic-table/' | relative_url }}", "parent_id": "node-the-periodic-table-from-triads-to-b6199b", "count": 1, "semantic_level": "l1", "child_total": 0, "level_label": "Topic", "slot_index": 0, "summary": "Check your understanding page: a retrieval-practice self-test with at least 12 questions, each with a clear answer and explanation, covering...", "image": "{{ 'assets/images/The_periodic_table_from_triads_to_b6199b_self_test_e87b9e-Illustration-1-dark.svg' | relative_url }}", "cta_text": "Browse the topic hub for Check your…", "cta_aria": "Browse the topic hub for Check your understanding: periodic table self test"}, {"id": "node-the-periodic-table-from-triads-to-b6199b-further-reading-e99a0a", "kind": "branch", "depth": 1, "level": 2, "basename": "The_periodic_table_from_triads_to_b6199b_further_reading_e99a0a", "label": "Further reading: periodic table books and papers", "display_label": "Further reading: periodic table books and papers", "full_label": "Further reading: periodic table books and papers | Periodic Table: Triads to Quantum", "catchy_title": "Further reading: periodic table books and papers", "url": "{{ 'further-reading-periodic-table-books/' | relative_url }}", "parent_id": "node-the-periodic-table-from-triads-to-b6199b", "count": 1, "semantic_level": "l1", "child_total": 0, "level_label": "Topic", "slot_index": 1, "summary": "Further reading page: curated books, papers, courses and primary sources with author, year and a one-line why-read note, at least 10 resources.", "image": "{{ 'assets/images/The_periodic_table_from_triads_to_b6199b_further_reading_e99a0a-Illustration-1-dark.svg' | relative_url }}", "cta_text": "Browse the topic hub for Further reading…", "cta_aria": "Browse the topic hub for Further reading: periodic table books and papers"}, {"id": "node-the-periodic-table-from-triads-to-b6199b-glossary-407257", "kind": "branch", "depth": 1, "level": 2, "basename": "The_periodic_table_from_triads_to_b6199b_glossary_407257", "label": "Glossary: periodic table terms from triad to orbital", "display_label": "Glossary: periodic table terms from triad to orbital", "full_label": "Glossary: periodic table terms from triad to orbital | Periodic Table: Triads to Quantum", "catchy_title": "Glossary: periodic table terms from triad to orbital", "url": "{{ 'glossary-periodic-table-terms-from-triad/' | relative_url }}", "parent_id": "node-the-periodic-table-from-triads-to-b6199b", "count": 1, "semantic_level": "l1", "child_total": 0, "level_label": "Topic", "slot_index": 2, "summary": "Glossary page: key terms defined plainly, grouped by theme (history and classification, atomic structure, quantum mechanics, periodic trends)...", "image": "{{ 'assets/images/The_periodic_table_from_triads_to_b6199b_glossary_407257-Illustration-1-dark.svg' | relative_url }}", "cta_text": "Browse the topic hub for Glossary: periodic…", "cta_aria": "Browse the topic hub for Glossary: periodic table terms from triad to orbital"}, {"id": "node-the-periodic-table-from-triads-to-b6199b-learning-path-6bbdd8", "kind": "branch", "depth": 1, "level": 2, "basename": "The_periodic_table_from_triads_to_b6199b_learning_path_6bbdd8", "label": "Learning path: the periodic table from triads", "display_label": "Learning path: the periodic table from triads", "full_label": "Learning path: the periodic table from triads | Periodic Table: Triads to Quantum", "catchy_title": "Learning path: the periodic table from triads", "url": "{{ 'learning-path-the-periodic-table/' | relative_url }}", "parent_id": "node-the-periodic-table-from-triads-to-b6199b", "count": 1, "semantic_level": "l1", "child_total": 0, "level_label": "Topic", "slot_index": 3, "summary": "Learning path page: a staged curriculum that sequences the lessons from Döbereiner's triads to quantum mechanics, with study time, prerequisites,...", "image": "{{ 'assets/images/The_periodic_table_from_triads_to_b6199b_learning_path_6bbdd8-Illustration-1-dark.svg' | relative_url }}", "cta_text": "Browse the topic hub for Learning path…", "cta_aria": "Browse the topic hub for Learning path: the periodic table from triads"}, {"id": "node-the-periodic-table-from-triads-to-b6199b-lesson-1-triads-octaves-early-patt-29a07a", "kind": "branch", "depth": 1, "level": 2, "basename": "The_periodic_table_from_triads_to_b6199b_lesson_1_triads_octaves_early_patt_29a07a", "label": "Lesson 1: Triads and octaves", "display_label": "Lesson 1: Triads and octaves", "full_label": "Lesson 1: Triads, octaves and periodic patterns | Periodic Table: Triads to Quantum", "catchy_title": "Lesson 1: Triads, octaves and periodic patterns", "url": "{{ 'lesson-1-triads-and-octaves/' | relative_url }}", "parent_id": "node-the-periodic-table-from-triads-to-b6199b", "count": 1, "semantic_level": "l1", "child_total": 0, "level_label": "Topic", "slot_index": 4, "summary": "Lesson page: a teachable lesson on the early periodic patterns (Döbereiner's triads, Newlands's octaves, Meyer's atomic volume curves)...", "image": "{{ 'assets/images/The_periodic_table_from_triads_to_b6199b_lesson_1_triads_octaves_early_patt_29a07a-Illustration-1-dark.svg' | relative_url }}", "cta_text": "Browse the topic hub for Lesson 1: Triads…", "cta_aria": "Browse the topic hub for Lesson 1: Triads and octaves"}, {"id": "node-the-periodic-table-from-triads-to-b6199b-lesson-2-mendeleev-periodic-law-ce2dad", "kind": "branch", "depth": 1, "level": 2, "basename": "The_periodic_table_from_triads_to_b6199b_lesson_2_mendeleev_periodic_law_ce2dad", "label": "Lesson 2: Mendeleev's periodic law", "display_label": "Lesson 2: Mendeleev's periodic law", "full_label": "Lesson 2: Mendeleev's 1869 periodic law | Periodic Table: Triads to Quantum", "catchy_title": "Lesson 2: Mendeleev's 1869 periodic law", "url": "{{ 'lesson-2-mendeleevs-periodic-law/' | relative_url }}", "parent_id": "node-the-periodic-table-from-triads-to-b6199b", "count": 1, "semantic_level": "l1", "child_total": 0, "level_label": "Topic", "slot_index": 5, "summary": "Lesson page: Mendeleev's 1869 periodic law, his table and its successful predictions, with learning objectives, key ideas, a worked example...", "image": "{{ 'assets/images/The_periodic_table_from_triads_to_b6199b_lesson_2_mendeleev_periodic_law_ce2dad-Illustration-1-dark.svg' | relative_url }}", "cta_text": "Browse the topic hub for Lesson 2: Mendeleev's…", "cta_aria": "Browse the topic hub for Lesson 2: Mendeleev's periodic law"}, {"id": "node-the-periodic-table-from-triads-to-b6199b-lesson-3-atomic-number-moseley-iso-4dcb53", "kind": "branch", "depth": 1, "level": 2, "basename": "The_periodic_table_from_triads_to_b6199b_lesson_3_atomic_number_moseley_iso_4dcb53", "label": "Lesson 3: Atomic number and Moseley", "display_label": "Lesson 3: Atomic number and Moseley", "full_label": "Lesson 3: Atomic number and Moseley's reordering | Periodic Table: Triads to Quantum", "catchy_title": "Lesson 3: Atomic number and Moseley's reordering", "url": "{{ 'lesson-3-atomic-number-and-moseley/' | relative_url }}", "parent_id": "node-the-periodic-table-from-triads-to-b6199b", "count": 1, "semantic_level": "l1", "child_total": 0, "level_label": "Topic", "slot_index": 6, "summary": "Lesson page: atomic number, isotopes and Moseley's reordering of the periodic table, with learning objectives, key ideas, a worked example...", "image": "{{ 'assets/images/The_periodic_table_from_triads_to_b6199b_lesson_3_atomic_number_moseley_iso_4dcb53-Illustration-1-dark.svg' | relative_url }}", "cta_text": "Browse the topic hub for Lesson 3: Atomic…", "cta_aria": "Browse the topic hub for Lesson 3: Atomic number and Moseley"}, {"id": "node-the-periodic-table-from-triads-to-b6199b-lesson-4-quantum-mechanics-electro-db907f", "kind": "branch", "depth": 1, "level": 2, "basename": "The_periodic_table_from_triads_to_b6199b_lesson_4_quantum_mechanics_electro_db907f", "label": "Lesson 4: Quantum mechanics and configuration", "display_label": "Lesson 4: Quantum mechanics and configuration", "full_label": "Lesson 4: Quantum mechanics and electron configuration | Periodic Table: Triads to Quantum", "catchy_title": "Lesson 4: Quantum mechanics and electron configuration", "url": "{{ 'lesson-4-quantum-mechanics/' | relative_url }}", "parent_id": "node-the-periodic-table-from-triads-to-b6199b", "count": 1, "semantic_level": "l1", "child_total": 0, "level_label": "Topic", "slot_index": 7, "summary": "Lesson page: quantum mechanics and electron configuration, explaining quantum numbers, orbitals, the Pauli exclusion principle, the aufbau...", "image": "{{ 'assets/images/The_periodic_table_from_triads_to_b6199b_lesson_4_quantum_mechanics_electro_db907f-Illustration-1-dark.svg' | relative_url }}", "cta_text": "Browse the topic hub for Lesson 4: Quantum…", "cta_aria": "Browse the topic hub for Lesson 4: Quantum mechanics and configuration"}, {"id": "node-the-periodic-table-from-triads-to-b6199b-lesson-5-periodic-trends-worked-ex-73c087", "kind": "branch", "depth": 1, "level": 2, "basename": "The_periodic_table_from_triads_to_b6199b_lesson_5_periodic_trends_worked_ex_73c087", "label": "Lesson 5: Periodic trends", "display_label": "Lesson 5: Periodic trends", "full_label": "Lesson 5: Periodic trends with worked examples | Periodic Table: Triads to Quantum", "catchy_title": "Lesson 5: Periodic trends with worked examples", "url": "{{ 'lesson-5-periodic-trends-with-worked/' | relative_url }}", "parent_id": "node-the-periodic-table-from-triads-to-b6199b", "count": 1, "semantic_level": "l1", "child_total": 0, "level_label": "Topic", "slot_index": 8, "summary": "Lesson page: periodic trends (atomic radius, ionisation energy, electron affinity and electronegativity) explained from electron configuration,...", "image": "{{ 'assets/images/The_periodic_table_from_triads_to_b6199b_lesson_5_periodic_trends_worked_ex_73c087-Illustration-1-dark.svg' | relative_url }}", "cta_text": "Browse the topic hub for Lesson 5: Periodic…", "cta_aria": "Browse the topic hub for Lesson 5: Periodic trends"}, {"id": "node-the-periodic-table-from-triads-to-b6199b-lesson-6-timeline-of-discovery-2fb10e", "kind": "branch", "depth": 1, "level": 2, "basename": "The_periodic_table_from_triads_to_b6199b_lesson_6_timeline_of_discovery_2fb10e", "label": "Lesson 6: Timeline of discovery", "display_label": "Lesson 6: Timeline of discovery", "full_label": "Lesson 6: Timeline of discovery | Periodic Table: Triads to Quantum", "catchy_title": "Lesson 6: Timeline of discovery", "url": "{{ 'lesson-6-timeline-of-discovery/' | relative_url }}", "parent_id": "node-the-periodic-table-from-triads-to-b6199b", "count": 1, "semantic_level": "l1", "child_total": 0, "level_label": "Topic", "slot_index": 9, "summary": "Lesson page: a dated timeline of the periodic table's discovery from Lavoisier and Döbereiner to Mendeleev, Moseley, Seaborg and the superheavy...", "image": "{{ 'assets/images/The_periodic_table_from_triads_to_b6199b_lesson_6_timeline_of_discovery_2fb10e-Illustration-1-dark.svg' | relative_url }}", "cta_text": "Browse the topic hub for Lesson 6: Timeline…", "cta_aria": "Browse the topic hub for Lesson 6: Timeline of discovery"}, {"id": "node-the-periodic-table-from-triads-to-b6199b-lesson-7-mendeleev-versus-modern-q-af56c8", "kind": "branch", "depth": 1, "level": 2, "basename": "The_periodic_table_from_triads_to_b6199b_lesson_7_mendeleev_versus_modern_q_af56c8", "label": "Lesson 7: Mendeleev vs the quantum table", "display_label": "Lesson 7: Mendeleev vs the quantum table", "full_label": "Lesson 7: Mendeleev's table vs the quantum table | Periodic Table: Triads to Quantum", "catchy_title": "Lesson 7: Mendeleev's table vs the quantum table", "url": "{{ 'lesson-7-mendeleev-vs-the-quantum-table/' | relative_url }}", "parent_id": "node-the-periodic-table-from-triads-to-b6199b", "count": 1, "semantic_level": "l1", "child_total": 0, "level_label": "Topic", "slot_index": 10, "summary": "Lesson page with a comparison: Mendeleev's 1869 table versus the modern quantum-mechanical periodic table, covering ordering, structure, predictive...", "image": "{{ 'assets/images/The_periodic_table_from_triads_to_b6199b_lesson_7_mendeleev_versus_modern_q_af56c8-Illustration-1-dark.svg' | relative_url }}", "cta_text": "Browse the topic hub for Lesson 7: Mendeleev…", "cta_aria": "Browse the topic hub for Lesson 7: Mendeleev vs the quantum table"}]}</script>
+<script type="application/json" data-home-vertical-data>{"mode": "cluster-diagram", "nodes": [{"id": "node-the-periodic-table-from-triads-to-b6199b", "kind": "root", "depth": 0, "level": 1, "basename": "The_periodic_table_from_triads_to_b6199b", "label": "Periodic Table: Triads to Quantum", "display_label": "Periodic Table: Triads to Quantum", "full_label": "Periodic Table: Triads to Quantum", "catchy_title": "The periodic table: from triads to quantum mechanics", "url": "{{ 'the-periodic-table-from-triads/' | relative_url }}", "parent_id": "", "count": 12, "semantic_level": "root", "child_total": 11, "level_label": "Overview", "summary": "The periodic table is a predictive map of how electrons arrange themselves around nuclei. That is the single most important idea to hold onto. Chemical behaviour repeats because, at regular intervals, atoms begin filling a new outer shell", "image": "{{ 'assets/images/The_periodic_table_from_triads_to_b6199b-Illustration-1-dark.svg' | relative_url }}", "cta_text": "See everything in Periodic Table: Triads…", "cta_aria": "See everything in Periodic Table: Triads to Quantum"}, {"id": "node-the-periodic-table-from-triads-to-b6199b-self-test-e87b9e", "kind": "branch", "depth": 1, "level": 2, "basename": "The_periodic_table_from_triads_to_b6199b_self_test_e87b9e", "label": "Check your understanding: periodic table self test", "display_label": "Check your understanding: periodic table self test", "full_label": "Check your understanding: periodic table self test | Periodic Table: Triads to Quantum", "catchy_title": "Check your understanding: periodic table self test", "url": "{{ 'check-your-understanding-periodic-table/' | relative_url }}", "parent_id": "node-the-periodic-table-from-triads-to-b6199b", "count": 1, "semantic_level": "l1", "child_total": 0, "level_label": "Topic", "slot_index": 0, "summary": "Check your understanding page: a retrieval-practice self-test with at least 12 questions, each with a clear answer and explanation, covering...", "image": "{{ 'assets/images/The_periodic_table_from_triads_to_b6199b_self_test_e87b9e-Illustration-1-dark.svg' | relative_url }}", "cta_text": "See everything in Check your understanding…", "cta_aria": "See everything in Check your understanding: periodic table self test"}, {"id": "node-the-periodic-table-from-triads-to-b6199b-further-reading-e99a0a", "kind": "branch", "depth": 1, "level": 2, "basename": "The_periodic_table_from_triads_to_b6199b_further_reading_e99a0a", "label": "Further reading: periodic table books and papers", "display_label": "Further reading: periodic table books and papers", "full_label": "Further reading: periodic table books and papers | Periodic Table: Triads to Quantum", "catchy_title": "Further reading: periodic table books and papers", "url": "{{ 'further-reading-periodic-table-books/' | relative_url }}", "parent_id": "node-the-periodic-table-from-triads-to-b6199b", "count": 1, "semantic_level": "l1", "child_total": 0, "level_label": "Topic", "slot_index": 1, "summary": "Further reading page: curated books, papers, courses and primary sources with author, year and a one-line why-read note, at least 10 resources.", "image": "{{ 'assets/images/The_periodic_table_from_triads_to_b6199b_further_reading_e99a0a-Illustration-1-dark.svg' | relative_url }}", "cta_text": "See everything in Further reading: periodic…", "cta_aria": "See everything in Further reading: periodic table books and papers"}, {"id": "node-the-periodic-table-from-triads-to-b6199b-glossary-407257", "kind": "branch", "depth": 1, "level": 2, "basename": "The_periodic_table_from_triads_to_b6199b_glossary_407257", "label": "Glossary: periodic table terms from triad to orbital", "display_label": "Glossary: periodic table terms from triad to orbital", "full_label": "Glossary: periodic table terms from triad to orbital | Periodic Table: Triads to Quantum", "catchy_title": "Glossary: periodic table terms from triad to orbital", "url": "{{ 'glossary-periodic-table-terms-from-triad/' | relative_url }}", "parent_id": "node-the-periodic-table-from-triads-to-b6199b", "count": 1, "semantic_level": "l1", "child_total": 0, "level_label": "Topic", "slot_index": 2, "summary": "Glossary page: key terms defined plainly, grouped by theme (history and classification, atomic structure, quantum mechanics, periodic trends)...", "image": "{{ 'assets/images/The_periodic_table_from_triads_to_b6199b_glossary_407257-Illustration-1-dark.svg' | relative_url }}", "cta_text": "See everything in Glossary: periodic table…", "cta_aria": "See everything in Glossary: periodic table terms from triad to orbital"}, {"id": "node-the-periodic-table-from-triads-to-b6199b-learning-path-6bbdd8", "kind": "branch", "depth": 1, "level": 2, "basename": "The_periodic_table_from_triads_to_b6199b_learning_path_6bbdd8", "label": "Learning path: the periodic table from triads", "display_label": "Learning path: the periodic table from triads", "full_label": "Learning path: the periodic table from triads | Periodic Table: Triads to Quantum", "catchy_title": "Learning path: the periodic table from triads", "url": "{{ 'learning-path-the-periodic-table/' | relative_url }}", "parent_id": "node-the-periodic-table-from-triads-to-b6199b", "count": 1, "semantic_level": "l1", "child_total": 0, "level_label": "Topic", "slot_index": 3, "summary": "Learning path page: a staged curriculum that sequences the lessons from Döbereiner's triads to quantum mechanics, with study time, prerequisites,...", "image": "{{ 'assets/images/The_periodic_table_from_triads_to_b6199b_learning_path_6bbdd8-Illustration-1-dark.svg' | relative_url }}", "cta_text": "See everything in Learning path: the periodic…", "cta_aria": "See everything in Learning path: the periodic table from triads"}, {"id": "node-the-periodic-table-from-triads-to-b6199b-lesson-1-triads-octaves-early-patt-29a07a", "kind": "branch", "depth": 1, "level": 2, "basename": "The_periodic_table_from_triads_to_b6199b_lesson_1_triads_octaves_early_patt_29a07a", "label": "Lesson 1: Triads and octaves", "display_label": "Lesson 1: Triads and octaves", "full_label": "Lesson 1: Triads, octaves and periodic patterns | Periodic Table: Triads to Quantum", "catchy_title": "Lesson 1: Triads, octaves and periodic patterns", "url": "{{ 'lesson-1-triads-and-octaves/' | relative_url }}", "parent_id": "node-the-periodic-table-from-triads-to-b6199b", "count": 1, "semantic_level": "l1", "child_total": 0, "level_label": "Topic", "slot_index": 4, "summary": "Lesson page: a teachable lesson on the early periodic patterns (Döbereiner's triads, Newlands's octaves, Meyer's atomic volume curves)...", "image": "{{ 'assets/images/The_periodic_table_from_triads_to_b6199b_lesson_1_triads_octaves_early_patt_29a07a-Illustration-1-dark.svg' | relative_url }}", "cta_text": "See everything in Lesson 1: Triads and octaves"}, {"id": "node-the-periodic-table-from-triads-to-b6199b-lesson-2-mendeleev-periodic-law-ce2dad", "kind": "branch", "depth": 1, "level": 2, "basename": "The_periodic_table_from_triads_to_b6199b_lesson_2_mendeleev_periodic_law_ce2dad", "label": "Lesson 2: Mendeleev's periodic law", "display_label": "Lesson 2: Mendeleev's periodic law", "full_label": "Lesson 2: Mendeleev's 1869 periodic law | Periodic Table: Triads to Quantum", "catchy_title": "Lesson 2: Mendeleev's 1869 periodic law", "url": "{{ 'lesson-2-mendeleevs-periodic-law/' | relative_url }}", "parent_id": "node-the-periodic-table-from-triads-to-b6199b", "count": 1, "semantic_level": "l1", "child_total": 0, "level_label": "Topic", "slot_index": 5, "summary": "Lesson page: Mendeleev's 1869 periodic law, his table and its successful predictions, with learning objectives, key ideas, a worked example...", "image": "{{ 'assets/images/The_periodic_table_from_triads_to_b6199b_lesson_2_mendeleev_periodic_law_ce2dad-Illustration-1-dark.svg' | relative_url }}", "cta_text": "See everything in Lesson 2: Mendeleev's…", "cta_aria": "See everything in Lesson 2: Mendeleev's periodic law"}, {"id": "node-the-periodic-table-from-triads-to-b6199b-lesson-3-atomic-number-moseley-iso-4dcb53", "kind": "branch", "depth": 1, "level": 2, "basename": "The_periodic_table_from_triads_to_b6199b_lesson_3_atomic_number_moseley_iso_4dcb53", "label": "Lesson 3: Atomic number and Moseley", "display_label": "Lesson 3: Atomic number and Moseley", "full_label": "Lesson 3: Atomic number and Moseley's reordering | Periodic Table: Triads to Quantum", "catchy_title": "Lesson 3: Atomic number and Moseley's reordering", "url": "{{ 'lesson-3-atomic-number-and-moseley/' | relative_url }}", "parent_id": "node-the-periodic-table-from-triads-to-b6199b", "count": 1, "semantic_level": "l1", "child_total": 0, "level_label": "Topic", "slot_index": 6, "summary": "Lesson page: atomic number, isotopes and Moseley's reordering of the periodic table, with learning objectives, key ideas, a worked example...", "image": "{{ 'assets/images/The_periodic_table_from_triads_to_b6199b_lesson_3_atomic_number_moseley_iso_4dcb53-Illustration-1-dark.svg' | relative_url }}", "cta_text": "See everything in Lesson 3: Atomic number…", "cta_aria": "See everything in Lesson 3: Atomic number and Moseley"}, {"id": "node-the-periodic-table-from-triads-to-b6199b-lesson-4-quantum-mechanics-electro-db907f", "kind": "branch", "depth": 1, "level": 2, "basename": "The_periodic_table_from_triads_to_b6199b_lesson_4_quantum_mechanics_electro_db907f", "label": "Lesson 4: Quantum mechanics and configuration", "display_label": "Lesson 4: Quantum mechanics and configuration", "full_label": "Lesson 4: Quantum mechanics and electron configuration | Periodic Table: Triads to Quantum", "catchy_title": "Lesson 4: Quantum mechanics and electron configuration", "url": "{{ 'lesson-4-quantum-mechanics/' | relative_url }}", "parent_id": "node-the-periodic-table-from-triads-to-b6199b", "count": 1, "semantic_level": "l1", "child_total": 0, "level_label": "Topic", "slot_index": 7, "summary": "Lesson page: quantum mechanics and electron configuration, explaining quantum numbers, orbitals, the Pauli exclusion principle, the aufbau...", "image": "{{ 'assets/images/The_periodic_table_from_triads_to_b6199b_lesson_4_quantum_mechanics_electro_db907f-Illustration-1-dark.svg' | relative_url }}", "cta_text": "See everything in Lesson 4: Quantum mechanics…", "cta_aria": "See everything in Lesson 4: Quantum mechanics and configuration"}, {"id": "node-the-periodic-table-from-triads-to-b6199b-lesson-5-periodic-trends-worked-ex-73c087", "kind": "branch", "depth": 1, "level": 2, "basename": "The_periodic_table_from_triads_to_b6199b_lesson_5_periodic_trends_worked_ex_73c087", "label": "Lesson 5: Periodic trends", "display_label": "Lesson 5: Periodic trends", "full_label": "Lesson 5: Periodic trends with worked examples | Periodic Table: Triads to Quantum", "catchy_title": "Lesson 5: Periodic trends with worked examples", "url": "{{ 'lesson-5-periodic-trends-with-worked/' | relative_url }}", "parent_id": "node-the-periodic-table-from-triads-to-b6199b", "count": 1, "semantic_level": "l1", "child_total": 0, "level_label": "Topic", "slot_index": 8, "summary": "Lesson page: periodic trends (atomic radius, ionisation energy, electron affinity and electronegativity) explained from electron configuration,...", "image": "{{ 'assets/images/The_periodic_table_from_triads_to_b6199b_lesson_5_periodic_trends_worked_ex_73c087-Illustration-1-dark.svg' | relative_url }}", "cta_text": "See everything in Lesson 5: Periodic trends"}, {"id": "node-the-periodic-table-from-triads-to-b6199b-lesson-6-timeline-of-discovery-2fb10e", "kind": "branch", "depth": 1, "level": 2, "basename": "The_periodic_table_from_triads_to_b6199b_lesson_6_timeline_of_discovery_2fb10e", "label": "Lesson 6: Timeline of discovery", "display_label": "Lesson 6: Timeline of discovery", "full_label": "Lesson 6: Timeline of discovery | Periodic Table: Triads to Quantum", "catchy_title": "Lesson 6: Timeline of discovery", "url": "{{ 'lesson-6-timeline-of-discovery/' | relative_url }}", "parent_id": "node-the-periodic-table-from-triads-to-b6199b", "count": 1, "semantic_level": "l1", "child_total": 0, "level_label": "Topic", "slot_index": 9, "summary": "Lesson page: a dated timeline of the periodic table's discovery from Lavoisier and Döbereiner to Mendeleev, Moseley, Seaborg and the superheavy...", "image": "{{ 'assets/images/The_periodic_table_from_triads_to_b6199b_lesson_6_timeline_of_discovery_2fb10e-Illustration-1-dark.svg' | relative_url }}", "cta_text": "See everything in Lesson 6: Timeline…", "cta_aria": "See everything in Lesson 6: Timeline of discovery"}, {"id": "node-the-periodic-table-from-triads-to-b6199b-lesson-7-mendeleev-versus-modern-q-af56c8", "kind": "branch", "depth": 1, "level": 2, "basename": "The_periodic_table_from_triads_to_b6199b_lesson_7_mendeleev_versus_modern_q_af56c8", "label": "Lesson 7: Mendeleev vs the quantum table", "display_label": "Lesson 7: Mendeleev vs the quantum table", "full_label": "Lesson 7: Mendeleev's table vs the quantum table | Periodic Table: Triads to Quantum", "catchy_title": "Lesson 7: Mendeleev's table vs the quantum table", "url": "{{ 'lesson-7-mendeleev-vs-the-quantum-table/' | relative_url }}", "parent_id": "node-the-periodic-table-from-triads-to-b6199b", "count": 1, "semantic_level": "l1", "child_total": 0, "level_label": "Topic", "slot_index": 10, "summary": "Lesson page with a comparison: Mendeleev's 1869 table versus the modern quantum-mechanical periodic table, covering ordering, structure, predictive...", "image": "{{ 'assets/images/The_periodic_table_from_triads_to_b6199b_lesson_7_mendeleev_versus_modern_q_af56c8-Illustration-1-dark.svg' | relative_url }}", "cta_text": "See everything in Lesson 7: Mendeleev vs…", "cta_aria": "See everything in Lesson 7: Mendeleev vs the quantum table"}]}</script>
 </section>
 </section>
 <div class="home-adaptive-utility home-adaptive-utility--full">

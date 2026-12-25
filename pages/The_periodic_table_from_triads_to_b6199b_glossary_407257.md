@@ -66,7 +66,7 @@ ui_strings:
   citation_meta_published: 'Published: {text}'
   citation_meta_accessed: 'Accessed: {text}'
   citation_view_source: 'View source: {text}'
-  citation_snippet_endnote_fallback: Source details in endnotes.
+  citation_snippet_endnote_fallback: See endnote {number}.
   citation_open_source_on: Open source on {text}.
   show_appearance_settings: Show appearance settings
   appearance_menu_moved_here: The appearance menu has moved here.
@@ -478,9 +478,9 @@ sibling_links:
 branch_preview_limit: 99
 up_link:
   basename: The_periodic_table_from_triads_to_b6199b
-  title: 'The periodic table: from triads to quantum mechanics'
+  title: The periodic table from triads to quantum mechanic
   permalink: /the-periodic-table-from-triads/
-  short_title: 'The periodic table: from triads to quantum mechanics'
+  short_title: The periodic table from triads to quantum mechanic
   heading_title: 'The periodic table: from triads to quantum mechanics'
 toc_items:
 - level: 2
@@ -518,8 +518,8 @@ next_link:
   permalink: /learning-path-the-periodic-table/
   short_title: 'Learning path: the periodic table from triads'
   heading_title: 'Learning path: the periodic table from triads'
-date: '2026-12-25 15:21:55'
-last_modified_at: '2026-12-25 15:21:55'
+date: '2026-12-25 20:40:13'
+last_modified_at: '2026-12-25 20:40:13'
 header:
   og_image: /assets/images/The_periodic_table_from_triads_to_b6199b_glossary_407257-overview-social-346bb91924.jpg
   preview_image: /assets/images/The_periodic_table_from_triads_to_b6199b_glossary_407257-overview.webp
@@ -532,14 +532,13 @@ social_card_layout: image
 social_image_alt: 'Preview card for "Glossary: periodic table terms from triad to orbital", with the selected article image beside the title.'
 overview_data:
   key_facts:
-  - Triad — a set of three chemically similar elements whose atomic weights stand in approximate arithmetic progression, so the middle element's weight is close to the average of the outer two. Döbereiner published sets such as chlorine…
+  - Triad — a set of three chemically similar elements whose atomic weights stand in approximate arithmetic progression, so the middle element's weight is close to the average of the outer two. Döbereiner published sets such as chlorine, bromine and iodine in 1829.
   - Law of octaves — John Newlands's 1865 observation that when elements are listed by increasing atomic weight, every eighth element resembles the first. It holds for the first two periods and fails once the ten transition metals are inserted.
-  - Telluric helix (vis tellurique) — Alexandre-Émile Béguyer de Chancourtois's 1862 arrangement of the elements around a 16-section cylinder in order of atomic weight, so that chemically similar elements line up vertically. The key diagram…
+  - Telluric helix (vis tellurique) — Alexandre-Émile Béguyer de Chancourtois's 1862 arrangement of the elements around a 16-section cylinder in order of atomic weight, so that chemically similar elements line up vertically. The key diagram was omitted from the printed paper.
   - Atomic volume curve — Lothar Meyer's 1870 plot of atomic weight divided by density against atomic weight. It is a wave, with maxima at the alkali metals, and it demonstrated periodicity using a purely physical measurement.
   - Periodic law — Mendeleev's 1869 statement that the properties of the elements are periodic functions of their atomic weights; the modern form substitutes atomic number for atomic weight.
-  - Eka-element — Mendeleev's provisional name for a missing element one place below a known one, from the Sanskrit for "one". Eka-boron became scandium, eka-aluminium became gallium and eka-silicon became germanium.
-  summary: This glossary collects the vocabulary a learner needs to follow the periodic table from Döbereiner's triads to the orbital model. It covers about 40 terms across four themes, each defined in plain language with a concrete example, followed by a section on the words that are most often confused with one another. Terms are grouped so that the historical terms come first, then atomic structure, then quantum mechanics…
-  intro: This glossary collects the vocabulary a learner needs to follow the periodic table from Döbereiner's triads to the orbital model. It covers about 40 terms across four themes, each defined in plain language with a concrete example, followed by a section on the words that are most often confused with one another. Terms are grouped so that the historical terms come first, then atomic structure, then quantum mechanics…
+  summary: This glossary collects the vocabulary a learner needs to follow the periodic table from Döbereiner's triads to the orbital model. It covers about 40 terms across four themes, each defined in plain language with a concrete example, followed by a section on the words that are most often confused with one another. Terms are grouped so that the historical terms come first, then atomic structure, then quantum mechanics, then periodic trends.
+  intro: This glossary collects the vocabulary a learner needs to follow the periodic table from Döbereiner's triads to the orbital model. It covers about 40 terms across four themes, each defined in plain language with a concrete example, followed by a section on the words that are most often confused with one another. Terms are grouped so that the historical terms come first, then atomic structure, then quantum mechanics, then periodic trends.
   heading: 'Glossary: periodic table terms from triad to orbital'
 archetype: educational
 page_role: glossary
@@ -691,16 +690,15 @@ role_data:
     category: ''
   count: 48
   key_facts:
-  - Triad — a set of three chemically similar elements whose atomic weights stand in approximate arithmetic progression, so the middle element's weight is close to the average of the outer two. Döbereiner published sets such as chlorine…
+  - Triad — a set of three chemically similar elements whose atomic weights stand in approximate arithmetic progression, so the middle element's weight is close to the average of the outer two. Döbereiner published sets such as chlorine, bromine and iodine in 1829.
   - Law of octaves — John Newlands's 1865 observation that when elements are listed by increasing atomic weight, every eighth element resembles the first. It holds for the first two periods and fails once the ten transition metals are inserted.
-  - Telluric helix (vis tellurique) — Alexandre-Émile Béguyer de Chancourtois's 1862 arrangement of the elements around a 16-section cylinder in order of atomic weight, so that chemically similar elements line up vertically. The key diagram…
+  - Telluric helix (vis tellurique) — Alexandre-Émile Béguyer de Chancourtois's 1862 arrangement of the elements around a 16-section cylinder in order of atomic weight, so that chemically similar elements line up vertically. The key diagram was omitted from the printed paper.
   - Atomic volume curve — Lothar Meyer's 1870 plot of atomic weight divided by density against atomic weight. It is a wave, with maxima at the alkali metals, and it demonstrated periodicity using a purely physical measurement.
   - Periodic law — Mendeleev's 1869 statement that the properties of the elements are periodic functions of their atomic weights; the modern form substitutes atomic number for atomic weight.
-  - Eka-element — Mendeleev's provisional name for a missing element one place below a known one, from the Sanskrit for "one". Eka-boron became scandium, eka-aluminium became gallium and eka-silicon became germanium.
   heading: 'Glossary: periodic table terms from triad to orbital'
 source_count: 31
 ---
-<p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated 2026-12-25</span></p>
+<p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated 25 December 2026</span></p>
 
 <!-- phoenix-provider: api model=deepseek-v4.1-flash-free mode=thinking+web_search requested_mode=thinking+web_search retrieval=disabled grounding=ungrounded citations=model-generated-not-retrieved -->
 
@@ -708,7 +706,7 @@ Related pages in this guide: [Lesson 7: Mendeleev vs the quantum table]({{ 'less
 
 
 
-<figure class="article-media-figure article-media-figure-overview"><img src="{{ "/assets/images/The_periodic_table_from_triads_to_b6199b_glossary_407257-overview.webp" | relative_url }}" alt="Overview image for Glossary: periodic table terms from triad to orbital" width="1344" height="768" loading="lazy" decoding="async" fetchpriority="low"><figcaption class="article-media-caption"><span class="article-media-caption-label">Illustrative overview</span></figcaption></figure>
+<figure class="article-media-figure article-media-figure-overview"><img src="{{ "/assets/images/The_periodic_table_from_triads_to_b6199b_glossary_407257-overview.webp" | relative_url }}" alt="Glossary page: key terms defined plainly, grouped by theme (history and classification, atomic structure, quantum mechanics, periodic trends), with at least..." width="1344" height="768" loading="lazy" decoding="async" fetchpriority="low"><figcaption class="article-media-caption"><span class="article-media-caption-label">Overview illustration</span><span class="article-media-caption-text">Glossary page: key terms defined plainly, grouped by theme (history and classification, atomic structure, quantum mechanics, periodic trends), with at least...</span></figcaption></figure>
 
 ## Introduction {#introduction}
 
@@ -727,10 +725,10 @@ This glossary collects the vocabulary a learner needs to follow [the periodic ta
 <section class="related-reports-section related-reports-section-closest">
 <h3>More in this section</h3>
 <ul>
-<li><a href="{{ '/the-periodic-table-from-triads/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">The periodic table from triads to quantum mechanic</span><span class="article-branch-link-heading">The periodic table: from triads to quantum mechanics</span></a></li>
 <li><a href="{{ '/lesson-7-mendeleev-vs-the-quantum-table/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Lesson 7: Mendeleev vs the quantum table</span><span class="article-branch-link-heading">Lesson 7: Mendeleev&#x27;s table vs the quantum table</span></a></li>
 <li><a href="{{ '/check-your-understanding-periodic-table/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Check your understanding: periodic table self test</span></a></li>
 <li><a href="{{ '/further-reading-periodic-table-books/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Further reading: periodic table books and papers</span></a></li>
+<li><a href="{{ '/the-periodic-table-from-triads/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">The periodic table from triads to quantum mechanic</span><span class="article-branch-link-heading">The periodic table: from triads to quantum mechanics</span></a></li>
 <li><a href="{{ '/learning-path-the-periodic-table/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Learning path: the periodic table from triads</span></a></li>
 </ul>
 </section>
@@ -785,6 +783,7 @@ The three numbers associated with an element are frequently conflated: atomic nu
 
 
 
+<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame"><iframe src="https://www.youtube-nocookie.com/embed/tq_y1qOmUBE" title="How Quantum Mechanics Predicts All The Elements" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=tq_y1qOmUBE" target="_blank" rel="noopener noreferrer">How Quantum Mechanics Predicts All The Elements</a></p><p class="youtube-embed-meta">Channel: Arvin Ash</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=tq_y1qOmUBE" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=tq_y1qOmUBE">Open on YouTube</a></p></div></div></div>
 
 ## Quantum mechanics: shells, subshells and orbitals {#quantum-mechanics-shells-subshells-and-orbitals}
 
@@ -830,7 +829,6 @@ The trends are consequences of the same electron bookkeeping. Across a period, e
 
 
 
-<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame"><iframe src="https://www.youtube-nocookie.com/embed/tq_y1qOmUBE" title="How Quantum Mechanics Predicts All The Elements" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=tq_y1qOmUBE" target="_blank" rel="noopener noreferrer">How Quantum Mechanics Predicts All The Elements</a></p><p class="youtube-embed-meta">Channel: Arvin Ash</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=tq_y1qOmUBE" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=tq_y1qOmUBE">Open on YouTube</a></p></div></div></div>
 
 ## Terms that get confused with each other {#terms-that-get-confused-with-each-other}
 

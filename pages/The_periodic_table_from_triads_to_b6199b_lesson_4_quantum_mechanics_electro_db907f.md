@@ -64,7 +64,7 @@ ui_strings:
   citation_meta_published: 'Published: {text}'
   citation_meta_accessed: 'Accessed: {text}'
   citation_view_source: 'View source: {text}'
-  citation_snippet_endnote_fallback: Source details in endnotes.
+  citation_snippet_endnote_fallback: See endnote {number}.
   citation_open_source_on: Open source on {text}.
   show_appearance_settings: Show appearance settings
   appearance_menu_moved_here: The appearance menu has moved here.
@@ -522,8 +522,8 @@ next_link:
   permalink: /lesson-5-periodic-trends-with-worked/
   short_title: 'Lesson 5: Periodic trends'
   heading_title: 'Lesson 5: Periodic trends with worked examples'
-date: '2026-12-25 15:22:57'
-last_modified_at: '2026-12-25 15:22:57'
+date: '2026-12-25 20:40:49'
+last_modified_at: '2026-12-25 20:40:49'
 header:
   og_image: /assets/images/The_periodic_table_from_triads_to_b6199b_lesson_4_quantum_mechanics_electro_db907f-overview-social-011b902e5a.jpg
   preview_image: /assets/images/The_periodic_table_from_triads_to_b6199b_lesson_4_quantum_mechanics_electro_db907f-overview.webp
@@ -541,8 +541,8 @@ overview_data:
   - Apply the aufbau principle, Hund's rule and the Madelung ordering rule to write ground-state electron configurations for first-row transition metals.
   - Write configurations for iron, copper and chromium, explain why the second and third depart from the simple rule, and count unpaired electrons from an orbital box diagram.
   - Map the s-, p-, d- and f-blocks onto the subshells being filled, and explain why the periods have the lengths they do.
-  summary: Quantum mechanics explains the periodic table by telling you how many electrons of each kind an atom can hold. Electrons occupy orbitals described by four quantum numbers, and the Pauli exclusion principle caps each orbital at two electrons with opposite spin. That single restriction produces subshell capacities of 2, 6, 10 and 14, and therefore period lengths of 2, 8, 8, 18, 18 and 32 — precisely the repetitive…
-  intro: Quantum mechanics explains the periodic table by telling you how many electrons of each kind an atom can hold. Electrons occupy orbitals described by four quantum numbers, and the Pauli exclusion principle caps each orbital at two electrons with opposite spin. That single restriction produces subshell capacities of 2, 6, 10 and 14, and therefore period lengths of 2, 8, 8, 18, 18 and 32 — precisely the repetitive…
+  summary: Quantum mechanics explains the periodic table by telling you how many electrons of each kind an atom can hold. Electrons occupy orbitals described by four quantum numbers, and the Pauli exclusion principle caps each orbital at two electrons with opposite spin. That single restriction produces subshell capacities of 2, 6, 10 and 14, and therefore period lengths of 2, 8, 8, 18, 18 and 32 — precisely the repetitive structure Mendeleev discovered and could not justify.
+  intro: Quantum mechanics explains the periodic table by telling you how many electrons of each kind an atom can hold. Electrons occupy orbitals described by four quantum numbers, and the Pauli exclusion principle caps each orbital at two electrons with opposite spin. That single restriction produces subshell capacities of 2, 6, 10 and 14, and therefore period lengths of 2, 8, 8, 18, 18 and 32 — precisely the repetitive structure Mendeleev discovered and could not justify.
   heading: 'Lesson 4: Quantum mechanics and electron configuration'
 archetype: educational
 page_role: lesson
@@ -577,7 +577,7 @@ role_data:
   heading: 'Lesson 4: Quantum mechanics and electron configuration'
 source_count: 15
 ---
-<p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated 2026-12-25</span></p>
+<p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated 25 December 2026</span></p>
 
 <!-- phoenix-provider: api model=deepseek-v4.1-flash-free mode=thinking+web_search requested_mode=thinking+web_search retrieval=enabled sources=8 grounding=retrieved citations=from-retrieved-sources -->
 
@@ -585,7 +585,7 @@ Related pages in this guide: [Lesson 7: Mendeleev vs the quantum table]({{ 'less
 
 
 
-<figure class="article-media-figure article-media-figure-overview"><img src="{{ "/assets/images/The_periodic_table_from_triads_to_b6199b_lesson_4_quantum_mechanics_electro_db907f-overview.webp" | relative_url }}" alt="Overview image for Lesson 4: Quantum mechanics and configuration" width="1344" height="768" loading="lazy" decoding="async" fetchpriority="low"><figcaption class="article-media-caption"><span class="article-media-caption-label">Illustrative overview</span></figcaption></figure>
+<figure class="article-media-figure article-media-figure-overview"><img src="{{ "/assets/images/The_periodic_table_from_triads_to_b6199b_lesson_4_quantum_mechanics_electro_db907f-overview.webp" | relative_url }}" alt="Lesson page: quantum mechanics and electron configuration, explaining quantum numbers, orbitals, the Pauli exclusion principle, the aufbau principle..." width="1344" height="768" loading="lazy" decoding="async" fetchpriority="low"><figcaption class="article-media-caption"><span class="article-media-caption-label">Overview illustration</span><span class="article-media-caption-text">Lesson page: quantum mechanics and electron configuration, explaining quantum numbers, orbitals, the Pauli exclusion principle, the aufbau principle...</span></figcaption></figure>
 
 ## Introduction {#introduction}
 
@@ -605,11 +605,11 @@ By the end of this lesson you should be able to:
 <section class="related-reports-section related-reports-section-closest">
 <h3>More in this section</h3>
 <ul>
-<li><a href="{{ '/lesson-2-mendeleevs-periodic-law/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Lesson 2: Mendeleev&#x27;s periodic law</span><span class="article-branch-link-heading">Lesson 2: Mendeleev&#x27;s 1869 periodic law</span></a></li>
+<li><a href="{{ '/lesson-6-timeline-of-discovery/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Lesson 6: Timeline of discovery</span></a></li>
+<li><a href="{{ '/check-your-understanding-periodic-table/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Check your understanding: periodic table self test</span></a></li>
 <li><a href="{{ '/lesson-7-mendeleev-vs-the-quantum-table/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Lesson 7: Mendeleev vs the quantum table</span><span class="article-branch-link-heading">Lesson 7: Mendeleev&#x27;s table vs the quantum table</span></a></li>
 <li><a href="{{ '/lesson-3-atomic-number-and-moseley/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Lesson 3: Atomic number and Moseley</span><span class="article-branch-link-heading">Lesson 3: Atomic number and Moseley&#x27;s reordering</span></a></li>
-<li><a href="{{ '/lesson-6-timeline-of-discovery/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Lesson 6: Timeline of discovery</span></a></li>
-<li><a href="{{ '/lesson-1-triads-and-octaves/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Lesson 1: Triads and octaves</span><span class="article-branch-link-heading">Lesson 1: Triads, octaves and periodic patterns</span></a></li>
+<li><a href="{{ '/lesson-2-mendeleevs-periodic-law/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Lesson 2: Mendeleev&#x27;s periodic law</span><span class="article-branch-link-heading">Lesson 2: Mendeleev&#x27;s 1869 periodic law</span></a></li>
 </ul>
 </section>
 </div>

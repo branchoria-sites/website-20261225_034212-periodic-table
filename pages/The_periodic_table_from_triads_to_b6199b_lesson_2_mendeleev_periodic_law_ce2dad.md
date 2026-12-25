@@ -64,7 +64,7 @@ ui_strings:
   citation_meta_published: 'Published: {text}'
   citation_meta_accessed: 'Accessed: {text}'
   citation_view_source: 'View source: {text}'
-  citation_snippet_endnote_fallback: Source details in endnotes.
+  citation_snippet_endnote_fallback: See endnote {number}.
   citation_open_source_on: Open source on {text}.
   show_appearance_settings: Show appearance settings
   appearance_menu_moved_here: The appearance menu has moved here.
@@ -476,9 +476,9 @@ sibling_links:
 branch_preview_limit: 99
 up_link:
   basename: The_periodic_table_from_triads_to_b6199b
-  title: The periodic table from triads to quantum mechanic
+  title: 'The periodic table: from triads to quantum mechanics'
   permalink: /the-periodic-table-from-triads/
-  short_title: The periodic table from triads to quantum mechanic
+  short_title: 'The periodic table: from triads to quantum mechanics'
   heading_title: 'The periodic table: from triads to quantum mechanics'
 toc_items:
 - level: 2
@@ -525,15 +525,15 @@ next_link:
   permalink: /lesson-3-atomic-number-and-moseley/
   short_title: 'Lesson 3: Atomic number and Moseley'
   heading_title: 'Lesson 3: Atomic number and Moseley''s reordering'
-date: '2026-12-25 15:22:37'
-last_modified_at: '2026-12-25 15:22:37'
+date: '2026-12-25 20:40:34'
+last_modified_at: '2026-12-25 20:40:34'
 header:
-  og_image: /assets/images/The_periodic_table_from_triads_to_b6199b_lesson_2_mendeleev_periodic_law_ce2dad-overview-social-ae24b1a907.jpg
-  preview_image: /assets/images/The_periodic_table_from_triads_to_b6199b_lesson_2_mendeleev_periodic_law_ce2dad-overview.webp
-  preview_image_width: 1344
-  preview_image_height: 768
+  og_image: /assets/images/The_periodic_table_from_triads_to_b6199b_lesson_2_mendeleev_periodic_law_ce2dad-Illustration-1-social-1a5c662752.jpg
+  preview_image: /assets/images/The_periodic_table_from_triads_to_b6199b_lesson_2_mendeleev_periodic_law_ce2dad-Illustration-1.webp
+  preview_image_width: 3840
+  preview_image_height: 2160
   hero_media_suppressed: true
-image: /assets/images/The_periodic_table_from_triads_to_b6199b_lesson_2_mendeleev_periodic_law_ce2dad-overview-social-ae24b1a907.jpg
+image: /assets/images/The_periodic_table_from_triads_to_b6199b_lesson_2_mendeleev_periodic_law_ce2dad-Illustration-1-social-1a5c662752.jpg
 share_hook: 'Mendeleev''s 1869 table: rows, groups and gaps'
 social_card_layout: image
 social_image_alt: 'Preview card for "Lesson 2: Mendeleev''s 1869 periodic law", with the selected article image beside the title.'
@@ -544,8 +544,8 @@ overview_data:
   - Name the predicted elements eka-boron, eka-aluminium and eka-silicon, and match each to the element that eventually filled the slot.
   - Use the eka-aluminium prediction as a worked example of chemical interpolation, including the role of a neighbouring oxide formula and a self-correcting density prediction.
   - Explain the three main limits of Mendeleev's system—mass ordering, the noble gases and the rare earths—and why each required later revision rather than vindication.
-  summary: In March 1869 Dmitri Mendeleev published a table of the 63 known elements arranged by increasing atomic weight, in which elements of similar chemistry fell into vertical groups—and which contained deliberate blanks marked with question marks. Those blanks were the radical step. Instead of treating an odd gap as a defect in the data, Mendeleev treated it as a claim about an element that had not yet been found, and…
-  intro: In March 1869 Dmitri Mendeleev published a table of the 63 known elements arranged by increasing atomic weight, in which elements of similar chemistry fell into vertical groups—and which contained deliberate blanks marked with question marks. Those blanks were the radical step. Instead of treating an odd gap as a defect in the data, Mendeleev treated it as a claim about an element that had not yet been found, and…
+  summary: In March 1869 Dmitri Mendeleev published a table of the 63 known elements arranged by increasing atomic weight, in which elements of similar chemistry fell into vertical groups—and which contained deliberate blanks marked with question marks. Those blanks were the radical step. Instead of treating an odd gap as a defect in the data, Mendeleev treated it as a claim about an element that had not yet been found, and three of those claims were confirmed within seventeen years.
+  intro: In March 1869 Dmitri Mendeleev published a table of the 63 known elements arranged by increasing atomic weight, in which elements of similar chemistry fell into vertical groups—and which contained deliberate blanks marked with question marks. Those blanks were the radical step. Instead of treating an odd gap as a defect in the data, Mendeleev treated it as a claim about an element that had not yet been found, and three of those claims were confirmed within seventeen years.
   heading: 'Lesson 2: Mendeleev''s 1869 periodic law'
 archetype: educational
 page_role: lesson
@@ -581,17 +581,13 @@ role_data:
   heading: 'Lesson 2: Mendeleev''s 1869 periodic law'
 source_count: 8
 ---
-<p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated 2026-12-25</span></p>
+<p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated 25 December 2026</span></p>
 
 <!-- phoenix-provider: api model=deepseek-v4.1-flash-free mode=thinking+web_search requested_mode=thinking+web_search retrieval=enabled sources=8 grounding=retrieved citations=from-retrieved-sources -->
 
 For the wider context, see [Glossary: periodic table terms from triad to orbital]({{ 'glossary-periodic-table-terms-from-triad/' | relative_url }}).
 
 Related pages in this guide: [Lesson 7: Mendeleev vs the quantum table]({{ 'lesson-7-mendeleev-vs-the-quantum-table/' | relative_url }}), [Lesson 1: Triads and octaves]({{ 'lesson-1-triads-and-octaves/' | relative_url }}) and [Self-test]({{ 'check-your-understanding-periodic-table/' | relative_url }}).
-
-
-
-<figure class="article-media-figure article-media-figure-overview"><img src="{{ "/assets/images/The_periodic_table_from_triads_to_b6199b_lesson_2_mendeleev_periodic_law_ce2dad-overview.webp" | relative_url }}" alt="Overview image for Lesson 2: Mendeleev&#x27;s periodic law" width="1344" height="768" loading="lazy" decoding="async" fetchpriority="low"><figcaption class="article-media-caption"><span class="article-media-caption-label">Illustrative overview</span></figcaption></figure>
 
 ## Introduction {#introduction}
 
@@ -607,11 +603,11 @@ In March 1869 Dmitri Mendeleev published a table of the 63 known elements arrang
 <section class="related-reports-section related-reports-section-closest">
 <h3>More in this section</h3>
 <ul>
+<li><a href="{{ '/the-periodic-table-from-triads/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">The periodic table from triads to quantum mechanic</span><span class="article-branch-link-heading">The periodic table: from triads to quantum mechanics</span></a></li>
+<li><a href="{{ '/learning-path-the-periodic-table/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Learning path: the periodic table from triads</span></a></li>
 <li><a href="{{ '/lesson-7-mendeleev-vs-the-quantum-table/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Lesson 7: Mendeleev vs the quantum table</span><span class="article-branch-link-heading">Lesson 7: Mendeleev&#x27;s table vs the quantum table</span></a></li>
 <li><a href="{{ '/lesson-5-periodic-trends-with-worked/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Lesson 5: Periodic trends</span><span class="article-branch-link-heading">Lesson 5: Periodic trends with worked examples</span></a></li>
 <li><a href="{{ '/glossary-periodic-table-terms-from-triad/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Glossary: periodic table terms from triad to orbital</span></a></li>
-<li><a href="{{ '/check-your-understanding-periodic-table/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Check your understanding: periodic table self test</span></a></li>
-<li><a href="{{ '/further-reading-periodic-table-books/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Further reading: periodic table books and papers</span></a></li>
 </ul>
 </section>
 </div>

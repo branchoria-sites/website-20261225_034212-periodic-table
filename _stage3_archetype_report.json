@@ -2,7 +2,7 @@
   "pages": [
     {
       "archetype": "educational",
-      "item_count": 6,
+      "item_count": 5,
       "page_role": "overview",
       "source": "front_matter",
       "title": "The periodic table: from triads to quantum mechanics"

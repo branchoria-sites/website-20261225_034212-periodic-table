@@ -66,7 +66,7 @@ ui_strings:
   citation_meta_published: 'Published: {text}'
   citation_meta_accessed: 'Accessed: {text}'
   citation_view_source: 'View source: {text}'
-  citation_snippet_endnote_fallback: Source details in endnotes.
+  citation_snippet_endnote_fallback: See endnote {number}.
   citation_open_source_on: Open source on {text}.
   show_appearance_settings: Show appearance settings
   appearance_menu_moved_here: The appearance menu has moved here.
@@ -478,9 +478,9 @@ sibling_links:
 branch_preview_limit: 99
 up_link:
   basename: The_periodic_table_from_triads_to_b6199b
-  title: The periodic table from triads to quantum mechanic
+  title: 'The periodic table: from triads to quantum mechanics'
   permalink: /the-periodic-table-from-triads/
-  short_title: The periodic table from triads to quantum mechanic
+  short_title: 'The periodic table: from triads to quantum mechanics'
   heading_title: 'The periodic table: from triads to quantum mechanics'
 toc_items:
 - level: 2
@@ -527,15 +527,15 @@ next_link:
   permalink: /lesson-1-triads-and-octaves/
   short_title: 'Lesson 1: Triads and octaves'
   heading_title: 'Lesson 1: Triads, octaves and periodic patterns'
-date: '2026-12-25 15:22:19'
-last_modified_at: '2026-12-25 15:22:19'
+date: '2026-12-25 20:40:21'
+last_modified_at: '2026-12-25 20:40:21'
 header:
-  og_image: /assets/images/The_periodic_table_from_triads_to_b6199b_learning_path_6bbdd8-overview-social-76b4027430.jpg
-  preview_image: /assets/images/The_periodic_table_from_triads_to_b6199b_learning_path_6bbdd8-overview.webp
-  preview_image_width: 1344
-  preview_image_height: 768
+  og_image: /assets/images/The_periodic_table_from_triads_to_b6199b_learning_path_6bbdd8-Illustration-1-social-8c6591dcc6.jpg
+  preview_image: /assets/images/The_periodic_table_from_triads_to_b6199b_learning_path_6bbdd8-Illustration-1.webp
+  preview_image_width: 3840
+  preview_image_height: 2160
   hero_media_suppressed: true
-image: /assets/images/The_periodic_table_from_triads_to_b6199b_learning_path_6bbdd8-overview-social-76b4027430.jpg
+image: /assets/images/The_periodic_table_from_triads_to_b6199b_learning_path_6bbdd8-Illustration-1-social-8c6591dcc6.jpg
 share_hook: Stage 1 — Triads, octaves and the first periodic patterns
 social_card_layout: image
 social_image_alt: 'Preview card for "Learning path: the periodic table from triads", with the selected article image beside the title.'
@@ -546,9 +546,8 @@ overview_data:
   - This learning path sequences that argument into six stages, totalling roughly 5.5–7 hours of study plus a short self-test.
   - It assumes you can read an element symbol and understand that atoms contain protons, neutrons and electrons; it does not assume calculus or prior quantum mechanics.
   - Each stage names its lesson, states a checkpoint and ends with a concrete outcome you should be able to demonstrate before moving on.
-  - Each stage has one main job.
-  summary: 'The most efficient way to learn this material is not to memorise the table and then bolt on quantum mechanics. Follow the problem historically instead: chemists found a repeating pattern, Mendeleev turned it into predictions, Moseley identified the ordering quantity, and quantum mechanics explained why. This learning path sequences that argument into six stages, totalling roughly 5.5–7 hours of study plus a short…'
-  intro: 'The most efficient way to learn this material is not to memorise the table and then bolt on quantum mechanics. Follow the problem historically instead: chemists found a repeating pattern, Mendeleev turned it into predictions, Moseley identified the ordering quantity, and quantum mechanics explained why. This learning path sequences that argument into six stages, totalling roughly 5.5–7 hours of study plus a short…'
+  summary: 'The most efficient way to learn this material is not to memorise the table and then bolt on quantum mechanics. Follow the problem historically instead: chemists found a repeating pattern, Mendeleev turned it into predictions, Moseley identified the ordering quantity, and quantum mechanics explained why. This learning path sequences that argument into six stages, totalling roughly 5.5–7 hours of study plus a short self-test.'
+  intro: 'The most efficient way to learn this material is not to memorise the table and then bolt on quantum mechanics. Follow the problem historically instead: chemists found a repeating pattern, Mendeleev turned it into predictions, Moseley identified the ordering quantity, and quantum mechanics explained why. This learning path sequences that argument into six stages, totalling roughly 5.5–7 hours of study plus a short self-test.'
   heading: 'Learning path: the periodic table from triads'
 archetype: educational
 page_role: learning_path
@@ -597,27 +596,22 @@ role_data:
   - This learning path sequences that argument into six stages, totalling roughly 5.5–7 hours of study plus a short self-test.
   - It assumes you can read an element symbol and understand that atoms contain protons, neutrons and electrons; it does not assume calculus or prior quantum mechanics.
   - Each stage names its lesson, states a checkpoint and ends with a concrete outcome you should be able to demonstrate before moving on.
-  - Each stage has one main job.
   heading: 'Learning path: the periodic table from triads'
 source_count: 16
 ---
-<p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated 2026-12-25</span></p>
+<p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated 25 December 2026</span></p>
 
 <!-- phoenix-provider: api model=deepseek-v4.1-flash-free mode=thinking+web_search requested_mode=thinking+web_search retrieval=enabled sources=8 grounding=retrieved citations=from-retrieved-sources -->
 
 Related pages in this guide: [Lesson 7: Mendeleev vs the quantum table]({{ 'lesson-7-mendeleev-vs-the-quantum-table/' | relative_url }}) and [Lesson 1: Triads and octaves]({{ 'lesson-1-triads-and-octaves/' | relative_url }}).
 
-
-
-<figure class="article-media-figure article-media-figure-overview"><img src="{{ "/assets/images/The_periodic_table_from_triads_to_b6199b_learning_path_6bbdd8-overview.webp" | relative_url }}" alt="Overview image for Learning path: the periodic table from triads" width="1344" height="768" loading="lazy" decoding="async" fetchpriority="low"><figcaption class="article-media-caption"><span class="article-media-caption-label">Illustrative overview</span></figcaption></figure>
-
 ## Introduction {#introduction}
 
 The most efficient way to learn this material is not to memorise the table and then bolt on quantum mechanics. Follow the problem historically instead: chemists found a repeating pattern, Mendeleev turned it into predictions, Moseley identified the ordering quantity, and quantum mechanics explained why. This learning path sequences that argument into six stages, totalling roughly 5.5–7 hours of study plus a short [self-test]({{ 'check-your-understanding-periodic-table/' | relative_url }}). It assumes you can read an element symbol and understand that atoms contain protons, neutrons and electrons; it does not assume calculus or prior quantum mechanics. Each stage names its lesson, states a checkpoint and ends with a concrete outcome you should be able to demonstrate before moving on.
 
-## Learning path overview {#learning-path-overview}
 
-Each stage has one main job. Stage 1 establishes that periodicity was discovered before it was explained. Stage 2 shows how Mendeleev converted a pattern into a predictive law. Stage 3 supplies the correct ordering variable. Stages 4 and 5 connect electron configuration to the table and to trends, and Stage 6 tests the model against the modern table and its edges. The sequence is deliberately cumulative: a learner who skips Stage 3 will find Stage 4’s orbital blocks arbitrary, and a learner who skips Stage 4 will treat Stage 5’s trends as rules to memorise.
+
+<figure class="article-media-figure article-media-figure-illustration"><img src="{{ "/assets/images/The_periodic_table_from_triads_to_b6199b_learning_path_6bbdd8-Illustration-3-dark.svg" | relative_url }}" alt="Electron Configuration and Shielding Logic" data-theme-src-dark="{{ "/assets/images/The_periodic_table_from_triads_to_b6199b_learning_path_6bbdd8-Illustration-3-dark.svg" | relative_url }}" data-theme-src-light="{{ "/assets/images/The_periodic_table_from_triads_to_b6199b_learning_path_6bbdd8-Illustration-3-light.svg" | relative_url }}" width="1920" height="1080" loading="lazy" decoding="async" fetchpriority="low"><figcaption class="article-media-caption"><span class="article-media-caption-label">Illustration 3</span><span class="article-media-caption-text">Electron Configuration and Shielding Logic</span></figcaption></figure>
 
 
 
@@ -629,16 +623,20 @@ Each stage has one main job. Stage 1 establishes that periodicity was discovered
 <section class="related-reports-section related-reports-section-closest">
 <h3>More in this section</h3>
 <ul>
-<li><a href="{{ '/check-your-understanding-periodic-table/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Check your understanding: periodic table self test</span></a></li>
+<li><a href="{{ '/the-periodic-table-from-triads/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">The periodic table from triads to quantum mechanic</span><span class="article-branch-link-heading">The periodic table: from triads to quantum mechanics</span></a></li>
 <li><a href="{{ '/glossary-periodic-table-terms-from-triad/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Glossary: periodic table terms from triad to orbital</span></a></li>
+<li><a href="{{ '/check-your-understanding-periodic-table/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Check your understanding: periodic table self test</span></a></li>
 <li><a href="{{ '/further-reading-periodic-table-books/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Further reading: periodic table books and papers</span></a></li>
 <li><a href="{{ '/lesson-7-mendeleev-vs-the-quantum-table/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Lesson 7: Mendeleev vs the quantum table</span><span class="article-branch-link-heading">Lesson 7: Mendeleev&#x27;s table vs the quantum table</span></a></li>
-<li><a href="{{ '/lesson-2-mendeleevs-periodic-law/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Lesson 2: Mendeleev&#x27;s periodic law</span><span class="article-branch-link-heading">Lesson 2: Mendeleev&#x27;s 1869 periodic law</span></a></li>
 </ul>
 </section>
 </div>
 </aside>
 <!-- HIERARCHY_NAV_END -->
+
+## Learning path overview {#learning-path-overview}
+
+Each stage has one main job. Stage 1 establishes that periodicity was discovered before it was explained. Stage 2 shows how Mendeleev converted a pattern into a predictive law. Stage 3 supplies the correct ordering variable. Stages 4 and 5 connect electron configuration to the table and to trends, and Stage 6 tests the model against the modern table and its edges. The sequence is deliberately cumulative: a learner who skips Stage 3 will find Stage 4’s orbital blocks arbitrary, and a learner who skips Stage 4 will treat Stage 5’s trends as rules to memorise.
 
 | Stage | Main lesson(s) | Study time | Prerequisite | Checkpoint |
 |---|---|---|---|---|
@@ -667,9 +665,6 @@ The key lesson is not that early chemists were almost right. It is that a patter
 
 **Outcome:** You can distinguish a local similarity from a periodic law and explain why a classification must survive contact with the full element set.
 
-
-
-
 ## Stage 2 — Mendeleev's periodic law and its predictions {#stage-2--mendeleevs-periodic-law-and-its-predictions}
 
 Mendeleev’s 1869 table is the hinge of the course. He arranged the 63 elements known at the time mainly by atomic mass, grouped chemically similar elements together and left gaps where the pattern seemed to demand an undiscovered element<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.bbc.com/news/science-environment-47008289" target="_blank" rel="noopener noreferrer nofollow" aria-label="[7] View source: bbc.com">[7]</a><span class="citation-popover" role="note"><span class="citation-popover-source">bbc.com</span><span class="citation-popover-title">BBC News — 150 years of the periodic table: Test your knowledge (2019</span></span></span><span class="citation-chip-wrap"><a class="citation-chip" href="https://chem.libretexts.org/Bookshelves/Introductory_Chemistry/Chemistry_for_Changing_Times_(Hill_and_McCreary)/02%3A_Atoms/2.05%3A_Mendeleev_and_Periodic_Table" target="_blank" rel="noopener noreferrer nofollow" aria-label="[6] View source: chem.libretexts.org">[6]</a><span class="citation-popover" role="note"><span class="citation-popover-source">chem.libretexts.org</span><span class="citation-popover-title">Chemistry LibreTexts — 2.5: Mendeleev and Periodic Table</span></span></span>. What made this more than a filing system was the willingness to treat gaps as predictions. The later discoveries of gallium, scandium and germanium are the classic tests of those predictions, and the lesson examines why their properties matched Mendeleev’s expectations closely enough to persuade chemists that the table encoded a real law<span class="citation-chip-wrap"><a class="citation-chip" href="https://chem.libretexts.org/Bookshelves/Introductory_Chemistry/Chemistry_for_Changing_Times_(Hill_and_McCreary)/02%3A_Atoms/2.05%3A_Mendeleev_and_Periodic_Table" target="_blank" rel="noopener noreferrer nofollow" aria-label="[6] View source: chem.libretexts.org">[6]</a><span class="citation-popover" role="note"><span class="citation-popover-source">chem.libretexts.org</span><span class="citation-popover-title">Chemistry LibreTexts — 2.5: Mendeleev and Periodic Table</span></span></span>.
@@ -684,7 +679,6 @@ The lesson also faces the awkward cases. Mendeleev sometimes reversed the accept
 
 
 
-<figure class="article-media-figure article-media-figure-illustration"><img src="{{ "/assets/images/The_periodic_table_from_triads_to_b6199b_learning_path_6bbdd8-Illustration-2-dark.svg" | relative_url }}" alt="Atomic Mass versus Nuclear Charge" data-theme-src-dark="{{ "/assets/images/The_periodic_table_from_triads_to_b6199b_learning_path_6bbdd8-Illustration-2-dark.svg" | relative_url }}" data-theme-src-light="{{ "/assets/images/The_periodic_table_from_triads_to_b6199b_learning_path_6bbdd8-Illustration-2-light.svg" | relative_url }}" width="1920" height="1080" loading="lazy" decoding="async" fetchpriority="low"><figcaption class="article-media-caption"><span class="article-media-caption-label">Illustration 2</span><span class="article-media-caption-text">Atomic Mass versus Nuclear Charge</span></figcaption></figure>
 
 ## Stage 3 — Atomic number, isotopes and Moseley's reordering {#stage-3--atomic-number-isotopes-and-moseleys-reordering}
 
@@ -697,9 +691,6 @@ Henry Moseley’s X-ray measurements provided the decisive correction. His work 
 **Checkpoint:** Two atoms have 17 protons each; one has 18 neutrons and the other has 20. State whether they are the same element, whether they occupy the same periodic-table box, and why their masses differ.
 
 **Outcome:** You can explain that proton number defines the element, while neutron number defines the isotope.
-
-
-
 
 ## Stage 4 — Quantum mechanics and electron configuration {#stage-4--quantum-mechanics-and-electron-configuration}
 
@@ -715,7 +706,7 @@ The lesson teaches the aufbau principle and Hund’s rule as working rules, then
 
 
 
-<figure class="article-media-figure article-media-figure-illustration"><img src="{{ "/assets/images/The_periodic_table_from_triads_to_b6199b_learning_path_6bbdd8-Illustration-3-dark.svg" | relative_url }}" alt="Electron Configuration and Shielding Logic" data-theme-src-dark="{{ "/assets/images/The_periodic_table_from_triads_to_b6199b_learning_path_6bbdd8-Illustration-3-dark.svg" | relative_url }}" data-theme-src-light="{{ "/assets/images/The_periodic_table_from_triads_to_b6199b_learning_path_6bbdd8-Illustration-3-light.svg" | relative_url }}" width="1920" height="1080" loading="lazy" decoding="async" fetchpriority="low"><figcaption class="article-media-caption"><span class="article-media-caption-label">Illustration 3</span><span class="article-media-caption-text">Electron Configuration and Shielding Logic</span></figcaption></figure>
+<figure class="article-media-figure article-media-figure-illustration"><img src="{{ "/assets/images/The_periodic_table_from_triads_to_b6199b_learning_path_6bbdd8-Illustration-2-dark.svg" | relative_url }}" alt="Atomic Mass versus Nuclear Charge" data-theme-src-dark="{{ "/assets/images/The_periodic_table_from_triads_to_b6199b_learning_path_6bbdd8-Illustration-2-dark.svg" | relative_url }}" data-theme-src-light="{{ "/assets/images/The_periodic_table_from_triads_to_b6199b_learning_path_6bbdd8-Illustration-2-light.svg" | relative_url }}" width="1920" height="1080" loading="lazy" decoding="async" fetchpriority="low"><figcaption class="article-media-caption"><span class="article-media-caption-label">Illustration 2</span><span class="article-media-caption-text">Atomic Mass versus Nuclear Charge</span></figcaption></figure>
 
 ## Stage 5 — Periodic trends and worked examples {#stage-5--periodic-trends-and-worked-examples}
 
@@ -743,6 +734,9 @@ The lesson also examines where classification remains genuinely contested. Heliu
 **Checkpoint:** Write a one-paragraph case for placing helium with the s-block or with group 18, then state which placement you prefer and why.
 
 **Outcome:** You can describe the modern table’s organisation, explain the main placement debates and distinguish established periodicity from open research questions.
+
+
+
 
 ## Prerequisites and study time {#prerequisites-and-study-time}
 

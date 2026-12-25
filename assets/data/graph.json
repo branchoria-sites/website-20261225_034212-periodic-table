@@ -4,73 +4,73 @@
    "id": "/the-periodic-table-from-triads/",
    "label": "The periodic table: from triads to quantum mechanics",
    "kind": "page",
-   "words": 2304
+   "words": 2306
   },
   {
    "id": "/further-reading-periodic-table-books/",
    "label": "Further reading: periodic table books and papers",
    "kind": "page",
-   "words": 2130
+   "words": 2132
   },
   {
    "id": "/glossary-periodic-table-terms-from-triad/",
    "label": "Glossary: periodic table terms from triad to orbital",
    "kind": "page",
-   "words": 2392
+   "words": 2394
   },
   {
    "id": "/learning-path-the-periodic-table/",
    "label": "Learning path: the periodic table from triads",
    "kind": "page",
-   "words": 1907
+   "words": 1909
   },
   {
    "id": "/lesson-1-triads-and-octaves/",
    "label": "Lesson 1: Triads, octaves and periodic patterns",
    "kind": "page",
-   "words": 2847
+   "words": 2849
   },
   {
    "id": "/lesson-2-mendeleevs-periodic-law/",
    "label": "Lesson 2: Mendeleev's 1869 periodic law",
    "kind": "page",
-   "words": 2673
+   "words": 2675
   },
   {
    "id": "/lesson-3-atomic-number-and-moseley/",
    "label": "Lesson 3: Atomic number and Moseley's reordering",
    "kind": "page",
-   "words": 2906
+   "words": 2908
   },
   {
    "id": "/lesson-4-quantum-mechanics/",
    "label": "Lesson 4: Quantum mechanics and electron configuration",
    "kind": "page",
-   "words": 3252
+   "words": 3254
   },
   {
    "id": "/lesson-5-periodic-trends-with-worked/",
    "label": "Lesson 5: Periodic trends with worked examples",
    "kind": "page",
-   "words": 3116
+   "words": 3118
   },
   {
    "id": "/lesson-6-timeline-of-discovery/",
    "label": "Lesson 6: Timeline of discovery",
    "kind": "page",
-   "words": 2897
+   "words": 2899
   },
   {
    "id": "/lesson-7-mendeleev-vs-the-quantum-table/",
    "label": "Lesson 7: Mendeleev's table vs the quantum table",
    "kind": "page",
-   "words": 3178
+   "words": 3180
   },
   {
    "id": "/check-your-understanding-periodic-table/",
    "label": "Check your understanding: periodic table self test",
    "kind": "page",
-   "words": 3226
+   "words": 3228
   }
  ],
  "edges": [
@@ -1531,12 +1531,12 @@
   },
   {
    "source": "/lesson-2-mendeleevs-periodic-law/",
-   "target": "/further-reading-periodic-table-books/",
+   "target": "/glossary-periodic-table-terms-from-triad/",
    "kind": "links_to"
   },
   {
    "source": "/lesson-2-mendeleevs-periodic-law/",
-   "target": "/glossary-periodic-table-terms-from-triad/",
+   "target": "/learning-path-the-periodic-table/",
    "kind": "links_to"
   },
   {
@@ -2031,11 +2031,6 @@
   },
   {
    "source": "/lesson-4-quantum-mechanics/",
-   "target": "/lesson-1-triads-and-octaves/",
-   "kind": "links_to"
-  },
-  {
-   "source": "/lesson-4-quantum-mechanics/",
    "target": "/lesson-2-mendeleevs-periodic-law/",
    "kind": "links_to"
   },
@@ -2221,17 +2216,17 @@
   },
   {
    "source": "/lesson-5-periodic-trends-with-worked/",
+   "target": "/lesson-2-mendeleevs-periodic-law/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/lesson-5-periodic-trends-with-worked/",
    "target": "/lesson-4-quantum-mechanics/",
    "kind": "links_to"
   },
   {
    "source": "/lesson-5-periodic-trends-with-worked/",
    "target": "/lesson-7-mendeleev-vs-the-quantum-table/",
-   "kind": "links_to"
-  },
-  {
-   "source": "/lesson-5-periodic-trends-with-worked/",
-   "target": "/the-periodic-table-from-triads/",
    "kind": "links_to"
   },
   {
@@ -2392,6 +2387,11 @@
   {
    "source": "/lesson-6-timeline-of-discovery/",
    "target": "/lesson-1-triads-and-octaves/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/lesson-6-timeline-of-discovery/",
+   "target": "/lesson-2-mendeleevs-periodic-law/",
    "kind": "links_to"
   },
   {

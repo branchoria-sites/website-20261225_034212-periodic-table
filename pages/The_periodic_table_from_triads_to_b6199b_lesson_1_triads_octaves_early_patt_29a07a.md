@@ -64,7 +64,7 @@ ui_strings:
   citation_meta_published: 'Published: {text}'
   citation_meta_accessed: 'Accessed: {text}'
   citation_view_source: 'View source: {text}'
-  citation_snippet_endnote_fallback: Source details in endnotes.
+  citation_snippet_endnote_fallback: See endnote {number}.
   citation_open_source_on: Open source on {text}.
   show_appearance_settings: Show appearance settings
   appearance_menu_moved_here: The appearance menu has moved here.
@@ -476,9 +476,9 @@ sibling_links:
 branch_preview_limit: 99
 up_link:
   basename: The_periodic_table_from_triads_to_b6199b
-  title: 'The periodic table: from triads to quantum mechanics'
+  title: The periodic table from triads to quantum mechanic
   permalink: /the-periodic-table-from-triads/
-  short_title: 'The periodic table: from triads to quantum mechanics'
+  short_title: The periodic table from triads to quantum mechanic
   heading_title: 'The periodic table: from triads to quantum mechanics'
 toc_items:
 - level: 2
@@ -528,8 +528,8 @@ next_link:
   permalink: /lesson-2-mendeleevs-periodic-law/
   short_title: 'Lesson 2: Mendeleev''s periodic law'
   heading_title: 'Lesson 2: Mendeleev''s 1869 periodic law'
-date: '2026-12-25 15:22:57'
-last_modified_at: '2026-12-25 15:22:57'
+date: '2026-12-25 20:40:42'
+last_modified_at: '2026-12-25 20:40:42'
 header:
   og_image: /assets/images/The_periodic_table_from_triads_to_b6199b_lesson_1_triads_octaves_early_patt_29a07a-overview-social-78a18688b5.jpg
   preview_image: /assets/images/The_periodic_table_from_triads_to_b6199b_lesson_1_triads_octaves_early_patt_29a07a-overview.webp
@@ -547,8 +547,8 @@ overview_data:
   - Test a proposed triad arithmetically using modern atomic weights, and say how much agreement should count as meaningful.
   - Explain why each early scheme failed, using the size of the periods, the reaction of contemporary chemists and the problem of ordering by mass as your evidence.
   - 'State what the early schemes did establish: that periodicity is a property of whole rows of elements, not of isolated families.'
-  summary: 'The first people to spot order in the elements did not have the periodic table in mind, and none of their schemes worked for long. Döbereiner''s triads (1829), Chancourtois''s telluric helix (1862), Newlands''s law of octaves (1865) and Meyer''s atomic volume curve (1870) all caught part of the same repeating pattern. Each failed for a diagnosable reason: they ordered elements by mass, they could not leave systematic…'
-  intro: 'The first people to spot order in the elements did not have the periodic table in mind, and none of their schemes worked for long. Döbereiner''s triads (1829), Chancourtois''s telluric helix (1862), Newlands''s law of octaves (1865) and Meyer''s atomic volume curve (1870) all caught part of the same repeating pattern. Each failed for a diagnosable reason: they ordered elements by mass, they could not leave systematic…'
+  summary: 'The first people to spot order in the elements did not have the periodic table in mind, and none of their schemes worked for long. Döbereiner''s triads (1829), Chancourtois''s telluric helix (1862), Newlands''s law of octaves (1865) and Meyer''s atomic volume curve (1870) all caught part of the same repeating pattern. Each failed for a diagnosable reason: they ordered elements by mass, they could not leave systematic gaps, or they could not explain how long the repeat should be.'
+  intro: 'The first people to spot order in the elements did not have the periodic table in mind, and none of their schemes worked for long. Döbereiner''s triads (1829), Chancourtois''s telluric helix (1862), Newlands''s law of octaves (1865) and Meyer''s atomic volume curve (1870) all caught part of the same repeating pattern. Each failed for a diagnosable reason: they ordered elements by mass, they could not leave systematic gaps, or they could not explain how long the repeat should be.'
   heading: 'Lesson 1: Triads, octaves and periodic patterns'
 archetype: educational
 page_role: lesson
@@ -583,7 +583,7 @@ role_data:
   heading: 'Lesson 1: Triads, octaves and periodic patterns'
 source_count: 11
 ---
-<p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated 2026-12-25</span></p>
+<p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated 25 December 2026</span></p>
 
 <!-- phoenix-provider: api model=deepseek-v4.1-flash-free mode=thinking+web_search requested_mode=thinking+web_search retrieval=enabled sources=12 grounding=retrieved citations=from-retrieved-sources -->
 
@@ -591,7 +591,7 @@ Related pages in this guide: [Lesson 7: Mendeleev vs the quantum table]({{ 'less
 
 
 
-<figure class="article-media-figure article-media-figure-overview"><img src="{{ "/assets/images/The_periodic_table_from_triads_to_b6199b_lesson_1_triads_octaves_early_patt_29a07a-overview.webp" | relative_url }}" alt="Overview image for Lesson 1: Triads and octaves" width="1344" height="768" loading="lazy" decoding="async" fetchpriority="low"><figcaption class="article-media-caption"><span class="article-media-caption-label">Illustrative overview</span></figcaption></figure>
+<figure class="article-media-figure article-media-figure-overview"><img src="{{ "/assets/images/The_periodic_table_from_triads_to_b6199b_lesson_1_triads_octaves_early_patt_29a07a-overview.webp" | relative_url }}" alt="Lesson page: a teachable lesson on the early periodic patterns (Döbereiner&#x27;s triads, Newlands&#x27;s octaves, Meyer&#x27;s atomic volume curves) with learning..." width="1344" height="768" loading="lazy" decoding="async" fetchpriority="low"><figcaption class="article-media-caption"><span class="article-media-caption-label">Overview illustration</span><span class="article-media-caption-text">Lesson page: a teachable lesson on the early periodic patterns (Döbereiner&#x27;s triads, Newlands&#x27;s octaves, Meyer&#x27;s atomic volume curves) with learning...</span></figcaption></figure>
 
 ## Introduction {#introduction}
 
@@ -611,11 +611,11 @@ By the end of this lesson you should be able to:
 <section class="related-reports-section related-reports-section-closest">
 <h3>More in this section</h3>
 <ul>
-<li><a href="{{ '/the-periodic-table-from-triads/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">The periodic table from triads to quantum mechanic</span><span class="article-branch-link-heading">The periodic table: from triads to quantum mechanics</span></a></li>
 <li><a href="{{ '/glossary-periodic-table-terms-from-triad/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Glossary: periodic table terms from triad to orbital</span></a></li>
 <li><a href="{{ '/further-reading-periodic-table-books/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Further reading: periodic table books and papers</span></a></li>
 <li><a href="{{ '/lesson-7-mendeleev-vs-the-quantum-table/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Lesson 7: Mendeleev vs the quantum table</span><span class="article-branch-link-heading">Lesson 7: Mendeleev&#x27;s table vs the quantum table</span></a></li>
 <li><a href="{{ '/lesson-4-quantum-mechanics/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Lesson 4: Quantum mechanics and configuration</span><span class="article-branch-link-heading">Lesson 4: Quantum mechanics and electron configuration</span></a></li>
+<li><a href="{{ '/lesson-3-atomic-number-and-moseley/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Lesson 3: Atomic number and Moseley</span><span class="article-branch-link-heading">Lesson 3: Atomic number and Moseley&#x27;s reordering</span></a></li>
 </ul>
 </section>
 </div>

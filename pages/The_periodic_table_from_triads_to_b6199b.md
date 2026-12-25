@@ -58,7 +58,7 @@ ui_strings:
   citation_meta_published: 'Published: {text}'
   citation_meta_accessed: 'Accessed: {text}'
   citation_view_source: 'View source: {text}'
-  citation_snippet_endnote_fallback: Source details in endnotes.
+  citation_snippet_endnote_fallback: See endnote {number}.
   citation_open_source_on: Open source on {text}.
   show_appearance_settings: Show appearance settings
   appearance_menu_moved_here: The appearance menu has moved here.
@@ -508,8 +508,8 @@ toc_items:
   id: endnotes
 has_inline_related_reports_panel: true
 branch_nav_suppressed: false
-date: '2026-12-25 15:21:35'
-last_modified_at: '2026-12-25 15:21:35'
+date: '2026-12-25 20:40:06'
+last_modified_at: '2026-12-25 20:40:06'
 header:
   og_image: /assets/images/The_periodic_table_from_triads_to_b6199b-overview-social-19ffc29174.jpg
   preview_image: /assets/images/The_periodic_table_from_triads_to_b6199b-overview.webp
@@ -529,13 +529,12 @@ role_data:
   - Chemical behaviour repeats because, at regular intervals, atoms begin filling a new outer shell of electrons; the table’s rows and columns are a visual summary of that quantum-mechanical rhythm.
   - The story of how chemists discovered the rhythm—and then explained it—runs from Döbereiner’s triads and Newlands’s octaves to Mendeleev’s 1869 periodic law, Moseley’s atomic-number ordering and the orbital model of the atom.
   - Understanding that journey makes the modern table easier to read, harder to misuse and far more interesting than a wall chart of names.
-  - The table works because chemical properties depend mainly on the outermost electron configuration, and that configuration repeats when a new principal shell begins.
-  summary: The periodic table is a predictive map of how electrons arrange themselves around nuclei. That is the single most important idea to hold onto. Chemical behaviour repeats because, at regular intervals, atoms begin filling a new outer shell of electrons; the table’s rows and columns are a visual summary of that quantum-mechanical rhythm. The story of how chemists discovered the rhythm—and then explained it—runs from…
-  intro: The periodic table is a predictive map of how electrons arrange themselves around nuclei. That is the single most important idea to hold onto. Chemical behaviour repeats because, at regular intervals, atoms begin filling a new outer shell of electrons; the table’s rows and columns are a visual summary of that quantum-mechanical rhythm. The story of how chemists discovered the rhythm—and then explained it—runs from…
+  summary: The periodic table is a predictive map of how electrons arrange themselves around nuclei. That is the single most important idea to hold onto. Chemical behaviour repeats because, at regular intervals, atoms begin filling a new outer shell of electrons; the table’s rows and columns are a visual summary of that quantum-mechanical rhythm.
+  intro: The periodic table is a predictive map of how electrons arrange themselves around nuclei. That is the single most important idea to hold onto. Chemical behaviour repeats because, at regular intervals, atoms begin filling a new outer shell of electrons; the table’s rows and columns are a visual summary of that quantum-mechanical rhythm.
   heading: 'The periodic table: from triads to quantum mechanics'
 source_count: 19
 ---
-<p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated 2026-12-25</span></p>
+<p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated 25 December 2026</span></p>
 
 <!-- phoenix-provider: api model=deepseek-v4.1-flash-free mode=thinking+web_search requested_mode=thinking+web_search retrieval=enabled sources=26 grounding=retrieved citations=from-retrieved-sources -->
 
@@ -543,7 +542,7 @@ For the wider context, see [Glossary: periodic table terms from triad to orbital
 
 
 
-<figure class="article-media-figure article-media-figure-overview"><img src="{{ "/assets/images/The_periodic_table_from_triads_to_b6199b-overview.webp" | relative_url }}" alt="Overview image for The periodic table from triads to quantum mechanic" width="1344" height="768" loading="lazy" decoding="async" fetchpriority="low"><figcaption class="article-media-caption"><span class="article-media-caption-label">Illustrative overview</span></figcaption></figure>
+<figure class="article-media-figure article-media-figure-overview"><img src="{{ "/assets/images/The_periodic_table_from_triads_to_b6199b-overview.webp" | relative_url }}" alt="The periodic table is a predictive map of how electrons arrange themselves around nuclei. That is the single most important idea to hold onto." width="1344" height="768" loading="lazy" decoding="async" fetchpriority="low"><figcaption class="article-media-caption"><span class="article-media-caption-label">Overview illustration</span><span class="article-media-caption-text">The periodic table is a predictive map of how electrons arrange themselves around nuclei. That is the single most important idea to hold onto.</span></figcaption></figure>
 
 ## Introduction {#introduction}
 
@@ -640,7 +639,7 @@ A simple comparison makes the logic concrete. Sodium is [Ne]3s¹ and magnesium i
 
 
 
-<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame"><iframe src="https://www.youtube-nocookie.com/embed/0p6cpV1GN7s" title="How the Periodic Table Predicted the Future" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=0p6cpV1GN7s" target="_blank" rel="noopener noreferrer">How the Periodic Table Predicted the Future</a></p><p class="youtube-embed-meta">Channel: Chemistorian</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=0p6cpV1GN7s" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=0p6cpV1GN7s">Open on YouTube</a></p></div></div></div>
+<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame"><iframe src="https://www.youtube-nocookie.com/embed/prvXCuEA1lw" title="Are there Undiscovered Elements Beyond The Periodic Table?" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=prvXCuEA1lw" target="_blank" rel="noopener noreferrer">Are there Undiscovered Elements Beyond The Periodic Table?</a></p><p class="youtube-embed-meta">Channel: PBS Space Time</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=prvXCuEA1lw" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=prvXCuEA1lw">Open on YouTube</a></p></div></div></div>
 
 ## Groups, periods, blocks and naming new elements {#groups-periods-blocks-and-naming-new-elements}
 
