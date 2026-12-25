@@ -476,9 +476,9 @@ sibling_links:
 branch_preview_limit: 99
 up_link:
   basename: The_periodic_table_from_triads_to_b6199b
-  title: 'The periodic table: from triads to quantum mechanics'
+  title: The periodic table from triads to quantum mechanic
   permalink: /the-periodic-table-from-triads/
-  short_title: 'The periodic table: from triads to quantum mechanics'
+  short_title: The periodic table from triads to quantum mechanic
   heading_title: 'The periodic table: from triads to quantum mechanics'
 toc_items:
 - level: 2
@@ -522,8 +522,8 @@ prev_link:
   permalink: /lesson-6-timeline-of-discovery/
   short_title: 'Lesson 6: Timeline of discovery'
   heading_title: 'Lesson 6: Timeline of discovery'
-date: '2026-12-25 20:41:03'
-last_modified_at: '2026-12-25 20:41:03'
+date: '2026-12-25 22:54:35'
+last_modified_at: '2026-12-25 22:54:35'
 header:
   og_image: /assets/images/The_periodic_table_from_triads_to_b6199b_lesson_7_mendeleev_versus_modern_q_af56c8-overview-social-0d41b04488.jpg
   preview_image: /assets/images/The_periodic_table_from_triads_to_b6199b_lesson_7_mendeleev_versus_modern_q_af56c8-overview.webp
@@ -577,6 +577,74 @@ role_data:
   - Identify which features of the table remain genuinely open — placement conventions, relativistic effects at high Z, and the question of where the table ends — and distinguish those from settled science.
   heading: 'Lesson 7: Mendeleev''s table vs the quantum table'
 source_count: 20
+site_identity:
+  version: 1
+  key: course
+  label: Course
+  kicker: Course
+  aria_label: Course contents
+  at_a_glance: Lesson at a glance
+  nav:
+    branch_kicker: Course navigation
+    branch_heading: Course navigation
+  role: lesson
+  heading: Course contents
+  position_label: Lesson 6 of 6
+  steps:
+  - title: 'The periodic table: from triads to quantum mechanics'
+    permalink: /the-periodic-table-from-triads/
+    role: overview
+    current: false
+  - title: 'Learning path: the periodic table from triads'
+    permalink: /learning-path-the-periodic-table/
+    role: learning_path
+    current: false
+  - title: 'Lesson 1: Triads and octaves'
+    permalink: /lesson-1-triads-and-octaves/
+    role: lesson
+    current: false
+  - title: 'Lesson 2: Mendeleev''s periodic law'
+    permalink: /lesson-2-mendeleevs-periodic-law/
+    role: lesson
+    current: false
+  - title: 'Lesson 3: Atomic number and Moseley'
+    permalink: /lesson-3-atomic-number-and-moseley/
+    role: lesson
+    current: false
+  - title: 'Lesson 4: Quantum mechanics and configuration'
+    permalink: /lesson-4-quantum-mechanics/
+    role: lesson
+    current: false
+  - title: 'Lesson 6: Timeline of discovery'
+    permalink: /lesson-6-timeline-of-discovery/
+    role: lesson
+    current: false
+  - title: 'Lesson 7: Mendeleev vs the quantum table'
+    permalink: /lesson-7-mendeleev-vs-the-quantum-table/
+    role: lesson
+    current: true
+  - title: 'Lesson 5: Periodic trends'
+    permalink: /lesson-5-periodic-trends-with-worked/
+    role: check_understanding
+    current: false
+  - title: 'Check your understanding: periodic table self test'
+    permalink: /check-your-understanding-periodic-table/
+    role: check_understanding
+    current: false
+  - title: 'Glossary: periodic table terms from triad to orbital'
+    permalink: /glossary-periodic-table-terms-from-triad/
+    role: glossary
+    current: false
+  - title: 'Further reading: periodic table books and papers'
+    permalink: /further-reading-periodic-table-books/
+    role: further_reading
+    current: false
+  previous:
+    title: 'Lesson 6: Timeline of discovery'
+    permalink: /lesson-6-timeline-of-discovery/
+  next:
+    title: 'Lesson 5: Periodic trends'
+    permalink: /lesson-5-periodic-trends-with-worked/
 ---
 <p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated 25 December 2026</span></p>
 
@@ -584,7 +652,7 @@ source_count: 20
 
 For the wider context, see [Glossary: periodic table terms from triad to orbital]({{ 'glossary-periodic-table-terms-from-triad/' | relative_url }}).
 
-Related pages in this guide: [Lesson 2: Mendeleev's periodic law]({{ 'lesson-2-mendeleevs-periodic-law/' | relative_url }}), [Self-test]({{ 'check-your-understanding-periodic-table/' | relative_url }}) and [Further reading]({{ 'further-reading-periodic-table-books/' | relative_url }}).
+Next in the course: [Lesson 2: Mendeleev's periodic law]({{ 'lesson-2-mendeleevs-periodic-law/' | relative_url }}), [Self-test]({{ 'check-your-understanding-periodic-table/' | relative_url }}) and [Further reading]({{ 'further-reading-periodic-table-books/' | relative_url }}).
 
 
 
@@ -602,17 +670,17 @@ By the end of this lesson you should be able to:
 
 <!-- HIERARCHY_NAV_START -->
 
-<aside class="related-reports" aria-label="Related pages">
-<h2>Follow this branch</h2>
+<aside class="related-reports" aria-label="Course navigation">
+<h2>Course navigation</h2>
 <div class="related-reports-grid">
 <section class="related-reports-section related-reports-section-closest">
-<h3>More in this section</h3>
+<h3>Other lessons in this course</h3>
 <ul>
 <li><a href="{{ '/lesson-2-mendeleevs-periodic-law/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Lesson 2: Mendeleev&#x27;s periodic law</span><span class="article-branch-link-heading">Lesson 2: Mendeleev&#x27;s 1869 periodic law</span></a></li>
-<li><a href="{{ '/lesson-3-atomic-number-and-moseley/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Lesson 3: Atomic number and Moseley</span><span class="article-branch-link-heading">Lesson 3: Atomic number and Moseley&#x27;s reordering</span></a></li>
-<li><a href="{{ '/the-periodic-table-from-triads/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">The periodic table from triads to quantum mechanic</span><span class="article-branch-link-heading">The periodic table: from triads to quantum mechanics</span></a></li>
 <li><a href="{{ '/learning-path-the-periodic-table/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Learning path: the periodic table from triads</span></a></li>
 <li><a href="{{ '/lesson-4-quantum-mechanics/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Lesson 4: Quantum mechanics and configuration</span><span class="article-branch-link-heading">Lesson 4: Quantum mechanics and electron configuration</span></a></li>
+<li><a href="{{ '/glossary-periodic-table-terms-from-triad/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Glossary: periodic table terms from triad to orbital</span></a></li>
+<li><a href="{{ '/check-your-understanding-periodic-table/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Check your understanding: periodic table self test</span></a></li>
 </ul>
 </section>
 </div>
@@ -703,6 +771,7 @@ Three features of the modern table remain genuinely open, and it is worth separa
 
 
 
+<figure class="article-media-figure article-media-figure-illustration"><img src="{{ "/assets/images/The_periodic_table_from_triads_to_b6199b_lesson_7_mendeleev_versus_modern_q_af56c8-Illustration-3-dark.svg" | relative_url }}" alt="IUPAC Quantum Block and Trend Rules" data-theme-src-dark="{{ "/assets/images/The_periodic_table_from_triads_to_b6199b_lesson_7_mendeleev_versus_modern_q_af56c8-Illustration-3-dark.svg" | relative_url }}" data-theme-src-light="{{ "/assets/images/The_periodic_table_from_triads_to_b6199b_lesson_7_mendeleev_versus_modern_q_af56c8-Illustration-3-light.svg" | relative_url }}" width="1200" height="675" loading="lazy" decoding="async" fetchpriority="low"><figcaption class="article-media-caption"><span class="article-media-caption-label">Illustration 3</span><span class="article-media-caption-text">IUPAC Quantum Block and Trend Rules</span></figcaption></figure>
 
 ## Worked example: placing hafnium in both tables {#worked-example-placing-hafnium-in-both-tables}
 
@@ -715,9 +784,6 @@ Take element 72, hafnium, discovered by Dirk Coster and Georg von Hevesy in 1923
 **Step 3 — Place it by electron configuration.** Hafnium's configuration is [Xe]4f¹⁴5d²6s². The 5d² arrangement makes it a group 4 transition metal, a chemical analogue of titanium and zirconium, not another lanthanide. Niels Bohr's shell reasoning made exactly this prediction before the element was found<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.nobelprize.org/prizes/physics/1922/summary/" target="_blank" rel="noopener noreferrer nofollow" aria-label="[10] View source: nobelprize.org">[10]</a><span class="citation-popover" role="note"><span class="citation-popover-source">nobelprize.org</span><span class="citation-popover-title">The Nobel Prize in Physics 1922 — Niels Bohr</span></span></span>.
 
 **Step 4 — Read off the answer.** The two tables agree that hafnium exists and is heavier than the rare earths, but only the quantum table can say *why* it belongs with zirconium rather than with the lanthanides. That is the difference in explanatory power, stated in one element<span class="citation-chip-wrap"><a class="citation-chip" href="https://phys.libretexts.org/Bookshelves/Quantum_Mechanics/Advanced_Quantum_Mechanics_(Kok)/15%3A_The_Periodic_Table_of_the_Elements" target="_blank" rel="noopener noreferrer nofollow" aria-label="[11] View source: phys.libretexts.org">[11]</a><span class="citation-popover" role="note"><span class="citation-popover-source">phys.libretexts.org</span><span class="citation-popover-title">Physics LibreTexts — 15: The Periodic Table of the Elements</span></span></span>.
-
-
-
 
 ## Practice questions with explained answers {#practice-questions-with-explained-answers}
 
@@ -749,7 +815,6 @@ For definitions of atomic number, block, group, f-block, eka-element and related
 
 
 
-<figure class="article-media-figure article-media-figure-illustration"><img src="{{ "/assets/images/The_periodic_table_from_triads_to_b6199b_lesson_7_mendeleev_versus_modern_q_af56c8-Illustration-3-dark.svg" | relative_url }}" alt="IUPAC Quantum Block and Trend Rules" data-theme-src-dark="{{ "/assets/images/The_periodic_table_from_triads_to_b6199b_lesson_7_mendeleev_versus_modern_q_af56c8-Illustration-3-dark.svg" | relative_url }}" data-theme-src-light="{{ "/assets/images/The_periodic_table_from_triads_to_b6199b_lesson_7_mendeleev_versus_modern_q_af56c8-Illustration-3-light.svg" | relative_url }}" width="1200" height="675" loading="lazy" decoding="async" fetchpriority="low"><figcaption class="article-media-caption"><span class="article-media-caption-label">Illustration 3</span><span class="article-media-caption-text">IUPAC Quantum Block and Trend Rules</span></figcaption></figure>
 
 ## Endnotes {#endnotes}
 

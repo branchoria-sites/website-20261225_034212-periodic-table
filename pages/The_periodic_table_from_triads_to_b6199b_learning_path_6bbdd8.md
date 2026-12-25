@@ -478,9 +478,9 @@ sibling_links:
 branch_preview_limit: 99
 up_link:
   basename: The_periodic_table_from_triads_to_b6199b
-  title: 'The periodic table: from triads to quantum mechanics'
+  title: The periodic table from triads to quantum mechanic
   permalink: /the-periodic-table-from-triads/
-  short_title: 'The periodic table: from triads to quantum mechanics'
+  short_title: The periodic table from triads to quantum mechanic
   heading_title: 'The periodic table: from triads to quantum mechanics'
 toc_items:
 - level: 2
@@ -527,8 +527,8 @@ next_link:
   permalink: /lesson-1-triads-and-octaves/
   short_title: 'Lesson 1: Triads and octaves'
   heading_title: 'Lesson 1: Triads, octaves and periodic patterns'
-date: '2026-12-25 20:40:21'
-last_modified_at: '2026-12-25 20:40:21'
+date: '2026-12-25 22:53:38'
+last_modified_at: '2026-12-25 22:53:38'
 header:
   og_image: /assets/images/The_periodic_table_from_triads_to_b6199b_learning_path_6bbdd8-Illustration-1-social-8c6591dcc6.jpg
   preview_image: /assets/images/The_periodic_table_from_triads_to_b6199b_learning_path_6bbdd8-Illustration-1.webp
@@ -598,12 +598,80 @@ role_data:
   - Each stage names its lesson, states a checkpoint and ends with a concrete outcome you should be able to demonstrate before moving on.
   heading: 'Learning path: the periodic table from triads'
 source_count: 16
+site_identity:
+  version: 1
+  key: course
+  label: Course
+  kicker: Course
+  aria_label: Course contents
+  at_a_glance: Lesson at a glance
+  nav:
+    branch_kicker: Course navigation
+    branch_heading: Course navigation
+  role: learning_path
+  heading: Course contents
+  position_label: Step 2 of 12
+  steps:
+  - title: 'The periodic table: from triads to quantum mechanics'
+    permalink: /the-periodic-table-from-triads/
+    role: overview
+    current: false
+  - title: 'Learning path: the periodic table from triads'
+    permalink: /learning-path-the-periodic-table/
+    role: learning_path
+    current: true
+  - title: 'Lesson 1: Triads and octaves'
+    permalink: /lesson-1-triads-and-octaves/
+    role: lesson
+    current: false
+  - title: 'Lesson 2: Mendeleev''s periodic law'
+    permalink: /lesson-2-mendeleevs-periodic-law/
+    role: lesson
+    current: false
+  - title: 'Lesson 3: Atomic number and Moseley'
+    permalink: /lesson-3-atomic-number-and-moseley/
+    role: lesson
+    current: false
+  - title: 'Lesson 4: Quantum mechanics and configuration'
+    permalink: /lesson-4-quantum-mechanics/
+    role: lesson
+    current: false
+  - title: 'Lesson 6: Timeline of discovery'
+    permalink: /lesson-6-timeline-of-discovery/
+    role: lesson
+    current: false
+  - title: 'Lesson 7: Mendeleev vs the quantum table'
+    permalink: /lesson-7-mendeleev-vs-the-quantum-table/
+    role: lesson
+    current: false
+  - title: 'Lesson 5: Periodic trends'
+    permalink: /lesson-5-periodic-trends-with-worked/
+    role: check_understanding
+    current: false
+  - title: 'Check your understanding: periodic table self test'
+    permalink: /check-your-understanding-periodic-table/
+    role: check_understanding
+    current: false
+  - title: 'Glossary: periodic table terms from triad to orbital'
+    permalink: /glossary-periodic-table-terms-from-triad/
+    role: glossary
+    current: false
+  - title: 'Further reading: periodic table books and papers'
+    permalink: /further-reading-periodic-table-books/
+    role: further_reading
+    current: false
+  previous:
+    title: 'The periodic table: from triads to quantum mechanics'
+    permalink: /the-periodic-table-from-triads/
+  next:
+    title: 'Lesson 1: Triads and octaves'
+    permalink: /lesson-1-triads-and-octaves/
 ---
 <p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated 25 December 2026</span></p>
 
 <!-- phoenix-provider: api model=deepseek-v4.1-flash-free mode=thinking+web_search requested_mode=thinking+web_search retrieval=enabled sources=8 grounding=retrieved citations=from-retrieved-sources -->
 
-Related pages in this guide: [Lesson 7: Mendeleev vs the quantum table]({{ 'lesson-7-mendeleev-vs-the-quantum-table/' | relative_url }}) and [Lesson 1: Triads and octaves]({{ 'lesson-1-triads-and-octaves/' | relative_url }}).
+Next in the course: [Lesson 7: Mendeleev vs the quantum table]({{ 'lesson-7-mendeleev-vs-the-quantum-table/' | relative_url }}) and [Lesson 1: Triads and octaves]({{ 'lesson-1-triads-and-octaves/' | relative_url }}).
 
 ## Introduction {#introduction}
 
@@ -611,23 +679,22 @@ The most efficient way to learn this material is not to memorise the table and t
 
 
 
-<figure class="article-media-figure article-media-figure-illustration"><img src="{{ "/assets/images/The_periodic_table_from_triads_to_b6199b_learning_path_6bbdd8-Illustration-3-dark.svg" | relative_url }}" alt="Electron Configuration and Shielding Logic" data-theme-src-dark="{{ "/assets/images/The_periodic_table_from_triads_to_b6199b_learning_path_6bbdd8-Illustration-3-dark.svg" | relative_url }}" data-theme-src-light="{{ "/assets/images/The_periodic_table_from_triads_to_b6199b_learning_path_6bbdd8-Illustration-3-light.svg" | relative_url }}" width="1920" height="1080" loading="lazy" decoding="async" fetchpriority="low"><figcaption class="article-media-caption"><span class="article-media-caption-label">Illustration 3</span><span class="article-media-caption-text">Electron Configuration and Shielding Logic</span></figcaption></figure>
 
 
 
 <!-- HIERARCHY_NAV_START -->
 
-<aside class="related-reports" aria-label="Related pages">
-<h2>Follow this branch</h2>
+<aside class="related-reports" aria-label="Course navigation">
+<h2>Course navigation</h2>
 <div class="related-reports-grid">
 <section class="related-reports-section related-reports-section-closest">
-<h3>More in this section</h3>
+<h3>Other lessons in this course</h3>
 <ul>
-<li><a href="{{ '/the-periodic-table-from-triads/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">The periodic table from triads to quantum mechanic</span><span class="article-branch-link-heading">The periodic table: from triads to quantum mechanics</span></a></li>
 <li><a href="{{ '/glossary-periodic-table-terms-from-triad/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Glossary: periodic table terms from triad to orbital</span></a></li>
 <li><a href="{{ '/check-your-understanding-periodic-table/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Check your understanding: periodic table self test</span></a></li>
 <li><a href="{{ '/further-reading-periodic-table-books/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Further reading: periodic table books and papers</span></a></li>
 <li><a href="{{ '/lesson-7-mendeleev-vs-the-quantum-table/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Lesson 7: Mendeleev vs the quantum table</span><span class="article-branch-link-heading">Lesson 7: Mendeleev&#x27;s table vs the quantum table</span></a></li>
+<li><a href="{{ '/lesson-2-mendeleevs-periodic-law/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Lesson 2: Mendeleev&#x27;s periodic law</span><span class="article-branch-link-heading">Lesson 2: Mendeleev&#x27;s 1869 periodic law</span></a></li>
 </ul>
 </section>
 </div>
@@ -720,9 +787,6 @@ The lesson works through comparisons that force the reasoning into the open: sod
 
 **Outcome:** You can predict and justify relative atomic size, ionisation energy and electronegativity for main-group elements.
 
-
-
-
 ## Stage 6 — The modern table, superheavy elements and open questions {#stage-6--the-modern-table-superheavy-elements-and-open-questions}
 
 Stage 6 returns to the modern table as an object with conventions as well as physics. The 1–18 group numbering was adopted internationally in the 1980s, replacing older schemes that used Roman numerals and a confusing “VIII” group for several columns<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.scirp.org/journal/paperinformation?paperid=43128" target="_blank" rel="noopener noreferrer nofollow" aria-label="[3] View source: scirp.org">[3]</a><span class="citation-popover" role="note"><span class="citation-popover-source">scirp.org</span><span class="citation-popover-title">Schaeffer, B. — IUPAC Periodic Table Quantum Mechanics Consistent (updated 2014</span></span></span>. The table now lists 118 elements, and the lanthanides and actinides are usually placed below the main body for compactness<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.bbc.com/news/science-environment-47008289" target="_blank" rel="noopener noreferrer nofollow" aria-label="[7] View source: bbc.com">[7]</a><span class="citation-popover" role="note"><span class="citation-popover-source">bbc.com</span><span class="citation-popover-title">BBC News — 150 years of the periodic table: Test your knowledge (2019</span></span></span><span class="citation-chip-wrap"><a class="citation-chip" href="https://www.scirp.org/journal/paperinformation?paperid=43128" target="_blank" rel="noopener noreferrer nofollow" aria-label="[3] View source: scirp.org">[3]</a><span class="citation-popover" role="note"><span class="citation-popover-source">scirp.org</span><span class="citation-popover-title">Schaeffer, B. — IUPAC Periodic Table Quantum Mechanics Consistent (updated 2014</span></span></span>.
@@ -737,6 +801,7 @@ The lesson also examines where classification remains genuinely contested. Heliu
 
 
 
+<figure class="article-media-figure article-media-figure-illustration"><img src="{{ "/assets/images/The_periodic_table_from_triads_to_b6199b_learning_path_6bbdd8-Illustration-3-dark.svg" | relative_url }}" alt="Electron Configuration and Shielding Logic" data-theme-src-dark="{{ "/assets/images/The_periodic_table_from_triads_to_b6199b_learning_path_6bbdd8-Illustration-3-dark.svg" | relative_url }}" data-theme-src-light="{{ "/assets/images/The_periodic_table_from_triads_to_b6199b_learning_path_6bbdd8-Illustration-3-light.svg" | relative_url }}" width="1920" height="1080" loading="lazy" decoding="async" fetchpriority="low"><figcaption class="article-media-caption"><span class="article-media-caption-label">Illustration 3</span><span class="article-media-caption-text">Electron Configuration and Shielding Logic</span></figcaption></figure>
 
 ## Prerequisites and study time {#prerequisites-and-study-time}
 

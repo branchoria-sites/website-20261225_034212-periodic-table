@@ -3,7 +3,7 @@ layout: default
 title: "Contact"
 permalink: /contact/
 description: "How to contact the publishers of Periodic Table: Triads to Quantum."
-last_modified_at: "2026-12-25 20:41:07"
+last_modified_at: "2026-12-25 22:54:47"
 structured_data_article: false
 toc_items:
   - level: 2

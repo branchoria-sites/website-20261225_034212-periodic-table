@@ -518,8 +518,8 @@ next_link:
   permalink: /learning-path-the-periodic-table/
   short_title: 'Learning path: the periodic table from triads'
   heading_title: 'Learning path: the periodic table from triads'
-date: '2026-12-25 20:40:13'
-last_modified_at: '2026-12-25 20:40:13'
+date: '2026-12-25 22:53:16'
+last_modified_at: '2026-12-25 22:53:16'
 header:
   og_image: /assets/images/The_periodic_table_from_triads_to_b6199b_glossary_407257-overview-social-346bb91924.jpg
   preview_image: /assets/images/The_periodic_table_from_triads_to_b6199b_glossary_407257-overview.webp
@@ -697,12 +697,80 @@ role_data:
   - Periodic law — Mendeleev's 1869 statement that the properties of the elements are periodic functions of their atomic weights; the modern form substitutes atomic number for atomic weight.
   heading: 'Glossary: periodic table terms from triad to orbital'
 source_count: 31
+site_identity:
+  version: 1
+  key: course
+  label: Course
+  kicker: Course
+  aria_label: Course contents
+  at_a_glance: Lesson at a glance
+  nav:
+    branch_kicker: Course navigation
+    branch_heading: Course navigation
+  role: glossary
+  heading: Course contents
+  position_label: Step 11 of 12
+  steps:
+  - title: 'The periodic table: from triads to quantum mechanics'
+    permalink: /the-periodic-table-from-triads/
+    role: overview
+    current: false
+  - title: 'Learning path: the periodic table from triads'
+    permalink: /learning-path-the-periodic-table/
+    role: learning_path
+    current: false
+  - title: 'Lesson 1: Triads and octaves'
+    permalink: /lesson-1-triads-and-octaves/
+    role: lesson
+    current: false
+  - title: 'Lesson 2: Mendeleev''s periodic law'
+    permalink: /lesson-2-mendeleevs-periodic-law/
+    role: lesson
+    current: false
+  - title: 'Lesson 3: Atomic number and Moseley'
+    permalink: /lesson-3-atomic-number-and-moseley/
+    role: lesson
+    current: false
+  - title: 'Lesson 4: Quantum mechanics and configuration'
+    permalink: /lesson-4-quantum-mechanics/
+    role: lesson
+    current: false
+  - title: 'Lesson 6: Timeline of discovery'
+    permalink: /lesson-6-timeline-of-discovery/
+    role: lesson
+    current: false
+  - title: 'Lesson 7: Mendeleev vs the quantum table'
+    permalink: /lesson-7-mendeleev-vs-the-quantum-table/
+    role: lesson
+    current: false
+  - title: 'Lesson 5: Periodic trends'
+    permalink: /lesson-5-periodic-trends-with-worked/
+    role: check_understanding
+    current: false
+  - title: 'Check your understanding: periodic table self test'
+    permalink: /check-your-understanding-periodic-table/
+    role: check_understanding
+    current: false
+  - title: 'Glossary: periodic table terms from triad to orbital'
+    permalink: /glossary-periodic-table-terms-from-triad/
+    role: glossary
+    current: true
+  - title: 'Further reading: periodic table books and papers'
+    permalink: /further-reading-periodic-table-books/
+    role: further_reading
+    current: false
+  previous:
+    title: 'Check your understanding: periodic table self test'
+    permalink: /check-your-understanding-periodic-table/
+  next:
+    title: 'Further reading: periodic table books and papers'
+    permalink: /further-reading-periodic-table-books/
 ---
 <p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated 25 December 2026</span></p>
 
 <!-- phoenix-provider: api model=deepseek-v4.1-flash-free mode=thinking+web_search requested_mode=thinking+web_search retrieval=disabled grounding=ungrounded citations=model-generated-not-retrieved -->
 
-Related pages in this guide: [Lesson 7: Mendeleev vs the quantum table]({{ 'lesson-7-mendeleev-vs-the-quantum-table/' | relative_url }}), [Learning path]({{ 'learning-path-the-periodic-table/' | relative_url }}), [Lesson 6: Timeline of discovery]({{ 'lesson-6-timeline-of-discovery/' | relative_url }}) and [Further reading]({{ 'further-reading-periodic-table-books/' | relative_url }}).
+Next in the course: [Lesson 7: Mendeleev vs the quantum table]({{ 'lesson-7-mendeleev-vs-the-quantum-table/' | relative_url }}), [Learning path]({{ 'learning-path-the-periodic-table/' | relative_url }}), [Lesson 6: Timeline of discovery]({{ 'lesson-6-timeline-of-discovery/' | relative_url }}) and [Further reading]({{ 'further-reading-periodic-table-books/' | relative_url }}).
 
 
 
@@ -719,11 +787,11 @@ This glossary collects the vocabulary a learner needs to follow [the periodic ta
 
 <!-- HIERARCHY_NAV_START -->
 
-<aside class="related-reports" aria-label="Related pages">
-<h2>Follow this branch</h2>
+<aside class="related-reports" aria-label="Course navigation">
+<h2>Course navigation</h2>
 <div class="related-reports-grid">
 <section class="related-reports-section related-reports-section-closest">
-<h3>More in this section</h3>
+<h3>Other lessons in this course</h3>
 <ul>
 <li><a href="{{ '/lesson-7-mendeleev-vs-the-quantum-table/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Lesson 7: Mendeleev vs the quantum table</span><span class="article-branch-link-heading">Lesson 7: Mendeleev&#x27;s table vs the quantum table</span></a></li>
 <li><a href="{{ '/check-your-understanding-periodic-table/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Check your understanding: periodic table self test</span></a></li>

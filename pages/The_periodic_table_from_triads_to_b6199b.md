@@ -508,8 +508,8 @@ toc_items:
   id: endnotes
 has_inline_related_reports_panel: true
 branch_nav_suppressed: false
-date: '2026-12-25 20:40:06'
-last_modified_at: '2026-12-25 20:40:06'
+date: '2026-12-25 22:52:57'
+last_modified_at: '2026-12-25 22:52:57'
 header:
   og_image: /assets/images/The_periodic_table_from_triads_to_b6199b-overview-social-19ffc29174.jpg
   preview_image: /assets/images/The_periodic_table_from_triads_to_b6199b-overview.webp
@@ -533,6 +533,71 @@ role_data:
   intro: The periodic table is a predictive map of how electrons arrange themselves around nuclei. That is the single most important idea to hold onto. Chemical behaviour repeats because, at regular intervals, atoms begin filling a new outer shell of electrons; the table’s rows and columns are a visual summary of that quantum-mechanical rhythm.
   heading: 'The periodic table: from triads to quantum mechanics'
 source_count: 19
+site_identity:
+  version: 1
+  key: course
+  label: Course
+  kicker: Course
+  aria_label: Course contents
+  at_a_glance: Lesson at a glance
+  nav:
+    branch_kicker: Course navigation
+    branch_heading: Course navigation
+  role: overview
+  heading: Course contents
+  position_label: Step 1 of 12
+  steps:
+  - title: 'The periodic table: from triads to quantum mechanics'
+    permalink: /the-periodic-table-from-triads/
+    role: overview
+    current: true
+  - title: 'Learning path: the periodic table from triads'
+    permalink: /learning-path-the-periodic-table/
+    role: learning_path
+    current: false
+  - title: 'Lesson 1: Triads and octaves'
+    permalink: /lesson-1-triads-and-octaves/
+    role: lesson
+    current: false
+  - title: 'Lesson 2: Mendeleev''s periodic law'
+    permalink: /lesson-2-mendeleevs-periodic-law/
+    role: lesson
+    current: false
+  - title: 'Lesson 3: Atomic number and Moseley'
+    permalink: /lesson-3-atomic-number-and-moseley/
+    role: lesson
+    current: false
+  - title: 'Lesson 4: Quantum mechanics and configuration'
+    permalink: /lesson-4-quantum-mechanics/
+    role: lesson
+    current: false
+  - title: 'Lesson 6: Timeline of discovery'
+    permalink: /lesson-6-timeline-of-discovery/
+    role: lesson
+    current: false
+  - title: 'Lesson 7: Mendeleev vs the quantum table'
+    permalink: /lesson-7-mendeleev-vs-the-quantum-table/
+    role: lesson
+    current: false
+  - title: 'Lesson 5: Periodic trends'
+    permalink: /lesson-5-periodic-trends-with-worked/
+    role: check_understanding
+    current: false
+  - title: 'Check your understanding: periodic table self test'
+    permalink: /check-your-understanding-periodic-table/
+    role: check_understanding
+    current: false
+  - title: 'Glossary: periodic table terms from triad to orbital'
+    permalink: /glossary-periodic-table-terms-from-triad/
+    role: glossary
+    current: false
+  - title: 'Further reading: periodic table books and papers'
+    permalink: /further-reading-periodic-table-books/
+    role: further_reading
+    current: false
+  next:
+    title: 'Learning path: the periodic table from triads'
+    permalink: /learning-path-the-periodic-table/
 ---
 <p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated 25 December 2026</span></p>
 
@@ -552,11 +617,11 @@ The periodic table is a predictive map of how electrons arrange themselves aroun
 
 <!-- HIERARCHY_NAV_START -->
 
-<aside class="related-reports" aria-label="Related pages">
-<h2>Follow this branch</h2>
+<aside class="related-reports" aria-label="Course navigation">
+<h2>Course navigation</h2>
 <div class="related-reports-grid">
 <section class="related-reports-section related-reports-section-closest">
-<h3>More in this section</h3>
+<h3>Other lessons in this course</h3>
 <ul>
 <li><a href="{{ '/learning-path-the-periodic-table/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Learning path: the periodic table from triads</span></a></li>
 <li><a href="{{ '/glossary-periodic-table-terms-from-triad/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Glossary: periodic table terms from triad to orbital</span></a></li>

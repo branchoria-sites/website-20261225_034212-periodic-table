@@ -478,9 +478,9 @@ sibling_links:
 branch_preview_limit: 99
 up_link:
   basename: The_periodic_table_from_triads_to_b6199b
-  title: The periodic table from triads to quantum mechanic
+  title: 'The periodic table: from triads to quantum mechanics'
   permalink: /the-periodic-table-from-triads/
-  short_title: The periodic table from triads to quantum mechanic
+  short_title: 'The periodic table: from triads to quantum mechanics'
   heading_title: 'The periodic table: from triads to quantum mechanics'
 toc_items:
 - level: 2
@@ -515,8 +515,8 @@ next_link:
   permalink: /further-reading-periodic-table-books/
   short_title: 'Further reading: periodic table books and papers'
   heading_title: 'Further reading: periodic table books and papers'
-date: '2026-12-25 20:40:21'
-last_modified_at: '2026-12-25 20:40:21'
+date: '2026-12-25 22:53:22'
+last_modified_at: '2026-12-25 22:53:22'
 header:
   og_image: /assets/images/The_periodic_table_from_triads_to_b6199b_self_test_e87b9e-overview-social-40335db715.jpg
   preview_image: /assets/images/The_periodic_table_from_triads_to_b6199b_self_test_e87b9e-overview.webp
@@ -614,12 +614,80 @@ role_data:
   - Work through them without notes, then read the explanations even for the questions you got right.
   heading: 'Check your understanding: periodic table self test'
 source_count: 29
+site_identity:
+  version: 1
+  key: course
+  label: Course
+  kicker: Course
+  aria_label: Course contents
+  at_a_glance: Lesson at a glance
+  nav:
+    branch_kicker: Course navigation
+    branch_heading: Course navigation
+  role: check_understanding
+  heading: Course contents
+  position_label: Step 10 of 12
+  steps:
+  - title: 'The periodic table: from triads to quantum mechanics'
+    permalink: /the-periodic-table-from-triads/
+    role: overview
+    current: false
+  - title: 'Learning path: the periodic table from triads'
+    permalink: /learning-path-the-periodic-table/
+    role: learning_path
+    current: false
+  - title: 'Lesson 1: Triads and octaves'
+    permalink: /lesson-1-triads-and-octaves/
+    role: lesson
+    current: false
+  - title: 'Lesson 2: Mendeleev''s periodic law'
+    permalink: /lesson-2-mendeleevs-periodic-law/
+    role: lesson
+    current: false
+  - title: 'Lesson 3: Atomic number and Moseley'
+    permalink: /lesson-3-atomic-number-and-moseley/
+    role: lesson
+    current: false
+  - title: 'Lesson 4: Quantum mechanics and configuration'
+    permalink: /lesson-4-quantum-mechanics/
+    role: lesson
+    current: false
+  - title: 'Lesson 6: Timeline of discovery'
+    permalink: /lesson-6-timeline-of-discovery/
+    role: lesson
+    current: false
+  - title: 'Lesson 7: Mendeleev vs the quantum table'
+    permalink: /lesson-7-mendeleev-vs-the-quantum-table/
+    role: lesson
+    current: false
+  - title: 'Lesson 5: Periodic trends'
+    permalink: /lesson-5-periodic-trends-with-worked/
+    role: check_understanding
+    current: false
+  - title: 'Check your understanding: periodic table self test'
+    permalink: /check-your-understanding-periodic-table/
+    role: check_understanding
+    current: true
+  - title: 'Glossary: periodic table terms from triad to orbital'
+    permalink: /glossary-periodic-table-terms-from-triad/
+    role: glossary
+    current: false
+  - title: 'Further reading: periodic table books and papers'
+    permalink: /further-reading-periodic-table-books/
+    role: further_reading
+    current: false
+  previous:
+    title: 'Lesson 5: Periodic trends'
+    permalink: /lesson-5-periodic-trends-with-worked/
+  next:
+    title: 'Glossary: periodic table terms from triad to orbital'
+    permalink: /glossary-periodic-table-terms-from-triad/
 ---
 <p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated 25 December 2026</span></p>
 
 <!-- phoenix-provider: api model=deepseek-v4.1-flash-free mode=thinking+web_search requested_mode=thinking+web_search retrieval=enabled sources=11 grounding=retrieved citations=from-retrieved-sources -->
 
-Related pages in this guide: [Lesson 7: Mendeleev vs the quantum table]({{ 'lesson-7-mendeleev-vs-the-quantum-table/' | relative_url }}), [Learning path]({{ 'learning-path-the-periodic-table/' | relative_url }}), [Glossary]({{ 'glossary-periodic-table-terms-from-triad/' | relative_url }}) and [Further reading]({{ 'further-reading-periodic-table-books/' | relative_url }}).
+Next in the course: [Lesson 7: Mendeleev vs the quantum table]({{ 'lesson-7-mendeleev-vs-the-quantum-table/' | relative_url }}), [Learning path]({{ 'learning-path-the-periodic-table/' | relative_url }}), [Glossary]({{ 'glossary-periodic-table-terms-from-triad/' | relative_url }}) and [Further reading]({{ 'further-reading-periodic-table-books/' | relative_url }}).
 
 ## Introduction {#introduction}
 
@@ -641,25 +709,22 @@ Each question assumes only that you have covered the corresponding lesson. If a 
 
 <!-- HIERARCHY_NAV_START -->
 
-<aside class="related-reports" aria-label="Related pages">
-<h2>Follow this branch</h2>
+<aside class="related-reports" aria-label="Course navigation">
+<h2>Course navigation</h2>
 <div class="related-reports-grid">
 <section class="related-reports-section related-reports-section-closest">
-<h3>More in this section</h3>
+<h3>Other lessons in this course</h3>
 <ul>
+<li><a href="{{ '/the-periodic-table-from-triads/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">The periodic table from triads to quantum mechanic</span><span class="article-branch-link-heading">The periodic table: from triads to quantum mechanics</span></a></li>
 <li><a href="{{ '/lesson-7-mendeleev-vs-the-quantum-table/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Lesson 7: Mendeleev vs the quantum table</span><span class="article-branch-link-heading">Lesson 7: Mendeleev&#x27;s table vs the quantum table</span></a></li>
 <li><a href="{{ '/glossary-periodic-table-terms-from-triad/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Glossary: periodic table terms from triad to orbital</span></a></li>
 <li><a href="{{ '/further-reading-periodic-table-books/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Further reading: periodic table books and papers</span></a></li>
-<li><a href="{{ '/the-periodic-table-from-triads/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">The periodic table from triads to quantum mechanic</span><span class="article-branch-link-heading">The periodic table: from triads to quantum mechanics</span></a></li>
 <li><a href="{{ '/learning-path-the-periodic-table/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Learning path: the periodic table from triads</span></a></li>
 </ul>
 </section>
 </div>
 </aside>
 <!-- HIERARCHY_NAV_END -->
-
-
-
 
 ## History and classification: six questions {#history-and-classification-six-questions}
 
@@ -796,7 +861,6 @@ Explanation: Successive ionisation energies rise with each step because removing
 
 
 
-<figure class="article-media-figure article-media-figure-illustration"><img src="{{ "/assets/images/The_periodic_table_from_triads_to_b6199b_self_test_e87b9e-Illustration-3-dark.svg" | relative_url }}" alt="Periodic Trends and Anomalies" data-theme-src-dark="{{ "/assets/images/The_periodic_table_from_triads_to_b6199b_self_test_e87b9e-Illustration-3-dark.svg" | relative_url }}" data-theme-src-light="{{ "/assets/images/The_periodic_table_from_triads_to_b6199b_self_test_e87b9e-Illustration-3-light.svg" | relative_url }}" width="1920" height="1080" loading="lazy" decoding="async" fetchpriority="low"><figcaption class="article-media-caption"><span class="article-media-caption-label">Illustration 3</span><span class="article-media-caption-text">Periodic Trends and Anomalies</span></figcaption></figure>
 
 ## What your mistakes are telling you {#what-your-mistakes-are-telling-you}
 
@@ -808,6 +872,7 @@ If the difficulty is vocabulary rather than reasoning, consult the [glossary]({{
 
 
 
+<figure class="article-media-figure article-media-figure-illustration"><img src="{{ "/assets/images/The_periodic_table_from_triads_to_b6199b_self_test_e87b9e-Illustration-3-dark.svg" | relative_url }}" alt="Periodic Trends and Anomalies" data-theme-src-dark="{{ "/assets/images/The_periodic_table_from_triads_to_b6199b_self_test_e87b9e-Illustration-3-dark.svg" | relative_url }}" data-theme-src-light="{{ "/assets/images/The_periodic_table_from_triads_to_b6199b_self_test_e87b9e-Illustration-3-light.svg" | relative_url }}" width="1920" height="1080" loading="lazy" decoding="async" fetchpriority="low"><figcaption class="article-media-caption"><span class="article-media-caption-label">Illustration 3</span><span class="article-media-caption-text">Periodic Trends and Anomalies</span></figcaption></figure>
 
 ## Endnotes {#endnotes}
 

@@ -476,9 +476,9 @@ sibling_links:
 branch_preview_limit: 99
 up_link:
   basename: The_periodic_table_from_triads_to_b6199b
-  title: The periodic table from triads to quantum mechanic
+  title: 'The periodic table: from triads to quantum mechanics'
   permalink: /the-periodic-table-from-triads/
-  short_title: The periodic table from triads to quantum mechanic
+  short_title: 'The periodic table: from triads to quantum mechanics'
   heading_title: 'The periodic table: from triads to quantum mechanics'
 toc_items:
 - level: 2
@@ -528,8 +528,8 @@ next_link:
   permalink: /lesson-2-mendeleevs-periodic-law/
   short_title: 'Lesson 2: Mendeleev''s periodic law'
   heading_title: 'Lesson 2: Mendeleev''s 1869 periodic law'
-date: '2026-12-25 20:40:42'
-last_modified_at: '2026-12-25 20:40:42'
+date: '2026-12-25 22:54:13'
+last_modified_at: '2026-12-25 22:54:13'
 header:
   og_image: /assets/images/The_periodic_table_from_triads_to_b6199b_lesson_1_triads_octaves_early_patt_29a07a-overview-social-78a18688b5.jpg
   preview_image: /assets/images/The_periodic_table_from_triads_to_b6199b_lesson_1_triads_octaves_early_patt_29a07a-overview.webp
@@ -582,12 +582,80 @@ role_data:
   - 'State what the early schemes did establish: that periodicity is a property of whole rows of elements, not of isolated families.'
   heading: 'Lesson 1: Triads, octaves and periodic patterns'
 source_count: 11
+site_identity:
+  version: 1
+  key: course
+  label: Course
+  kicker: Course
+  aria_label: Course contents
+  at_a_glance: Lesson at a glance
+  nav:
+    branch_kicker: Course navigation
+    branch_heading: Course navigation
+  role: lesson
+  heading: Course contents
+  position_label: Lesson 1 of 6
+  steps:
+  - title: 'The periodic table: from triads to quantum mechanics'
+    permalink: /the-periodic-table-from-triads/
+    role: overview
+    current: false
+  - title: 'Learning path: the periodic table from triads'
+    permalink: /learning-path-the-periodic-table/
+    role: learning_path
+    current: false
+  - title: 'Lesson 1: Triads and octaves'
+    permalink: /lesson-1-triads-and-octaves/
+    role: lesson
+    current: true
+  - title: 'Lesson 2: Mendeleev''s periodic law'
+    permalink: /lesson-2-mendeleevs-periodic-law/
+    role: lesson
+    current: false
+  - title: 'Lesson 3: Atomic number and Moseley'
+    permalink: /lesson-3-atomic-number-and-moseley/
+    role: lesson
+    current: false
+  - title: 'Lesson 4: Quantum mechanics and configuration'
+    permalink: /lesson-4-quantum-mechanics/
+    role: lesson
+    current: false
+  - title: 'Lesson 6: Timeline of discovery'
+    permalink: /lesson-6-timeline-of-discovery/
+    role: lesson
+    current: false
+  - title: 'Lesson 7: Mendeleev vs the quantum table'
+    permalink: /lesson-7-mendeleev-vs-the-quantum-table/
+    role: lesson
+    current: false
+  - title: 'Lesson 5: Periodic trends'
+    permalink: /lesson-5-periodic-trends-with-worked/
+    role: check_understanding
+    current: false
+  - title: 'Check your understanding: periodic table self test'
+    permalink: /check-your-understanding-periodic-table/
+    role: check_understanding
+    current: false
+  - title: 'Glossary: periodic table terms from triad to orbital'
+    permalink: /glossary-periodic-table-terms-from-triad/
+    role: glossary
+    current: false
+  - title: 'Further reading: periodic table books and papers'
+    permalink: /further-reading-periodic-table-books/
+    role: further_reading
+    current: false
+  previous:
+    title: 'Learning path: the periodic table from triads'
+    permalink: /learning-path-the-periodic-table/
+  next:
+    title: 'Lesson 2: Mendeleev''s periodic law'
+    permalink: /lesson-2-mendeleevs-periodic-law/
 ---
 <p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated 25 December 2026</span></p>
 
 <!-- phoenix-provider: api model=deepseek-v4.1-flash-free mode=thinking+web_search requested_mode=thinking+web_search retrieval=enabled sources=12 grounding=retrieved citations=from-retrieved-sources -->
 
-Related pages in this guide: [Lesson 7: Mendeleev vs the quantum table]({{ 'lesson-7-mendeleev-vs-the-quantum-table/' | relative_url }}), [Glossary]({{ 'glossary-periodic-table-terms-from-triad/' | relative_url }}) and [Self-test]({{ 'check-your-understanding-periodic-table/' | relative_url }}).
+Next in the course: [Lesson 7: Mendeleev vs the quantum table]({{ 'lesson-7-mendeleev-vs-the-quantum-table/' | relative_url }}), [Glossary]({{ 'glossary-periodic-table-terms-from-triad/' | relative_url }}) and [Self-test]({{ 'check-your-understanding-periodic-table/' | relative_url }}).
 
 
 
@@ -605,17 +673,17 @@ By the end of this lesson you should be able to:
 
 <!-- HIERARCHY_NAV_START -->
 
-<aside class="related-reports" aria-label="Related pages">
-<h2>Follow this branch</h2>
+<aside class="related-reports" aria-label="Course navigation">
+<h2>Course navigation</h2>
 <div class="related-reports-grid">
 <section class="related-reports-section related-reports-section-closest">
-<h3>More in this section</h3>
+<h3>Other lessons in this course</h3>
 <ul>
-<li><a href="{{ '/glossary-periodic-table-terms-from-triad/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Glossary: periodic table terms from triad to orbital</span></a></li>
-<li><a href="{{ '/further-reading-periodic-table-books/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Further reading: periodic table books and papers</span></a></li>
+<li><a href="{{ '/lesson-6-timeline-of-discovery/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Lesson 6: Timeline of discovery</span></a></li>
+<li><a href="{{ '/the-periodic-table-from-triads/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">The periodic table from triads to quantum mechanic</span><span class="article-branch-link-heading">The periodic table: from triads to quantum mechanics</span></a></li>
+<li><a href="{{ '/check-your-understanding-periodic-table/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Check your understanding: periodic table self test</span></a></li>
 <li><a href="{{ '/lesson-7-mendeleev-vs-the-quantum-table/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Lesson 7: Mendeleev vs the quantum table</span><span class="article-branch-link-heading">Lesson 7: Mendeleev&#x27;s table vs the quantum table</span></a></li>
 <li><a href="{{ '/lesson-4-quantum-mechanics/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Lesson 4: Quantum mechanics and configuration</span><span class="article-branch-link-heading">Lesson 4: Quantum mechanics and electron configuration</span></a></li>
-<li><a href="{{ '/lesson-3-atomic-number-and-moseley/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Lesson 3: Atomic number and Moseley</span><span class="article-branch-link-heading">Lesson 3: Atomic number and Moseley&#x27;s reordering</span></a></li>
 </ul>
 </section>
 </div>
@@ -707,6 +775,7 @@ One further difficulty affected all mass-ordered schemes. Two pairs of elements 
 
 
 
+<figure class="article-media-figure article-media-figure-illustration"><img src="{{ "/assets/images/The_periodic_table_from_triads_to_b6199b_lesson_1_triads_octaves_early_patt_29a07a-Illustration-3-dark.svg" | relative_url }}" alt="Tellurium and Argon Weight Anomalies" data-theme-src-dark="{{ "/assets/images/The_periodic_table_from_triads_to_b6199b_lesson_1_triads_octaves_early_patt_29a07a-Illustration-3-dark.svg" | relative_url }}" data-theme-src-light="{{ "/assets/images/The_periodic_table_from_triads_to_b6199b_lesson_1_triads_octaves_early_patt_29a07a-Illustration-3-light.svg" | relative_url }}" width="1920" height="1080" loading="lazy" decoding="async" fetchpriority="low"><figcaption class="article-media-caption"><span class="article-media-caption-label">Illustration 3</span><span class="article-media-caption-text">Tellurium and Argon Weight Anomalies</span></figcaption></figure>
 
 ## Worked example: testing a triad against atomic weights {#worked-example-testing-a-triad-against-atomic-weights}
 
@@ -726,7 +795,6 @@ Suppose you are given three chemically similar elements and asked whether they f
 
 
 
-<figure class="article-media-figure article-media-figure-illustration"><img src="{{ "/assets/images/The_periodic_table_from_triads_to_b6199b_lesson_1_triads_octaves_early_patt_29a07a-Illustration-3-dark.svg" | relative_url }}" alt="Tellurium and Argon Weight Anomalies" data-theme-src-dark="{{ "/assets/images/The_periodic_table_from_triads_to_b6199b_lesson_1_triads_octaves_early_patt_29a07a-Illustration-3-dark.svg" | relative_url }}" data-theme-src-light="{{ "/assets/images/The_periodic_table_from_triads_to_b6199b_lesson_1_triads_octaves_early_patt_29a07a-Illustration-3-light.svg" | relative_url }}" width="1920" height="1080" loading="lazy" decoding="async" fetchpriority="low"><figcaption class="article-media-caption"><span class="article-media-caption-label">Illustration 3</span><span class="article-media-caption-text">Tellurium and Argon Weight Anomalies</span></figcaption></figure>
 
 ## Practice questions with explained answers {#practice-questions-with-explained-answers}
 
@@ -749,9 +817,6 @@ First, one close match cannot establish a general law; most of the roughly sixty
 The diagram defining the telluric helix was left out of the printed version of the paper; he published as a geologist using unfamiliar crystallographic terminology; and his scheme mixed compounds with elements and included no predictions. Almost no chemist noticed it.<span class="citation-chip-wrap"><a class="citation-chip" href="https://periodic-table-of-elements.top/it/learn/periodic-table-history/" target="_blank" rel="noopener noreferrer nofollow" aria-label="[5] View source: periodic-table-of-elements.top">[5]</a><span class="citation-popover" role="note"><span class="citation-popover-source">periodic-table-of-elements.top</span><span class="citation-popover-title">A Brief History of the Periodic Table: From Triads to Oganesson (updated 2026</span></span></span><span class="citation-chip-wrap"><a class="citation-chip" href="https://periodicelementtable.com/blog/history-of-the-periodic-table/" target="_blank" rel="noopener noreferrer nofollow" aria-label="[6] View source: periodicelementtable.com">[6]</a><span class="citation-popover" role="note"><span class="citation-popover-source">periodicelementtable.com</span><span class="citation-popover-title">The History of the Periodic Table: From Döbereiner to Mendeleev and Beyond (updated 2026</span></span></span> *Explanation:* scientific priority depends on communication and usefulness, not only on having an idea first.
 
 For a wider check on this stage of the course, use the retrieval questions in the [self-test]({{ 'check-your-understanding-periodic-table/' | relative_url }}) and look up unfamiliar terms in the [glossary]({{ 'glossary-periodic-table-terms-from-triad/' | relative_url }}). Next in the sequence is [Lesson 2: Mendeleev's 1869 periodic law and its predictions]({{ 'lesson-2-mendeleevs-periodic-law/' | relative_url }}), which builds directly on the gap-and-prediction failure identified here. The [learning path]({{ 'learning-path-the-periodic-table/' | relative_url }}) shows where this lesson sits in the full route from triads to quantum mechanics, and [Mendeleev versus the modern quantum table]({{ 'lesson-7-mendeleev-vs-the-quantum-table/' | relative_url }}) returns to these early schemes from the far end of the course.
-
-
-
 
 ## Endnotes {#endnotes}
 

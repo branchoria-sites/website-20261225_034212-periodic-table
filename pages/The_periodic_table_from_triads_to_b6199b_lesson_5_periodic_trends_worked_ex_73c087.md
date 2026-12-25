@@ -525,8 +525,8 @@ next_link:
   permalink: /lesson-6-timeline-of-discovery/
   short_title: 'Lesson 6: Timeline of discovery'
   heading_title: 'Lesson 6: Timeline of discovery'
-date: '2026-12-25 20:40:56'
-last_modified_at: '2026-12-25 20:40:56'
+date: '2026-12-25 22:54:35'
+last_modified_at: '2026-12-25 22:54:35'
 header:
   og_image: /assets/images/The_periodic_table_from_triads_to_b6199b_lesson_5_periodic_trends_worked_ex_73c087-overview-social-4203bb5221.jpg
   preview_image: /assets/images/The_periodic_table_from_triads_to_b6199b_lesson_5_periodic_trends_worked_ex_73c087-overview.webp
@@ -588,12 +588,80 @@ role_data:
   - Rank a set of elements by first ionisation energy using configuration arguments alone, and justify each ordering step.
   heading: 'Lesson 5: Periodic trends with worked examples'
 source_count: 9
+site_identity:
+  version: 1
+  key: course
+  label: Course
+  kicker: Course
+  aria_label: Course contents
+  at_a_glance: Lesson at a glance
+  nav:
+    branch_kicker: Course navigation
+    branch_heading: Course navigation
+  role: check_understanding
+  heading: Course contents
+  position_label: Step 9 of 12
+  steps:
+  - title: 'The periodic table: from triads to quantum mechanics'
+    permalink: /the-periodic-table-from-triads/
+    role: overview
+    current: false
+  - title: 'Learning path: the periodic table from triads'
+    permalink: /learning-path-the-periodic-table/
+    role: learning_path
+    current: false
+  - title: 'Lesson 1: Triads and octaves'
+    permalink: /lesson-1-triads-and-octaves/
+    role: lesson
+    current: false
+  - title: 'Lesson 2: Mendeleev''s periodic law'
+    permalink: /lesson-2-mendeleevs-periodic-law/
+    role: lesson
+    current: false
+  - title: 'Lesson 3: Atomic number and Moseley'
+    permalink: /lesson-3-atomic-number-and-moseley/
+    role: lesson
+    current: false
+  - title: 'Lesson 4: Quantum mechanics and configuration'
+    permalink: /lesson-4-quantum-mechanics/
+    role: lesson
+    current: false
+  - title: 'Lesson 6: Timeline of discovery'
+    permalink: /lesson-6-timeline-of-discovery/
+    role: lesson
+    current: false
+  - title: 'Lesson 7: Mendeleev vs the quantum table'
+    permalink: /lesson-7-mendeleev-vs-the-quantum-table/
+    role: lesson
+    current: false
+  - title: 'Lesson 5: Periodic trends'
+    permalink: /lesson-5-periodic-trends-with-worked/
+    role: check_understanding
+    current: true
+  - title: 'Check your understanding: periodic table self test'
+    permalink: /check-your-understanding-periodic-table/
+    role: check_understanding
+    current: false
+  - title: 'Glossary: periodic table terms from triad to orbital'
+    permalink: /glossary-periodic-table-terms-from-triad/
+    role: glossary
+    current: false
+  - title: 'Further reading: periodic table books and papers'
+    permalink: /further-reading-periodic-table-books/
+    role: further_reading
+    current: false
+  previous:
+    title: 'Lesson 7: Mendeleev vs the quantum table'
+    permalink: /lesson-7-mendeleev-vs-the-quantum-table/
+  next:
+    title: 'Check your understanding: periodic table self test'
+    permalink: /check-your-understanding-periodic-table/
 ---
 <p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated 25 December 2026</span></p>
 
 <!-- phoenix-provider: api model=deepseek-v4.1-flash-free mode=thinking+web_search requested_mode=thinking+web_search retrieval=enabled sources=15 grounding=retrieved citations=from-retrieved-sources -->
 
-Related pages in this guide: [Lesson 7: Mendeleev vs the quantum table]({{ 'lesson-7-mendeleev-vs-the-quantum-table/' | relative_url }}), [Lesson 1: Triads and octaves]({{ 'lesson-1-triads-and-octaves/' | relative_url }}), [Glossary]({{ 'glossary-periodic-table-terms-from-triad/' | relative_url }}) and [Self-test]({{ 'check-your-understanding-periodic-table/' | relative_url }}).
+Next in the course: [Lesson 7: Mendeleev vs the quantum table]({{ 'lesson-7-mendeleev-vs-the-quantum-table/' | relative_url }}), [Lesson 1: Triads and octaves]({{ 'lesson-1-triads-and-octaves/' | relative_url }}), [Glossary]({{ 'glossary-periodic-table-terms-from-triad/' | relative_url }}) and [Self-test]({{ 'check-your-understanding-periodic-table/' | relative_url }}).
 
 
 
@@ -611,15 +679,15 @@ By the end of this lesson you should be able to:
 
 <!-- HIERARCHY_NAV_START -->
 
-<aside class="related-reports" aria-label="Related pages">
-<h2>Follow this branch</h2>
+<aside class="related-reports" aria-label="Course navigation">
+<h2>Course navigation</h2>
 <div class="related-reports-grid">
 <section class="related-reports-section related-reports-section-closest">
-<h3>More in this section</h3>
+<h3>Other lessons in this course</h3>
 <ul>
 <li><a href="{{ '/glossary-periodic-table-terms-from-triad/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Glossary: periodic table terms from triad to orbital</span></a></li>
 <li><a href="{{ '/further-reading-periodic-table-books/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Further reading: periodic table books and papers</span></a></li>
-<li><a href="{{ '/lesson-1-triads-and-octaves/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Lesson 1: Triads and octaves</span><span class="article-branch-link-heading">Lesson 1: Triads, octaves and periodic patterns</span></a></li>
+<li><a href="{{ '/lesson-3-atomic-number-and-moseley/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Lesson 3: Atomic number and Moseley</span><span class="article-branch-link-heading">Lesson 3: Atomic number and Moseley&#x27;s reordering</span></a></li>
 <li><a href="{{ '/lesson-7-mendeleev-vs-the-quantum-table/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Lesson 7: Mendeleev vs the quantum table</span><span class="article-branch-link-heading">Lesson 7: Mendeleev&#x27;s table vs the quantum table</span></a></li>
 <li><a href="{{ '/lesson-2-mendeleevs-periodic-law/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Lesson 2: Mendeleev&#x27;s periodic law</span><span class="article-branch-link-heading">Lesson 2: Mendeleev&#x27;s 1869 periodic law</span></a></li>
 </ul>
@@ -729,6 +797,7 @@ Electronegativity increases across a period and decreases down a group, followin
 
 
 
+<figure class="article-media-figure article-media-figure-illustration"><img src="{{ "/assets/images/The_periodic_table_from_triads_to_b6199b_lesson_5_periodic_trends_worked_ex_73c087-Illustration-3-dark.svg" | relative_url }}" alt="Halogen and Boron Property Anomalies" data-theme-src-dark="{{ "/assets/images/The_periodic_table_from_triads_to_b6199b_lesson_5_periodic_trends_worked_ex_73c087-Illustration-3-dark.svg" | relative_url }}" data-theme-src-light="{{ "/assets/images/The_periodic_table_from_triads_to_b6199b_lesson_5_periodic_trends_worked_ex_73c087-Illustration-3-light.svg" | relative_url }}" width="1920" height="1080" loading="lazy" decoding="async" fetchpriority="low"><figcaption class="article-media-caption"><span class="article-media-caption-label">Illustration 3</span><span class="article-media-caption-text">Halogen and Boron Property Anomalies</span></figcaption></figure>
 
 ## Worked example: ranking Na, Mg, Al and K by first ionisation energy {#worked-example-ranking-na-mg-al-and-k-by-first-ionisation-energy}
 
@@ -748,7 +817,6 @@ Suppose you are asked to place sodium, magnesium, aluminium and potassium in ord
 
 
 
-<figure class="article-media-figure article-media-figure-illustration"><img src="{{ "/assets/images/The_periodic_table_from_triads_to_b6199b_lesson_5_periodic_trends_worked_ex_73c087-Illustration-3-dark.svg" | relative_url }}" alt="Halogen and Boron Property Anomalies" data-theme-src-dark="{{ "/assets/images/The_periodic_table_from_triads_to_b6199b_lesson_5_periodic_trends_worked_ex_73c087-Illustration-3-dark.svg" | relative_url }}" data-theme-src-light="{{ "/assets/images/The_periodic_table_from_triads_to_b6199b_lesson_5_periodic_trends_worked_ex_73c087-Illustration-3-light.svg" | relative_url }}" width="1920" height="1080" loading="lazy" decoding="async" fetchpriority="low"><figcaption class="article-media-caption"><span class="article-media-caption-label">Illustration 3</span><span class="article-media-caption-text">Halogen and Boron Property Anomalies</span></figcaption></figure>
 
 ## Practice questions with explained answers {#practice-questions-with-explained-answers}
 
@@ -774,9 +842,6 @@ For magnesium, the jump between the second and third ionisation energies marks t
 Because it is measured indirectly — from bond energies (Pauling), from ionisation energy and electron affinity (Mulliken), from electrostatic force on a valence electron (Allred and Rochow) — and different scales assign slightly different numbers<span class="citation-chip-wrap"><a class="citation-chip" href="https://chem.libretexts.org/Courses/University_of_Florida/CHM2047%3A_One-Semester_General_Chemistry_(Kleiman)/04%3A_Periodic_Trends_in_Elements_and_Compounds/4.06%3A_Electronegativity" target="_blank" rel="noopener noreferrer nofollow" aria-label="[7] View source: chem.libretexts.org">[7]</a><span class="citation-popover" role="note"><span class="citation-popover-source">chem.libretexts.org</span><span class="citation-popover-title">Chemistry LibreTexts — 4.06: Electronegativity</span></span></span>. The consequence is that you should never quote a single electronegativity to more precision than the scale warrants, and you should not compare values from different scales. Caesium at about 0.79 and fluorine at 3.98 are safe to use for direction; differences below a few tenths of a unit are not meaningful.
 
 For definitions of effective nuclear charge, isoelectronic series, electron affinity and electronegativity, use the [glossary]({{ 'glossary-periodic-table-terms-from-triad/' | relative_url }}), and test yourself with the [self-test]({{ 'check-your-understanding-periodic-table/' | relative_url }}). [Lesson 4]({{ 'lesson-4-quantum-mechanics/' | relative_url }}) supplies the configurations these arguments depend on; [Lesson 7]({{ 'lesson-7-mendeleev-vs-the-quantum-table/' | relative_url }}) takes the comparison between the classical and quantum tables further; the [learning path]({{ 'learning-path-the-periodic-table/' | relative_url }}) shows where this stage fits in the sequence, and the hub provides the overview.
-
-
-
 
 ## Endnotes {#endnotes}
 

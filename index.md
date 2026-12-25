@@ -5,7 +5,7 @@ page_heading_title: "The periodic table: from triads to quantum mechanics"
 heading_title: "The periodic table: from triads to quantum mechanics"
 permalink: /
 home: true
-last_modified_at: "2026-12-25 20:41:09"
+last_modified_at: "2026-12-25 22:54:51"
 structured_data_article: false
 homepage_audience_mode: production
 homepage_copy_policy: polished
@@ -370,11 +370,17 @@ ui_strings:
   germany_state_map_fallback_summary: Open this German state file from the map.
 interactive_map: false
 header:
-  og_image: /assets/images/social-preview-social-4e55e5cee0.jpg
-  preview_image: /assets/images/social-preview-social-4e55e5cee0.jpg
-image: /assets/images/social-preview-social-4e55e5cee0.jpg
+  og_image: /assets/images/social-preview-social-870a763307.jpg
+  preview_image: /assets/images/social-preview-social-870a763307.jpg
+image: /assets/images/social-preview-social-870a763307.jpg
 social_image_alt: 'Preview card for "The periodic table: from triads to quantum mechanics", with the article title in Periodic Table: Triads to Quantum branding.'
 social_card_layout: image
+site_identity:
+  version: 1
+  key: course
+  label: Course
+  kicker: Course
+  role: home
 ---
 <section class="home-structure-intro home-structure-intro--public-compact home-structure-intro--branch-index" data-home-public-intro>
 <div class="home-structure-intro-copy">

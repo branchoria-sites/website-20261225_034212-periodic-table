@@ -8,6 +8,8 @@
   "home_shape_selection_strategy": "legacy-resolvers",
   "copy_policy": "polished",
   "hero_title": "The periodic table: from triads to quantum mechanics",
-  "hero_description": "A practical guide to The periodic table: from triads to quantum mechanics, from the main overview to focused routes through the topic.",
-  "weak_landing_copy": []
+  "hero_description": "The periodic table is a predictive map of how electrons arrange themselves around nuclei. That is the single most important idea to hold onto. Chemical behaviour repeats because, at regular intervals, atoms begin filling a new outer shell of electrons; the table’s rows and columns are a visual summary of that quantum-mechanical rhythm.",
+  "weak_landing_copy": [
+    "unbalanced curly single quote in lead copy (0 opening, 1 closing)"
+  ]
 }
