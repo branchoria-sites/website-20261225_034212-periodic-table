@@ -476,9 +476,9 @@ sibling_links:
 branch_preview_limit: 99
 up_link:
   basename: The_periodic_table_from_triads_to_b6199b
-  title: The periodic table from triads to quantum mechanic
+  title: 'The periodic table: from triads to quantum mechanics'
   permalink: /the-periodic-table-from-triads/
-  short_title: The periodic table from triads to quantum mechanic
+  short_title: 'The periodic table: from triads to quantum mechanics'
   heading_title: 'The periodic table: from triads to quantum mechanics'
 toc_items:
 - level: 2
@@ -528,8 +528,8 @@ next_link:
   permalink: /lesson-4-quantum-mechanics/
   short_title: 'Lesson 4: Quantum mechanics and configuration'
   heading_title: 'Lesson 4: Quantum mechanics and electron configuration'
-date: '2026-12-25 22:54:16'
-last_modified_at: '2026-12-25 22:54:16'
+date: '2026-12-26 01:30:51'
+last_modified_at: '2026-12-26 01:30:51'
 header:
   og_image: /assets/images/The_periodic_table_from_triads_to_b6199b_lesson_3_atomic_number_moseley_iso_4dcb53-overview-social-347e25b817.jpg
   preview_image: /assets/images/The_periodic_table_from_triads_to_b6199b_lesson_3_atomic_number_moseley_iso_4dcb53-overview.webp
@@ -650,7 +650,7 @@ site_identity:
     title: 'Lesson 4: Quantum mechanics and configuration'
     permalink: /lesson-4-quantum-mechanics/
 ---
-<p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated 25 December 2026</span></p>
+<p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated 26 December 2026</span></p>
 
 <!-- phoenix-provider: api model=deepseek-v4.1-flash-free mode=thinking+web_search requested_mode=thinking+web_search retrieval=enabled sources=7 grounding=retrieved citations=from-retrieved-sources -->
 
@@ -678,11 +678,11 @@ By the end of this lesson you should be able to:
 <section class="related-reports-section related-reports-section-closest">
 <h3>Other lessons in this course</h3>
 <ul>
-<li><a href="{{ '/glossary-periodic-table-terms-from-triad/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Glossary: periodic table terms from triad to orbital</span></a></li>
-<li><a href="{{ '/further-reading-periodic-table-books/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Further reading: periodic table books and papers</span></a></li>
+<li><a href="{{ '/lesson-2-mendeleevs-periodic-law/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Lesson 2: Mendeleev&#x27;s periodic law</span><span class="article-branch-link-heading">Lesson 2: Mendeleev&#x27;s 1869 periodic law</span></a></li>
+<li><a href="{{ '/the-periodic-table-from-triads/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">The periodic table from triads to quantum mechanic</span><span class="article-branch-link-heading">The periodic table: from triads to quantum mechanics</span></a></li>
+<li><a href="{{ '/learning-path-the-periodic-table/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Learning path: the periodic table from triads</span></a></li>
 <li><a href="{{ '/lesson-7-mendeleev-vs-the-quantum-table/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Lesson 7: Mendeleev vs the quantum table</span><span class="article-branch-link-heading">Lesson 7: Mendeleev&#x27;s table vs the quantum table</span></a></li>
 <li><a href="{{ '/lesson-4-quantum-mechanics/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Lesson 4: Quantum mechanics and configuration</span><span class="article-branch-link-heading">Lesson 4: Quantum mechanics and electron configuration</span></a></li>
-<li><a href="{{ '/lesson-2-mendeleevs-periodic-law/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Lesson 2: Mendeleev&#x27;s periodic law</span><span class="article-branch-link-heading">Lesson 2: Mendeleev&#x27;s 1869 periodic law</span></a></li>
 </ul>
 </section>
 </div>
@@ -825,20 +825,20 @@ For the definitions used here — atomic number, mass number, isotope, mass spec
 
 ## Endnotes {#endnotes}
 
-1. <a id="endnote-1"></a> **Moseley, H. G. J. — The High-Frequency Spectra of the Elements, Philosophical Magazine 26 (1913), 1024–1034.** [https://doi.org/10.1080/14786441308635052](https://doi.org/10.1080/14786441308635052). Accessed December 25, 2026.
-2. <a id="endnote-2"></a> **NIST — X-Ray Transition Energies Database.** [https://physics.nist.gov/PhysRefData/XrayTrans/Html/search.html](https://physics.nist.gov/PhysRefData/XrayTrans/Html/search.html). Accessed December 25, 2026.
-3. <a id="endnote-3"></a> **The Nobel Prize in Physics 1914 — Max von Laue.** [https://www.nobelprize.org/prizes/physics/1914/summary/](https://www.nobelprize.org/prizes/physics/1914/summary/). Accessed December 25, 2026.
-4. <a id="endnote-4"></a> **The Nobel Prize in Physics 1915 — William Henry Bragg and William Lawrence Bragg.** [https://www.nobelprize.org/prizes/physics/1915/summary/](https://www.nobelprize.org/prizes/physics/1915/summary/). Accessed December 25, 2026.
-5. <a id="endnote-5"></a> **Encyclopaedia Britannica — Henry Gwyn Jeffreys Moseley.** [https://www.britannica.com/biography/Henry-Gwyn-Jeffreys-Moseley](https://www.britannica.com/biography/Henry-Gwyn-Jeffreys-Moseley). Accessed December 25, 2026.
-6. <a id="endnote-6"></a> **The Nobel Prize in Chemistry 1922 — Francis William Aston.** [https://www.nobelprize.org/prizes/chemistry/1922/summary/](https://www.nobelprize.org/prizes/chemistry/1922/summary/). Accessed December 25, 2026.
-7. <a id="endnote-7"></a> **ISO 22309:2011 — Microbeam analysis: quantitative analysis using energy-dispersive spectrometry (EDS) for elements with an atomic number of 11 (Na) or above.** [https://knowledge.bsigroup.com/products/microbeam-analysis-quantitative-analysis-using-energy-dispersive-spectrometry-eds-for-elements-with-an-atomic-number-of-11-na-or-above](https://knowledge.bsigroup.com/products/microbeam-analysis-quantitative-analysis-using-energy-dispersive-spectrometry-eds-for-elements-with-an-atomic-number-of-11-na-or-above). Accessed December 25, 2026.
-8. <a id="endnote-8"></a> **The Nobel Prize in Chemistry 1921 — Frederick Soddy.** [https://www.nobelprize.org/prizes/chemistry/1921/summary/](https://www.nobelprize.org/prizes/chemistry/1921/summary/). Accessed December 25, 2026.
-9. <a id="endnote-9"></a> **Coplen, T., Friedman, I. and O'Neil, J. R. (1984) — Comment on the IAEA report on stable isotope reference samples, USGS Water-Resources Investigations Report 84-4136.** [https://pubs.usgs.gov/publication/wri844136](https://pubs.usgs.gov/publication/wri844136). Accessed December 25, 2026.
-10. <a id="endnote-10"></a> **CIAAW / IUPAC — Standard Atomic Weights.** [https://www.ciaaw.org/atomic-weights.htm](https://www.ciaaw.org/atomic-weights.htm). Accessed December 25, 2026.
-11. <a id="endnote-11"></a> **Thompson, S. G., Ghiorso, A., Rasmussen, J. O. and Seaborg, G. T. (1949) — Alpha-Decay in Isotopes of Atomic Number Less Than 83, US Atomic Energy Commission / OSTI.** [https://www.osti.gov/biblio/932505](https://www.osti.gov/biblio/932505). Accessed December 25, 2026.
-12. <a id="endnote-12"></a> **NIST — Atomic Weights and Isotopic Compositions with Relative Atomic Masses (updated 2009).** [https://www.nist.gov/pml/atomic-weights-and-isotopic-compositions-relative-atomic-masses](https://www.nist.gov/pml/atomic-weights-and-isotopic-compositions-relative-atomic-masses). Accessed December 25, 2026.
-13. <a id="endnote-13"></a> **The Nobel Prize in Physics 1903 — Henri Becquerel, Pierre Curie and Marie Curie.** [https://www.nobelprize.org/prizes/physics/1903/summary/](https://www.nobelprize.org/prizes/physics/1903/summary/). Accessed December 25, 2026.
-14. <a id="endnote-14"></a> **The Nobel Prize in Chemistry 1908 — Ernest Rutherford.** [https://www.nobelprize.org/prizes/chemistry/1908/summary/](https://www.nobelprize.org/prizes/chemistry/1908/summary/). Accessed December 25, 2026.
+1. <a id="endnote-1"></a> **Moseley, H. G. J. — The High-Frequency Spectra of the Elements, Philosophical Magazine 26 (1913), 1024–1034.** [https://doi.org/10.1080/14786441308635052](https://doi.org/10.1080/14786441308635052). Accessed December 26, 2026.
+2. <a id="endnote-2"></a> **NIST — X-Ray Transition Energies Database.** [https://physics.nist.gov/PhysRefData/XrayTrans/Html/search.html](https://physics.nist.gov/PhysRefData/XrayTrans/Html/search.html). Accessed December 26, 2026.
+3. <a id="endnote-3"></a> **The Nobel Prize in Physics 1914 — Max von Laue.** [https://www.nobelprize.org/prizes/physics/1914/summary/](https://www.nobelprize.org/prizes/physics/1914/summary/). Accessed December 26, 2026.
+4. <a id="endnote-4"></a> **The Nobel Prize in Physics 1915 — William Henry Bragg and William Lawrence Bragg.** [https://www.nobelprize.org/prizes/physics/1915/summary/](https://www.nobelprize.org/prizes/physics/1915/summary/). Accessed December 26, 2026.
+5. <a id="endnote-5"></a> **Encyclopaedia Britannica — Henry Gwyn Jeffreys Moseley.** [https://www.britannica.com/biography/Henry-Gwyn-Jeffreys-Moseley](https://www.britannica.com/biography/Henry-Gwyn-Jeffreys-Moseley). Accessed December 26, 2026.
+6. <a id="endnote-6"></a> **The Nobel Prize in Chemistry 1922 — Francis William Aston.** [https://www.nobelprize.org/prizes/chemistry/1922/summary/](https://www.nobelprize.org/prizes/chemistry/1922/summary/). Accessed December 26, 2026.
+7. <a id="endnote-7"></a> **ISO 22309:2011 — Microbeam analysis: quantitative analysis using energy-dispersive spectrometry (EDS) for elements with an atomic number of 11 (Na) or above.** [https://knowledge.bsigroup.com/products/microbeam-analysis-quantitative-analysis-using-energy-dispersive-spectrometry-eds-for-elements-with-an-atomic-number-of-11-na-or-above](https://knowledge.bsigroup.com/products/microbeam-analysis-quantitative-analysis-using-energy-dispersive-spectrometry-eds-for-elements-with-an-atomic-number-of-11-na-or-above). Accessed December 26, 2026.
+8. <a id="endnote-8"></a> **The Nobel Prize in Chemistry 1921 — Frederick Soddy.** [https://www.nobelprize.org/prizes/chemistry/1921/summary/](https://www.nobelprize.org/prizes/chemistry/1921/summary/). Accessed December 26, 2026.
+9. <a id="endnote-9"></a> **Coplen, T., Friedman, I. and O'Neil, J. R. (1984) — Comment on the IAEA report on stable isotope reference samples, USGS Water-Resources Investigations Report 84-4136.** [https://pubs.usgs.gov/publication/wri844136](https://pubs.usgs.gov/publication/wri844136). Accessed December 26, 2026.
+10. <a id="endnote-10"></a> **CIAAW / IUPAC — Standard Atomic Weights.** [https://www.ciaaw.org/atomic-weights.htm](https://www.ciaaw.org/atomic-weights.htm). Accessed December 26, 2026.
+11. <a id="endnote-11"></a> **Thompson, S. G., Ghiorso, A., Rasmussen, J. O. and Seaborg, G. T. (1949) — Alpha-Decay in Isotopes of Atomic Number Less Than 83, US Atomic Energy Commission / OSTI.** [https://www.osti.gov/biblio/932505](https://www.osti.gov/biblio/932505). Accessed December 26, 2026.
+12. <a id="endnote-12"></a> **NIST — Atomic Weights and Isotopic Compositions with Relative Atomic Masses (updated 2009).** [https://www.nist.gov/pml/atomic-weights-and-isotopic-compositions-relative-atomic-masses](https://www.nist.gov/pml/atomic-weights-and-isotopic-compositions-relative-atomic-masses). Accessed December 26, 2026.
+13. <a id="endnote-13"></a> **The Nobel Prize in Physics 1903 — Henri Becquerel, Pierre Curie and Marie Curie.** [https://www.nobelprize.org/prizes/physics/1903/summary/](https://www.nobelprize.org/prizes/physics/1903/summary/). Accessed December 26, 2026.
+14. <a id="endnote-14"></a> **The Nobel Prize in Chemistry 1908 — Ernest Rutherford.** [https://www.nobelprize.org/prizes/chemistry/1908/summary/](https://www.nobelprize.org/prizes/chemistry/1908/summary/). Accessed December 26, 2026.
 15. <a id="endnote-15"></a> **Moseley, H. G. J. (1914) — The high-frequency spectra of the elements. Part II, Philosophical Magazine 27(160), 703–713.** [https://doi.org/10.1080/14786440408635141](https://doi.org/10.1080/14786440408635141). Accessed 25 December 2026.
 16. <a id="endnote-16"></a> **Prohaska, T. et al. (2022) — Standard atomic weights of the elements 2021 (IUPAC Technical Report), Pure and Applied Chemistry 94(5), 573–600.** [https://doi.org/10.1515/pac-2019-0603](https://doi.org/10.1515/pac-2019-0603). Accessed 25 December 2026.
 17. <a id="endnote-17"></a> **Tiesinga, E., Mohr, P. J., Newell, D. B. and Taylor, B. N. (2021) — CODATA recommended values of the fundamental physical constants: 2018, Reviews of Modern Physics 93, 025010.** [https://doi.org/10.1103/RevModPhys.93.025010](https://doi.org/10.1103/RevModPhys.93.025010). Accessed 25 December 2026.

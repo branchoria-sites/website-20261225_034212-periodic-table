@@ -3,7 +3,7 @@ layout: default
 title: "About Periodic Table: Triads to Quantum"
 permalink: /about/
 description: "What Periodic Table: Triads to Quantum covers and how its content is produced."
-last_modified_at: "2026-12-25 22:54:47"
+last_modified_at: "2026-12-26 01:31:06"
 structured_data_article: false
 toc_items:
   - level: 2
@@ -32,7 +32,7 @@ overview_data:
   intro: "Published by Periodic Table: Triads to Quantum. Pages are researched and drafted with AI assistance and reviewed by the site's editorial team before publication. No individual byline is used; the publisher named here is accountable for the site."
   summary: "Published by Periodic Table: Triads to Quantum. Pages are researched and drafted with AI assistance and reviewed by the site's editorial team before publication. No individual byline is used; the publisher named here is accountable for the site."
   key_facts:
-    - "2026-12-25: Site generated and published. See the project repository for the source history."
+    - "2026-12-26: Site generated and published. See the project repository for the source history."
     - "Published by Periodic Table: Triads to Quantum."
     - "Pages are researched and drafted with AI assistance and reviewed by the site's editorial team before publication."
     - "No individual byline is used; the publisher named here is accountable for the site."
@@ -64,7 +64,7 @@ If you find an error, report it via [the public issue tracker](https://github.co
 
 ## Updates {#updates}
 
-- 2026-12-25: Site generated and published. See the [project repository](https://github.com/branchoria-sites/website-20261225_034212-periodic-table) for the source history.
+- 2026-12-26: Site generated and published. See the [project repository](https://github.com/branchoria-sites/website-20261225_034212-periodic-table) for the source history.
 
 Pages are reviewed and revised as the site is updated over time; the version published here is the current one. See also the [Privacy Policy](../privacy-policy/) and [Terms](../terms/).
 

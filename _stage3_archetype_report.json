@@ -99,6 +99,7 @@
     "brief_chars": 1318,
     "confidence": "high",
     "scores": {},
+    "site_plan_found": true,
     "source": "config",
     "workflow_config_found": true
   }

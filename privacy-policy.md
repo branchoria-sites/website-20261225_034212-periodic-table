@@ -3,7 +3,7 @@ layout: default
 title: "Privacy Policy"
 permalink: /privacy-policy/
 description: "How this site handles privacy, analytics, cookies and affiliate links."
-last_modified_at: "2026-12-25 22:54:47"
+last_modified_at: "2026-12-26 01:31:06"
 structured_data_article: false
 toc_items:
   - level: 2
@@ -62,7 +62,7 @@ We do not sell personal information, we do not run user profiles or newsletters,
 
 ## Changes {#changes}
 
-This policy may be updated as the site changes. The version in effect is the one published here, generated on 2026-12-25.
+This policy may be updated as the site changes. The version in effect is the one published here, generated on 2026-12-26.
 ## Questions {#questions}
 
 If you have questions about this policy, contact the publishers via [the public issue tracker](https://github.com/branchoria-sites/website-20261225_034212-periodic-table/issues).

@@ -49,67 +49,67 @@
           {
             "level": 2,
             "text": "From triads and octaves to Mendeleev's gaps",
-            "position": 10178,
+            "position": 10206,
             "id": null
           },
           {
             "level": 3,
             "text": "Döbereiner, Newlands and the first repeating patterns",
-            "position": 10231,
+            "position": 10259,
             "id": null
           },
           {
             "level": 3,
             "text": "Mendeleev's predictions and how the gaps were filled",
-            "position": 14497,
+            "position": 14525,
             "id": null
           },
           {
             "level": 2,
             "text": "Atomic number, isotopes and Moseley's correction",
-            "position": 20712,
+            "position": 20782,
             "id": null
           },
           {
             "level": 2,
             "text": "Comparison: triads, Mendeleev's law and the quantum table",
-            "position": 24715,
+            "position": 24785,
             "id": null
           },
           {
             "level": 2,
             "text": "Quantum mechanics explains the table's shape",
-            "position": 26449,
+            "position": 26519,
             "id": null
           },
           {
             "level": 2,
             "text": "Periodic trends are electron bookkeeping in action",
-            "position": 33102,
+            "position": 33186,
             "id": null
           },
           {
             "level": 2,
             "text": "Groups, periods, blocks and naming new elements",
-            "position": 38456,
+            "position": 38596,
             "id": null
           },
           {
             "level": 2,
             "text": "What this guide covers and what it deliberately leaves out",
-            "position": 45535,
+            "position": 45675,
             "id": null
           },
           {
             "level": 2,
             "text": "How to use this guide",
-            "position": 49339,
+            "position": 49479,
             "id": null
           },
           {
             "level": 2,
             "text": "Endnotes",
-            "position": 53562,
+            "position": 53716,
             "id": null
           }
         ],
@@ -166,25 +166,25 @@
           {
             "level": 2,
             "text": "Further reading: primary sources and papers",
-            "position": 10861,
+            "position": 10347,
             "id": null
           },
           {
             "level": 2,
             "text": "Further reading: courses, museums and online resources",
-            "position": 24201,
+            "position": 23687,
             "id": null
           },
           {
             "level": 2,
             "text": "How to judge what you are reading",
-            "position": 33641,
+            "position": 33157,
             "id": null
           },
           {
             "level": 2,
             "text": "Endnotes",
-            "position": 41520,
+            "position": 41036,
             "id": null
           }
         ],
@@ -241,19 +241,19 @@
           {
             "level": 2,
             "text": "Atomic structure: what the number under the symbol means",
-            "position": 18825,
+            "position": 18713,
             "id": null
           },
           {
             "level": 2,
             "text": "Quantum mechanics: shells, subshells and orbitals",
-            "position": 28294,
+            "position": 28196,
             "id": null
           },
           {
             "level": 2,
             "text": "Periodic trends: charge, shielding and their consequences",
-            "position": 40820,
+            "position": 40722,
             "id": null
           },
           {
@@ -265,7 +265,7 @@
           {
             "level": 2,
             "text": "Endnotes",
-            "position": 61498,
+            "position": 61512,
             "id": null
           }
         ],
@@ -349,55 +349,55 @@
           {
             "level": 2,
             "text": "Learning path overview",
-            "position": 2911,
+            "position": 2928,
             "id": null
           },
           {
             "level": 2,
             "text": "Stage 1 — Triads, octaves and the first periodic patterns",
-            "position": 5871,
+            "position": 5888,
             "id": null
           },
           {
             "level": 2,
             "text": "Stage 2 — Mendeleev's periodic law and its predictions",
-            "position": 9128,
+            "position": 9159,
             "id": null
           },
           {
             "level": 2,
             "text": "Stage 3 — Atomic number, isotopes and Moseley's reordering",
-            "position": 12343,
+            "position": 12402,
             "id": null
           },
           {
             "level": 2,
             "text": "Stage 4 — Quantum mechanics and electron configuration",
-            "position": 16185,
+            "position": 16244,
             "id": null
           },
           {
             "level": 2,
             "text": "Stage 5 — Periodic trends and worked examples",
-            "position": 20974,
+            "position": 21033,
             "id": null
           },
           {
             "level": 2,
             "text": "Stage 6 — The modern table, superheavy elements and open questions",
-            "position": 23649,
+            "position": 23722,
             "id": null
           },
           {
             "level": 2,
             "text": "Prerequisites and study time",
-            "position": 28032,
+            "position": 28105,
             "id": null
           },
           {
             "level": 2,
             "text": "Endnotes",
-            "position": 29281,
+            "position": 29354,
             "id": null
           }
         ],
@@ -454,55 +454,55 @@
           {
             "level": 2,
             "text": "Key ideas: from elements to atomic weights",
-            "position": 7866,
+            "position": 7897,
             "id": null
           },
           {
             "level": 2,
             "text": "Triads: Döbereiner's early groups",
-            "position": 13905,
+            "position": 13936,
             "id": null
           },
           {
             "level": 2,
             "text": "Octaves and telluric screws: Newlands and Chancourtois",
-            "position": 18392,
+            "position": 18423,
             "id": null
           },
           {
             "level": 2,
             "text": "Meyer's atomic volume curve and periodic patterns",
-            "position": 25629,
+            "position": 25660,
             "id": null
           },
           {
             "level": 2,
             "text": "What the early schemes got right—and where each one broke",
-            "position": 30539,
+            "position": 30570,
             "id": null
           },
           {
             "level": 2,
             "text": "Comparison: Döbereiner's triads, Newlands' octaves and Meyer's curve",
-            "position": 36483,
+            "position": 36529,
             "id": null
           },
           {
             "level": 2,
             "text": "Worked example: testing a triad against atomic weights",
-            "position": 38268,
+            "position": 38314,
             "id": null
           },
           {
             "level": 2,
             "text": "Practice questions with explained answers",
-            "position": 40811,
+            "position": 40857,
             "id": null
           },
           {
             "level": 2,
             "text": "Endnotes",
-            "position": 50025,
+            "position": 50086,
             "id": null
           }
         ],
@@ -553,55 +553,55 @@
           {
             "level": 2,
             "text": "Learning objectives",
-            "position": 3088,
+            "position": 3180,
             "id": null
           },
           {
             "level": 2,
             "text": "Key ideas: the periodic law of 1869",
-            "position": 6014,
+            "position": 6106,
             "id": null
           },
           {
             "level": 2,
             "text": "Mendeleev's 1869 table: rows, groups and gaps",
-            "position": 11494,
+            "position": 11629,
             "id": null
           },
           {
             "level": 2,
             "text": "Predictions: eka-boron, eka-aluminium and eka-silicon",
-            "position": 16247,
+            "position": 16440,
             "id": null
           },
           {
             "level": 2,
             "text": "Comparison: predicted versus measured properties of the three eka-elements",
-            "position": 20543,
+            "position": 20778,
             "id": null
           },
           {
             "level": 2,
             "text": "Worked example: predicting gallium from eka-aluminium",
-            "position": 21227,
+            "position": 21462,
             "id": null
           },
           {
             "level": 2,
             "text": "Limits and revisions of Mendeleev's table",
-            "position": 27648,
+            "position": 27925,
             "id": null
           },
           {
             "level": 2,
             "text": "Practice questions with explained answers",
-            "position": 35264,
+            "position": 35601,
             "id": null
           },
           {
             "level": 2,
             "text": "Endnotes",
-            "position": 44415,
+            "position": 44795,
             "id": null
           }
         ],
@@ -658,55 +658,55 @@
           {
             "level": 2,
             "text": "Key ideas: atomic number versus atomic weight",
-            "position": 8714,
+            "position": 8796,
             "id": null
           },
           {
             "level": 2,
             "text": "Moseley's X-ray spectra and the reordering of the table",
-            "position": 12323,
+            "position": 12405,
             "id": null
           },
           {
             "level": 2,
             "text": "Comparison: ordering by atomic weight versus atomic number",
-            "position": 19091,
+            "position": 19173,
             "id": null
           },
           {
             "level": 2,
             "text": "Worked example: finding the element from its X-ray wavelength",
-            "position": 19870,
+            "position": 19952,
             "id": null
           },
           {
             "level": 2,
             "text": "Isotopes, mass spectrometry and what the number under the symbol means",
-            "position": 23386,
+            "position": 23468,
             "id": null
           },
           {
             "level": 2,
             "text": "Worked example: computing a standard atomic weight from isotope abundances",
-            "position": 29847,
+            "position": 29929,
             "id": null
           },
           {
             "level": 2,
             "text": "How the noble gases and radioactive elements reshaped the table",
-            "position": 32627,
+            "position": 32709,
             "id": null
           },
           {
             "level": 2,
             "text": "Practice questions with explained answers",
-            "position": 36138,
+            "position": 36220,
             "id": null
           },
           {
             "level": 2,
             "text": "Endnotes",
-            "position": 43546,
+            "position": 43628,
             "id": null
           }
         ],
@@ -763,43 +763,43 @@
           {
             "level": 2,
             "text": "Quantum numbers and the shapes of orbitals",
-            "position": 7775,
+            "position": 7792,
             "id": null
           },
           {
             "level": 2,
             "text": "The Pauli exclusion principle and electron spin",
-            "position": 15534,
+            "position": 15551,
             "id": null
           },
           {
             "level": 2,
             "text": "Aufbau, Hund and the Madelung ordering rule",
-            "position": 19975,
+            "position": 20006,
             "id": null
           },
           {
             "level": 2,
             "text": "Worked example: iron, copper and why the exceptions matter",
-            "position": 24886,
+            "position": 24917,
             "id": null
           },
           {
             "level": 2,
             "text": "From electron configuration to the blocks of the table",
-            "position": 28916,
+            "position": 28947,
             "id": null
           },
           {
             "level": 2,
             "text": "Practice questions with explained answers",
-            "position": 33215,
+            "position": 33288,
             "id": null
           },
           {
             "level": 2,
             "text": "Endnotes",
-            "position": 39926,
+            "position": 40013,
             "id": null
           }
         ],
@@ -856,49 +856,49 @@
           {
             "level": 2,
             "text": "Key ideas: effective nuclear charge and shielding",
-            "position": 9370,
+            "position": 9421,
             "id": null
           },
           {
             "level": 2,
             "text": "Atomic radius across periods and down groups",
-            "position": 13510,
+            "position": 13575,
             "id": null
           },
           {
             "level": 2,
             "text": "Ionisation energy and its anomalies",
-            "position": 17381,
+            "position": 17491,
             "id": null
           },
           {
             "level": 2,
             "text": "Electronegativity and electron affinity",
-            "position": 23320,
+            "position": 23458,
             "id": null
           },
           {
             "level": 2,
             "text": "Comparison: how the main periodic trends behave",
-            "position": 28195,
+            "position": 28375,
             "id": null
           },
           {
             "level": 2,
             "text": "Worked example: ranking Na, Mg, Al and K by first ionisation energy",
-            "position": 29798,
+            "position": 29978,
             "id": null
           },
           {
             "level": 2,
             "text": "Practice questions with explained answers",
-            "position": 32307,
+            "position": 32487,
             "id": null
           },
           {
             "level": 2,
             "text": "Endnotes",
-            "position": 42521,
+            "position": 42800,
             "id": null
           }
         ],
@@ -955,49 +955,49 @@
           {
             "level": 2,
             "text": "Key ideas: reading a history of science timeline",
-            "position": 8052,
+            "position": 8050,
             "id": null
           },
           {
             "level": 2,
             "text": "Timeline: 1789–1869 — from Lavoisier to Mendeleev",
-            "position": 11022,
+            "position": 11049,
             "id": null
           },
           {
             "level": 2,
             "text": "Timeline: 1869–1913 — Mendeleev, the noble gases and Moseley",
-            "position": 20223,
+            "position": 20324,
             "id": null
           },
           {
             "level": 2,
             "text": "Timeline: 1913–1945 — quantum mechanics and the transuranium elements",
-            "position": 29017,
+            "position": 29206,
             "id": null
           },
           {
             "level": 2,
             "text": "Timeline: 1945–today — Seaborg, IUPAC naming and the superheavy elements",
-            "position": 36781,
+            "position": 37014,
             "id": null
           },
           {
             "level": 2,
             "text": "Worked example: tracing element 43 from prediction to name",
-            "position": 43348,
+            "position": 43596,
             "id": null
           },
           {
             "level": 2,
             "text": "Practice questions with explained answers",
-            "position": 46797,
+            "position": 47087,
             "id": null
           },
           {
             "level": 2,
             "text": "Endnotes",
-            "position": 57470,
+            "position": 57848,
             "id": null
           }
         ],
@@ -1054,55 +1054,55 @@
           {
             "level": 2,
             "text": "The verdict in one comparison",
-            "position": 9774,
+            "position": 9974,
             "id": null
           },
           {
             "level": 2,
             "text": "Key ideas: two tables, two logics",
-            "position": 11371,
+            "position": 11571,
             "id": null
           },
           {
             "level": 2,
             "text": "Comparison: ordering principle and structure",
-            "position": 18132,
+            "position": 18404,
             "id": null
           },
           {
             "level": 2,
             "text": "Comparison: predictive power and anomalies",
-            "position": 27827,
+            "position": 28201,
             "id": null
           },
           {
             "level": 2,
             "text": "The modern IUPAC table: groups, periods, blocks and naming",
-            "position": 37409,
+            "position": 37871,
             "id": null
           },
           {
             "level": 2,
             "text": "Open questions: relativistic effects, superheavy elements and where the table ends",
-            "position": 43482,
+            "position": 43972,
             "id": null
           },
           {
             "level": 2,
             "text": "Worked example: placing hafnium in both tables",
-            "position": 49777,
+            "position": 50267,
             "id": null
           },
           {
             "level": 2,
             "text": "Practice questions with explained answers",
-            "position": 54076,
+            "position": 54624,
             "id": null
           },
           {
             "level": 2,
             "text": "Endnotes",
-            "position": 67354,
+            "position": 67991,
             "id": null
           }
         ],
@@ -1141,55 +1141,55 @@
           {
             "level": 2,
             "text": "How to use this self-test",
-            "position": 2235,
+            "position": 2169,
             "id": null
           },
           {
             "level": 2,
             "text": "Course navigation",
-            "position": 3608,
+            "position": 3542,
             "id": null
           },
           {
             "level": 3,
             "text": "Other lessons in this course",
-            "position": 3752,
+            "position": 3686,
             "id": null
           },
           {
             "level": 2,
             "text": "History and classification: six questions",
-            "position": 5158,
+            "position": 5092,
             "id": null
           },
           {
             "level": 2,
             "text": "Atomic structure and quantum mechanics: six questions",
-            "position": 21130,
+            "position": 21151,
             "id": null
           },
           {
             "level": 2,
             "text": "Periodic trends and worked problems: six questions",
-            "position": 35597,
+            "position": 35646,
             "id": null
           },
           {
             "level": 2,
             "text": "Comparison: the isoelectronic series N³⁻, O²⁻, F⁻, Na⁺ and Mg²⁺",
-            "position": 52166,
+            "position": 52373,
             "id": null
           },
           {
             "level": 2,
             "text": "What your mistakes are telling you",
-            "position": 52697,
+            "position": 52904,
             "id": null
           },
           {
             "level": 2,
             "text": "Endnotes",
-            "position": 55881,
+            "position": 56088,
             "id": null
           }
         ],

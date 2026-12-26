@@ -79,7 +79,7 @@
    "url": "/further-reading-periodic-table-books/",
    "title": "Further reading: periodic table books and papers",
    "description": "Further reading page: curated books, papers, courses and primary sources with author, year and a one-line why-read note, at least 10 resources.",
-   "word_count": 2131,
+   "word_count": 2050,
    "section_count": 6,
    "sections": [
     {
@@ -110,7 +110,7 @@
    "citation_count": 43,
    "unique_sources": 29,
    "modality_counts": {
-    "statement": 74,
+    "statement": 69,
     "inference": 3,
     "reported_fact": 10,
     "disputed": 1
@@ -120,7 +120,7 @@
    "url": "/glossary-periodic-table-terms-from-triad/",
    "title": "Glossary: periodic table terms from triad to orbital",
    "description": "Glossary page: key terms defined plainly, grouped by theme (history and classification, atomic structure, quantum mechanics, periodic trends), with at least...",
-   "word_count": 2393,
+   "word_count": 2369,
    "section_count": 7,
    "sections": [
     {
@@ -155,7 +155,7 @@
    "citation_count": 76,
    "unique_sources": 31,
    "modality_counts": {
-    "statement": 114,
+    "statement": 113,
     "inference": 5,
     "reported_fact": 8
    }
@@ -628,7 +628,7 @@
    "url": "/check-your-understanding-periodic-table/",
    "title": "Check your understanding: periodic table self test",
    "description": "Check your understanding page: a retrieval-practice self-test with at least 12 questions, each with a clear answer and explanation, covering history,...",
-   "word_count": 3227,
+   "word_count": 3219,
    "section_count": 8,
    "sections": [
     {
@@ -2560,7 +2560,7 @@
   },
   {
    "page": "/glossary-periodic-table-terms-from-triad/",
-   "text": "D\u00f6bereiner published sets such as chlorine, bromine and iodine in 1829 .",
+   "text": "D\u00f6bereiner published such sets in 1829 .",
    "modality": "reported_fact",
    "markers": [
     3,
@@ -2583,7 +2583,7 @@
   },
   {
    "page": "/glossary-periodic-table-terms-from-triad/",
-   "text": "It holds for the first two periods and fails once the ten transition metals are inserted .",
+   "text": "It fails once the transition metals are inserted .",
    "modality": "statement",
    "markers": [
     3
@@ -2599,7 +2599,7 @@
   },
   {
    "page": "/glossary-periodic-table-terms-from-triad/",
-   "text": "The key diagram was omitted from the printed paper .",
+   "text": "Telluric helix (vis tellurique) \u2014 Alexandre-\u00c9mile B\u00e9guyer de Chancourtois's 1862 arrangement of the elements around a 16-section cylinder in order of atomic weight, so similar elements line up vertically .",
    "modality": "statement",
    "markers": [
     4
