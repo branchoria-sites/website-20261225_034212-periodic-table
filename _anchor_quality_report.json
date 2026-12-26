@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "links_scanned": 225,
+  "links_scanned": 211,
   "unreadable_destination_total": 158,
   "links": [
     {
@@ -103,15 +103,8 @@
     },
     {
       "page": "The_periodic_table_from_triads_to_b6199b.md",
-      "anchor": "https://periodic-table-of-elements.top/it/learn/periodic-table-history/",
-      "target": "https://periodic-table-of-elements.top/it/learn/periodic-table-history/",
-      "generic": false,
-      "probable_mismatch": false
-    },
-    {
-      "page": "The_periodic_table_from_triads_to_b6199b.md",
-      "anchor": "https://periodicelementtable.com/blog/history-of-the-periodic-table/",
-      "target": "https://periodicelementtable.com/blog/history-of-the-periodic-table/",
+      "anchor": "https://en.wikipedia.org/wiki/History\\_of\\_the\\_periodic\\_table",
+      "target": "https://en.wikipedia.org/wiki/History_of_the_periodic_table",
       "generic": false,
       "probable_mismatch": false
     },
@@ -173,8 +166,8 @@
     },
     {
       "page": "The_periodic_table_from_triads_to_b6199b_further_reading_e99a0a.md",
-      "anchor": "https://www.bookey.app/book/the-periodic-table-by-primo-levi/qa",
-      "target": "https://www.bookey.app/book/the-periodic-table-by-primo-levi/qa",
+      "anchor": "https://en.wikipedia.org/wiki/The\\_Periodic\\_Table\\_(book)",
+      "target": "https://en.wikipedia.org/wiki/The_Periodic_Table_(book)",
       "generic": false,
       "probable_mismatch": false
     },
@@ -474,8 +467,8 @@
     },
     {
       "page": "The_periodic_table_from_triads_to_b6199b_glossary_407257.md",
-      "anchor": "https://chem.libretexts.org/Bookshelves/General\\_Chemistry/Map%3A\\_Chemistry\\_-\\_The\\_Molecular\\_Nature\\_of\\_Matter\\_and\\_Change\\_%28Silberberg%29/08%3A\\_Electron\\_Configuration\\_and\\_Chemical\\_Periodicity/8.03%3A\\_Trends\\_in\\_Three\\_Atomic\\_Properties",
-      "target": "https://chem.libretexts.org/Bookshelves/General_Chemistry/Map%3A_Chemistry_-_The_Molecular_Nature_of_Matter_and_Change_%28Silberberg%29/08%3A_Electron_Configuration_and_Chemical_Periodicity/8.03%3A_Trends_in_Three_Atomic_Properties",
+      "anchor": "https://en.wikipedia.org/wiki/Periodic\\_trends",
+      "target": "https://en.wikipedia.org/wiki/Periodic_trends",
       "generic": false,
       "probable_mismatch": false
     },
@@ -488,22 +481,8 @@
     },
     {
       "page": "The_periodic_table_from_triads_to_b6199b_glossary_407257.md",
-      "anchor": "https://chem.libretexts.org/Bookshelves/Introductory\\_Chemistry/Introductory\\_Chemistry\\_(LibreTexts)/09%3A\\_Electrons\\_in\\_Atoms\\_and\\_the\\_Periodic\\_Table/9.09%3A\\_Periodic\\_Trends\\_-\\_Atomic\\_Size\\_Ionization\\_Energy\\_and\\_Metallic\\_Character",
-      "target": "https://chem.libretexts.org/Bookshelves/Introductory_Chemistry/Introductory_Chemistry_(LibreTexts)/09%3A_Electrons_in_Atoms_and_the_Periodic_Table/9.09%3A_Periodic_Trends_-_Atomic_Size_Ionization_Energy_and_Metallic_Character",
-      "generic": false,
-      "probable_mismatch": false
-    },
-    {
-      "page": "The_periodic_table_from_triads_to_b6199b_glossary_407257.md",
-      "anchor": "https://chem.libretexts.org/Courses/University\\_of\\_Florida/CHM2047%3A\\_One-Semester\\_General\\_Chemistry\\_(Kleiman)/04%3A\\_Periodic\\_Trends\\_in\\_Elements\\_and\\_Compounds/4.05%3A\\_Electron\\_Affinity",
-      "target": "https://chem.libretexts.org/Courses/University_of_Florida/CHM2047%3A_One-Semester_General_Chemistry_(Kleiman)/04%3A_Periodic_Trends_in_Elements_and_Compounds/4.05%3A_Electron_Affinity",
-      "generic": false,
-      "probable_mismatch": false
-    },
-    {
-      "page": "The_periodic_table_from_triads_to_b6199b_glossary_407257.md",
-      "anchor": "https://chem.libretexts.org/Courses/University\\_of\\_Florida/CHM2047%3A\\_One-Semester\\_General\\_Chemistry\\_(Kleiman)/04%3A\\_Periodic\\_Trends\\_in\\_Elements\\_and\\_Compounds/4.06%3A\\_Electronegativity",
-      "target": "https://chem.libretexts.org/Courses/University_of_Florida/CHM2047%3A_One-Semester_General_Chemistry_(Kleiman)/04%3A_Periodic_Trends_in_Elements_and_Compounds/4.06%3A_Electronegativity",
+      "anchor": "https://openstax.org/books/chemistry-2e/pages/6-5-periodic-variations-in-element-properties",
+      "target": "https://openstax.org/books/chemistry-2e/pages/6-5-periodic-variations-in-element-properties",
       "generic": false,
       "probable_mismatch": false
     },
@@ -539,13 +518,6 @@
       "page": "The_periodic_table_from_triads_to_b6199b_glossary_407257.md",
       "anchor": "https://www.nobelprize.org/prizes/physics/1943/summary/",
       "target": "https://www.nobelprize.org/prizes/physics/1943/summary/",
-      "generic": false,
-      "probable_mismatch": false
-    },
-    {
-      "page": "The_periodic_table_from_triads_to_b6199b_glossary_407257.md",
-      "anchor": "https://chem.libretexts.org/Courses/University\\_of\\_Florida/CHM2047%3A\\_One-Semester\\_General\\_Chemistry\\_(Kleiman)/04%3A\\_Periodic\\_Trends\\_in\\_Elements\\_and\\_Compounds/4.04%3A\\_Ionization\\_Energy",
-      "target": "https://chem.libretexts.org/Courses/University_of_Florida/CHM2047%3A_One-Semester_General_Chemistry_(Kleiman)/04%3A_Periodic_Trends_in_Elements_and_Compounds/4.04%3A_Ionization_Energy",
       "generic": false,
       "probable_mismatch": false
     },
@@ -714,20 +686,6 @@
       "page": "The_periodic_table_from_triads_to_b6199b_lesson_1_triads_octaves_early_patt_29a07a.md",
       "anchor": "https://www.bbc.co.uk/bitesize/articles/zgj9tcw",
       "target": "https://www.bbc.co.uk/bitesize/articles/zgj9tcw",
-      "generic": false,
-      "probable_mismatch": false
-    },
-    {
-      "page": "The_periodic_table_from_triads_to_b6199b_lesson_1_triads_octaves_early_patt_29a07a.md",
-      "anchor": "https://periodic-table-of-elements.top/it/learn/periodic-table-history/",
-      "target": "https://periodic-table-of-elements.top/it/learn/periodic-table-history/",
-      "generic": false,
-      "probable_mismatch": false
-    },
-    {
-      "page": "The_periodic_table_from_triads_to_b6199b_lesson_1_triads_octaves_early_patt_29a07a.md",
-      "anchor": "https://periodicelementtable.com/blog/history-of-the-periodic-table/",
-      "target": "https://periodicelementtable.com/blog/history-of-the-periodic-table/",
       "generic": false,
       "probable_mismatch": false
     },
@@ -1055,6 +1013,13 @@
     },
     {
       "page": "The_periodic_table_from_triads_to_b6199b_lesson_5_periodic_trends_worked_ex_73c087.md",
+      "anchor": "https://openstax.org/books/chemistry-2e/pages/6-5-periodic-variations-in-element-properties",
+      "target": "https://openstax.org/books/chemistry-2e/pages/6-5-periodic-variations-in-element-properties",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "The_periodic_table_from_triads_to_b6199b_lesson_5_periodic_trends_worked_ex_73c087.md",
       "anchor": "https://physics.nist.gov/PhysRefData/ASD/ionEnergy.html",
       "target": "https://physics.nist.gov/PhysRefData/ASD/ionEnergy.html",
       "generic": false,
@@ -1062,8 +1027,8 @@
     },
     {
       "page": "The_periodic_table_from_triads_to_b6199b_lesson_5_periodic_trends_worked_ex_73c087.md",
-      "anchor": "https://chem.libretexts.org/Bookshelves/Introductory\\_Chemistry/Introductory\\_Chemistry\\_(LibreTexts)/09%3A\\_Electrons\\_in\\_Atoms\\_and\\_the\\_Periodic\\_Table/9.09%3A\\_Periodic\\_Trends\\_-\\_Atomic\\_Size\\_Ionization\\_Energy\\_and\\_Metallic\\_Character",
-      "target": "https://chem.libretexts.org/Bookshelves/Introductory_Chemistry/Introductory_Chemistry_(LibreTexts)/09%3A_Electrons_in_Atoms_and_the_Periodic_Table/9.09%3A_Periodic_Trends_-_Atomic_Size_Ionization_Energy_and_Metallic_Character",
+      "anchor": "https://en.wikipedia.org/wiki/Periodic\\_trends",
+      "target": "https://en.wikipedia.org/wiki/Periodic_trends",
       "generic": false,
       "probable_mismatch": false
     },
@@ -1071,41 +1036,6 @@
       "page": "The_periodic_table_from_triads_to_b6199b_lesson_5_periodic_trends_worked_ex_73c087.md",
       "anchor": "https://doi.org/10.1103/PhysRev.36.57",
       "target": "https://doi.org/10.1103/PhysRev.36.57",
-      "generic": false,
-      "probable_mismatch": false
-    },
-    {
-      "page": "The_periodic_table_from_triads_to_b6199b_lesson_5_periodic_trends_worked_ex_73c087.md",
-      "anchor": "https://chem.libretexts.org/Bookshelves/General\\_Chemistry/Map%3A\\_Chemistry\\_-\\_The\\_Molecular\\_Nature\\_of\\_Matter\\_and\\_Change\\_%28Silberberg%29/08%3A\\_Electron\\_Configuration\\_and\\_Chemical\\_Periodicity/8.03%3A\\_Trends\\_in\\_Three\\_Atomic\\_Properties",
-      "target": "https://chem.libretexts.org/Bookshelves/General_Chemistry/Map%3A_Chemistry_-_The_Molecular_Nature_of_Matter_and_Change_%28Silberberg%29/08%3A_Electron_Configuration_and_Chemical_Periodicity/8.03%3A_Trends_in_Three_Atomic_Properties",
-      "generic": false,
-      "probable_mismatch": false
-    },
-    {
-      "page": "The_periodic_table_from_triads_to_b6199b_lesson_5_periodic_trends_worked_ex_73c087.md",
-      "anchor": "https://chem.libretexts.org/Courses/University\\_of\\_Florida/CHM2047%3A\\_One-Semester\\_General\\_Chemistry\\_(Kleiman)/04%3A\\_Periodic\\_Trends\\_in\\_Elements\\_and\\_Compounds/4.03%3A\\_Sizes\\_of\\_Atoms\\_and\\_Ions",
-      "target": "https://chem.libretexts.org/Courses/University_of_Florida/CHM2047%3A_One-Semester_General_Chemistry_(Kleiman)/04%3A_Periodic_Trends_in_Elements_and_Compounds/4.03%3A_Sizes_of_Atoms_and_Ions",
-      "generic": false,
-      "probable_mismatch": false
-    },
-    {
-      "page": "The_periodic_table_from_triads_to_b6199b_lesson_5_periodic_trends_worked_ex_73c087.md",
-      "anchor": "https://chem.libretexts.org/Courses/University\\_of\\_Florida/CHM2047%3A\\_One-Semester\\_General\\_Chemistry\\_(Kleiman)/04%3A\\_Periodic\\_Trends\\_in\\_Elements\\_and\\_Compounds/4.04%3A\\_Ionization\\_Energy",
-      "target": "https://chem.libretexts.org/Courses/University_of_Florida/CHM2047%3A_One-Semester_General_Chemistry_(Kleiman)/04%3A_Periodic_Trends_in_Elements_and_Compounds/4.04%3A_Ionization_Energy",
-      "generic": false,
-      "probable_mismatch": false
-    },
-    {
-      "page": "The_periodic_table_from_triads_to_b6199b_lesson_5_periodic_trends_worked_ex_73c087.md",
-      "anchor": "https://chem.libretexts.org/Courses/University\\_of\\_Florida/CHM2047%3A\\_One-Semester\\_General\\_Chemistry\\_(Kleiman)/04%3A\\_Periodic\\_Trends\\_in\\_Elements\\_and\\_Compounds/4.06%3A\\_Electronegativity",
-      "target": "https://chem.libretexts.org/Courses/University_of_Florida/CHM2047%3A_One-Semester_General_Chemistry_(Kleiman)/04%3A_Periodic_Trends_in_Elements_and_Compounds/4.06%3A_Electronegativity",
-      "generic": false,
-      "probable_mismatch": false
-    },
-    {
-      "page": "The_periodic_table_from_triads_to_b6199b_lesson_5_periodic_trends_worked_ex_73c087.md",
-      "anchor": "https://chem.libretexts.org/Courses/University\\_of\\_Florida/CHM2047%3A\\_One-Semester\\_General\\_Chemistry\\_(Kleiman)/04%3A\\_Periodic\\_Trends\\_in\\_Elements\\_and\\_Compounds/4.05%3A\\_Electron\\_Affinity",
-      "target": "https://chem.libretexts.org/Courses/University_of_Florida/CHM2047%3A_One-Semester_General_Chemistry_(Kleiman)/04%3A_Periodic_Trends_in_Elements_and_Compounds/4.05%3A_Electron_Affinity",
       "generic": false,
       "probable_mismatch": false
     },
@@ -1335,15 +1265,15 @@
     },
     {
       "page": "The_periodic_table_from_triads_to_b6199b_lesson_7_mendeleev_versus_modern_q_af56c8.md",
-      "anchor": "https://chem.libretexts.org/Bookshelves/General\\_Chemistry/Map%3A\\_Chemistry\\_-\\_The\\_Molecular\\_Nature\\_of\\_Matter\\_and\\_Change\\_%28Silberberg%29/08%3A\\_Electron\\_Configuration\\_and\\_Chemical\\_Periodicity/8.03%3A\\_Trends\\_in\\_Three\\_Atomic\\_Properties",
-      "target": "https://chem.libretexts.org/Bookshelves/General_Chemistry/Map%3A_Chemistry_-_The_Molecular_Nature_of_Matter_and_Change_%28Silberberg%29/08%3A_Electron_Configuration_and_Chemical_Periodicity/8.03%3A_Trends_in_Three_Atomic_Properties",
+      "anchor": "https://en.wikipedia.org/wiki/Periodic\\_trends",
+      "target": "https://en.wikipedia.org/wiki/Periodic_trends",
       "generic": false,
       "probable_mismatch": false
     },
     {
       "page": "The_periodic_table_from_triads_to_b6199b_lesson_7_mendeleev_versus_modern_q_af56c8.md",
-      "anchor": "https://chem.libretexts.org/Courses/University\\_of\\_Florida/CHM2047%3A\\_One-Semester\\_General\\_Chemistry\\_(Kleiman)/04%3A\\_Periodic\\_Trends\\_in\\_Elements\\_and\\_Compounds/4.04%3A\\_Ionization\\_Energy",
-      "target": "https://chem.libretexts.org/Courses/University_of_Florida/CHM2047%3A_One-Semester_General_Chemistry_(Kleiman)/04%3A_Periodic_Trends_in_Elements_and_Compounds/4.04%3A_Ionization_Energy",
+      "anchor": "https://openstax.org/books/chemistry-2e/pages/6-5-periodic-variations-in-element-properties",
+      "target": "https://openstax.org/books/chemistry-2e/pages/6-5-periodic-variations-in-element-properties",
       "generic": false,
       "probable_mismatch": false
     },
@@ -1503,43 +1433,15 @@
     },
     {
       "page": "The_periodic_table_from_triads_to_b6199b_self_test_e87b9e.md",
-      "anchor": "https://chem.libretexts.org/Courses/University\\_of\\_Florida/CHM2047%3A\\_One-Semester\\_General\\_Chemistry\\_(Kleiman)/04%3A\\_Periodic\\_Trends\\_in\\_Elements\\_and\\_Compounds/4.03%3A\\_Sizes\\_of\\_Atoms\\_and\\_Ions",
-      "target": "https://chem.libretexts.org/Courses/University_of_Florida/CHM2047%3A_One-Semester_General_Chemistry_(Kleiman)/04%3A_Periodic_Trends_in_Elements_and_Compounds/4.03%3A_Sizes_of_Atoms_and_Ions",
+      "anchor": "https://openstax.org/books/chemistry-2e/pages/6-5-periodic-variations-in-element-properties",
+      "target": "https://openstax.org/books/chemistry-2e/pages/6-5-periodic-variations-in-element-properties",
       "generic": false,
       "probable_mismatch": false
     },
     {
       "page": "The_periodic_table_from_triads_to_b6199b_self_test_e87b9e.md",
-      "anchor": "https://chem.libretexts.org/Courses/University\\_of\\_Florida/CHM2047%3A\\_One-Semester\\_General\\_Chemistry\\_(Kleiman)/04%3A\\_Periodic\\_Trends\\_in\\_Elements\\_and\\_Compounds/4.04%3A\\_Ionization\\_Energy",
-      "target": "https://chem.libretexts.org/Courses/University_of_Florida/CHM2047%3A_One-Semester_General_Chemistry_(Kleiman)/04%3A_Periodic_Trends_in_Elements_and_Compounds/4.04%3A_Ionization_Energy",
-      "generic": false,
-      "probable_mismatch": false
-    },
-    {
-      "page": "The_periodic_table_from_triads_to_b6199b_self_test_e87b9e.md",
-      "anchor": "https://chem.libretexts.org/Bookshelves/Introductory\\_Chemistry/Introductory\\_Chemistry\\_(LibreTexts)/09%3A\\_Electrons\\_in\\_Atoms\\_and\\_the\\_Periodic\\_Table/9.09%3A\\_Periodic\\_Trends\\_-\\_Atomic\\_Size\\_Ionization\\_Energy\\_and\\_Metallic\\_Character",
-      "target": "https://chem.libretexts.org/Bookshelves/Introductory_Chemistry/Introductory_Chemistry_(LibreTexts)/09%3A_Electrons_in_Atoms_and_the_Periodic_Table/9.09%3A_Periodic_Trends_-_Atomic_Size_Ionization_Energy_and_Metallic_Character",
-      "generic": false,
-      "probable_mismatch": false
-    },
-    {
-      "page": "The_periodic_table_from_triads_to_b6199b_self_test_e87b9e.md",
-      "anchor": "https://chem.libretexts.org/Bookshelves/General\\_Chemistry/Map%3A\\_Chemistry\\_-\\_The\\_Molecular\\_Nature\\_of\\_Matter\\_and\\_Change\\_%28Silberberg%29/08%3A\\_Electron\\_Configuration\\_and\\_Chemical\\_Periodicity/8.03%3A\\_Trends\\_in\\_Three\\_Atomic\\_Properties",
-      "target": "https://chem.libretexts.org/Bookshelves/General_Chemistry/Map%3A_Chemistry_-_The_Molecular_Nature_of_Matter_and_Change_%28Silberberg%29/08%3A_Electron_Configuration_and_Chemical_Periodicity/8.03%3A_Trends_in_Three_Atomic_Properties",
-      "generic": false,
-      "probable_mismatch": false
-    },
-    {
-      "page": "The_periodic_table_from_triads_to_b6199b_self_test_e87b9e.md",
-      "anchor": "https://chem.libretexts.org/Courses/University\\_of\\_Florida/CHM2047%3A\\_One-Semester\\_General\\_Chemistry\\_(Kleiman)/04%3A\\_Periodic\\_Trends\\_in\\_Elements\\_and\\_Compounds/4.05%3A\\_Electron\\_Affinity",
-      "target": "https://chem.libretexts.org/Courses/University_of_Florida/CHM2047%3A_One-Semester_General_Chemistry_(Kleiman)/04%3A_Periodic_Trends_in_Elements_and_Compounds/4.05%3A_Electron_Affinity",
-      "generic": false,
-      "probable_mismatch": false
-    },
-    {
-      "page": "The_periodic_table_from_triads_to_b6199b_self_test_e87b9e.md",
-      "anchor": "https://chem.libretexts.org/Courses/University\\_of\\_Florida/CHM2047%3A\\_One-Semester\\_General\\_Chemistry\\_(Kleiman)/04%3A\\_Periodic\\_Trends\\_in\\_Elements\\_and\\_Compounds/4.06%3A\\_Electronegativity",
-      "target": "https://chem.libretexts.org/Courses/University_of_Florida/CHM2047%3A_One-Semester_General_Chemistry_(Kleiman)/04%3A_Periodic_Trends_in_Elements_and_Compounds/4.06%3A_Electronegativity",
+      "anchor": "https://en.wikipedia.org/wiki/Periodic\\_trends",
+      "target": "https://en.wikipedia.org/wiki/Periodic_trends",
       "generic": false,
       "probable_mismatch": false
     },

@@ -12,9 +12,9 @@
     "primary_topic_ids": [],
     "primary_subject_ids": []
   },
-  "release_id": "release-2ff327f4cc219349c2a9",
+  "release_id": "release-16457ad9520c9969460a",
   "previous_release_id": "",
-  "generated_at": "2026-12-26T01:31:05Z",
+  "generated_at": "2026-12-26T07:36:56Z",
   "entity_entrypoints": [],
   "pages": [
     {
@@ -39,7 +39,7 @@
       "geography_ids": [],
       "content_fingerprint": "sha256:65bc7c237296f5b051b214131671a64b03e9ce1992f781dc3247e1592c17d5f0",
       "reconciliation_fingerprint": "sha256:8ae49e6dc1510a47a0741f7c46d1074376c70c2b24ab71f6c46602eeeec8dc28",
-      "updated_at": "2026-12-26T01:30:18Z"
+      "updated_at": "2026-12-26T07:36:18Z"
     },
     {
       "id": "page:further-reading",
@@ -47,7 +47,7 @@
       "identity_source": "explicit_page_id",
       "canonical_url": "https://branchoria-sites.github.io/website-20261225_034212-periodic-table/further-reading-periodic-table-books/",
       "title": "Further reading: periodic table books and papers",
-      "summary": "Further reading page: curated books, papers, courses and primary sources with author, year and a one-line why-read note, at least 10 resources. Present each resource as a bullet in the form **Title** by Author (Year) — why it is worth reading and who it suits.",
+      "summary": "A curated reading list of books, papers, courses and primary sources on the periodic table, each with a one-line note on why it is worth reading.",
       "hierarchy": {
         "level": 2,
         "parent_id": "periodic-table-triads-to-quantum:page:75f5dbbc745a3c6a406d46cb"
@@ -62,9 +62,9 @@
       "time_periods": [],
       "topic_ids": [],
       "geography_ids": [],
-      "content_fingerprint": "sha256:b614d9ac8976e32de802a51a237d6bd26a8b733de5f504f5b630ecfde82ff45d",
+      "content_fingerprint": "sha256:5593edb84b997c8b06a5db454e8b2a69ee373bc5f2625d927a8f0f1410e2eb84",
       "reconciliation_fingerprint": "sha256:6e67c10ca120cae6e1da7aabb66454f0c032260bb3f5f6b362b7ad8beeddf22f",
-      "updated_at": "2026-12-26T01:30:35Z"
+      "updated_at": "2026-12-26T07:36:30Z"
     },
     {
       "id": "page:glossary",
@@ -72,7 +72,7 @@
       "identity_source": "explicit_page_id",
       "canonical_url": "https://branchoria-sites.github.io/website-20261225_034212-periodic-table/glossary-periodic-table-terms-from-triad/",
       "title": "Glossary: periodic table terms from triad to orbital",
-      "summary": "Glossary page: key terms defined plainly, grouped by theme (history and classification, atomic structure, quantum mechanics, periodic trends), with at least 24 terms and common confusions. Present each term as a bullet in the form **Term** — plain-language definition.",
+      "summary": "A plain-language glossary of the periodic table's key terms, from Döbereiner's triads and the law of octaves to orbitals, groups and periodic trends.",
       "hierarchy": {
         "level": 2,
         "parent_id": "periodic-table-triads-to-quantum:page:75f5dbbc745a3c6a406d46cb"
@@ -87,9 +87,9 @@
       "time_periods": [],
       "topic_ids": [],
       "geography_ids": [],
-      "content_fingerprint": "sha256:9d665aad1ff495c5d27d2adcea59044d729a4940feb0e02c909a0e8d86497dba",
+      "content_fingerprint": "sha256:03fd532b804715038938775644ef0442afc6767d23d3569f5c84269904da1307",
       "reconciliation_fingerprint": "sha256:c71bdfb58ee653e9569647b8a93118b62a93d8ee28632e9a70d89e8fad2aaeb4",
-      "updated_at": "2026-12-26T01:30:23Z"
+      "updated_at": "2026-12-26T07:36:21Z"
     },
     {
       "id": "periodic-table-triads-to-quantum:page:6318b6e3fc43555f350fe277",
@@ -111,7 +111,7 @@
       "geography_ids": [],
       "content_fingerprint": "sha256:17e8d22a5c97542a83988129b9763bb0d8626ce30b26a61a513032746c42232c",
       "reconciliation_fingerprint": "sha256:f5eb2528d4e44fdbbd435901d7a98c5d0175312c9fb35e01382aef43af482328",
-      "updated_at": "2026-12-26T01:29:59Z"
+      "updated_at": "2026-12-26T07:35:37Z"
     },
     {
       "id": "page:learning-path",
@@ -119,7 +119,7 @@
       "identity_source": "explicit_page_id",
       "canonical_url": "https://branchoria-sites.github.io/website-20261225_034212-periodic-table/learning-path-the-periodic-table/",
       "title": "Learning path: the periodic table from triads",
-      "summary": "Learning path page: a staged curriculum that sequences the lessons from Döbereiner's triads to quantum mechanics, with study time, prerequisites, checkpoints and the outcome of each stage.",
+      "summary": "A staged study route from Döbereiner's triads to quantum mechanics, with study time, prerequisites, checkpoints and outcomes for each stage.",
       "hierarchy": {
         "level": 2,
         "parent_id": "periodic-table-triads-to-quantum:page:75f5dbbc745a3c6a406d46cb"
@@ -134,9 +134,9 @@
       "time_periods": [],
       "topic_ids": [],
       "geography_ids": [],
-      "content_fingerprint": "sha256:6738ab97e846c51748c1178453b014a1cc6116564ddd18353c3264970ef86bae",
+      "content_fingerprint": "sha256:950969f6a295e6e2dd609026e86a2eb8cbd52271e637e6aacb777c854aacb774",
       "reconciliation_fingerprint": "sha256:1e36dda16fc7a3996ae614f4bc097324262b211a4cf47f817c19ff43d760705c",
-      "updated_at": "2026-12-26T01:30:29Z"
+      "updated_at": "2026-12-26T07:36:28Z"
     },
     {
       "id": "page:lesson-1-triads-octaves-early-patterns",
@@ -144,7 +144,7 @@
       "identity_source": "explicit_page_id",
       "canonical_url": "https://branchoria-sites.github.io/website-20261225_034212-periodic-table/lesson-1-triads-and-octaves/",
       "title": "Lesson 1: Triads and octaves",
-      "summary": "Lesson page: a teachable lesson on the early periodic patterns (Döbereiner's triads, Newlands's octaves, Meyer's atomic volume curves) with learning objectives, key ideas, a worked example and practice questions with explained answers.",
+      "summary": "A lesson on the early periodic patterns — Döbereiner's triads, Newlands's octaves and Meyer's curves — with worked examples and practice questions.",
       "hierarchy": {
         "level": 2,
         "parent_id": "periodic-table-triads-to-quantum:page:75f5dbbc745a3c6a406d46cb"
@@ -158,9 +158,9 @@
       "time_periods": [],
       "topic_ids": [],
       "geography_ids": [],
-      "content_fingerprint": "sha256:6c654a467026c47af6533c16c9f7af2432e7d3b32993283c258cc7d8ebb029b3",
+      "content_fingerprint": "sha256:b22f58ea1e94f79a705c243d0107f973fdb32817b1d2e76c4e1fda106e3799bd",
       "reconciliation_fingerprint": "sha256:1f3a959e0cae839c97403c4f9288c8f6041403358c7397817c23d826b8d10859",
-      "updated_at": "2026-12-26T01:30:47Z"
+      "updated_at": "2026-12-26T07:36:41Z"
     },
     {
       "id": "page:lesson-2-mendeleev-periodic-law",
@@ -168,7 +168,7 @@
       "identity_source": "explicit_page_id",
       "canonical_url": "https://branchoria-sites.github.io/website-20261225_034212-periodic-table/lesson-2-mendeleevs-periodic-law/",
       "title": "Lesson 2: Mendeleev's periodic law",
-      "summary": "Lesson page: Mendeleev's 1869 periodic law, his table and its successful predictions, with learning objectives, key ideas, a worked example and practice questions with explained answers.",
+      "summary": "Mendeleev's 1869 periodic law, his table and its successful predictions, with key ideas, a worked example and explained practice questions.",
       "hierarchy": {
         "level": 2,
         "parent_id": "periodic-table-triads-to-quantum:page:75f5dbbc745a3c6a406d46cb"
@@ -182,9 +182,9 @@
       "time_periods": [],
       "topic_ids": [],
       "geography_ids": [],
-      "content_fingerprint": "sha256:6aa7874f1fdb0736c5b9245ac40ea714a565536b56ac84386095cae3d52489ed",
+      "content_fingerprint": "sha256:cc69d135670ab6d406f79031cc18dbe70e0283de6c3305163800b30a70b2bead",
       "reconciliation_fingerprint": "sha256:fc2786a7b5b80af8f12179b5865c1dab4dcbde1798b731adebb6af14695f6cd3",
-      "updated_at": "2026-12-26T01:30:40Z"
+      "updated_at": "2026-12-26T07:36:38Z"
     },
     {
       "id": "page:lesson-3-atomic-number-moseley-isotopes",
@@ -192,7 +192,7 @@
       "identity_source": "explicit_page_id",
       "canonical_url": "https://branchoria-sites.github.io/website-20261225_034212-periodic-table/lesson-3-atomic-number-and-moseley/",
       "title": "Lesson 3: Atomic number and Moseley's reordering",
-      "summary": "Lesson page: atomic number, isotopes and Moseley's reordering of the periodic table, with learning objectives, key ideas, a worked example and practice questions with explained answers.",
+      "summary": "Atomic number, isotopes and Moseley's reordering of the periodic table, with key ideas, a worked example and explained practice questions.",
       "hierarchy": {
         "level": 2,
         "parent_id": "periodic-table-triads-to-quantum:page:75f5dbbc745a3c6a406d46cb"
@@ -206,9 +206,9 @@
       "time_periods": [],
       "topic_ids": [],
       "geography_ids": [],
-      "content_fingerprint": "sha256:9addc32f68449e54d27860c1d03f76ff6edf16add72b6326623f0be67cbc6b54",
+      "content_fingerprint": "sha256:2eb70d9b0eced383ed4059e8473bfe62ce761ca344e1e4449141a7b53acce1e2",
       "reconciliation_fingerprint": "sha256:f89aaffb4f5b3ac19bb9eacb2f70c99317531d217d824a5adccdf168e82e90f3",
-      "updated_at": "2026-12-26T01:30:51Z"
+      "updated_at": "2026-12-26T07:36:43Z"
     },
     {
       "id": "page:lesson-4-quantum-mechanics-electron-configuration",
@@ -216,7 +216,7 @@
       "identity_source": "explicit_page_id",
       "canonical_url": "https://branchoria-sites.github.io/website-20261225_034212-periodic-table/lesson-4-quantum-mechanics/",
       "title": "Lesson 4: Quantum mechanics and configuration",
-      "summary": "Lesson page: quantum mechanics and electron configuration, explaining quantum numbers, orbitals, the Pauli exclusion principle, the aufbau principle and Hund's rule, with a worked example and practice questions with explained answers.",
+      "summary": "Quantum mechanics and electron configuration: quantum numbers, orbitals, Pauli, aufbau and Hund's rule, with a worked example and practice questions.",
       "hierarchy": {
         "level": 2,
         "parent_id": "periodic-table-triads-to-quantum:page:75f5dbbc745a3c6a406d46cb"
@@ -230,9 +230,9 @@
       "time_periods": [],
       "topic_ids": [],
       "geography_ids": [],
-      "content_fingerprint": "sha256:e8dec3d14735459f81989c680cb388fe12100207f44664512f3435619eeee606",
+      "content_fingerprint": "sha256:a32dfd70c83657238c79de6710f2759541f54db18210f583da2ee8b4c1f969ab",
       "reconciliation_fingerprint": "sha256:f6ece3f8207d520df7a7c16321c93e4018498766391ba15b208ad016796605e2",
-      "updated_at": "2026-12-26T01:30:52Z"
+      "updated_at": "2026-12-26T07:36:50Z"
     },
     {
       "id": "page:lesson-5-periodic-trends-worked-examples",
@@ -240,7 +240,7 @@
       "identity_source": "explicit_page_id",
       "canonical_url": "https://branchoria-sites.github.io/website-20261225_034212-periodic-table/lesson-5-periodic-trends-with-worked/",
       "title": "Lesson 5: Periodic trends with worked examples",
-      "summary": "Lesson page: periodic trends (atomic radius, ionisation energy, electron affinity and electronegativity) explained from electron configuration, with learning objectives, key ideas, worked examples and practice questions with explained answers.",
+      "summary": "Periodic trends — atomic radius, ionisation energy, electron affinity and electronegativity — explained from electron configuration, with examples.",
       "hierarchy": {
         "level": 2,
         "parent_id": "periodic-table-triads-to-quantum:page:75f5dbbc745a3c6a406d46cb"
@@ -254,9 +254,9 @@
       "time_periods": [],
       "topic_ids": [],
       "geography_ids": [],
-      "content_fingerprint": "sha256:75e212a0bc9930baf5d39c8e5eb738a65ffb47733d13b2cb99a8f17547670f72",
+      "content_fingerprint": "sha256:882589f1082ffba44764d33a12bdb91dd988dbe3673958b2f8ba6b9104aada50",
       "reconciliation_fingerprint": "sha256:f40969006dd7cb189f1dbaa5498c353c4d2b3c835f8acc776236f28ce909be42",
-      "updated_at": "2026-12-26T01:30:58Z"
+      "updated_at": "2026-12-26T07:36:52Z"
     },
     {
       "id": "page:lesson-6-timeline-of-discovery",
@@ -264,7 +264,7 @@
       "identity_source": "explicit_page_id",
       "canonical_url": "https://branchoria-sites.github.io/website-20261225_034212-periodic-table/lesson-6-timeline-of-discovery/",
       "title": "Lesson 6: Timeline of discovery",
-      "summary": "Lesson page: a dated timeline of the periodic table's discovery from Lavoisier and Döbereiner to Mendeleev, Moseley, Seaborg and the superheavy elements, with learning objectives, key ideas, a worked example and practice questions with explained answers.",
+      "summary": "A dated timeline of the periodic table's discovery, from Lavoisier and Döbereiner to Mendeleev, Moseley, Seaborg and the superheavy elements.",
       "hierarchy": {
         "level": 2,
         "parent_id": "periodic-table-triads-to-quantum:page:75f5dbbc745a3c6a406d46cb"
@@ -278,9 +278,9 @@
       "time_periods": [],
       "topic_ids": [],
       "geography_ids": [],
-      "content_fingerprint": "sha256:ae2583d9a1e92fc2b3644903b51c26918305e2d8d8292598e303ca93e3e24870",
+      "content_fingerprint": "sha256:75e6de28db9dd32f092ee31249090828bef08ed12651ed57fd7810d27b860a71",
       "reconciliation_fingerprint": "sha256:79d7d6abf1c296a994a9af40e2082cf6c83cdc659fddd161ca8896c8ab5f3e1f",
-      "updated_at": "2026-12-26T01:30:40Z"
+      "updated_at": "2026-12-26T07:36:32Z"
     },
     {
       "id": "page:lesson-7-mendeleev-versus-modern-quantum-table",
@@ -288,7 +288,7 @@
       "identity_source": "explicit_page_id",
       "canonical_url": "https://branchoria-sites.github.io/website-20261225_034212-periodic-table/lesson-7-mendeleev-vs-the-quantum-table/",
       "title": "Lesson 7: Mendeleev vs the quantum table",
-      "summary": "Lesson page with a comparison: Mendeleev's 1869 table versus the modern quantum-mechanical periodic table, covering ordering, structure, predictive power, IUPAC naming and open questions, with a worked example and practice questions with explained answers.",
+      "summary": "Mendeleev's 1869 table compared with the modern quantum-mechanical table: ordering, structure, predictive power, IUPAC naming and open questions.",
       "hierarchy": {
         "level": 2,
         "parent_id": "periodic-table-triads-to-quantum:page:75f5dbbc745a3c6a406d46cb"
@@ -302,9 +302,9 @@
       "time_periods": [],
       "topic_ids": [],
       "geography_ids": [],
-      "content_fingerprint": "sha256:0d9eef702d641891206cf9b796eda7c725bf7051e7b557f163eff1c418c8313f",
+      "content_fingerprint": "sha256:64dde18fe3c8f1dca023db7dab3496e150a3b2582cf0d567b3d92714d9ea4613",
       "reconciliation_fingerprint": "sha256:4aae8c67037206b3cff86c377a4df77cb20acc2f6812434d47a2a30bf504ff08",
-      "updated_at": "2026-12-26T01:31:02Z"
+      "updated_at": "2026-12-26T07:36:54Z"
     },
     {
       "id": "page:self-test",
@@ -312,7 +312,7 @@
       "identity_source": "explicit_page_id",
       "canonical_url": "https://branchoria-sites.github.io/website-20261225_034212-periodic-table/check-your-understanding-periodic-table/",
       "title": "Check your understanding: periodic table self test",
-      "summary": "Check your understanding page: a retrieval-practice self-test with at least 12 questions, each with a clear answer and explanation, covering history, structure, quantum mechanics and periodic trends. Write each question as a numbered item with the question in bold, followed by Answer: and Explanation: lines.",
+      "summary": "A retrieval-practice self-test of 12 questions with explained answers on periodic-table history, structure, quantum mechanics and periodic trends.",
       "hierarchy": {
         "level": 2,
         "parent_id": "periodic-table-triads-to-quantum:page:75f5dbbc745a3c6a406d46cb"
@@ -327,9 +327,9 @@
       "time_periods": [],
       "topic_ids": [],
       "geography_ids": [],
-      "content_fingerprint": "sha256:a1614ac46c59f21363b5f33ec98bf8cc1a40560d603283268ba255f328b63752",
+      "content_fingerprint": "sha256:05122551972f96d5d2114d9ce3948026ad3b1ff985e77abecd5dfdce85787ea4",
       "reconciliation_fingerprint": "sha256:5337bf83ccd9295f2fe3c1081b2092bf76759bc3dff949aab660ae74b616d4bf",
-      "updated_at": "2026-12-26T01:30:28Z"
+      "updated_at": "2026-12-26T07:36:19Z"
     }
   ]
 }

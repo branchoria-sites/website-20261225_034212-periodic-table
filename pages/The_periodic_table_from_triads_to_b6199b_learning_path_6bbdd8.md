@@ -22,8 +22,8 @@ keywords:
 - learning-path
 affiliate_category: the-periodic-table-from-triads-to-quantum-mechanic
 show_ads: true
-description: 'Learning path page: a staged curriculum that sequences the lessons from Döbereiner''s triads to quantum mechanics, with study time, prerequisites, checkpoints...'
-hero_summary: 'Learning path page: a staged curriculum that sequences the lessons from Döbereiner''s triads to quantum mechanics, with study time, prerequisites, checkpoints and the outcome of each stage.'
+description: A staged study route from Döbereiner's triads to quantum mechanics, with study time, prerequisites, checkpoints and outcomes for each stage.
+hero_summary: A staged study route from Döbereiner's triads to quantum mechanics, with study time, prerequisites, checkpoints and outcomes for each stage.
 layout: default
 permalink: /learning-path-the-periodic-table/
 sidebar_expanded_urls:
@@ -527,8 +527,8 @@ next_link:
   permalink: /lesson-1-triads-and-octaves/
   short_title: 'Lesson 1: Triads and octaves'
   heading_title: 'Lesson 1: Triads, octaves and periodic patterns'
-date: '2026-12-26 01:30:29'
-last_modified_at: '2026-12-26 01:30:29'
+date: '2026-12-26 07:36:28'
+last_modified_at: '2026-12-26 07:36:28'
 header:
   og_image: /assets/images/The_periodic_table_from_triads_to_b6199b_learning_path_6bbdd8-Illustration-1-social-8c6591dcc6.jpg
   preview_image: /assets/images/The_periodic_table_from_triads_to_b6199b_learning_path_6bbdd8-Illustration-1.webp
@@ -620,10 +620,6 @@ site_identity:
     permalink: /learning-path-the-periodic-table/
     role: learning_path
     current: true
-  - title: 'Lesson 1: Triads and octaves'
-    permalink: /lesson-1-triads-and-octaves/
-    role: lesson
-    current: false
   - title: 'Lesson 2: Mendeleev''s periodic law'
     permalink: /lesson-2-mendeleevs-periodic-law/
     role: lesson
@@ -636,6 +632,10 @@ site_identity:
     permalink: /lesson-4-quantum-mechanics/
     role: lesson
     current: false
+  - title: 'Lesson 5: Periodic trends'
+    permalink: /lesson-5-periodic-trends-with-worked/
+    role: lesson
+    current: false
   - title: 'Lesson 6: Timeline of discovery'
     permalink: /lesson-6-timeline-of-discovery/
     role: lesson
@@ -644,8 +644,8 @@ site_identity:
     permalink: /lesson-7-mendeleev-vs-the-quantum-table/
     role: lesson
     current: false
-  - title: 'Lesson 5: Periodic trends'
-    permalink: /lesson-5-periodic-trends-with-worked/
+  - title: 'Lesson 1: Triads and octaves'
+    permalink: /lesson-1-triads-and-octaves/
     role: check_understanding
     current: false
   - title: 'Check your understanding: periodic table self test'
@@ -664,8 +664,8 @@ site_identity:
     title: 'The periodic table: from triads to quantum mechanics'
     permalink: /the-periodic-table-from-triads/
   next:
-    title: 'Lesson 1: Triads and octaves'
-    permalink: /lesson-1-triads-and-octaves/
+    title: 'Lesson 2: Mendeleev''s periodic law'
+    permalink: /lesson-2-mendeleevs-periodic-law/
 ---
 <p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated 26 December 2026</span></p>
 
@@ -749,7 +749,7 @@ The lesson also faces the awkward cases. Mendeleev sometimes reversed the accept
 
 ## Stage 3 — Atomic number, isotopes and Moseley's reordering {#stage-3--atomic-number-isotopes-and-moseleys-reordering}
 
-Mendeleev ordered elements by atomic mass, but mass is not the defining property of an element. Natural samples contain isotopes: atoms with the same number of protons but different numbers of neutrons. Because their abundances vary, an element’s standard atomic weight is an average rather than a simple whole number<span class="citation-chip-wrap"><a class="citation-chip" href="https://periodic-table.rsc.org/" target="_blank" rel="noopener noreferrer nofollow" aria-label="[1] View source: periodic-table.rsc.org">[1]</a><span class="citation-popover" role="note"><span class="citation-popover-source">periodic-table.rsc.org</span><span class="citation-popover-title">Royal Society of Chemistry — Periodic Table</span></span></span><span class="citation-chip-wrap"><a class="citation-chip" href="https://doi.org/10.1515/pac-2019-0603" target="_blank" rel="noopener noreferrer nofollow" aria-label="[15] View source: doi.org">[15]</a><span class="citation-popover" role="note"><span class="citation-popover-source">doi.org</span><span class="citation-popover-title">Prohaska, T. et al. (2022) — Standard atomic weights of the elements 2021 (IUPAC Technical Report), Pure and Applied Chemistry 94(5), 573–600</span></span></span>. For unstable elements with no stable isotope, modern tables often show the mass number of the longest-lived isotope in parentheses instead<span class="citation-chip-wrap"><a class="citation-chip" href="https://ptable.com/?lang=en" target="_blank" rel="noopener noreferrer nofollow" aria-label="[10] View source: ptable.com">[10]</a><span class="citation-popover" role="note"><span class="citation-popover-source">ptable.com</span><span class="citation-popover-title">Ptable — Periodic Table (updated 2026</span></span></span>.
+Mendeleev ordered elements by atomic mass, but mass is not the defining property of an element. Natural samples contain isotopes: atoms with the same number of protons but different numbers of neutrons. Because their abundances vary, an element’s standard atomic weight is an average rather than a simple whole number<span class="citation-chip-wrap"><a class="citation-chip" href="https://periodic-table.rsc.org/" target="_blank" rel="noopener noreferrer nofollow" aria-label="[1] View source: periodic-table.rsc.org">[1]</a><span class="citation-popover" role="note"><span class="citation-popover-source">periodic-table.rsc.org</span><span class="citation-popover-title">Royal Society of Chemistry — Periodic Table (updated 2026</span></span></span><span class="citation-chip-wrap"><a class="citation-chip" href="https://doi.org/10.1515/pac-2019-0603" target="_blank" rel="noopener noreferrer nofollow" aria-label="[15] View source: doi.org">[15]</a><span class="citation-popover" role="note"><span class="citation-popover-source">doi.org</span><span class="citation-popover-title">Prohaska, T. et al. (2022) — Standard atomic weights of the elements 2021 (IUPAC Technical Report), Pure and Applied Chemistry 94(5), 573–600</span></span></span>. For unstable elements with no stable isotope, modern tables often show the mass number of the longest-lived isotope in parentheses instead<span class="citation-chip-wrap"><a class="citation-chip" href="https://ptable.com/?lang=en" target="_blank" rel="noopener noreferrer nofollow" aria-label="[10] View source: ptable.com">[10]</a><span class="citation-popover" role="note"><span class="citation-popover-source">ptable.com</span><span class="citation-popover-title">Ptable — Periodic Table (updated 2026</span></span></span>.
 
 Henry Moseley’s X-ray measurements provided the decisive correction. His work showed that the periodic ordering follows nuclear charge—atomic number—rather than atomic weight<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.scirp.org/journal/paperinformation?paperid=43128" target="_blank" rel="noopener noreferrer nofollow" aria-label="[3] View source: scirp.org">[3]</a><span class="citation-popover" role="note"><span class="citation-popover-source">scirp.org</span><span class="citation-popover-title">Schaeffer, B. — IUPAC Periodic Table Quantum Mechanics Consistent (updated 2014</span></span></span>. The modern table is therefore arranged by increasing atomic number, which is why isotopes share a box even though they have different masses<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.bbc.co.uk/bitesize/articles/zgj9tcw" target="_blank" rel="noopener noreferrer nofollow" aria-label="[4] View source: bbc.co.uk">[4]</a><span class="citation-popover" role="note"><span class="citation-popover-source">bbc.co.uk</span><span class="citation-popover-title">BBC Bitesize — The periodic table (CCEA) (updated 2026</span></span></span>. The lesson introduces how isotope masses are measured and why IUPAC atomic weights are not integers, then uses that distinction to explain why Mendeleev’s ordering occasionally needed correction.
 
@@ -811,7 +811,7 @@ The six stages take about 5.5–7 hours in total; add 20–30 minutes for the se
 
 ## Endnotes {#endnotes}
 
-1. <a id="endnote-1"></a> **Royal Society of Chemistry — Periodic Table.** [https://periodic-table.rsc.org/](https://periodic-table.rsc.org/). Accessed December 26, 2026.
+1. <a id="endnote-1"></a> **Royal Society of Chemistry — Periodic Table (updated 2026).** [https://periodic-table.rsc.org/](https://periodic-table.rsc.org/). Accessed December 26, 2026.
 2. <a id="endnote-2"></a> **Chemistry LibreTexts — 8.2: The Quantum-Mechanical Model and [the Periodic Table]({{ '/the-periodic-table-from-triads/' | relative_url }}) (updated 2017).** [https://chem.libretexts.org/Bookshelves/General\_Chemistry/Map%3A\_Chemistry\_-\_The\_Molecular\_Nature\_of\_Matter\_and\_Change\_%28Silberberg%29/08%3A\_Electron\_Configuration\_and\_Chemical\_Periodicity/8.02%3A\_The\_Quantum-Mechanical\_Model\_and\_the\_Periodic\_Table](https://chem.libretexts.org/Bookshelves/General_Chemistry/Map%3A_Chemistry_-_The_Molecular_Nature_of_Matter_and_Change_%28Silberberg%29/08%3A_Electron_Configuration_and_Chemical_Periodicity/8.02%3A_The_Quantum-Mechanical_Model_and_the_Periodic_Table). Accessed December 26, 2026.
 3. <a id="endnote-3"></a> **Schaeffer, B. — IUPAC Periodic Table Quantum Mechanics Consistent (updated 2014).** [https://www.scirp.org/journal/paperinformation?paperid=43128](https://www.scirp.org/journal/paperinformation?paperid=43128). Accessed December 26, 2026.
 4. <a id="endnote-4"></a> **BBC Bitesize — The periodic table (CCEA) (updated 2026).** [https://www.bbc.co.uk/bitesize/articles/zgj9tcw](https://www.bbc.co.uk/bitesize/articles/zgj9tcw). Accessed December 26, 2026.

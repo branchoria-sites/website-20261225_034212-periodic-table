@@ -30,8 +30,8 @@
     },
     {
       "archetype": "educational",
-      "item_count": 5,
-      "page_role": "lesson",
+      "item_count": 6,
+      "page_role": "check_understanding",
       "source": "front_matter",
       "title": "Lesson 1: Triads, octaves and periodic patterns"
     },
@@ -58,8 +58,8 @@
     },
     {
       "archetype": "educational",
-      "item_count": 7,
-      "page_role": "check_understanding",
+      "item_count": 5,
+      "page_role": "lesson",
       "source": "front_matter",
       "title": "Lesson 5: Periodic trends with worked examples"
     },

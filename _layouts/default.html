@@ -249,7 +249,12 @@
             card alt) whenever one exists, so the hero should say what the
             image shows before falling back to the headline restatement.
             Both keys are only written when non-blank, so an unset field is
-            nil here rather than an empty string. {% endcomment %}
+            nil here rather than an empty string. The headline restatement is
+            itself guarded on the hero img (elsif arm of its alt): with a blank
+            or absent heading nothing is left but the dangling prefix
+            "Preview for ", which is no alternative text at all, so the alt
+            stays the decorative empty string — the hero anchor's own
+            aria-label already names the link. {% endcomment %}
             {% assign hero_alt_text = page.site_image_description | default: page.social_image_alt %}
             {% assign page_social_image = page.header.og_image | default: page.image %}
             {% comment %} Structured-data eligibility (reservoir c09): pages
@@ -356,7 +361,7 @@
                   {% if hero_media_visible %}
                   {% comment %} Intrinsic size (CLS): the generator measures the preview raster and persists header.preview_image_width/height (see _read_intrinsic_media_dimensions). Emit them unconditionally so a generated page never ships an unsized hero image. When that size is genuinely unknown at template time (missing/unreadable asset, or an SVG with no viewBox), fall back to the 16 / 9 box the sheet already reserves for an unknown-size article hero (body.page-article .article-hero-media reserves a 16 / 9 aspect-ratio when its custom property is unset), carried on the anchor alongside the matching 1600-by-900 dimension attributes so the attributes and the reserved box always agree and an unsized variant cannot slip through. {% endcomment %}
                   <a class="article-hero-media"{% if page.header.preview_image_width and page.header.preview_image_height %} style="--hero-aspect: {{ page.header.preview_image_width }} / {{ page.header.preview_image_height }};"{% else %} style="--hero-aspect: 16 / 9;" data-hero-size-fallback="unknown-intrinsic-size"{% endif %} href="{{ page_preview_image | relative_url }}" aria-label="{{ ui.open_report_preview_image | default: 'Open preview image' | escape }}">
-                    <img src="{{ page_preview_image | relative_url }}" alt="{% if hero_alt_text != blank %}{{ hero_alt_text | escape }}{% else %}Preview for {{ page_heading_title | escape }}{% endif %}"{% if page.header.preview_image_width and page.header.preview_image_height %} width="{{ page.header.preview_image_width }}" height="{{ page.header.preview_image_height }}"{% else %} width="1600" height="900"{% endif %} loading="eager" decoding="async" fetchpriority="high">
+                    <img src="{{ page_preview_image | relative_url }}" alt="{% if hero_alt_text != blank %}{{ hero_alt_text | escape }}{% elsif page_heading_title != blank %}Preview for {{ page_heading_title | escape }}{% else %}{% endif %}"{% if page.header.preview_image_width and page.header.preview_image_height %} width="{{ page.header.preview_image_width }}" height="{{ page.header.preview_image_height }}"{% else %} width="1600" height="900"{% endif %} loading="eager" decoding="async" fetchpriority="high">
                   </a>
                   {% endif %}
                   {% if hero_has_highlights %}

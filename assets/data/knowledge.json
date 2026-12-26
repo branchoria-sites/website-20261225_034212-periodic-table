@@ -1,7 +1,7 @@
 {
  "schema": "phoenix-knowledge/1",
  "page_count": 12,
- "source_count": 82,
+ "source_count": 76,
  "pages": [
   {
    "url": "/the-periodic-table-from-triads/",
@@ -68,7 +68,7 @@
     }
    ],
    "citation_count": 55,
-   "unique_sources": 19,
+   "unique_sources": 18,
    "modality_counts": {
     "statement": 85,
     "inference": 5,
@@ -78,7 +78,7 @@
   {
    "url": "/further-reading-periodic-table-books/",
    "title": "Further reading: periodic table books and papers",
-   "description": "Further reading page: curated books, papers, courses and primary sources with author, year and a one-line why-read note, at least 10 resources.",
+   "description": "A curated reading list of books, papers, courses and primary sources on the periodic table, each with a one-line note on why it is worth reading.",
    "word_count": 2050,
    "section_count": 6,
    "sections": [
@@ -119,7 +119,7 @@
   {
    "url": "/glossary-periodic-table-terms-from-triad/",
    "title": "Glossary: periodic table terms from triad to orbital",
-   "description": "Glossary page: key terms defined plainly, grouped by theme (history and classification, atomic structure, quantum mechanics, periodic trends), with at least...",
+   "description": "A plain-language glossary of the periodic table's key terms, from D\u00f6bereiner's triads and the law of octaves to orbitals, groups and periodic trends.",
    "word_count": 2369,
    "section_count": 7,
    "sections": [
@@ -153,7 +153,7 @@
     }
    ],
    "citation_count": 76,
-   "unique_sources": 31,
+   "unique_sources": 28,
    "modality_counts": {
     "statement": 113,
     "inference": 5,
@@ -163,7 +163,7 @@
   {
    "url": "/learning-path-the-periodic-table/",
    "title": "Learning path: the periodic table from triads",
-   "description": "Learning path page: a staged curriculum that sequences the lessons from D\u00f6bereiner's triads to quantum mechanics, with study time, prerequisites, checkpoints...",
+   "description": "A staged study route from D\u00f6bereiner's triads to quantum mechanics, with study time, prerequisites, checkpoints and outcomes for each stage.",
    "word_count": 1908,
    "section_count": 10,
    "sections": [
@@ -220,7 +220,7 @@
   {
    "url": "/lesson-1-triads-and-octaves/",
    "title": "Lesson 1: Triads, octaves and periodic patterns",
-   "description": "Lesson page: a teachable lesson on the early periodic patterns (D\u00f6bereiner's triads, Newlands's octaves, Meyer's atomic volume curves) with learning...",
+   "description": "A lesson on the early periodic patterns \u2014 D\u00f6bereiner's triads, Newlands's octaves and Meyer's curves \u2014 with worked examples and practice questions.",
    "word_count": 2848,
    "section_count": 11,
    "sections": [
@@ -270,7 +270,7 @@
     }
    ],
    "citation_count": 50,
-   "unique_sources": 11,
+   "unique_sources": 9,
    "modality_counts": {
     "statement": 89,
     "speculation": 2,
@@ -281,7 +281,7 @@
   {
    "url": "/lesson-2-mendeleevs-periodic-law/",
    "title": "Lesson 2: Mendeleev's 1869 periodic law",
-   "description": "Lesson page: Mendeleev's 1869 periodic law, his table and its successful predictions, with learning objectives, key ideas, a worked example and practice...",
+   "description": "Mendeleev's 1869 periodic law, his table and its successful predictions, with key ideas, a worked example and explained practice questions.",
    "word_count": 2674,
    "section_count": 10,
    "sections": [
@@ -339,7 +339,7 @@
   {
    "url": "/lesson-3-atomic-number-and-moseley/",
    "title": "Lesson 3: Atomic number and Moseley's reordering",
-   "description": "Lesson page: atomic number, isotopes and Moseley's reordering of the periodic table, with learning objectives, key ideas, a worked example and practice...",
+   "description": "Atomic number, isotopes and Moseley's reordering of the periodic table, with key ideas, a worked example and explained practice questions.",
    "word_count": 2907,
    "section_count": 11,
    "sections": [
@@ -400,7 +400,7 @@
   {
    "url": "/lesson-4-quantum-mechanics/",
    "title": "Lesson 4: Quantum mechanics and electron configuration",
-   "description": "Lesson page: quantum mechanics and electron configuration, explaining quantum numbers, orbitals, the Pauli exclusion principle, the aufbau principle...",
+   "description": "Quantum mechanics and electron configuration: quantum numbers, orbitals, Pauli, aufbau and Hund's rule, with a worked example and practice questions.",
    "word_count": 3253,
    "section_count": 9,
    "sections": [
@@ -453,7 +453,7 @@
   {
    "url": "/lesson-5-periodic-trends-with-worked/",
    "title": "Lesson 5: Periodic trends with worked examples",
-   "description": "Lesson page: periodic trends (atomic radius, ionisation energy, electron affinity and electronegativity) explained from electron configuration, with learning...",
+   "description": "Periodic trends \u2014 atomic radius, ionisation energy, electron affinity and electronegativity \u2014 explained from electron configuration, with examples.",
    "word_count": 3117,
    "section_count": 10,
    "sections": [
@@ -499,7 +499,7 @@
     }
    ],
    "citation_count": 28,
-   "unique_sources": 9,
+   "unique_sources": 5,
    "modality_counts": {
     "statement": 123,
     "reported_fact": 6,
@@ -509,7 +509,7 @@
   {
    "url": "/lesson-6-timeline-of-discovery/",
    "title": "Lesson 6: Timeline of discovery",
-   "description": "Lesson page: a dated timeline of the periodic table's discovery from Lavoisier and D\u00f6bereiner to Mendeleev, Moseley, Seaborg and the superheavy elements,...",
+   "description": "A dated timeline of the periodic table's discovery, from Lavoisier and D\u00f6bereiner to Mendeleev, Moseley, Seaborg and the superheavy elements.",
    "word_count": 2898,
    "section_count": 10,
    "sections": [
@@ -567,7 +567,7 @@
   {
    "url": "/lesson-7-mendeleev-vs-the-quantum-table/",
    "title": "Lesson 7: Mendeleev's table vs the quantum table",
-   "description": "Lesson page with a comparison: Mendeleev's 1869 table versus the modern quantum-mechanical periodic table, covering ordering, structure, predictive power,...",
+   "description": "Mendeleev's 1869 table compared with the modern quantum-mechanical table: ordering, structure, predictive power, IUPAC naming and open questions.",
    "word_count": 3179,
    "section_count": 11,
    "sections": [
@@ -627,7 +627,7 @@
   {
    "url": "/check-your-understanding-periodic-table/",
    "title": "Check your understanding: periodic table self test",
-   "description": "Check your understanding page: a retrieval-practice self-test with at least 12 questions, each with a clear answer and explanation, covering history,...",
+   "description": "A retrieval-practice self-test of 12 questions with explained answers on periodic-table history, structure, quantum mechanics and periodic trends.",
    "word_count": 3219,
    "section_count": 8,
    "sections": [
@@ -665,7 +665,7 @@
     }
    ],
    "citation_count": 56,
-   "unique_sources": 29,
+   "unique_sources": 25,
    "modality_counts": {
     "statement": 113,
     "reported_fact": 11,
@@ -675,6 +675,12 @@
   }
  ],
  "sources": [
+  {
+   "href": "https://en.wikipedia.org/wiki/History_of_the_periodic_table",
+   "label": "en.wikipedia.org",
+   "domain": "en.wikipedia.org",
+   "cited_by": 53
+  },
   {
    "href": "https://chem.libretexts.org/Bookshelves/Introductory_Chemistry/Chemistry_for_Changing_Times_(Hill_and_McCreary)/02%3A_Atoms/2.05%3A_Mendeleev_and_Periodic_Table",
    "label": "chem.libretexts.org",
@@ -686,6 +692,12 @@
    "label": "chem.libretexts.org",
    "domain": "chem.libretexts.org",
    "cited_by": 37
+  },
+  {
+   "href": "https://openstax.org/books/chemistry-2e/pages/6-5-periodic-variations-in-element-properties",
+   "label": "openstax.org",
+   "domain": "openstax.org",
+   "cited_by": 33
   },
   {
    "href": "https://chem.libretexts.org/Bookshelves/General_Chemistry/Map%3A_Chemistry_-_The_Molecular_Nature_of_Matter_and_Change_%28Silberberg%29/08%3A_Electron_Configuration_and_Chemical_Periodicity/8.02%3A_The_Quantum-Mechanical_Model_and_the_Periodic_Table",
@@ -706,28 +718,10 @@
    "cited_by": 21
   },
   {
-   "href": "https://en.wikipedia.org/wiki/History_of_the_periodic_table",
-   "label": "en.wikipedia.org",
-   "domain": "en.wikipedia.org",
-   "cited_by": 19
-  },
-  {
-   "href": "https://periodicelementtable.com/blog/history-of-the-periodic-table/",
-   "label": "periodicelementtable.com",
-   "domain": "periodicelementtable.com",
-   "cited_by": 18
-  },
-  {
    "href": "https://periodic-table.rsc.org/",
    "label": "periodic-table.rsc.org",
    "domain": "periodic-table.rsc.org",
    "cited_by": 17
-  },
-  {
-   "href": "https://periodic-table-of-elements.top/it/learn/periodic-table-history/",
-   "label": "periodic-table-of-elements.top",
-   "domain": "periodic-table-of-elements.top",
-   "cited_by": 16
   },
   {
    "href": "https://chem.libretexts.org/Courses/University_of_Florida/CHM2047%3A_One-Semester_General_Chemistry_(Kleiman)/04%3A_Periodic_Trends_in_Elements_and_Compounds/4.01%3A_Development_of_the_Periodic_Table",
@@ -766,16 +760,16 @@
    "cited_by": 13
   },
   {
+   "href": "https://en.wikipedia.org/wiki/Periodic_trends",
+   "label": "en.wikipedia.org",
+   "domain": "en.wikipedia.org",
+   "cited_by": 13
+  },
+  {
    "href": "https://www.bbc.com/news/science-environment-47008289",
    "label": "bbc.com",
    "domain": "bbc.com",
    "cited_by": 12
-  },
-  {
-   "href": "https://chem.libretexts.org/Courses/University_of_Florida/CHM2047%3A_One-Semester_General_Chemistry_(Kleiman)/04%3A_Periodic_Trends_in_Elements_and_Compounds/4.04%3A_Ionization_Energy",
-   "label": "chem.libretexts.org",
-   "domain": "chem.libretexts.org",
-   "cited_by": 11
   },
   {
    "href": "https://doi.org/10.1515/pac-2019-0603",
@@ -799,12 +793,6 @@
    "href": "https://openstax.org/books/chemistry-2e/pages/6-4-electronic-structure-of-atoms-electron-configurations",
    "label": "openstax.org",
    "domain": "openstax.org",
-   "cited_by": 8
-  },
-  {
-   "href": "https://chem.libretexts.org/Courses/University_of_Florida/CHM2047%3A_One-Semester_General_Chemistry_(Kleiman)/04%3A_Periodic_Trends_in_Elements_and_Compounds/4.06%3A_Electronegativity",
-   "label": "chem.libretexts.org",
-   "domain": "chem.libretexts.org",
    "cited_by": 8
   },
   {
@@ -844,24 +832,6 @@
    "cited_by": 7
   },
   {
-   "href": "https://chem.libretexts.org/Bookshelves/Introductory_Chemistry/Introductory_Chemistry_(LibreTexts)/09%3A_Electrons_in_Atoms_and_the_Periodic_Table/9.09%3A_Periodic_Trends_-_Atomic_Size_Ionization_Energy_and_Metallic_Character",
-   "label": "chem.libretexts.org",
-   "domain": "chem.libretexts.org",
-   "cited_by": 7
-  },
-  {
-   "href": "https://chem.libretexts.org/Courses/University_of_Florida/CHM2047%3A_One-Semester_General_Chemistry_(Kleiman)/04%3A_Periodic_Trends_in_Elements_and_Compounds/4.05%3A_Electron_Affinity",
-   "label": "chem.libretexts.org",
-   "domain": "chem.libretexts.org",
-   "cited_by": 7
-  },
-  {
-   "href": "https://chem.libretexts.org/Courses/University_of_Florida/CHM2047%3A_One-Semester_General_Chemistry_(Kleiman)/04%3A_Periodic_Trends_in_Elements_and_Compounds/4.03%3A_Sizes_of_Atoms_and_Ions",
-   "label": "chem.libretexts.org",
-   "domain": "chem.libretexts.org",
-   "cited_by": 7
-  },
-  {
    "href": "https://chem.libretexts.org/Bookshelves/Introductory_Chemistry/Introductory_Chemistry_(LibreTexts)/09%3A_Electrons_in_Atoms_and_the_Periodic_Table/9.08%3A_The_Explanatory_Power_of_the_Quantum-Mechanical_Model",
    "label": "chem.libretexts.org",
    "domain": "chem.libretexts.org",
@@ -877,12 +847,6 @@
    "href": "https://openstax.org/books/chemistry-2e/pages/6-3-development-of-quantum-theory",
    "label": "openstax.org",
    "domain": "openstax.org",
-   "cited_by": 6
-  },
-  {
-   "href": "https://chem.libretexts.org/Bookshelves/General_Chemistry/Map%3A_Chemistry_-_The_Molecular_Nature_of_Matter_and_Change_%28Silberberg%29/08%3A_Electron_Configuration_and_Chemical_Periodicity/8.03%3A_Trends_in_Three_Atomic_Properties",
-   "label": "chem.libretexts.org",
-   "domain": "chem.libretexts.org",
    "cited_by": 6
   },
   {
@@ -1066,9 +1030,9 @@
    "cited_by": 1
   },
   {
-   "href": "https://www.bookey.app/book/the-periodic-table-by-primo-levi/qa",
-   "label": "bookey.app",
-   "domain": "bookey.app",
+   "href": "https://en.wikipedia.org/wiki/The_Periodic_Table_(book)",
+   "label": "en.wikipedia.org",
+   "domain": "en.wikipedia.org",
    "cited_by": 1
   },
   {
@@ -1216,9 +1180,9 @@
     },
     {
      "marker": 15,
-     "href": "https://periodic-table-of-elements.top/it/learn/periodic-table-history/",
-     "domain": "periodic-table-of-elements.top",
-     "label": "periodic-table-of-elements.top"
+     "href": "https://en.wikipedia.org/wiki/History_of_the_periodic_table",
+     "domain": "en.wikipedia.org",
+     "label": "en.wikipedia.org"
     }
    ]
   },
@@ -1267,24 +1231,17 @@
    "modality": "statement",
    "markers": [
     15,
-    16,
-    17
+    16
    ],
    "refs": [
     {
      "marker": 15,
-     "href": "https://periodic-table-of-elements.top/it/learn/periodic-table-history/",
-     "domain": "periodic-table-of-elements.top",
-     "label": "periodic-table-of-elements.top"
+     "href": "https://en.wikipedia.org/wiki/History_of_the_periodic_table",
+     "domain": "en.wikipedia.org",
+     "label": "en.wikipedia.org"
     },
     {
      "marker": 16,
-     "href": "https://periodicelementtable.com/blog/history-of-the-periodic-table/",
-     "domain": "periodicelementtable.com",
-     "label": "periodicelementtable.com"
-    },
-    {
-     "marker": 17,
      "href": "https://doi.org/10.1002/andp.18290910217",
      "domain": "doi.org",
      "label": "doi.org"
@@ -1296,21 +1253,14 @@
    "text": "In the 1860s, John Newlands arranged the known elements by increasing atomic weight and proposed his \u201claw of octaves\u201d: every eighth element seemed to resemble the first, rather like notes in a musical scale .",
    "modality": "statement",
    "markers": [
-    15,
-    16
+    15
    ],
    "refs": [
     {
      "marker": 15,
-     "href": "https://periodic-table-of-elements.top/it/learn/periodic-table-history/",
-     "domain": "periodic-table-of-elements.top",
-     "label": "periodic-table-of-elements.top"
-    },
-    {
-     "marker": 16,
-     "href": "https://periodicelementtable.com/blog/history-of-the-periodic-table/",
-     "domain": "periodicelementtable.com",
-     "label": "periodicelementtable.com"
+     "href": "https://en.wikipedia.org/wiki/History_of_the_periodic_table",
+     "domain": "en.wikipedia.org",
+     "label": "en.wikipedia.org"
     }
    ]
   },
@@ -1319,14 +1269,14 @@
    "text": "The analogy was memorable, but the pattern broke down beyond the lighter elements, and Newlands\u2019s presentation was not received with much enthusiasm at the time .",
    "modality": "statement",
    "markers": [
-    16
+    15
    ],
    "refs": [
     {
-     "marker": 16,
-     "href": "https://periodicelementtable.com/blog/history-of-the-periodic-table/",
-     "domain": "periodicelementtable.com",
-     "label": "periodicelementtable.com"
+     "marker": 15,
+     "href": "https://en.wikipedia.org/wiki/History_of_the_periodic_table",
+     "domain": "en.wikipedia.org",
+     "label": "en.wikipedia.org"
     }
    ]
   },
@@ -1386,9 +1336,9 @@
    "refs": [
     {
      "marker": 15,
-     "href": "https://periodic-table-of-elements.top/it/learn/periodic-table-history/",
-     "domain": "periodic-table-of-elements.top",
-     "label": "periodic-table-of-elements.top"
+     "href": "https://en.wikipedia.org/wiki/History_of_the_periodic_table",
+     "domain": "en.wikipedia.org",
+     "label": "en.wikipedia.org"
     }
    ]
   },
@@ -1402,9 +1352,9 @@
    "refs": [
     {
      "marker": 15,
-     "href": "https://periodic-table-of-elements.top/it/learn/periodic-table-history/",
-     "domain": "periodic-table-of-elements.top",
-     "label": "periodic-table-of-elements.top"
+     "href": "https://en.wikipedia.org/wiki/History_of_the_periodic_table",
+     "domain": "en.wikipedia.org",
+     "label": "en.wikipedia.org"
     }
    ]
   },
@@ -1436,11 +1386,11 @@
    "text": "Mendeleev\u2019s ordering variable was atomic weight, which is not quite the right quantity .",
    "modality": "statement",
    "markers": [
-    19
+    18
    ],
    "refs": [
     {
-     "marker": 19,
+     "marker": 18,
      "href": "https://doi.org/10.1515/pac-2019-0603",
      "domain": "doi.org",
      "label": "doi.org"
@@ -1819,11 +1769,11 @@
    "text": "It then explains the quantum-mechanical account of electron configuration, periodic trends with worked examples, the organisation of groups, periods and blocks, the naming of new elements, and the main open questions at the table\u2019s edges .",
    "modality": "statement",
    "markers": [
-    18
+    17
    ],
    "refs": [
     {
-     "marker": 18,
+     "marker": 17,
      "href": "https://doi.org/10.1515/pac-2015-0802",
      "domain": "doi.org",
      "label": "doi.org"
@@ -1840,9 +1790,9 @@
    "refs": [
     {
      "marker": 15,
-     "href": "https://periodic-table-of-elements.top/it/learn/periodic-table-history/",
-     "domain": "periodic-table-of-elements.top",
-     "label": "periodic-table-of-elements.top"
+     "href": "https://en.wikipedia.org/wiki/History_of_the_periodic_table",
+     "domain": "en.wikipedia.org",
+     "label": "en.wikipedia.org"
     }
    ]
   },
@@ -1925,9 +1875,9 @@
    "refs": [
     {
      "marker": 4,
-     "href": "https://www.bookey.app/book/the-periodic-table-by-primo-levi/qa",
-     "domain": "bookey.app",
-     "label": "bookey.app"
+     "href": "https://en.wikipedia.org/wiki/The_Periodic_Table_(book)",
+     "domain": "en.wikipedia.org",
+     "label": "en.wikipedia.org"
     }
    ]
   },
@@ -2564,7 +2514,7 @@
    "modality": "reported_fact",
    "markers": [
     3,
-    29
+    26
    ],
    "refs": [
     {
@@ -2574,7 +2524,7 @@
      "label": "en.wikipedia.org"
     },
     {
-     "marker": 29,
+     "marker": 26,
      "href": "https://doi.org/10.1002/andp.18290910217",
      "domain": "doi.org",
      "label": "doi.org"
@@ -2780,7 +2730,7 @@
    "markers": [
     1,
     7,
-    31
+    28
    ],
    "refs": [
     {
@@ -2796,7 +2746,7 @@
      "label": "iupac.org"
     },
     {
-     "marker": 31,
+     "marker": 28,
      "href": "https://doi.org/10.1515/pac-2019-0603",
      "domain": "doi.org",
      "label": "doi.org"
@@ -2825,7 +2775,7 @@
    "modality": "statement",
    "markers": [
     5,
-    30
+    27
    ],
    "refs": [
     {
@@ -2835,7 +2785,7 @@
      "label": "chem.libretexts.org"
     },
     {
-     "marker": 30,
+     "marker": 27,
      "href": "https://doi.org/10.1080/14786440408635141",
      "domain": "doi.org",
      "label": "doi.org"
@@ -3145,9 +3095,9 @@
    "refs": [
     {
      "marker": 18,
-     "href": "https://chem.libretexts.org/Bookshelves/General_Chemistry/Map%3A_Chemistry_-_The_Molecular_Nature_of_Matter_and_Change_%28Silberberg%29/08%3A_Electron_Configuration_and_Chemical_Periodicity/8.03%3A_Trends_in_Three_Atomic_Properties",
-     "domain": "chem.libretexts.org",
-     "label": "chem.libretexts.org"
+     "href": "https://en.wikipedia.org/wiki/Periodic_trends",
+     "domain": "en.wikipedia.org",
+     "label": "en.wikipedia.org"
     }
    ]
   },
@@ -3161,9 +3111,9 @@
    "refs": [
     {
      "marker": 18,
-     "href": "https://chem.libretexts.org/Bookshelves/General_Chemistry/Map%3A_Chemistry_-_The_Molecular_Nature_of_Matter_and_Change_%28Silberberg%29/08%3A_Electron_Configuration_and_Chemical_Periodicity/8.03%3A_Trends_in_Three_Atomic_Properties",
-     "domain": "chem.libretexts.org",
-     "label": "chem.libretexts.org"
+     "href": "https://en.wikipedia.org/wiki/Periodic_trends",
+     "domain": "en.wikipedia.org",
+     "label": "en.wikipedia.org"
     }
    ]
   },
@@ -3188,21 +3138,21 @@
    "text": "Across a period, effective nuclear charge rises while the added electrons stay in the same shell; down a group, the outer electron moves to a new, better-shielded shell .",
    "modality": "statement",
    "markers": [
-    20,
-    21
+    18,
+    20
    ],
    "refs": [
     {
-     "marker": 20,
-     "href": "https://chem.libretexts.org/Bookshelves/Introductory_Chemistry/Introductory_Chemistry_(LibreTexts)/09%3A_Electrons_in_Atoms_and_the_Periodic_Table/9.09%3A_Periodic_Trends_-_Atomic_Size_Ionization_Energy_and_Metallic_Character",
-     "domain": "chem.libretexts.org",
-     "label": "chem.libretexts.org"
+     "marker": 18,
+     "href": "https://en.wikipedia.org/wiki/Periodic_trends",
+     "domain": "en.wikipedia.org",
+     "label": "en.wikipedia.org"
     },
     {
-     "marker": 21,
-     "href": "https://chem.libretexts.org/Courses/University_of_Florida/CHM2047%3A_One-Semester_General_Chemistry_(Kleiman)/04%3A_Periodic_Trends_in_Elements_and_Compounds/4.05%3A_Electron_Affinity",
-     "domain": "chem.libretexts.org",
-     "label": "chem.libretexts.org"
+     "marker": 20,
+     "href": "https://openstax.org/books/chemistry-2e/pages/6-5-periodic-variations-in-element-properties",
+     "domain": "openstax.org",
+     "label": "openstax.org"
     }
    ]
   },
@@ -3211,14 +3161,14 @@
    "text": "Shielding (screening) \u2014 the reduction in nuclear attraction felt by an outer electron because other electrons lie between it and the nucleus .",
    "modality": "statement",
    "markers": [
-    20
+    18
    ],
    "refs": [
     {
-     "marker": 20,
-     "href": "https://chem.libretexts.org/Bookshelves/Introductory_Chemistry/Introductory_Chemistry_(LibreTexts)/09%3A_Electrons_in_Atoms_and_the_Periodic_Table/9.09%3A_Periodic_Trends_-_Atomic_Size_Ionization_Energy_and_Metallic_Character",
-     "domain": "chem.libretexts.org",
-     "label": "chem.libretexts.org"
+     "marker": 18,
+     "href": "https://en.wikipedia.org/wiki/Periodic_trends",
+     "domain": "en.wikipedia.org",
+     "label": "en.wikipedia.org"
     }
    ]
   },
@@ -3227,14 +3177,14 @@
    "text": "By Slater's rules, sodium's 3s electron has Z_eff \u2248 2.20 and magnesium's \u2248 2.85 .",
    "modality": "statement",
    "markers": [
-    20
+    18
    ],
    "refs": [
     {
-     "marker": 20,
-     "href": "https://chem.libretexts.org/Bookshelves/Introductory_Chemistry/Introductory_Chemistry_(LibreTexts)/09%3A_Electrons_in_Atoms_and_the_Periodic_Table/9.09%3A_Periodic_Trends_-_Atomic_Size_Ionization_Energy_and_Metallic_Character",
-     "domain": "chem.libretexts.org",
-     "label": "chem.libretexts.org"
+     "marker": 18,
+     "href": "https://en.wikipedia.org/wiki/Periodic_trends",
+     "domain": "en.wikipedia.org",
+     "label": "en.wikipedia.org"
     }
    ]
   },
@@ -3259,14 +3209,14 @@
    "text": "Values depend on the definition used for a few per cent, so quoting more than two decimals is misleading .",
    "modality": "statement",
    "markers": [
-    22
+    20
    ],
    "refs": [
     {
-     "marker": 22,
-     "href": "https://chem.libretexts.org/Courses/University_of_Florida/CHM2047%3A_One-Semester_General_Chemistry_(Kleiman)/04%3A_Periodic_Trends_in_Elements_and_Compounds/4.06%3A_Electronegativity",
-     "domain": "chem.libretexts.org",
-     "label": "chem.libretexts.org"
+     "marker": 20,
+     "href": "https://openstax.org/books/chemistry-2e/pages/6-5-periodic-variations-in-element-properties",
+     "domain": "openstax.org",
+     "label": "openstax.org"
     }
    ]
   },
@@ -3275,14 +3225,14 @@
    "text": "Lithium is 152 pm as an atom and smaller as Li\u207a; fluorine expands on forming F\u207b .",
    "modality": "statement",
    "markers": [
-    22
+    20
    ],
    "refs": [
     {
-     "marker": 22,
-     "href": "https://chem.libretexts.org/Courses/University_of_Florida/CHM2047%3A_One-Semester_General_Chemistry_(Kleiman)/04%3A_Periodic_Trends_in_Elements_and_Compounds/4.06%3A_Electronegativity",
-     "domain": "chem.libretexts.org",
-     "label": "chem.libretexts.org"
+     "marker": 20,
+     "href": "https://openstax.org/books/chemistry-2e/pages/6-5-periodic-variations-in-element-properties",
+     "domain": "openstax.org",
+     "label": "openstax.org"
     }
    ]
   },
@@ -3291,11 +3241,11 @@
    "text": "Lithium is 520 kJ mol\u207b\u00b9; helium, with two electrons in the unscreened 1s shell, is 2372 kJ mol\u207b\u00b9 .",
    "modality": "statement",
    "markers": [
-    23
+    21
    ],
    "refs": [
     {
-     "marker": 23,
+     "marker": 21,
      "href": "https://www.nobelprize.org/prizes/chemistry/1954/summary/",
      "domain": "nobelprize.org",
      "label": "nobelprize.org"
@@ -3307,11 +3257,11 @@
    "text": "Large jumps mark the point at which a whole inner shell has been breached: magnesium's third ionisation (7733 kJ mol\u207b\u00b9) is far larger than its second (1451) .",
    "modality": "statement",
    "markers": [
-    24
+    22
    ],
    "refs": [
     {
-     "marker": 24,
+     "marker": 22,
      "href": "https://www.scirp.org/journal/paperinformation?paperid=43128",
      "domain": "scirp.org",
      "label": "scirp.org"
@@ -3323,11 +3273,11 @@
    "text": "Chlorine (349 kJ mol\u207b\u00b9) exceeds fluorine (328 kJ mol\u207b\u00b9) because fluorine's 2p shell is small and crowded .",
    "modality": "reported_fact",
    "markers": [
-    25
+    23
    ],
    "refs": [
     {
-     "marker": 25,
+     "marker": 23,
      "href": "https://pubs.acs.org/doi/10.1021/ed8001286",
      "domain": "pubs.acs.org",
      "label": "pubs.acs.org"
@@ -3339,18 +3289,18 @@
    "text": "Fluorine is highest on the Pauling scale at 3.98; caesium is lowest among the stable elements at about 0.79 .",
    "modality": "inference",
    "markers": [
-    26,
-    27
+    24,
+    25
    ],
    "refs": [
     {
-     "marker": 26,
+     "marker": 24,
      "href": "https://www.nobelprize.org/prizes/physics/1922/summary/",
      "domain": "nobelprize.org",
      "label": "nobelprize.org"
     },
     {
-     "marker": 27,
+     "marker": 25,
      "href": "https://www.nobelprize.org/prizes/physics/1943/summary/",
      "domain": "nobelprize.org",
      "label": "nobelprize.org"
@@ -3362,11 +3312,11 @@
    "text": "Other scales (Mulliken, Allred\u2013Rochow) exist and give slightly different numbers .",
    "modality": "statement",
    "markers": [
-    26
+    24
    ],
    "refs": [
     {
-     "marker": 26,
+     "marker": 24,
      "href": "https://www.nobelprize.org/prizes/physics/1922/summary/",
      "domain": "nobelprize.org",
      "label": "nobelprize.org"
@@ -3378,14 +3328,14 @@
    "text": "They matter for gold, mercury and the superheavy elements, and they limit how far trends can be extrapolated at the table's edge .",
    "modality": "statement",
    "markers": [
-    28
+    20
    ],
    "refs": [
     {
-     "marker": 28,
-     "href": "https://chem.libretexts.org/Courses/University_of_Florida/CHM2047%3A_One-Semester_General_Chemistry_(Kleiman)/04%3A_Periodic_Trends_in_Elements_and_Compounds/4.04%3A_Ionization_Energy",
-     "domain": "chem.libretexts.org",
-     "label": "chem.libretexts.org"
+     "marker": 20,
+     "href": "https://openstax.org/books/chemistry-2e/pages/6-5-periodic-variations-in-element-properties",
+     "domain": "openstax.org",
+     "label": "openstax.org"
     }
    ]
   },
@@ -3465,18 +3415,18 @@
    "text": "They point in the same direction generally but are not interchangeable: chlorine has the higher electron affinity while fluorine has the higher electronegativity .",
    "modality": "statement",
    "markers": [
-    25,
-    26
+    23,
+    24
    ],
    "refs": [
     {
-     "marker": 25,
+     "marker": 23,
      "href": "https://pubs.acs.org/doi/10.1021/ed8001286",
      "domain": "pubs.acs.org",
      "label": "pubs.acs.org"
     },
     {
-     "marker": 26,
+     "marker": 24,
      "href": "https://www.nobelprize.org/prizes/physics/1922/summary/",
      "domain": "nobelprize.org",
      "label": "nobelprize.org"
@@ -3818,11 +3768,11 @@
    "text": "Each failed for a diagnosable reason: they ordered elements by mass, they could not leave systematic gaps, or they could not explain how long the repeat should be .",
    "modality": "statement",
    "markers": [
-    10
+    8
    ],
    "refs": [
     {
-     "marker": 10,
+     "marker": 8,
      "href": "https://doi.org/10.1002/andp.18290910217",
      "domain": "doi.org",
      "label": "doi.org"
@@ -3850,21 +3800,14 @@
    "text": "Describe D\u00f6bereiner's triads, Chancourtois's telluric helix, Newlands's octaves and Meyer's atomic volume curve, with their dates and authors .",
    "modality": "statement",
    "markers": [
-    5,
-    6
+    5
    ],
    "refs": [
     {
      "marker": 5,
-     "href": "https://periodic-table-of-elements.top/it/learn/periodic-table-history/",
-     "domain": "periodic-table-of-elements.top",
-     "label": "periodic-table-of-elements.top"
-    },
-    {
-     "marker": 6,
-     "href": "https://periodicelementtable.com/blog/history-of-the-periodic-table/",
-     "domain": "periodicelementtable.com",
-     "label": "periodicelementtable.com"
+     "href": "https://en.wikipedia.org/wiki/History_of_the_periodic_table",
+     "domain": "en.wikipedia.org",
+     "label": "en.wikipedia.org"
     }
    ]
   },
@@ -3873,11 +3816,11 @@
    "text": "These included oxygen, nitrogen, hydrogen and the metals, but also light, heat (\"caloric\") and several substances now known to be compounds such as lime and magnesia .",
    "modality": "statement",
    "markers": [
-    7
+    5
    ],
    "refs": [
     {
-     "marker": 7,
+     "marker": 5,
      "href": "https://en.wikipedia.org/wiki/History_of_the_periodic_table",
      "domain": "en.wikipedia.org",
      "label": "en.wikipedia.org"
@@ -3889,11 +3832,11 @@
    "text": "John Dalton supplied the second idea in A New System of Chemical Philosophy (1808), arguing that each element consists of atoms of a single characteristic mass and publishing a table of relative atomic weights on a scale where hydrogen was 1 .",
    "modality": "statement",
    "markers": [
-    7
+    5
    ],
    "refs": [
     {
-     "marker": 7,
+     "marker": 5,
      "href": "https://en.wikipedia.org/wiki/History_of_the_periodic_table",
      "domain": "en.wikipedia.org",
      "label": "en.wikipedia.org"
@@ -3905,11 +3848,11 @@
    "text": "J\u00f6ns Jacob Berzelius then did the long laboratory work, publishing his letter symbols for the elements in 1813\u20131814 and much more accurate weight determinations over the following decade .",
    "modality": "statement",
    "markers": [
-    7
+    5
    ],
    "refs": [
     {
-     "marker": 7,
+     "marker": 5,
      "href": "https://en.wikipedia.org/wiki/History_of_the_periodic_table",
      "domain": "en.wikipedia.org",
      "label": "en.wikipedia.org"
@@ -3921,11 +3864,11 @@
    "text": "Stanislao Cannizzaro's 1858 pamphlet revived Avogadro's hypothesis\u2014equal volumes of gases contain equal numbers of molecules\u2014and showed how vapour densities could fix atomic weights consistently .",
    "modality": "speculation",
    "markers": [
-    7
+    5
    ],
    "refs": [
     {
-     "marker": 7,
+     "marker": 5,
      "href": "https://en.wikipedia.org/wiki/History_of_the_periodic_table",
      "domain": "en.wikipedia.org",
      "label": "en.wikipedia.org"
@@ -3937,11 +3880,11 @@
    "text": "His arguments reached a wide audience at the Karlsruhe Congress of September 1860, the first international chemistry conference, which both Dmitri Mendeleev and Lothar Meyer attended .",
    "modality": "statement",
    "markers": [
-    7
+    5
    ],
    "refs": [
     {
-     "marker": 7,
+     "marker": 5,
      "href": "https://en.wikipedia.org/wiki/History_of_the_periodic_table",
      "domain": "en.wikipedia.org",
      "label": "en.wikipedia.org"
@@ -3953,25 +3896,25 @@
    "text": "Modern IUPAC standard atomic weights are still relative numbers, now measured against carbon-12 and averaged over an element's naturally occurring isotopes ; that averaging is a detail worth remembering, because it later turned out to matter .",
    "modality": "reported_fact",
    "markers": [
-    8,
-    9,
-    11
+    6,
+    7,
+    9
    ],
    "refs": [
     {
-     "marker": 8,
+     "marker": 6,
      "href": "https://iupac.org/what-we-do/periodic-table-of-elements/",
      "domain": "iupac.org",
      "label": "iupac.org"
     },
     {
-     "marker": 9,
+     "marker": 7,
      "href": "https://www.nist.gov/pml/atomic-weights-and-isotopic-compositions-relative-atomic-masses",
      "domain": "nist.gov",
      "label": "nist.gov"
     },
     {
-     "marker": 11,
+     "marker": 9,
      "href": "https://doi.org/10.1515/pac-2019-0603",
      "domain": "doi.org",
      "label": "doi.org"
@@ -3983,21 +3926,14 @@
    "text": "In 1829 the German chemist Johann Wolfgang D\u00f6bereiner published groupings of three chemically similar elements, noting that the middle member's atomic weight lay close to the average of the other two .",
    "modality": "reported_fact",
    "markers": [
-    5,
-    6
+    5
    ],
    "refs": [
     {
      "marker": 5,
-     "href": "https://periodic-table-of-elements.top/it/learn/periodic-table-history/",
-     "domain": "periodic-table-of-elements.top",
-     "label": "periodic-table-of-elements.top"
-    },
-    {
-     "marker": 6,
-     "href": "https://periodicelementtable.com/blog/history-of-the-periodic-table/",
-     "domain": "periodicelementtable.com",
-     "label": "periodicelementtable.com"
+     "href": "https://en.wikipedia.org/wiki/History_of_the_periodic_table",
+     "domain": "en.wikipedia.org",
+     "label": "en.wikipedia.org"
     }
    ]
   },
@@ -4006,14 +3942,14 @@
    "text": "D\u00f6bereiner also noticed that densities followed similar patterns within the sets .",
    "modality": "statement",
    "markers": [
-    6
+    5
    ],
    "refs": [
     {
-     "marker": 6,
-     "href": "https://periodicelementtable.com/blog/history-of-the-periodic-table/",
-     "domain": "periodicelementtable.com",
-     "label": "periodicelementtable.com"
+     "marker": 5,
+     "href": "https://en.wikipedia.org/wiki/History_of_the_periodic_table",
+     "domain": "en.wikipedia.org",
+     "label": "en.wikipedia.org"
     }
    ]
   },
@@ -4027,9 +3963,9 @@
    "refs": [
     {
      "marker": 5,
-     "href": "https://periodic-table-of-elements.top/it/learn/periodic-table-history/",
-     "domain": "periodic-table-of-elements.top",
-     "label": "periodic-table-of-elements.top"
+     "href": "https://en.wikipedia.org/wiki/History_of_the_periodic_table",
+     "domain": "en.wikipedia.org",
+     "label": "en.wikipedia.org"
     }
    ]
   },
@@ -4038,11 +3974,11 @@
    "text": "Later chemists found leads in the same direction using valence: Meyer's 1864 book contained a table of 28 elements arranged in families by combining power, showing that within each family the weights increased steadily\u2014but he still had no overall law .",
    "modality": "reported_fact",
    "markers": [
-    7
+    5
    ],
    "refs": [
     {
-     "marker": 7,
+     "marker": 5,
      "href": "https://en.wikipedia.org/wiki/History_of_the_periodic_table",
      "domain": "en.wikipedia.org",
      "label": "en.wikipedia.org"
@@ -4054,21 +3990,14 @@
    "text": "Alexandre-\u00c9mile B\u00e9guyer de Chancourtois, a French geologist and mineralogist, published his vis tellurique (\"telluric screw\") in 1862 .",
    "modality": "reported_fact",
    "markers": [
-    5,
-    6
+    5
    ],
    "refs": [
     {
      "marker": 5,
-     "href": "https://periodic-table-of-elements.top/it/learn/periodic-table-history/",
-     "domain": "periodic-table-of-elements.top",
-     "label": "periodic-table-of-elements.top"
-    },
-    {
-     "marker": 6,
-     "href": "https://periodicelementtable.com/blog/history-of-the-periodic-table/",
-     "domain": "periodicelementtable.com",
-     "label": "periodicelementtable.com"
+     "href": "https://en.wikipedia.org/wiki/History_of_the_periodic_table",
+     "domain": "en.wikipedia.org",
+     "label": "en.wikipedia.org"
     }
    ]
   },
@@ -4082,9 +4011,9 @@
    "refs": [
     {
      "marker": 5,
-     "href": "https://periodic-table-of-elements.top/it/learn/periodic-table-history/",
-     "domain": "periodic-table-of-elements.top",
-     "label": "periodic-table-of-elements.top"
+     "href": "https://en.wikipedia.org/wiki/History_of_the_periodic_table",
+     "domain": "en.wikipedia.org",
+     "label": "en.wikipedia.org"
     }
    ]
   },
@@ -4093,14 +4022,14 @@
    "text": "The crucial diagram was omitted from the printed paper, Chancourtois was a geologist writing in a geological publication and used the unfamiliar language of crystallography, and he included some compounds alongside elements .",
    "modality": "statement",
    "markers": [
-    6
+    5
    ],
    "refs": [
     {
-     "marker": 6,
-     "href": "https://periodicelementtable.com/blog/history-of-the-periodic-table/",
-     "domain": "periodicelementtable.com",
-     "label": "periodicelementtable.com"
+     "marker": 5,
+     "href": "https://en.wikipedia.org/wiki/History_of_the_periodic_table",
+     "domain": "en.wikipedia.org",
+     "label": "en.wikipedia.org"
     }
    ]
   },
@@ -4109,21 +4038,14 @@
    "text": "Arranging elements by increasing atomic weight in 1865\u20131866, he noticed that every eighth element resembled the first\u2014so much so that he called it the \"law of octaves\", by analogy with the octave of a musical scale .",
    "modality": "statement",
    "markers": [
-    5,
-    6
+    5
    ],
    "refs": [
     {
      "marker": 5,
-     "href": "https://periodic-table-of-elements.top/it/learn/periodic-table-history/",
-     "domain": "periodic-table-of-elements.top",
-     "label": "periodic-table-of-elements.top"
-    },
-    {
-     "marker": 6,
-     "href": "https://periodicelementtable.com/blog/history-of-the-periodic-table/",
-     "domain": "periodicelementtable.com",
-     "label": "periodicelementtable.com"
+     "href": "https://en.wikipedia.org/wiki/History_of_the_periodic_table",
+     "domain": "en.wikipedia.org",
+     "label": "en.wikipedia.org"
     }
    ]
   },
@@ -4132,14 +4054,14 @@
    "text": "When he presented it, some members of the Chemical Society are said to have asked whether he had tried arranging the elements alphabetically; the analogy to music made the idea easy to ridicule .",
    "modality": "statement",
    "markers": [
-    6
+    5
    ],
    "refs": [
     {
-     "marker": 6,
-     "href": "https://periodicelementtable.com/blog/history-of-the-periodic-table/",
-     "domain": "periodicelementtable.com",
-     "label": "periodicelementtable.com"
+     "marker": 5,
+     "href": "https://en.wikipedia.org/wiki/History_of_the_periodic_table",
+     "domain": "en.wikipedia.org",
+     "label": "en.wikipedia.org"
     }
    ]
   },
@@ -4148,14 +4070,14 @@
    "text": "Newlands was later awarded the Royal Society's Davy Medal in 1887 for his work .",
    "modality": "statement",
    "markers": [
-    6
+    5
    ],
    "refs": [
     {
-     "marker": 6,
-     "href": "https://periodicelementtable.com/blog/history-of-the-periodic-table/",
-     "domain": "periodicelementtable.com",
-     "label": "periodicelementtable.com"
+     "marker": 5,
+     "href": "https://en.wikipedia.org/wiki/History_of_the_periodic_table",
+     "domain": "en.wikipedia.org",
+     "label": "en.wikipedia.org"
     }
    ]
   },
@@ -4180,14 +4102,14 @@
    "text": "Because Newlands also refused to leave gaps, one mistaken atomic weight or one missing element pushed everything after it into the wrong column .",
    "modality": "statement",
    "markers": [
-    6
+    5
    ],
    "refs": [
     {
-     "marker": 6,
-     "href": "https://periodicelementtable.com/blog/history-of-the-periodic-table/",
-     "domain": "periodicelementtable.com",
-     "label": "periodicelementtable.com"
+     "marker": 5,
+     "href": "https://en.wikipedia.org/wiki/History_of_the_periodic_table",
+     "domain": "en.wikipedia.org",
+     "label": "en.wikipedia.org"
     }
    ]
   },
@@ -4196,11 +4118,11 @@
    "text": "He plotted each element's atomic volume\u2014its atomic weight divided by its density, giving the volume in cubic centimetres occupied by one mole of atoms\u2014against atomic weight .",
    "modality": "statement",
    "markers": [
-    7
+    5
    ],
    "refs": [
     {
-     "marker": 7,
+     "marker": 5,
      "href": "https://en.wikipedia.org/wiki/History_of_the_periodic_table",
      "domain": "en.wikipedia.org",
      "label": "en.wikipedia.org"
@@ -4212,11 +4134,11 @@
    "text": "The result, published in 1870, was not a scatter but a wave: sharp maxima at the alkali metals lithium, sodium, potassium, rubidium and caesium, falling to minima among the elements in the middle of each row, then rising again .",
    "modality": "reported_fact",
    "markers": [
-    7
+    5
    ],
    "refs": [
     {
-     "marker": 7,
+     "marker": 5,
      "href": "https://en.wikipedia.org/wiki/History_of_the_periodic_table",
      "domain": "en.wikipedia.org",
      "label": "en.wikipedia.org"
@@ -4228,11 +4150,11 @@
    "text": "Two independent kinds of evidence agreeing on the same periodicity is far stronger than either alone, and the curve also showed clearly that the pattern reshapes as the heavier transition metals appear .",
    "modality": "statement",
    "markers": [
-    7
+    5
    ],
    "refs": [
     {
-     "marker": 7,
+     "marker": 5,
      "href": "https://en.wikipedia.org/wiki/History_of_the_periodic_table",
      "domain": "en.wikipedia.org",
      "label": "en.wikipedia.org"
@@ -4244,11 +4166,11 @@
    "text": "The Royal Society nonetheless awarded the Davy Medal to Mendeleev and Meyer jointly in 1882, and Meyer acknowledged Mendeleev's priority for the periodic law itself .",
    "modality": "statement",
    "markers": [
-    7
+    5
    ],
    "refs": [
     {
-     "marker": 7,
+     "marker": 5,
      "href": "https://en.wikipedia.org/wiki/History_of_the_periodic_table",
      "domain": "en.wikipedia.org",
      "label": "en.wikipedia.org"
@@ -4276,25 +4198,11 @@
    "text": "D\u00f6bereiner's triads (1829): right about a numerical link between weight and chemical family; failed because most elements fit no triad and families were never connected. Chancourtois's telluric helix (1862): right about periodicity across the whole element list; failed to communicate, because the diagram was omitted and the paper was not addressed to chemists. Newlands's octaves (1865): right about the eightfold repeat for light elements; failed because the period is not always eight and because no gaps were left. Meyer's atomic volume curve (1870): right that a physical property oscillates independently of chemistry; failed to make predictions and appeared after a rival table.",
    "modality": "inference",
    "markers": [
-    5,
-    6,
-    7
+    5
    ],
    "refs": [
     {
      "marker": 5,
-     "href": "https://periodic-table-of-elements.top/it/learn/periodic-table-history/",
-     "domain": "periodic-table-of-elements.top",
-     "label": "periodic-table-of-elements.top"
-    },
-    {
-     "marker": 6,
-     "href": "https://periodicelementtable.com/blog/history-of-the-periodic-table/",
-     "domain": "periodicelementtable.com",
-     "label": "periodicelementtable.com"
-    },
-    {
-     "marker": 7,
      "href": "https://en.wikipedia.org/wiki/History_of_the_periodic_table",
      "domain": "en.wikipedia.org",
      "label": "en.wikipedia.org"
@@ -4322,11 +4230,11 @@
    "text": "The \"triad rule\" was therefore a real regularity wearing the wrong clothes: it worked because atomic number rises in equal steps along a group, not because masses average by some deeper arithmetic law .",
    "modality": "inference",
    "markers": [
-    9
+    7
    ],
    "refs": [
     {
-     "marker": 9,
+     "marker": 7,
      "href": "https://www.nist.gov/pml/atomic-weights-and-isotopic-compositions-relative-atomic-masses",
      "domain": "nist.gov",
      "label": "nist.gov"
@@ -4339,7 +4247,7 @@
    "modality": "statement",
    "markers": [
     4,
-    6
+    5
    ],
    "refs": [
     {
@@ -4349,10 +4257,10 @@
      "label": "bbc.co.uk"
     },
     {
-     "marker": 6,
-     "href": "https://periodicelementtable.com/blog/history-of-the-periodic-table/",
-     "domain": "periodicelementtable.com",
-     "label": "periodicelementtable.com"
+     "marker": 5,
+     "href": "https://en.wikipedia.org/wiki/History_of_the_periodic_table",
+     "domain": "en.wikipedia.org",
+     "label": "en.wikipedia.org"
     }
    ]
   },
@@ -4361,11 +4269,11 @@
    "text": "Second, atomic volume is a physical, density-derived quantity that owes nothing to chemical similarity judgements, so the fact that it peaks and troughs on the same pattern means two independent lines of evidence agree. Explanation: independent measures converging on the same periodicity is far harder to dismiss as coincidence.",
    "modality": "statement",
    "markers": [
-    7
+    5
    ],
    "refs": [
     {
-     "marker": 7,
+     "marker": 5,
      "href": "https://en.wikipedia.org/wiki/History_of_the_periodic_table",
      "domain": "en.wikipedia.org",
      "label": "en.wikipedia.org"
@@ -4400,18 +4308,18 @@
    "text": "The real rule concerns electron structure and nuclear charge, which is why the arithmetic in atomic number is exact while the arithmetic in mass is only approximate. Explanation: distinguishing a useful correlation from an underlying cause is the central skill this lesson practises.",
    "modality": "statement",
    "markers": [
-    6,
-    9
+    5,
+    7
    ],
    "refs": [
     {
-     "marker": 6,
-     "href": "https://periodicelementtable.com/blog/history-of-the-periodic-table/",
-     "domain": "periodicelementtable.com",
-     "label": "periodicelementtable.com"
+     "marker": 5,
+     "href": "https://en.wikipedia.org/wiki/History_of_the_periodic_table",
+     "domain": "en.wikipedia.org",
+     "label": "en.wikipedia.org"
     },
     {
-     "marker": 9,
+     "marker": 7,
      "href": "https://www.nist.gov/pml/atomic-weights-and-isotopic-compositions-relative-atomic-masses",
      "domain": "nist.gov",
      "label": "nist.gov"
@@ -4423,21 +4331,14 @@
    "text": "Almost no chemist noticed it. Explanation: scientific priority depends on communication and usefulness, not only on having an idea first.",
    "modality": "statement",
    "markers": [
-    5,
-    6
+    5
    ],
    "refs": [
     {
      "marker": 5,
-     "href": "https://periodic-table-of-elements.top/it/learn/periodic-table-history/",
-     "domain": "periodic-table-of-elements.top",
-     "label": "periodic-table-of-elements.top"
-    },
-    {
-     "marker": 6,
-     "href": "https://periodicelementtable.com/blog/history-of-the-periodic-table/",
-     "domain": "periodicelementtable.com",
-     "label": "periodicelementtable.com"
+     "href": "https://en.wikipedia.org/wiki/History_of_the_periodic_table",
+     "domain": "en.wikipedia.org",
+     "label": "en.wikipedia.org"
     }
    ]
   },
@@ -6005,11 +5906,11 @@
    "text": "Calculate an approximate effective nuclear charge using Slater's rules and explain why it rises across a period and barely changes down a group .",
    "modality": "statement",
    "markers": [
-    3
+    4
    ],
    "refs": [
     {
-     "marker": 3,
+     "marker": 4,
      "href": "https://doi.org/10.1103/PhysRev.36.57",
      "domain": "doi.org",
      "label": "doi.org"
@@ -6021,21 +5922,21 @@
    "text": "Describe and explain the variation of atomic (and ionic) radius across periods and down groups, including the change from cations to anions in an isoelectronic series .",
    "modality": "statement",
    "markers": [
-    2,
-    5
+    1,
+    3
    ],
    "refs": [
     {
-     "marker": 2,
-     "href": "https://chem.libretexts.org/Bookshelves/Introductory_Chemistry/Introductory_Chemistry_(LibreTexts)/09%3A_Electrons_in_Atoms_and_the_Periodic_Table/9.09%3A_Periodic_Trends_-_Atomic_Size_Ionization_Energy_and_Metallic_Character",
-     "domain": "chem.libretexts.org",
-     "label": "chem.libretexts.org"
+     "marker": 1,
+     "href": "https://openstax.org/books/chemistry-2e/pages/6-5-periodic-variations-in-element-properties",
+     "domain": "openstax.org",
+     "label": "openstax.org"
     },
     {
-     "marker": 5,
-     "href": "https://chem.libretexts.org/Courses/University_of_Florida/CHM2047%3A_One-Semester_General_Chemistry_(Kleiman)/04%3A_Periodic_Trends_in_Elements_and_Compounds/4.03%3A_Sizes_of_Atoms_and_Ions",
-     "domain": "chem.libretexts.org",
-     "label": "chem.libretexts.org"
+     "marker": 3,
+     "href": "https://en.wikipedia.org/wiki/Periodic_trends",
+     "domain": "en.wikipedia.org",
+     "label": "en.wikipedia.org"
     }
    ]
   },
@@ -6044,14 +5945,14 @@
    "text": "Describe the trend in first ionisation energy, and explain the four main anomalies using subshell filling, electron pairing and penetration .",
    "modality": "statement",
    "markers": [
-    6
+    1
    ],
    "refs": [
     {
-     "marker": 6,
-     "href": "https://chem.libretexts.org/Courses/University_of_Florida/CHM2047%3A_One-Semester_General_Chemistry_(Kleiman)/04%3A_Periodic_Trends_in_Elements_and_Compounds/4.04%3A_Ionization_Energy",
-     "domain": "chem.libretexts.org",
-     "label": "chem.libretexts.org"
+     "marker": 1,
+     "href": "https://openstax.org/books/chemistry-2e/pages/6-5-periodic-variations-in-element-properties",
+     "domain": "openstax.org",
+     "label": "openstax.org"
     }
    ]
   },
@@ -6060,21 +5961,14 @@
    "text": "Distinguish electron affinity from electronegativity, explain the two best-known electron-affinity anomalies, and say why electronegativity has no single definition .",
    "modality": "statement",
    "markers": [
-    7,
-    8
+    1
    ],
    "refs": [
     {
-     "marker": 7,
-     "href": "https://chem.libretexts.org/Courses/University_of_Florida/CHM2047%3A_One-Semester_General_Chemistry_(Kleiman)/04%3A_Periodic_Trends_in_Elements_and_Compounds/4.06%3A_Electronegativity",
-     "domain": "chem.libretexts.org",
-     "label": "chem.libretexts.org"
-    },
-    {
-     "marker": 8,
-     "href": "https://chem.libretexts.org/Courses/University_of_Florida/CHM2047%3A_One-Semester_General_Chemistry_(Kleiman)/04%3A_Periodic_Trends_in_Elements_and_Compounds/4.05%3A_Electron_Affinity",
-     "domain": "chem.libretexts.org",
-     "label": "chem.libretexts.org"
+     "marker": 1,
+     "href": "https://openstax.org/books/chemistry-2e/pages/6-5-periodic-variations-in-element-properties",
+     "domain": "openstax.org",
+     "label": "openstax.org"
     }
    ]
   },
@@ -6083,11 +5977,11 @@
    "text": "Slater's rules (1930) give a workable recipe .",
    "modality": "statement",
    "markers": [
-    3
+    4
    ],
    "refs": [
     {
-     "marker": 3,
+     "marker": 4,
      "href": "https://doi.org/10.1103/PhysRev.36.57",
      "domain": "doi.org",
      "label": "doi.org"
@@ -6099,21 +5993,14 @@
    "text": "Slater's rules are a 1930 approximation and modern calculations differ in detail, but the qualitative conclusion is right and it is what the trends are built on .",
    "modality": "statement",
    "markers": [
-    2,
-    4
+    3
    ],
    "refs": [
     {
-     "marker": 2,
-     "href": "https://chem.libretexts.org/Bookshelves/Introductory_Chemistry/Introductory_Chemistry_(LibreTexts)/09%3A_Electrons_in_Atoms_and_the_Periodic_Table/9.09%3A_Periodic_Trends_-_Atomic_Size_Ionization_Energy_and_Metallic_Character",
-     "domain": "chem.libretexts.org",
-     "label": "chem.libretexts.org"
-    },
-    {
-     "marker": 4,
-     "href": "https://chem.libretexts.org/Bookshelves/General_Chemistry/Map%3A_Chemistry_-_The_Molecular_Nature_of_Matter_and_Change_%28Silberberg%29/08%3A_Electron_Configuration_and_Chemical_Periodicity/8.03%3A_Trends_in_Three_Atomic_Properties",
-     "domain": "chem.libretexts.org",
-     "label": "chem.libretexts.org"
+     "marker": 3,
+     "href": "https://en.wikipedia.org/wiki/Periodic_trends",
+     "domain": "en.wikipedia.org",
+     "label": "en.wikipedia.org"
     }
    ]
   },
@@ -6122,14 +6009,14 @@
    "text": "That is worth stating plainly before quoting figures, because it is the main reason textbook tables disagree at the level of a few per cent .",
    "modality": "statement",
    "markers": [
-    5
+    1
    ],
    "refs": [
     {
-     "marker": 5,
-     "href": "https://chem.libretexts.org/Courses/University_of_Florida/CHM2047%3A_One-Semester_General_Chemistry_(Kleiman)/04%3A_Periodic_Trends_in_Elements_and_Compounds/4.03%3A_Sizes_of_Atoms_and_Ions",
-     "domain": "chem.libretexts.org",
-     "label": "chem.libretexts.org"
+     "marker": 1,
+     "href": "https://openstax.org/books/chemistry-2e/pages/6-5-periodic-variations-in-element-properties",
+     "domain": "openstax.org",
+     "label": "openstax.org"
     }
    ]
   },
@@ -6138,14 +6025,14 @@
    "text": "The cause is the rising Z_eff on electrons that all belong to the n = 2 shell; fewer than half a shell of charge separates lithium and fluorine, yet the added protons pull that shell inward steadily .",
    "modality": "statement",
    "markers": [
-    5
+    1
    ],
    "refs": [
     {
-     "marker": 5,
-     "href": "https://chem.libretexts.org/Courses/University_of_Florida/CHM2047%3A_One-Semester_General_Chemistry_(Kleiman)/04%3A_Periodic_Trends_in_Elements_and_Compounds/4.03%3A_Sizes_of_Atoms_and_Ions",
-     "domain": "chem.libretexts.org",
-     "label": "chem.libretexts.org"
+     "marker": 1,
+     "href": "https://openstax.org/books/chemistry-2e/pages/6-5-periodic-variations-in-element-properties",
+     "domain": "openstax.org",
+     "label": "openstax.org"
     }
    ]
   },
@@ -6154,14 +6041,14 @@
    "text": "With the same electron count, the stronger nuclear charge simply pulls the same cloud in tighter, so radii fall monotonically from about 146 pm at N\u00b3\u207b to about 53 pm at Al\u00b3\u207a .",
    "modality": "inference",
    "markers": [
-    5
+    1
    ],
    "refs": [
     {
-     "marker": 5,
-     "href": "https://chem.libretexts.org/Courses/University_of_Florida/CHM2047%3A_One-Semester_General_Chemistry_(Kleiman)/04%3A_Periodic_Trends_in_Elements_and_Compounds/4.03%3A_Sizes_of_Atoms_and_Ions",
-     "domain": "chem.libretexts.org",
-     "label": "chem.libretexts.org"
+     "marker": 1,
+     "href": "https://openstax.org/books/chemistry-2e/pages/6-5-periodic-variations-in-element-properties",
+     "domain": "openstax.org",
+     "label": "openstax.org"
     }
    ]
   },
@@ -6170,11 +6057,11 @@
    "text": "It is measured by electron impact or photoionisation, and the reference values for every element are tabulated by NIST .",
    "modality": "reported_fact",
    "markers": [
-    1
+    2
    ],
    "refs": [
     {
-     "marker": 1,
+     "marker": 2,
      "href": "https://physics.nist.gov/PhysRefData/ASD/ionEnergy.html",
      "domain": "physics.nist.gov",
      "label": "physics.nist.gov"
@@ -6186,14 +6073,14 @@
    "text": "Two values break the upward climb, and both have structural explanations .",
    "modality": "statement",
    "markers": [
-    6
+    1
    ],
    "refs": [
     {
-     "marker": 6,
-     "href": "https://chem.libretexts.org/Courses/University_of_Florida/CHM2047%3A_One-Semester_General_Chemistry_(Kleiman)/04%3A_Periodic_Trends_in_Elements_and_Compounds/4.04%3A_Ionization_Energy",
-     "domain": "chem.libretexts.org",
-     "label": "chem.libretexts.org"
+     "marker": 1,
+     "href": "https://openstax.org/books/chemistry-2e/pages/6-5-periodic-variations-in-element-properties",
+     "domain": "openstax.org",
+     "label": "openstax.org"
     }
    ]
   },
@@ -6202,14 +6089,14 @@
    "text": "The first jump marks the removal of the two 3s electrons; the second marks the removal of the last 2s electron \u2014 the bare core reveals how many electrons the element can lose relatively cheaply, and therefore its common oxidation state .",
    "modality": "inference",
    "markers": [
-    6
+    1
    ],
    "refs": [
     {
-     "marker": 6,
-     "href": "https://chem.libretexts.org/Courses/University_of_Florida/CHM2047%3A_One-Semester_General_Chemistry_(Kleiman)/04%3A_Periodic_Trends_in_Elements_and_Compounds/4.04%3A_Ionization_Energy",
-     "domain": "chem.libretexts.org",
-     "label": "chem.libretexts.org"
+     "marker": 1,
+     "href": "https://openstax.org/books/chemistry-2e/pages/6-5-periodic-variations-in-element-properties",
+     "domain": "openstax.org",
+     "label": "openstax.org"
     }
    ]
   },
@@ -6218,14 +6105,14 @@
    "text": "It is a few electronvolts at most, far smaller than ionisation energies, and the values show the same general pattern \u2014 largest for nonmetals in the upper right \u2014 with two revealing exceptions .",
    "modality": "statement",
    "markers": [
-    8
+    1
    ],
    "refs": [
     {
-     "marker": 8,
-     "href": "https://chem.libretexts.org/Courses/University_of_Florida/CHM2047%3A_One-Semester_General_Chemistry_(Kleiman)/04%3A_Periodic_Trends_in_Elements_and_Compounds/4.05%3A_Electron_Affinity",
-     "domain": "chem.libretexts.org",
-     "label": "chem.libretexts.org"
+     "marker": 1,
+     "href": "https://openstax.org/books/chemistry-2e/pages/6-5-periodic-variations-in-element-properties",
+     "domain": "openstax.org",
+     "label": "openstax.org"
     }
    ]
   },
@@ -6234,14 +6121,14 @@
    "text": "Noble gases have no appreciable electron affinity, and beryllium and magnesium are also essentially zero .",
    "modality": "statement",
    "markers": [
-    8
+    1
    ],
    "refs": [
     {
-     "marker": 8,
-     "href": "https://chem.libretexts.org/Courses/University_of_Florida/CHM2047%3A_One-Semester_General_Chemistry_(Kleiman)/04%3A_Periodic_Trends_in_Elements_and_Compounds/4.05%3A_Electron_Affinity",
-     "domain": "chem.libretexts.org",
-     "label": "chem.libretexts.org"
+     "marker": 1,
+     "href": "https://openstax.org/books/chemistry-2e/pages/6-5-periodic-variations-in-element-properties",
+     "domain": "openstax.org",
+     "label": "openstax.org"
     }
    ]
   },
@@ -6250,14 +6137,14 @@
    "text": "Pauling's comes from bond energies, Mulliken's from average of ionisation energy and electron affinity, and Allred and Rochow's from electrostatic force on a valence electron .",
    "modality": "statement",
    "markers": [
-    7
+    1
    ],
    "refs": [
     {
-     "marker": 7,
-     "href": "https://chem.libretexts.org/Courses/University_of_Florida/CHM2047%3A_One-Semester_General_Chemistry_(Kleiman)/04%3A_Periodic_Trends_in_Elements_and_Compounds/4.06%3A_Electronegativity",
-     "domain": "chem.libretexts.org",
-     "label": "chem.libretexts.org"
+     "marker": 1,
+     "href": "https://openstax.org/books/chemistry-2e/pages/6-5-periodic-variations-in-element-properties",
+     "domain": "openstax.org",
+     "label": "openstax.org"
     }
    ]
   },
@@ -6266,11 +6153,11 @@
    "text": "Linus Pauling's scale is the one in general use, and his work on the chemical bond was recognised in the 1954 Nobel Prize in Chemistry .",
    "modality": "statement",
    "markers": [
-    9
+    5
    ],
    "refs": [
     {
-     "marker": 9,
+     "marker": 5,
      "href": "https://www.nobelprize.org/prizes/chemistry/1954/summary/",
      "domain": "nobelprize.org",
      "label": "nobelprize.org"
@@ -6282,14 +6169,14 @@
    "text": "Observed values: Mg 738, Al 578 kJ mol\u207b\u00b9 .",
    "modality": "statement",
    "markers": [
-    6
+    1
    ],
    "refs": [
     {
-     "marker": 6,
-     "href": "https://chem.libretexts.org/Courses/University_of_Florida/CHM2047%3A_One-Semester_General_Chemistry_(Kleiman)/04%3A_Periodic_Trends_in_Elements_and_Compounds/4.04%3A_Ionization_Energy",
-     "domain": "chem.libretexts.org",
-     "label": "chem.libretexts.org"
+     "marker": 1,
+     "href": "https://openstax.org/books/chemistry-2e/pages/6-5-periodic-variations-in-element-properties",
+     "domain": "openstax.org",
+     "label": "openstax.org"
     }
    ]
   },
@@ -6298,18 +6185,18 @@
    "text": "With the same effective pull but a larger radius, the electron is held less strongly .",
    "modality": "statement",
    "markers": [
-    2,
-    3
+    3,
+    4
    ],
    "refs": [
     {
-     "marker": 2,
-     "href": "https://chem.libretexts.org/Bookshelves/Introductory_Chemistry/Introductory_Chemistry_(LibreTexts)/09%3A_Electrons_in_Atoms_and_the_Periodic_Table/9.09%3A_Periodic_Trends_-_Atomic_Size_Ionization_Energy_and_Metallic_Character",
-     "domain": "chem.libretexts.org",
-     "label": "chem.libretexts.org"
+     "marker": 3,
+     "href": "https://en.wikipedia.org/wiki/Periodic_trends",
+     "domain": "en.wikipedia.org",
+     "label": "en.wikipedia.org"
     },
     {
-     "marker": 3,
+     "marker": 4,
      "href": "https://doi.org/10.1103/PhysRev.36.57",
      "domain": "doi.org",
      "label": "doi.org"
@@ -6321,14 +6208,14 @@
    "text": "Increasing radius, smallest first: Mg\u00b2\u207a .",
    "modality": "statement",
    "markers": [
-    5
+    1
    ],
    "refs": [
     {
-     "marker": 5,
-     "href": "https://chem.libretexts.org/Courses/University_of_Florida/CHM2047%3A_One-Semester_General_Chemistry_(Kleiman)/04%3A_Periodic_Trends_in_Elements_and_Compounds/4.03%3A_Sizes_of_Atoms_and_Ions",
-     "domain": "chem.libretexts.org",
-     "label": "chem.libretexts.org"
+     "marker": 1,
+     "href": "https://openstax.org/books/chemistry-2e/pages/6-5-periodic-variations-in-element-properties",
+     "domain": "openstax.org",
+     "label": "openstax.org"
     }
    ]
   },
@@ -6337,14 +6224,14 @@
    "text": "Fluorine's 2p shell is small enough that the added electron suffers strong repulsion; chlorine's 3p shell is more spacious, so chlorine's EA is about 349 versus fluorine's 328 kJ mol\u207b\u00b9 .",
    "modality": "inference",
    "markers": [
-    8
+    1
    ],
    "refs": [
     {
-     "marker": 8,
-     "href": "https://chem.libretexts.org/Courses/University_of_Florida/CHM2047%3A_One-Semester_General_Chemistry_(Kleiman)/04%3A_Periodic_Trends_in_Elements_and_Compounds/4.05%3A_Electron_Affinity",
-     "domain": "chem.libretexts.org",
-     "label": "chem.libretexts.org"
+     "marker": 1,
+     "href": "https://openstax.org/books/chemistry-2e/pages/6-5-periodic-variations-in-element-properties",
+     "domain": "openstax.org",
+     "label": "openstax.org"
     }
    ]
   },
@@ -6353,14 +6240,14 @@
    "text": "Electronegativity is the tendency of an atom in a bond to attract shared electrons towards itself, and there fluorine's combination of high nuclear charge at small radius gives it the highest Pauling value, 3.98, versus chlorine's 3.16 .",
    "modality": "reported_fact",
    "markers": [
-    7
+    1
    ],
    "refs": [
     {
-     "marker": 7,
-     "href": "https://chem.libretexts.org/Courses/University_of_Florida/CHM2047%3A_One-Semester_General_Chemistry_(Kleiman)/04%3A_Periodic_Trends_in_Elements_and_Compounds/4.06%3A_Electronegativity",
-     "domain": "chem.libretexts.org",
-     "label": "chem.libretexts.org"
+     "marker": 1,
+     "href": "https://openstax.org/books/chemistry-2e/pages/6-5-periodic-variations-in-element-properties",
+     "domain": "openstax.org",
+     "label": "openstax.org"
     }
    ]
   },
@@ -6369,14 +6256,14 @@
    "text": "Its charge +2 makes every later step more expensive still .",
    "modality": "statement",
    "markers": [
-    6
+    1
    ],
    "refs": [
     {
-     "marker": 6,
-     "href": "https://chem.libretexts.org/Courses/University_of_Florida/CHM2047%3A_One-Semester_General_Chemistry_(Kleiman)/04%3A_Periodic_Trends_in_Elements_and_Compounds/4.04%3A_Ionization_Energy",
-     "domain": "chem.libretexts.org",
-     "label": "chem.libretexts.org"
+     "marker": 1,
+     "href": "https://openstax.org/books/chemistry-2e/pages/6-5-periodic-variations-in-element-properties",
+     "domain": "openstax.org",
+     "label": "openstax.org"
     }
    ]
   },
@@ -6385,14 +6272,14 @@
    "text": "Because it is measured indirectly \u2014 from bond energies (Pauling), from ionisation energy and electron affinity (Mulliken), from electrostatic force on a valence electron (Allred and Rochow) \u2014 and different scales assign slightly different numbers .",
    "modality": "reported_fact",
    "markers": [
-    7
+    1
    ],
    "refs": [
     {
-     "marker": 7,
-     "href": "https://chem.libretexts.org/Courses/University_of_Florida/CHM2047%3A_One-Semester_General_Chemistry_(Kleiman)/04%3A_Periodic_Trends_in_Elements_and_Compounds/4.06%3A_Electronegativity",
-     "domain": "chem.libretexts.org",
-     "label": "chem.libretexts.org"
+     "marker": 1,
+     "href": "https://openstax.org/books/chemistry-2e/pages/6-5-periodic-variations-in-element-properties",
+     "domain": "openstax.org",
+     "label": "openstax.org"
     }
    ]
   },
@@ -7710,15 +7597,15 @@
    "refs": [
     {
      "marker": 16,
-     "href": "https://chem.libretexts.org/Bookshelves/General_Chemistry/Map%3A_Chemistry_-_The_Molecular_Nature_of_Matter_and_Change_%28Silberberg%29/08%3A_Electron_Configuration_and_Chemical_Periodicity/8.03%3A_Trends_in_Three_Atomic_Properties",
-     "domain": "chem.libretexts.org",
-     "label": "chem.libretexts.org"
+     "href": "https://en.wikipedia.org/wiki/Periodic_trends",
+     "domain": "en.wikipedia.org",
+     "label": "en.wikipedia.org"
     },
     {
      "marker": 17,
-     "href": "https://chem.libretexts.org/Courses/University_of_Florida/CHM2047%3A_One-Semester_General_Chemistry_(Kleiman)/04%3A_Periodic_Trends_in_Elements_and_Compounds/4.04%3A_Ionization_Energy",
-     "domain": "chem.libretexts.org",
-     "label": "chem.libretexts.org"
+     "href": "https://openstax.org/books/chemistry-2e/pages/6-5-periodic-variations-in-element-properties",
+     "domain": "openstax.org",
+     "label": "openstax.org"
     }
    ]
   },
@@ -7748,9 +7635,9 @@
    "refs": [
     {
      "marker": 17,
-     "href": "https://chem.libretexts.org/Courses/University_of_Florida/CHM2047%3A_One-Semester_General_Chemistry_(Kleiman)/04%3A_Periodic_Trends_in_Elements_and_Compounds/4.04%3A_Ionization_Energy",
-     "domain": "chem.libretexts.org",
-     "label": "chem.libretexts.org"
+     "href": "https://openstax.org/books/chemistry-2e/pages/6-5-periodic-variations-in-element-properties",
+     "domain": "openstax.org",
+     "label": "openstax.org"
     }
    ]
   },
@@ -8163,9 +8050,9 @@
    "refs": [
     {
      "marker": 17,
-     "href": "https://chem.libretexts.org/Courses/University_of_Florida/CHM2047%3A_One-Semester_General_Chemistry_(Kleiman)/04%3A_Periodic_Trends_in_Elements_and_Compounds/4.04%3A_Ionization_Energy",
-     "domain": "chem.libretexts.org",
-     "label": "chem.libretexts.org"
+     "href": "https://openstax.org/books/chemistry-2e/pages/6-5-periodic-variations-in-element-properties",
+     "domain": "openstax.org",
+     "label": "openstax.org"
     }
    ]
   },
@@ -8298,11 +8185,11 @@
    "text": "Explanation: Moseley's 1913 measurement of X-ray line frequencies showed that the square root of the frequency is linear in an integer, which he identified with nuclear charge .",
    "modality": "statement",
    "markers": [
-    27
+    23
    ],
    "refs": [
     {
-     "marker": 27,
+     "marker": 23,
      "href": "https://doi.org/10.1080/14786440408635141",
      "domain": "doi.org",
      "label": "doi.org"
@@ -8337,11 +8224,11 @@
    "text": "Use D\u00f6bereiner's triad rule to predict sodium's atomic weight, then say how much agreement the calculation gives .",
    "modality": "reported_fact",
    "markers": [
-    26
+    22
    ],
    "refs": [
     {
-     "marker": 26,
+     "marker": 22,
      "href": "https://doi.org/10.1002/andp.18290910217",
      "domain": "doi.org",
      "label": "doi.org"
@@ -8353,11 +8240,11 @@
    "text": "Sodium's actual standard atomic weight is 22.99, so the prediction is out by 0.03 units, about 0.13% .",
    "modality": "inference",
    "markers": [
-    29
+    25
    ],
    "refs": [
     {
-     "marker": 29,
+     "marker": 25,
      "href": "https://doi.org/10.1515/pac-2019-0603",
      "domain": "doi.org",
      "label": "doi.org"
@@ -8500,11 +8387,11 @@
    "text": "Hafnium came from Bohr's electron-structure prediction that element 72 would resemble zirconium rather than the rare earths; rhenium from X-ray spectroscopy; technetium from cyclotron bombardment; promethium from reactor chemistry .",
    "modality": "statement",
    "markers": [
-    28
+    24
    ],
    "refs": [
     {
-     "marker": 28,
+     "marker": 24,
      "href": "https://doi.org/10.1080/14786441308634955",
      "domain": "doi.org",
      "label": "doi.org"
@@ -8737,9 +8624,9 @@
     },
     {
      "marker": 19,
-     "href": "https://chem.libretexts.org/Courses/University_of_Florida/CHM2047%3A_One-Semester_General_Chemistry_(Kleiman)/04%3A_Periodic_Trends_in_Elements_and_Compounds/4.03%3A_Sizes_of_Atoms_and_Ions",
-     "domain": "chem.libretexts.org",
-     "label": "chem.libretexts.org"
+     "href": "https://openstax.org/books/chemistry-2e/pages/6-5-periodic-variations-in-element-properties",
+     "domain": "openstax.org",
+     "label": "openstax.org"
     }
    ]
   },
@@ -8749,7 +8636,7 @@
    "modality": "statement",
    "markers": [
     17,
-    20
+    19
    ],
    "refs": [
     {
@@ -8759,10 +8646,10 @@
      "label": "physics.nist.gov"
     },
     {
-     "marker": 20,
-     "href": "https://chem.libretexts.org/Courses/University_of_Florida/CHM2047%3A_One-Semester_General_Chemistry_(Kleiman)/04%3A_Periodic_Trends_in_Elements_and_Compounds/4.04%3A_Ionization_Energy",
-     "domain": "chem.libretexts.org",
-     "label": "chem.libretexts.org"
+     "marker": 19,
+     "href": "https://openstax.org/books/chemistry-2e/pages/6-5-periodic-variations-in-element-properties",
+     "domain": "openstax.org",
+     "label": "openstax.org"
     }
    ]
   },
@@ -8771,14 +8658,14 @@
    "text": "Recognizing these two distinct mechanisms \u2014 subshell change and half-filled stability \u2014 is the point of the question .",
    "modality": "statement",
    "markers": [
-    20
+    19
    ],
    "refs": [
     {
-     "marker": 20,
-     "href": "https://chem.libretexts.org/Courses/University_of_Florida/CHM2047%3A_One-Semester_General_Chemistry_(Kleiman)/04%3A_Periodic_Trends_in_Elements_and_Compounds/4.04%3A_Ionization_Energy",
-     "domain": "chem.libretexts.org",
-     "label": "chem.libretexts.org"
+     "marker": 19,
+     "href": "https://openstax.org/books/chemistry-2e/pages/6-5-periodic-variations-in-element-properties",
+     "domain": "openstax.org",
+     "label": "openstax.org"
     }
    ]
   },
@@ -8799,9 +8686,9 @@
     },
     {
      "marker": 19,
-     "href": "https://chem.libretexts.org/Courses/University_of_Florida/CHM2047%3A_One-Semester_General_Chemistry_(Kleiman)/04%3A_Periodic_Trends_in_Elements_and_Compounds/4.03%3A_Sizes_of_Atoms_and_Ions",
-     "domain": "chem.libretexts.org",
-     "label": "chem.libretexts.org"
+     "href": "https://openstax.org/books/chemistry-2e/pages/6-5-periodic-variations-in-element-properties",
+     "domain": "openstax.org",
+     "label": "openstax.org"
     }
    ]
   },
@@ -8810,14 +8697,14 @@
    "text": "Reactivity follows: potassium reacts more violently with water than sodium because it loses its outer electron more readily .",
    "modality": "statement",
    "markers": [
-    21
+    20
    ],
    "refs": [
     {
-     "marker": 21,
-     "href": "https://chem.libretexts.org/Bookshelves/Introductory_Chemistry/Introductory_Chemistry_(LibreTexts)/09%3A_Electrons_in_Atoms_and_the_Periodic_Table/9.09%3A_Periodic_Trends_-_Atomic_Size_Ionization_Energy_and_Metallic_Character",
-     "domain": "chem.libretexts.org",
-     "label": "chem.libretexts.org"
+     "marker": 20,
+     "href": "https://en.wikipedia.org/wiki/Periodic_trends",
+     "domain": "en.wikipedia.org",
+     "label": "en.wikipedia.org"
     }
    ]
   },
@@ -8826,14 +8713,14 @@
    "text": "Note the comparison with neutral atoms: sodium is 186 pm as an atom and about 102 pm as Na\u207a, while fluorine is 64 pm as an atom and larger as F\u207b, because cations lose an electron and anions gain one .",
    "modality": "inference",
    "markers": [
-    22
+    20
    ],
    "refs": [
     {
-     "marker": 22,
-     "href": "https://chem.libretexts.org/Bookshelves/General_Chemistry/Map%3A_Chemistry_-_The_Molecular_Nature_of_Matter_and_Change_%28Silberberg%29/08%3A_Electron_Configuration_and_Chemical_Periodicity/8.03%3A_Trends_in_Three_Atomic_Properties",
-     "domain": "chem.libretexts.org",
-     "label": "chem.libretexts.org"
+     "marker": 20,
+     "href": "https://en.wikipedia.org/wiki/Periodic_trends",
+     "domain": "en.wikipedia.org",
+     "label": "en.wikipedia.org"
     }
    ]
   },
@@ -8842,21 +8729,14 @@
    "text": "Chlorine's electron affinity is about 349 kJ mol\u207b\u00b9 against fluorine's 328 kJ mol\u207b\u00b9, but fluorine's Pauling electronegativity is 3.98 against chlorine's 3.16 .",
    "modality": "inference",
    "markers": [
-    23,
-    24
+    19
    ],
    "refs": [
     {
-     "marker": 23,
-     "href": "https://chem.libretexts.org/Courses/University_of_Florida/CHM2047%3A_One-Semester_General_Chemistry_(Kleiman)/04%3A_Periodic_Trends_in_Elements_and_Compounds/4.05%3A_Electron_Affinity",
-     "domain": "chem.libretexts.org",
-     "label": "chem.libretexts.org"
-    },
-    {
-     "marker": 24,
-     "href": "https://chem.libretexts.org/Courses/University_of_Florida/CHM2047%3A_One-Semester_General_Chemistry_(Kleiman)/04%3A_Periodic_Trends_in_Elements_and_Compounds/4.06%3A_Electronegativity",
-     "domain": "chem.libretexts.org",
-     "label": "chem.libretexts.org"
+     "marker": 19,
+     "href": "https://openstax.org/books/chemistry-2e/pages/6-5-periodic-variations-in-element-properties",
+     "domain": "openstax.org",
+     "label": "openstax.org"
     }
    ]
   },
@@ -8865,21 +8745,14 @@
    "text": "The two measures also use different definitions and scales, so one should never be substituted for the other .",
    "modality": "statement",
    "markers": [
-    23,
-    24
+    19
    ],
    "refs": [
     {
-     "marker": 23,
-     "href": "https://chem.libretexts.org/Courses/University_of_Florida/CHM2047%3A_One-Semester_General_Chemistry_(Kleiman)/04%3A_Periodic_Trends_in_Elements_and_Compounds/4.05%3A_Electron_Affinity",
-     "domain": "chem.libretexts.org",
-     "label": "chem.libretexts.org"
-    },
-    {
-     "marker": 24,
-     "href": "https://chem.libretexts.org/Courses/University_of_Florida/CHM2047%3A_One-Semester_General_Chemistry_(Kleiman)/04%3A_Periodic_Trends_in_Elements_and_Compounds/4.06%3A_Electronegativity",
-     "domain": "chem.libretexts.org",
-     "label": "chem.libretexts.org"
+     "marker": 19,
+     "href": "https://openstax.org/books/chemistry-2e/pages/6-5-periodic-variations-in-element-properties",
+     "domain": "openstax.org",
+     "label": "openstax.org"
     }
    ]
   },
@@ -8889,7 +8762,7 @@
    "modality": "statement",
    "markers": [
     17,
-    25
+    21
    ],
    "refs": [
     {
@@ -8899,7 +8772,7 @@
      "label": "physics.nist.gov"
     },
     {
-     "marker": 25,
+     "marker": 21,
      "href": "https://chem.libretexts.org/Courses/University_of_Florida/CHM2047%3A_One-Semester_General_Chemistry_(Kleiman)/04%3A_Periodic_Trends_in_Elements_and_Compounds/4.01%3A_Development_of_the_Periodic_Table",
      "domain": "chem.libretexts.org",
      "label": "chem.libretexts.org"
@@ -8911,11 +8784,11 @@
    "text": "The positions of the jumps tell you the element's core and hence its common ionic charge .",
    "modality": "statement",
    "markers": [
-    25
+    21
    ],
    "refs": [
     {
-     "marker": 25,
+     "marker": 21,
      "href": "https://chem.libretexts.org/Courses/University_of_Florida/CHM2047%3A_One-Semester_General_Chemistry_(Kleiman)/04%3A_Periodic_Trends_in_Elements_and_Compounds/4.01%3A_Development_of_the_Periodic_Table",
      "domain": "chem.libretexts.org",
      "label": "chem.libretexts.org"
